@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/data-redaction.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Remove PII with Metadata Scrubbers and Data Redaction Tools - Privacy Guides"
-title: "Data and Metadata Redaction"
+meta_title: "Elimina datos personales con limpiadores de metadatos y herramientas de redacción de datos - Privacy Guides"
+title: "Redacción de datos y metadatos"
 icon: material/tag-remove
-description: Use these tools to remove metadata like GPS location and other identifying information from photos and files you share.
+description: Utiliza estas herramientas para eliminar metadatos como la ubicación GPS y otra información identificativa de las fotos y archivos que compartes.
 cover: data-redaction.webp
 ---
 
@@ -19,23 +20,23 @@ SPDX-FileCopyrightText: 2019-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-search: Public Exposure](basics/common-threats.md#limiting-public-information){ .pg-green }
+- [:material-account-search: Exposición pública](cap-03.md#limitar-la-informacion-publica){ .pg-green }
 
-When sharing files, be sure to remove associated metadata. Most common file types (including documents, images, and videos) include metadata. Image files, for example, commonly include Exif data. Photos sometimes even include GPS coordinates in the file metadata.
+Al compartir archivos, asegúrate de eliminar los metadatos asociados. La mayoría de los tipos de archivo más comunes (incluidos documentos, imágenes y vídeos) incluyen metadatos. Los archivos de imagen, por ejemplo, suelen incluir datos Exif. Las fotos a veces incluso incluyen coordenadas GPS en los metadatos del archivo.
 
-Windows has a built-in metadata remover, but unfortunately it cannot remove many types of data such as:
+Windows tiene un eliminador de metadatos integrado, pero por desgracia no puede eliminar muchos tipos de datos como:
 
-- Documents: Comments, author names, tracked changes, hidden worksheets, slide notes, custom XML, and document revision histories.
-- Images: Camera serial numbers, XMP/IPTC data, C2PA metadata, and image thumbnails (which can dangerously expose original details from cropped or erased areas).
-- Audio & Video: XMP metadata, C2PA metadata, and certain ID3v2 tag fields.
-- Embedded Files: Hidden metadata nested inside images that are embedded within documents.
+- Documentos: comentarios, nombres de autor, cambios controlados, hojas de cálculo ocultas, notas de diapositiva, XML personalizado e historiales de revisión del documento.
+- Imágenes: números de serie de la cámara, datos XMP/IPTC, metadatos C2PA y miniaturas de imagen (que pueden exponer peligrosamente detalles originales de áreas recortadas o borradas).
+- Audio y vídeo: metadatos XMP, metadatos C2PA y ciertos campos de etiquetas ID3v2.
+- Archivos incrustados: metadatos ocultos anidados dentro de imágenes que están incrustadas en documentos.
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-You should **never** use blur to redact [text in images](https://bishopfox.com/blog/unredacter-tool-never-pixelation). If you want to redact text in an image, you should draw a box over the text.
+**Nunca** debes usar el desenfoque para redactar [texto en imágenes](https://bishopfox.com/blog/unredacter-tool-never-pixelation). Si quieres redactar texto en una imagen, deberías dibujar un recuadro sobre el texto.
 
 </div>
 
@@ -45,14 +46,14 @@ You should **never** use blur to redact [text in images](https://bishopfox.com/b
 
 ![MAT2 logo](assets/images/data-redaction/mat2.svg){ align=right }
 
-**MAT2** is free, cross-platform software which allows you to remove metadata from image, audio, torrent, and document file types. It provides both a command line tool and a graphical user interface via an extension for [Dolphin](https://github.com/jvoisin/mat2/tree/master/dolphin), the default file manager of [KDE](https://kde.org).
+**MAT2** es un software gratuito y multiplataforma que te permite eliminar metadatos de archivos de imagen, audio, torrent y documentos. Proporciona tanto una herramienta de línea de comandos como una interfaz gráfica de usuario mediante una extensión para [Dolphin](https://github.com/jvoisin/mat2/tree/master/dolphin), el gestor de archivos predeterminado de [KDE](https://kde.org).
 
-[:octicons-repo-16: Repository](https://github.com/jvoisin/mat2#readme){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/jvoisin/mat2#how-to-use-mat2){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/jvoisin/mat2){ .card-link title="Source Code" }
+[:octicons-repo-16: Repositorio](https://github.com/jvoisin/mat2#readme){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/jvoisin/mat2#how-to-use-mat2){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/jvoisin/mat2){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://pypi.org/project/mat2)
 - [:simple-apple: macOS](https://github.com/jvoisin/mat2#requirements-setup-on-macos-os-x-using-homebrew)
@@ -69,14 +70,14 @@ You should **never** use blur to redact [text in images](https://bishopfox.com/b
 
 ![Metadata Cleaner logo](assets/images/data-redaction/metadatacleaner.svg){ align=right }
 
-**Metadata Cleaner** is a graphical metadata removal tool for Linux powered by [MAT2](https://github.com/jvoisin/mat2).
+**Metadata Cleaner** es una herramienta gráfica de eliminación de metadatos para Linux impulsada por [MAT2](https://github.com/jvoisin/mat2).
 
-[:octicons-home-16: Homepage](https://metadatacleaner.gitlab.io/metadatacleaner/){ .md-button .md-button--primary }
-[:octicons-code-16:](https://gitlab.com/metadatacleaner/metadatacleaner/){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://gitlab.com/metadatacleaner/metadatacleaner/-/blob/main/CONTRIBUTING.md){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://metadatacleaner.gitlab.io/metadatacleaner/){ .md-button .md-button--primary }
+[:octicons-code-16:](https://gitlab.com/metadatacleaner/metadatacleaner/){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://gitlab.com/metadatacleaner/metadatacleaner/-/blob/main/CONTRIBUTING.md){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-flathub: Flathub](https://flathub.org/en/apps/io.gitlab.metadatacleaner.metadatacleaner)
 
@@ -90,16 +91,16 @@ You should **never** use blur to redact [text in images](https://bishopfox.com/b
 
 ![ExifEraser logo](assets/images/data-redaction/exiferaser.svg){ align=right }
 
-**ExifEraser** is a modern, permissionless image metadata erasing application for Android.
+**ExifEraser** es una aplicación moderna y sin permisos para borrar metadatos de imágenes en Android.
 
-It currently supports JPEG, PNG, and WebP files.
+Actualmente admite archivos JPEG, PNG y WebP.
 
-[:octicons-repo-16: Repository](https://github.com/Tommy-Geenexus/exif-eraser#readme){ .md-button .md-button--primary }
+[:octicons-repo-16: Repositorio](https://github.com/Tommy-Geenexus/exif-eraser#readme){ .md-button .md-button--primary }
 [:octicons-info-16:](https://github.com/Tommy-Geenexus/exif-eraser#description){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/Tommy-Geenexus/exif-eraser){ .card-link title="Source Code" }
+[:octicons-code-16:](https://github.com/Tommy-Geenexus/exif-eraser){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.none.tom.exiferaser)
 - [:octicons-moon-16: Accrescent](https://accrescent.app/app/com.none.tom.exiferaser)
@@ -109,31 +110,31 @@ It currently supports JPEG, PNG, and WebP files.
 
 </div>
 
-The metadata that is erased depends on the image's file type:
+Los metadatos que se eliminan dependen del tipo de archivo de la imagen:
 
-- **JPEG**: ICC Profile, Exif, Photoshop Image Resources and XMP/ExtendedXMP metadata will be erased if it exists.
-- **PNG**: ICC Profile, Exif and XMP metadata will be erased if it exists.
-- **WebP**: ICC Profile, Exif and XMP metadata will be erased if it exists.
+- **JPEG**: se eliminarán el perfil ICC, Exif, los recursos de imagen de Photoshop y los metadatos XMP/ExtendedXMP si existen.
+- **PNG**: se eliminarán el perfil ICC, Exif y los metadatos XMP si existen.
+- **WebP**: se eliminarán el perfil ICC, Exif y los metadatos XMP si existen.
 
-After processing the images, ExifEraser provides you with a full report about what exactly was removed from each image.
+Después de procesar las imágenes, ExifEraser te proporciona un informe completo sobre qué se eliminó exactamente de cada imagen.
 
-The app offers multiple ways to erase metadata from images. Namely:
+La aplicación ofrece varias formas de eliminar metadatos de las imágenes. Concretamente:
 
-- You can share an image from another application with ExifEraser.
-- Through the app itself, you can select a single image, multiple images at once, or even an entire directory.
-- It features a "Camera" option, which uses your operating system's camera app to take a photo, and then it removes the metadata from it.
-- It allows you to drag photos from another app into ExifEraser when they are both open in split-screen mode.
-- Lastly, it allows you to paste an image from your clipboard.
+- Puedes compartir una imagen desde otra aplicación con ExifEraser.
+- A través de la propia aplicación, puedes seleccionar una única imagen, varias imágenes a la vez o incluso un directorio completo.
+- Incluye una opción «Cámara», que utiliza la aplicación de cámara de tu sistema operativo para hacer una foto y luego elimina los metadatos de ella.
+- Te permite arrastrar fotos desde otra aplicación a ExifEraser cuando ambas están abiertas en modo de pantalla dividida.
+- Por último, te permite pegar una imagen desde tu portapapeles.
 
-## Shortcuts (iOS & macOS)
+## Shortcuts (iOS y macOS)
 
-On iOS and macOS, you can remove image metadata without using any third-party apps by creating a [**shortcut**](https://apps.apple.com/app/id915249334) for this purpose. Here is an example shortcut you can download to use as is:
+En iOS y macOS, puedes eliminar los metadatos de las imágenes sin usar ninguna aplicación de terceros creando un [**atajo**](https://apps.apple.com/app/id915249334) para este propósito. Aquí tienes un atajo de ejemplo que puedes descargar para usar tal cual:
 
-[:material-tag-minus: Clean Image Metadata](https://icloud.com/shortcuts/fb774ddb7b5b4296871776c67ac0fff9){ .md-button }
+[:material-tag-minus: Limpiar metadatos de la imagen](https://icloud.com/shortcuts/fb774ddb7b5b4296871776c67ac0fff9){ .md-button }
 
-You can also use it as a model for your own shortcut; just make sure that the **Preserve Metadata** option under the **Convert** action is unchecked. Once added, you can access the shortcut in the share sheet that appears when you select the :octicons-share-24: Share button. You can select multiple images and invoke the shortcut to remove their metadata all at once.
+También puedes usarlo como modelo para tu propio atajo; solo asegúrate de que la opción **Conservar metadatos** dentro de la acción **Convertir** esté desmarcada. Una vez añadido, puedes acceder al atajo en la hoja de compartición que aparece al seleccionar el botón :octicons-share-24: Compartir. Puedes seleccionar varias imágenes e invocar el atajo para eliminar sus metadatos todos a la vez.
 
-This shortcut removes metadata such as location, device model, lens model, and other camera information. It also sets the image creation date to the time the shortcut was used.
+Este atajo elimina metadatos como la ubicación, el modelo del dispositivo, el modelo de lente y otra información de la cámara. También establece la fecha de creación de la imagen en el momento en que usaste el atajo.
 
 ## ExifTool (CLI)
 
@@ -141,17 +142,17 @@ This shortcut removes metadata such as location, device model, lens model, and o
 
 ![ExifTool logo](assets/images/data-redaction/exiftool.png){ align=right }
 
-**ExifTool** is the original Perl library and command-line application for reading, writing, and editing meta information (Exif, IPTC, XMP, and more) in a wide variety of file formats (JPEG, TIFF, PNG, PDF, RAW, and more).
+**ExifTool** es la biblioteca original en Perl y la aplicación de línea de comandos para leer, escribir y editar metainformación (Exif, IPTC, XMP y más) en una amplia variedad de formatos de archivo (JPEG, TIFF, PNG, PDF, RAW y más).
 
-It is often a component of other Exif removal applications and in most Linux distribution repositories.
+A menudo es un componente de otras aplicaciones de eliminación de Exif y está en la mayoría de los repositorios de las distribuciones de Linux.
 
-[:octicons-home-16: Homepage](https://exiftool.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://exiftool.org/faq.html){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/exiftool/exiftool){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://exiftool.org/#donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://exiftool.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://exiftool.org/faq.html){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/exiftool/exiftool){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://exiftool.org/#donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://exiftool.org)
 - [:simple-apple: macOS](https://exiftool.org)
@@ -162,7 +163,7 @@ It is often a component of other Exif removal applications and in most Linux dis
 </div>
 
 <div class="admonition example" markdown>
-<p class="admonition-title">Deleting data from a directory of files</p>
+<p class="admonition-title">Eliminar datos de un directorio de archivos</p>
 
 ```bash
 exiftool -all= *.file_extension
@@ -170,9 +171,9 @@ exiftool -all= *.file_extension
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-- Apps developed for open-source operating systems must be open source.
-- Apps must be free and should not include ads or other limitations.
+- Las aplicaciones desarrolladas para sistemas operativos de código abierto deben ser de código abierto.
+- Las aplicaciones deben ser gratuitas y no deben incluir anuncios u otras limitaciones.

@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/language-tools.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Language Tools"
+title: "Herramientas de idiomas"
 icon: material/alphabetical-variant
-description: These language tools do not send your input text to a server and can be used offline and self-hosted.
+description: Estas herramientas de idiomas no envían tu texto de entrada a un servidor y pueden utilizarse sin conexión y autoalojadas.
 cover: language-tools.webp
 ---
 
@@ -18,14 +19,14 @@ SPDX-FileCopyrightText: 2024-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-Text inputted to grammar, spelling, and style checkers, as well as translation services, can contain sensitive information which may be stored on their servers for an indefinite amount of time and sold to third parties. The language tools listed on this page do not store your submitted text on a server and can be self-hosted and used offline for maximum control of your data.
+El texto introducido en correctores gramaticales, ortográficos y de estilo, así como en servicios de traducción, puede contener información sensible que puede almacenarse en sus servidores durante un tiempo indefinido y venderse a terceros. Las herramientas de idiomas listadas en esta página no almacenan tu texto enviado en un servidor y pueden autoalojarse y utilizarse sin conexión para tener el máximo control sobre tus datos.
 
-## Translation Tools
+## Herramientas de traducción
 
 ### LibreTranslate
 
@@ -33,23 +34,23 @@ Text inputted to grammar, spelling, and style checkers, as well as translation s
 
 ![LibreTranslate logo](assets/images/language-tools/libretranslate.png){ align=right }
 
-**LibreTranslate** is a free and open-source machine translation web interface and API server. It uses [Argos Translate](https://github.com/argosopentech/argos-translate) models on the backend for translations.
+**LibreTranslate** es una interfaz web y un servidor API de traducción automática gratuitos y de código abierto. Utiliza modelos de [Argos Translate](https://github.com/argosopentech/argos-translate) en el backend para las traducciones.
 
-[:octicons-home-16: Homepage](https://libretranslate.com){ .md-button .md-button--primary }
-[:octicons-server-16:](https://github.com/LibreTranslate/LibreTranslate#mirrors){ .card-link title="Public Instances" }
-[:octicons-code-16:](https://github.com/LibreTranslate/LibreTranslate){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://libretranslate.com){ .md-button .md-button--primary }
+[:octicons-server-16:](https://github.com/LibreTranslate/LibreTranslate#mirrors){ .card-link title="Instancias públicas" }
+[:octicons-code-16:](https://github.com/LibreTranslate/LibreTranslate){ .card-link title="Código fuente" }
 
 </div>
 
-You can use LibreTranslate through a number of public instances, with some that offer a [Tor](tor.md) onion service or an [I2P](alternative-networks.md#i2p-the-invisible-internet-project) eepsite. You can also host the software yourself for maximum control over the text submitted for translation.
+Puedes usar LibreTranslate a través de una serie de instancias públicas, algunas de las cuales ofrecen un servicio onion de [Tor](cap-26.md) o un eepsite de [I2P](cap-35.md#i2p-the-invisible-internet-project). También puedes alojar el software tú mismo para tener el máximo control sobre el texto enviado para su traducción.
 
-We use a self-hosted instance of LibreTranslate to automatically translate posts on our [forum](https://discuss.privacyguides.net) to multiple languages.
+Utilizamos una instancia autoalojada de LibreTranslate para traducir automáticamente las publicaciones de nuestro [foro](https://discuss.privacyguides.net) a varios idiomas.
 
-We use the VSCode extension in our GitHub repository configuration to find any grammar and spelling errors on our website and in our articles.
+Utilizamos la extensión de VSCode en la configuración de nuestro repositorio de GitHub para encontrar cualquier error gramatical y ortográfico en nuestro sitio web y en nuestros artículos.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-- Must be open source.
-- Must run completely offline.
+- Debe ser de código abierto.
+- Debe funcionar completamente sin conexión.

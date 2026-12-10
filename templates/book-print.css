@@ -236,10 +236,10 @@ a { color: var(--ink); text-decoration: none; }
 .admonition.quote > p:first-child::before { content: ""; }
 .admonition.quote { border: none; font-style: italic; padding-left: 1.2em; }
 
-/* Logos dentro de admonitions: reducidos para A5 */
+/* Logos dentro de admonitions: muy reducidos para A5 */
 .admonition img {
-  max-height: 1.2cm;
-  max-width: 22%;
+  max-height: 0.8cm;
+  max-width: 15%;
   float: right;
   margin-left: 0.8em;
 }
@@ -301,6 +301,13 @@ img {
   max-height: 5.5cm; /* figuras e ilustraciones generales */
 }
 p img { display: block; margin: 0.7em auto; }
+
+/* Logos de productos (alt contiene «logo»): muy pequeños, centrados */
+img.logo {
+  max-height: 1.6cm;
+  max-width: 30%;
+}
+p img.logo { margin: 0.4em auto; }
 
 /* ---------- Citas ---------- */
 blockquote {

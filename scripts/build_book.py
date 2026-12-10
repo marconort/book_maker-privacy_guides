@@ -96,13 +96,70 @@ def build_pdf_print() -> None:
         r'<a href="\1">\2</a><span class="fn">\1</span>',
         html,
     )
+    # Las casillas de las listas de tareas se sustituyen por el punto de viñeta
+    # que ya dibuja el CSS (ul li::before).
+    html = re.sub(r'<input type="checkbox"[^>]*/>', "", html)
+    # Las imágenes cuyo texto alternativo contiene «logo» reciben class="logo"
+    # para que el CSS de impresión las reduzca.
+    def _tag_logo(m: re.Match) -> str:
+        attrs = m.group(1)
+        if 'class="' in attrs:
+            attrs = attrs.replace('class="', 'class="logo ', 1)
+        else:
+            attrs = attrs + ' class="logo"'
+        return f"<img{attrs}>"
+    html = re.sub(r'<img([^>]*alt="[^"]*[Ll]ogo[^"]*"[^>]*)>', _tag_logo, html)
     html_path = BUILD / "book-print.html"
+    html_path.write_text(html, encoding="utf-8")
+    tmp_pdf = BUILD / "book-print-pass1.pdf"
+    run([
+        "weasyprint", str(html_path), str(tmp_pdf),
+        "--base-url", str(ROOT),
+    ])
+    html = idem_repeated_links(html, tmp_pdf)
     html_path.write_text(html, encoding="utf-8")
     run([
         "weasyprint", str(html_path), str(OUTPUT / "privacy-handbook-print.pdf"),
         "--base-url", str(ROOT),
     ])
     print("✅ PDF edición impresa: output/privacy-handbook-print.pdf")
+
+
+def idem_repeated_links(html: str, pass1_pdf: Path) -> str:
+    """Sustituye por «Ídem» la URL de toda nota a pie repetida en la misma página.
+
+    Estrategia en dos pasos: del PDF de la primera pasada se extrae, página a
+    página, el orden de las notas (número de nota + URL); como el orden de las
+    notas coincide con el orden de los <span class="fn"> en el HTML, se puede
+    recorrer ambos en paralelo y marcar las repeticiones dentro de cada página.
+    """
+    txt = subprocess.run(
+        ["pdftotext", str(pass1_pdf), "-"], capture_output=True, text=True, check=True
+    ).stdout
+    page_urls: list[list[str]] = []
+    for page_txt in txt.split("\f"):
+        items = [
+            (int(m.group(1)), m.group(2))
+            for m in re.finditer(r"(?m)^\s*(\d+)\.\s+(https?://\S+)", page_txt)
+        ]
+        items.sort()
+        page_urls.append([u for _, u in items])
+    flat = [(pi, u) for pi, urls in enumerate(page_urls) for u in urls]
+    spans = list(re.finditer(r'<span class="fn">(https?://[^<]+)</span>', html))
+    if len(flat) != len(spans):
+        print(f"   ⚠ Ídem omitido: {len(flat)} notas en PDF vs {len(spans)} enlaces en HTML")
+        return html
+    seen: dict[int, set[str]] = {}
+    out: list[str] = []
+    last = 0
+    for (pi, url), m in zip(flat, spans):
+        if url in seen.setdefault(pi, set()):
+            out.append(html[last:m.start()])
+            out.append('<span class="fn">Ídem</span>')
+            last = m.end()
+        seen[pi].add(url)
+    out.append(html[last:])
+    return "".join(out)
 
 
 def build_epub() -> None:

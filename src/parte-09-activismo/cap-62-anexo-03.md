@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-beware-of-privacy-snake-oil.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Beware of Privacy Snake Oil
-description: In your privacy advocacy, it's important to recommend tools that reliably protect your and other people's privacy. Learn how to evaluate privacy claims.
+title: Cuidado con el «snake oil» de la privacidad
+description: En tu defensa de la privacidad, es importante recomendar herramientas que protejan de forma fiable tu privacidad y la de otras personas. Aprende a evaluar las afirmaciones sobre privacidad.
 icon: fontawesome/solid/skull-crossbones
 cover: activism/banner-toolbox-tip-snakeoil.webp
 ---
@@ -18,25 +19,25 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-In your privacy advocacy, it's essential to use and recommend tools that *reliably* protect privacy. For this, you need to **investigate and remain highly skeptical** of any dangerous or unproven marketing claims.
+En tu defensa de la privacidad, es esencial usar y recomendar herramientas que protejan la privacidad de forma *fiable*. Para ello, necesitas **investigar y mantener un escepticismo elevado** ante cualquier afirmación de marketing peligrosa o no probada.
 
-Here's how to evaluate privacy claims, and recommend tools that are trustworthy:
+Así es como evaluar las afirmaciones sobre privacidad y recomendar herramientas de confianza:
 
-## Why is there so much privacy snake oil?
+## ¿Por qué hay tanto «snake oil» de la privacidad?
 
-Regrettably, it's quite common to see businesses using privacy promises as a mere marketing strategy to reassure understandingly concerned users. But many aren't genuinely doing the work to make these promises come true.
+Lamentablemente, es bastante común ver empresas que utilizan las promesas de privacidad como una mera estrategia de marketing para tranquilizar a los usuarios comprensiblemente preocupados. Pero muchas no están haciendo realmente el trabajo para que estas promesas se cumplan.
 
-Many businesses want to have their cake and eat it too, by attracting users with false promises of privacy while exploiting their data for profit all the while. Other times, failure to meet privacy promises simply comes from incompetence or negligence.
+Muchas empresas quieren tener el pastel y comérselo también, atrayendo a usuarios con falsas promesas de privacidad mientras explotan sus datos con fines de lucro. Otras veces, el incumplimiento de las promesas de privacidad simplemente se debe a incompetencia o negligencia.
 
-Misleadingly, or fraudulently, presenting a product, service, or organization as being responsible and trustworthy with data privacy when it isn't is called "[privacy washing](https://www.privacyguides.org/articles/2025/08/20/privacy-washing-is-a-dirty-business/)."
+Presentar de forma engañosa o fraudulenta un producto, servicio u organización como responsable y de confianza con la privacidad de los datos cuando no lo es se denomina «[privacy washing](https://www.privacyguides.org/articles/2025/08/20/privacy-washing-is-a-dirty-business/)».
 
-There are many things you can learn to become more resistant to privacy washing, and become better at using and recommending genuinely privacy-preserving technologies.
+Hay muchas cosas que puedes aprender para volverte más resistente al privacy washing, y mejorar a la hora de usar y recomendar tecnologías genuinamente respetuosas con la privacidad.
 
-## How to spot privacy snake oil
+## Cómo detectar el «snake oil» de la privacidad
 
-Never trust any privacy claims at face value.
+Nunca confíes ciegamente en ninguna afirmación sobre privacidad.
 
-Here are some red flags you should always keep in mind when evaluating a privacy tool, service, or organization:
+Aquí tienes algunas señales de alarma que deberías tener siempre en cuenta al evaluar una herramienta, servicio u organización de privacidad:
 
 <style>
 .emoji-list-a ul {
@@ -60,33 +61,33 @@ Here are some red flags you should always keep in mind when evaluating a privacy
 
 <div class="emoji-list-a" markdown>
 
-- [**Conflict of interest**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#conflict-of-interest): Is the source that is telling you this product is trustworthy independent of the company or parent-company that owns this product?
+- [**Conflicto de intereses**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#conflict-of-interest): ¿Es la fuente que te dice que este producto es de fiar independiente de la empresa o empresa matriz propietaria de este producto?
 
-- [**Biased reviews**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#fake-reviews): Is the review recommending this product truly independent, or has it received sponsorship money? Was the review AI-generated?
+- [**Reseñas sesgadas**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#fake-reviews): ¿La reseña que recomienda este producto es realmente independiente, o ha recibido dinero de patrocinio? ¿La reseña fue generada por IA?
 
-- [**Meaningless attestations**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#meaningless-privacy-compliance-badges): Are claims of privacy law compliance or trustworthiness supported by external sources, or do they only come from the organization itself?
+- [**Atestaciones sin sentido**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#meaningless-privacy-compliance-badges): ¿Las afirmaciones de cumplimiento de la legislación de privacidad o de fiabilidad están respaldadas por fuentes externas, o solo provienen de la propia organización?
 
-- [**Buzzword language**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#buzzword-language): Is the advertising and description of the product using a lot of privacy buzzwords like "military-grade encryption" or "AI-powered"?
+- [**Lenguaje de palabras de moda (buzzwords)**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#buzzword-language): ¿La publicidad y la descripción del producto utilizan muchos términos de moda relacionados con la privacidad como «cifrado de grado militar» o «potenciado por IA»?
 
-- [**Unsupported claims**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#checkbox-compliance-and-copy-paste-policies): Are the product's claims supported by documentation and detailed descriptions? It's not enough to write "end-to-end encrypted." This claim should be supported by a detailed account of *how* the data is end-to-end encrypted, including which protocols and algorithms it is using.
+- [**Afirmaciones no respaldadas**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#checkbox-compliance-and-copy-paste-policies): ¿Las afirmaciones del producto están respaldadas por documentación y descripciones detalladas? No basta con escribir «cifrado de extremo a extremo». Esta afirmación debería estar respaldada por una descripción detallada de *cómo* se cifran los datos de extremo a extremo, incluidos qué protocolos y algoritmos utiliza.
 
-- [**Unrealistic claims**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#unverifiable-and-unrealistic-promises): Are the privacy claims being made realistic? Nothing can be 100% private or 100% secure. A trustworthy product will give you reasonable warnings about its limitations.
+- [**Afirmaciones poco realistas**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#unverifiable-and-unrealistic-promises): ¿Son realistas las afirmaciones de privacidad que se hacen? Nada puede ser 100 % privado o 100 % seguro. Un producto de confianza te dará advertencias razonables sobre sus limitaciones.
 
-- [**Lack of deletion process**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#flawed-or-absent-process-for-data-deletion): Does this product or service offer a clear process to delete your data upon request? How much of your data can you delete, and how quickly can you delete it if you wanted to stop using this service tomorrow?
+- [**Falta de proceso de eliminación**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#flawed-or-absent-process-for-data-deletion): ¿Este producto o servicio ofrece un proceso claro para eliminar tus datos previa solicitud? ¿Cuántos de tus datos puedes eliminar y con qué rapidez podrías eliminarlos si quisieras dejar de usar este servicio mañana?
 
-- [**Untested technologies**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#new-and-untested-technologies): Has this technology been tested by experts before? Are there any *external* parties who have verified its claims?
+- [**Tecnologías no probadas**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#new-and-untested-technologies): ¿Esta tecnología ha sido probada por expertos antes? ¿Hay alguna parte *externa* que haya verificado sus afirmaciones?
 
-- [**Bad reputation**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#critics-from-experts): What are privacy and security experts saying about this product or organization? Was the product or organization subjected to multiple critiques from privacy experts? Has the organization ever been impacted by major data breaches?
+- [**Mala reputación**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#critics-from-experts): ¿Qué dicen los expertos en privacidad y seguridad sobre este producto u organización? ¿El producto u organización ha sido objeto de múltiples críticas por parte de expertos en privacidad? ¿La organización ha sufrido alguna vez brechas de datos importantes?
 
 </div>
 
-## How to trust privacy tools and services
+## Cómo confiar en herramientas y servicios de privacidad
 
-You should never *completely* trust a product, service, or organization. Additionally, your trust should always be revocable, and you should revoke it when new information comes to light that warrants it. Even privacy professional sources that you trust might not always be up-to-date.
+Nunca deberías confiar *completamente* en un producto, servicio u organización. Además, tu confianza debería ser siempre revocable, y deberías revocarla cuando surja nueva información que lo justifique. Incluso las fuentes profesionales de privacidad en las que confías pueden no estar siempre actualizadas.
 
-Things can change quickly in the tech world, and we must all be prepared to revoke our trust and adapt quickly when required.
+Las cosas pueden cambiar rápidamente en el mundo de la tecnología, y todos debemos estar preparados para revocar nuestra confianza y adaptarnos rápidamente cuando sea necesario.
 
-With that in mind, here are some green flags you can keep in mind when evaluating a privacy tool, service, or organization:
+Teniendo esto en cuenta, aquí tienes algunas señales positivas que puedes tener en cuenta al evaluar una herramienta, servicio u organización de privacidad:
 
 <style>
 .emoji-list-b ul {
@@ -110,28 +111,28 @@ With that in mind, here are some green flags you can keep in mind when evaluatin
 
 <div class="emoji-list-b" markdown>
 
-- [**Good reputation**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#reputation-history): What are privacy and security experts saying about this product or organization? Does the product or organization have a good reputation within the field?
+- [**Buena reputación**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#reputation-history): ¿Qué dicen los expertos en privacidad y seguridad sobre este producto u organización? ¿Tiene el producto u organización buena reputación dentro del campo?
 
-- [**Access to evidence**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#verifiable-claims): Are you able to verify the privacy claims from independent sources that aren't related to the business itself?
+- [**Acceso a evidencias**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#verifiable-claims): ¿Puedes verificar las afirmaciones de privacidad a partir de fuentes independientes que no estén relacionadas con la propia empresa?
 
-- [**Independent review**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#independent-reviews): Was the product reviewed by an independent third-party who had significant access to test the product in a meaningful way?
+- [**Revisión independiente**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#independent-reviews): ¿El producto fue revisado por un tercero independiente que tuvo acceso significativo para probar el producto de forma significativa?
 
-- [**Transparency**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#transparency): Can you easily find detailed information about what data this organization collects, and how it processes and shares it? Would an independent expert have access to its software code to inspect it?
+- [**Transparencia**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#transparency): ¿Puedes encontrar fácilmente información detallada sobre qué datos recopila esta organización, y cómo los procesa y comparte? ¿Tendría un experto independiente acceso a su código de software para inspeccionarlo?
 
-- [**Clear funding model**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#clear-funding-model): How does this organization make money? If it's free to use, does this organization rely on donations or grants? Is the product sold to users or to businesses? Where does the money come from?
+- [**Modelo de financiación claro**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#clear-funding-model): ¿Cómo gana dinero esta organización? Si es gratuito, ¿depende de donaciones o subvenciones? ¿El producto se vende a usuarios o a empresas? ¿De dónde viene el dinero?
 
-- [**Availability**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#availability): Could you easily contact this organization if you needed to? Can you find an email address dedicated to privacy requests and questions? Can you find where the organization is located? Would you have access to at least two different ways to contact it?
+- [**Disponibilidad**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#availability): ¿Podrías contactar fácilmente con esta organización si lo necesitaras? ¿Puedes encontrar una dirección de correo electrónico dedicada a solicitudes y preguntas sobre privacidad? ¿Puedes encontrar dónde está ubicada la organización? ¿Tendrías acceso a al menos dos formas diferentes de contactar con ella?
 
-- [**Expert recommendation**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#expert-advice): Is this product recommended by independent privacy experts and nonprofit digital rights organizations?
+- [**Recomendación de expertos**](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#expert-advice): ¿Este producto está recomendado por expertos independientes en privacidad y organizaciones sin ánimo de lucro de derechos digitales?
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Tool recommendations vetted by our community (*Privacy Guides*)](../../tools.md)
+- [Recomendaciones de herramientas verificadas por nuestra comunidad (*Privacy Guides*)](../tools.md)
 
-- [Extensive guide on how to evaluate better privacy tools and organizations (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/)
+- [Guía exhaustiva sobre cómo evaluar mejor herramientas y organizaciones de privacidad (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/)
 
-- [Privacy washing is a dirty business (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/08/20/privacy-washing-is-a-dirty-business/)
+- [El privacy washing es un negocio sucio (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/08/20/privacy-washing-is-a-dirty-business/)
 
-- [Understanding encryption and end-to-end encryption (*Privacy Guides* video)](https://www.privacyguides.org/videos/2025/04/03/is-your-data-really-safe-understanding-encryption/)
+- [Comprender el cifrado y el cifrado de extremo a extremo (vídeo de *Privacy Guides*)](https://www.privacyguides.org/videos/2025/04/03/is-your-data-really-safe-understanding-encryption/)

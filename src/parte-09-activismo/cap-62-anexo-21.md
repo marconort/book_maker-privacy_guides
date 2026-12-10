@@ -39,7 +39,7 @@ Mantenerse fiel a tus valores de privacidad internamente tiene muchos beneficios
 
 - [x] Construye tu reputación como alguien que sabe de lo que habla.
 
-- [x] Te da una valiosa perspectiva para entender mejor tus propias recomendaciones y sus posibles inconvenientes. Estarás mejor preparado para responder preguntas sobre cómo abordar las desventajas de algunas herramientas y prácticas de préservation de la privacidad si tú mismo las has adoptado internamente.
+- [x] Te da una valiosa perspectiva para entender mejor tus propias recomendaciones y sus posibles inconvenientes. Estarás mejor preparado para responder preguntas sobre cómo abordar las desventajas de algunas herramientas y prácticas de preservación de la privacidad si tú mismo las has adoptado internamente.
 
 - [x] Hace que tu grupo u organización resulte más atractivo para reclutar nuevos miembros o empleados cualificados. La mayoría de los expertos y defensores de la privacidad están en este campo porque se preocupan profundamente por los derechos de privacidad. Al adoptar buenas prácticas internamente, les demostrarás que eres de fiar, que sabes de lo que hablas, y que respetarás sus propios datos si trabajan contigo.
 

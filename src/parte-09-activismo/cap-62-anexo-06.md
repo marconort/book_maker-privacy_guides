@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-engage-boosts-and-contribute.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Engage, Boost, and Contribute
-description: Once you have the knowledge, motivation, and energy to fight for privacy rights, it's time to act! Learn more on what you can do to be a privacy activist.
+title: Participa, impulsa y contribuye
+description: Una vez que tienes el conocimiento, la motivación y la energía para luchar por los derechos de privacidad, ¡es hora de actuar! Aprende más sobre lo que puedes hacer para ser un activista de la privacidad.
 icon: fontawesome/solid/bullhorn
 cover: activism/banner-toolbox-tip-engage.webp
 ---
@@ -18,46 +19,46 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Once you have the knowledge, motivation, and energy, **it's time to act**! Perhaps you've read all the tips here, or have read through our [Knowledge Base](../../basics/why-privacy-matters.md) already! But you don't need to know that much about privacy to start contributing.
+Una vez que tienes el conocimiento, la motivación y la energía, **¡es hora de actuar**! Quizás ya hayas leído todos los consejos de aquí, o hayas leído nuestra [Base de conocimientos](cap-01.md) completa. Pero no necesitas saber tanto sobre privacidad para empezar a contribuir.
 
-The most important part is that you care about privacy rights, and want to be part of the movement to defend them.
+Lo más importante es que te importen los derechos de privacidad y que quieras formar parte del movimiento para defenderlos.
 
-Here's what you can do to become a privacy activist:
+Esto es lo que puedes hacer para convertirte en un activista de la privacidad:
 
-## Be active! Participate and contribute!
+## ¡Sé activo! ¡Participa y contribuye!
 
-Being a privacy activist means actively taking part in the movement to protect and improve fundamental privacy rights for everyone.
+Ser un activista de la privacidad significa participar activamente en el movimiento para proteger y mejorar los derechos fundamentales de privacidad de todos.
 
 <div class="admonition quote toolbox-quote" markdown>
-<p class="admonition-title toolbox-quote">We want to help redefine 'activist' to a term that can include anyone who wants to work collectively to create social change. You don't have to be an expert, and you don't have to spend every waking minute trying to do 'activism'. You just have to be a person who wants to create change with other people.</p>
+<p class="admonition-title toolbox-quote">Queremos ayudar a redefinir «activista» como un término que pueda incluir a cualquiera que quiera trabajar colectivamente para crear un cambio social. No tienes que ser un experto, y no tienes que pasar cada minuto de vigilia intentando hacer «activismo». Solo tienes que ser una persona que quiere crear un cambio con otras personas.</p>
 
-<p class="toolbox-quote-source" markdown>Source: [*Activist Handbook*](https://activisthandbook.org/theory/what-is-activism#our-response-take-the-%E2%80%98expert%E2%80%99-out-of-%E2%80%98activism%E2%80%99)</p>
+<p class="toolbox-quote-source" markdown>Fuente: [*Activist Handbook*](https://activisthandbook.org/theory/what-is-activism#our-response-take-the-%E2%80%98expert%E2%80%99-out-of-%E2%80%98activism%E2%80%99)</p>
 
 </div>
 
-There are many ways to actively engage in the privacy rights movement.
+Hay muchas formas de participar activamente en el movimiento de derechos de privacidad.
 
-While a lot can be accomplished by *anyone* interested in joining, think about how you can orient your activism around *your* strengths, skills, and interests. This will help with sustainability.
+Aunque *cualquiera* interesada en unirse puede lograr mucho, piensa en cómo puedes orientar tu activismo en torno a tus propias fortalezas, habilidades e intereses. Esto ayudará a la sostenibilidad.
 
-If you find one way doesn't really work for you, and you get tired or bored quickly, then find another way to contribute. There isn't a one-size-fits-all approach. Find the ways that work best for you.
+Si descubres que una forma no te funciona, y te cansas o aburres rápidamente, entonces busca otra forma de contribuir. No existe un enfoque único para todos. Encuentra las formas que mejor funcionen para ti.
 
-Perhaps you like to write, to draw, to record videos, or to build applications? Or maybe you prefer to engage with people directly, and become involved in the more social part of privacy advocacy? This can all be incredibly valuable contributions to the movement.
+¿Quizás te gusta escribir, dibujar, grabar vídeos o construir aplicaciones? ¿O quizás prefieres interactuar directamente con la gente, e involucrarte en la parte más social de la defensa de la privacidad? Todas estas pueden ser contribuciones increíblemente valiosas para el movimiento.
 
-Ask yourself these questions:
+Hazte estas preguntas:
 
-- [ ] What do I enjoy doing that could also be useful to the cause?
+- [ ] ¿Qué disfruto haciendo que también podría ser útil para la causa?
 
-- [ ] What are my interests? What do I want to learn more about?
+- [ ] ¿Cuáles son mis intereses? ¿Sobre qué quiero aprender más?
 
-- [ ] Which skills and social networks do I already have?
+- [ ] ¿Qué habilidades y redes sociales ya tengo?
 
-- [ ] How much time do I have to contribute each week?
+- [ ] ¿Cuánto tiempo tengo para contribuir cada semana?
 
-- [ ] Who around me shares my privacy values and could be an ally?
+- [ ] ¿Quién a mi alrededor comparte mis valores de privacidad y podría ser un aliado?
 
-## Things you can do to engage, boost, and contribute
+## Cosas que puedes hacer para participar, impulsar y contribuir
 
-Here are some ideas of what you can do to become a privacy activist in your community, and a valuable member of the privacy rights movement:
+Aquí tienes algunas ideas de lo que puedes hacer para convertirte en un activista de la privacidad en tu comunidad, y un miembro valioso del movimiento de derechos de privacidad:
 
 <style>
 .emoji-list-a ul {
@@ -67,43 +68,44 @@ Here are some ideas of what you can do to become a privacy activist in your comm
   system: fixed;
   symbols: "🚀" "✍️" "💪" "🙅" "🙌" "💵" "📍" "✊" "💛";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- [**Spread** the words of your allies.](tip-lift-your-allies-up.md) Repost social media campaigns from digital rights organizations you like, and write about it on your own platforms. Encourage people to participate if there is a call to action.
+- [**Difunde** las palabras de tus aliados.](cap-62-anexo-13.md) Republica en redes sociales las campañas de organizaciones de derechos digitales que te gusten, y escribe sobre ello en tus propias plataformas. Anima a la gente a participar si hay una llamada a la acción.
 
-- **Write** about the privacy issues you care about. Inform the public with accurate information and effective ways of action to push back against invasive technologies and legislations. This can be through your social networks, personal blog, or even a book!
+- **Escribe** sobre los problemas de privacidad que te preocupan. Informa al público con información precisa y formas eficaces de actuar para hacer frente a tecnologías y legislaciones invasivas. Esto puede ser a través de tus redes sociales, tu blog personal o ¡incluso un libro!
 
-- [**Participate**](tip-small-actions-matter.md) in the actions organized by others. Reply positively to social media posts related to privacy rights, repost the content of your allies, sign petitions, report violations, join an online forum, and contact your representatives about privacy rights in your region of the world.
+- [**Participa**](cap-62-anexo-19.md) en las acciones organizadas por otros. Responde positivamente a las publicaciones de redes sociales relacionadas con los derechos de privacidad, republica el contenido de tus aliados, firma peticiones, denuncia violaciones, únete a un foro en línea, y contacta con tus representantes sobre los derechos de privacidad en tu región del mundo.
 
-- [**Refuse**](tip-refuse-to-participate.md) to participate in privacy-invasive requests, and refuse to use privacy-invasive technologies as much as doable for your situation. Sometimes doing nothing can be a powerful action. Try to prioritize your privacy principles over [convenience](https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/), and report on your refusal experiences on social networks and with your local communities.
+- [**Niégate**](cap-62-anexo-17.md) a participar en solicitudes invasivas para la privacidad, y niégate a usar tecnologías invasivas para la privacidad tanto como sea posible dada tu situación. A veces, no hacer nada puede ser una acción poderosa. Intenta priorizar tus principios de privacidad sobre la [comodidad](https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/), e informa sobre tus experiencias de negativa en las redes sociales y con tus comunidades locales.
 
-- [**Join or build** communities](https://discuss.privacyguides.net/) with people sharing your privacy values. Be a positive contributor and lift your allies up. [Support your privacy comrades](tip-support-your-privacy-comrades.md) and [ask for help](tip-take-time-to-rest.md) when you need it yourself. Look for nonprofit organizations [seeking volunteers](../../about/contributors.md).
+- [**Únete o crea** comunidades](https://discuss.privacyguides.net/) con personas que compartan tus valores de privacidad. Sé un contribuidor positivo y eleva a tus aliados. [Apoya a tus compañeros de privacidad](cap-62-anexo-22.md) y [pide ayuda](cap-62-anexo-23.md) cuando tú mismo la necesites. Busca organizaciones sin ánimo de lucro [que busquen voluntarios](cap-67-anexo.md).
 
-- [**Contribute** financially](../../about/donate.md) if you can. If you cannot afford to participate in time, consider donating money. There are many digital rights nonprofit organizations that could do *so much more* if only they had more funding. Offering financial support when you can is a meaningful way to contribute to the privacy rights movement.
+- [**Contribuye** económicamente](../about/donate.md) si puedes. Si no puedes permitirte participar con tu tiempo, considera donar dinero. Hay muchas organizaciones sin ánimo de lucro de derechos digitales que podrían hacer *mucho más* si tan solo tuvieran más financiación. Ofrecer apoyo financiero cuando puedes es una forma significativa de contribuir al movimiento de derechos de privacidad.
 
-- **Go** to local meetups related to privacy and digital rights. Meet people who share your values in-person, and grow your network to find allies in your area.
+- **Asiste** a quedadas locales relacionadas con la privacidad y los derechos digitales. Conoce a personas que compartan tus valores en persona, y amplía tu red para encontrar aliados en tu zona.
 
-- **Take part** in digital rights protests that support causes and raise awareness on privacy issues you care about. Actively look online for events to join in your local privacy rights community.
+- **Participa** en protestas de derechos digitales que apoyen causas y conciencien sobre los problemas de privacidad que te preocupan. Busca activamente en línea eventos a los que unirte en tu comunidad local de derechos de privacidad.
 
-- **Invite** others to join you in the movement to defend privacy rights!
+- **Invita** a otros a unirse a ti en el movimiento para defender los derechos de privacidad.
 
 </div>
 
 <div class="admonition quote toolbox-quote" markdown>
-<p class="admonition-title toolbox-quote">People who do activism reclaim their own agency in deciding what kind of world they want to live in.</p>
+<p class="admonition-title toolbox-quote">Las personas que hacen activismo reclaman su propia agencia al decidir qué tipo de mundo quieren habitar.</p>
 
-<p class="toolbox-quote-source" markdown>Source: [*Activist Handbook*](https://activisthandbook.org/theory/what-is-activism#personal-is-political)</p>
+<p class="toolbox-quote-source" markdown>Fuente: [*Activist Handbook*](https://activisthandbook.org/theory/what-is-activism#personal-is-political)</p>
 
 </div>
 
-## More resources
+## Más recursos
 
-- [What is activism? (*Activist Handbook*)](https://activisthandbook.org/theory/what-is-activism#personal-is-political)
+- [¿Qué es el activismo? (*Activist Handbook*)](https://activisthandbook.org/theory/what-is-activism#personal-is-political)
 
-- [How to be an activist for human rights causes (*WikiHow*)](https://www.wikihow.com/Become-an-Activist)
+- [Cómo ser un activista por causas de derechos humanos (*WikiHow*)](https://www.wikihow.com/Become-an-Activist)
 
-- [Learn to use ethical principles of persuasion (*The Community Tool Box* (University of Kansas))](https://ctb.ku.edu/en/table-of-contents/participation/promoting-interest/principles-of-persuasion/main)
+- [Aprende a usar los principios éticos de la persuasión (*The Community Tool Box* (Universidad de Kansas))](https://ctb.ku.edu/en/table-of-contents/participation/promoting-interest/principles-of-persuasion/main)
 
-- [Communicate your message: Making sure your message comes across (*Activist Handbook*)](https://activisthandbook.org/communication)
+- [Comunica tu mensaje: asegúrate de que tu mensaje llegue (*Activist Handbook*)](https://activisthandbook.org/communication)

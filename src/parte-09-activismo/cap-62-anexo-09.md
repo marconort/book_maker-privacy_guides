@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-keep-in-mind-the-whole-landscape.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Keep in Mind The Whole Landscape
-description: Privacy isn't just about the tools, or just about the laws, or just about the practices either. It's about all of it. Learn how to consider the whole landscape.
+title: Ten en cuenta todo el panorama
+description: La privacidad no trata solo de las herramientas, ni solo de las leyes, ni solo de las prácticas. Trata de todo ello. Aprende a considerar todo el panorama.
 icon: fontawesome/solid/globe
 cover: activism/banner-toolbox-tip-landscape.webp
 ---
@@ -18,27 +19,27 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Privacy isn't just about the tools, the laws, or the practices of any individual or organization. It's about *all* of that. To move our society in a place where everyone benefits from privacy by default, we must consider technologies, laws, and culture holistically.
+La privacidad no trata solo de las herramientas, las leyes o las prácticas de ninguna persona u organización en concreto. Trata de *todo* eso. Para mover nuestra sociedad hacia un lugar donde todos se beneficien de la privacidad por defecto, debemos considerar las tecnologías, las leyes y la cultura de forma holística.
 
-Here's how to get better at **considering the whole landscape**:
+Así es como mejorar a la hora de **considerar todo el panorama**:
 
-## The technology
+## La tecnología
 
-Technology plays a crucial role in how we protect our digital information. Most people are already familiar with the [tools and services](../../tools.md) we can use to better protect our privacy, and the ways technology can endanger our privacy rights. Technologies like encryption, for example, are essential in our connected world.
+La tecnología desempeña un papel crucial en cómo protegemos nuestra información digital. La mayoría de la gente ya está familiarizada con las [herramientas y servicios](../tools.md) que podemos usar para proteger mejor nuestra privacidad, y las formas en que la tecnología puede poner en peligro nuestros derechos de privacidad. Tecnologías como el cifrado, por ejemplo, son esenciales en nuestro mundo conectado.
 
-But if we only consider the technological aspect, it will not be enough to defend our privacy rights. When we only think and talk about technical solutions, we are missing the bigger picture, and with it, the bigger solutions as well.
+Pero si solo consideramos el aspecto tecnológico, no será suficiente para defender nuestros derechos de privacidad. Cuando solo pensamos y hablamos de soluciones técnicas, nos estamos perdiendo el panorama general y, con él, las soluciones más grandes también.
 
-## The legislative
+## Lo legislativo
 
-While technologies can protect our data in several ways, it becomes almost irrelevant when regulations make these technologies illegal.
+Aunque las tecnologías pueden proteger nuestros datos de varias formas, se vuelven casi irrelevantes cuando las regulaciones hacen que estas tecnologías sean ilegales.
 
-Of course, some people will always be willing to use protective technologies even once they're deemed illegal by their governments, but most will not. When our protections are outlawed, we all lose.
+Por supuesto, siempre habrá personas dispuestas a usar tecnologías de protección incluso cuando sus gobiernos las declaren ilegales, pero la mayoría no lo hará. Cuando nuestras protecciones quedan proscritas, todos perdemos.
 
-Sadly, this is an overlooked area for many privacy activists. This often contributes to making our community react too little and too late when privacy-invasive laws are proposed.
+Lamentablemente, esta es un área descuidada para muchos activistas de la privacidad. Esto a menudo contribuye a que nuestra comunidad reaccione demasiado poco y demasiado tarde cuando se proponen leyes invasivas para la privacidad.
 
-If we want to fight for privacy rights, we must take a much stronger and louder approach against intrusive regulation proposals, as soon as we are made aware of them. Because unfortunately, bad legislations *do* have the power to limit access to the technologies and methodologies we need to stay safe.
+Si queremos luchar por los derechos de privacidad, debemos adoptar un enfoque mucho más fuerte y ruidoso contra las propuestas de regulación intrusivas, tan pronto como tengamos conocimiento de ellas. Porque, por desgracia, las malas legislaciones *sí* tienen el poder de limitar el acceso a las tecnologías y metodologías que necesitamos para mantenernos a salvo.
 
-Here are a few examples:
+Aquí tienes algunos ejemplos:
 
 <style>
 .emoji-list-a ul {
@@ -48,66 +49,67 @@ Here are a few examples:
   system: fixed;
   symbols: "🧑‍⚖️" "💬" "🪪" "👁️‍🗨️" "💰" "🔓";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- [**Bad Internet Bills**](https://www.privacyguides.org/videos/2025/12/16/taylor-lorenz-on-kosa-the-screen-act-and-repealing-section-230/) have been proposed in 2025 to undermine the privacy of all Americans, and everyone around the world using American technology.
+- Las [**leyes perversas de internet**](https://www.privacyguides.org/videos/2025/12/16/taylor-lorenz-on-kosa-the-screen-act-and-repealing-section-230/) se propusieron en 2025 para socavar la privacidad de todos los estadounidenses, y de todos en el mundo que usan tecnología estadounidense.
 
-- [**Chat Control**](https://www.privacyguides.org/articles/2025/09/08/chat-control-must-be-stopped/) proposals have been an ongoing issue since 2021.
+- Las propuestas de [**Chat Control**](https://www.privacyguides.org/articles/2025/09/08/chat-control-must-be-stopped/) han sido un problema recurrente desde 2021.
 
-- [**Age Verification**](https://www.privacyguides.org/articles/2025/05/06/age-verification-wants-your-face/) regulations and proposals are growing around the world at a terrifying rate.
+- Las regulaciones y propuestas de [**verificación de edad**](https://www.privacyguides.org/articles/2025/05/06/age-verification-wants-your-face/) están creciendo en todo el mundo a un ritmo aterrador.
 
-- [**Data Brokers**](../../data-broker-removals.md) are incessantly exploiting our data due to weak regulations.
+- Los [**corredores de datos**](cap-37.md) explotan incesantemente nuestros datos debido a regulaciones débiles.
 
-- [**Funding cuts**](https://www.privacyguides.org/articles/2025/02/03/the-future-of-privacy/) from new regulations have frequently impacted negatively the organizations and privacy tools we rely on.
+- Los [**recortes de financiación**](https://www.privacyguides.org/articles/2025/02/03/the-future-of-privacy/) derivados de nuevas regulaciones han afectado frecuentemente de forma negativa a las organizaciones y herramientas de privacidad en las que confiamos.
 
-- [**Attacks on encryption**](https://www.privacyguides.org/articles/2025/04/11/encryption-is-not-a-crime/) have been carried out by [multiple](https://www.privacyguides.org/articles/2025/02/28/uk-forced-apple-to-remove-adp/) governments around the world, [for *decades*](https://www.privacyguides.org/videos/2025/05/08/when-code-became-a-weapon/).
+- Los [**ataques al cifrado**](https://www.privacyguides.org/articles/2025/04/11/encryption-is-not-a-crime/) han sido llevados a cabo por [varios](https://www.privacyguides.org/articles/2025/02/28/uk-forced-apple-to-remove-adp/) gobiernos de todo el mundo, [durante *décadas*](https://www.privacyguides.org/videos/2025/05/08/when-code-became-a-weapon/).
 
 </div>
 
-## The culture
+## La cultura
 
-While considering the tools we use and the laws that should protect us, we shouldn't neglect the impact that our *culture* has on privacy rights.
+Al considerar las herramientas que usamos y las leyes que deberían protegernos, no deberíamos descuidar el impacto que nuestra *cultura* tiene en los derechos de privacidad.
 
-Unfortunately, society seems to be going in the wrong direction about this lately. As privacy activists, we have a lot of work to do to improve our culture surrounding data privacy.
+Lamentablemente, la sociedad parece ir últimamente en la dirección equivocada en este sentido. Como activistas de la privacidad, tenemos mucho trabajo por hacer para mejorar nuestra cultura en torno a la privacidad de los datos.
 
-In the past few decades, technology has changed the way we interact with each other in unprecedented ways. The laws have not caught up with these changes yet, and our culture hasn't really either.
+En las últimas décadas, la tecnología ha cambiado la forma en que nos relacionamos entre nosotros de formas sin precedentes. Las leyes aún no se han puesto al día con estos cambios, y nuestra cultura tampoco realmente.
 
-Only a couple of decades ago, it was incredibly rare to be unknowingly filmed by a stranger while wandering in public spaces. If that happened, it was likely a television channel covering some event, a closed-circuit security camera, or a criminal offense. Unless the recording was broadcasted by national television, it was unlikely this footage of ourselves would become available for the whole world to see.
+Hace solo un par de décadas, era increíblemente raro ser filmado sin saberlo por un desconocido mientras deambulabas por espacios públicos. Si eso ocurría, probablemente era un canal de televisión cubriendo algún evento, una cámara de seguridad de circuito cerrado o un delito. A menos que la grabación fuera emitida por la televisión nacional, era poco probable que este metraje nuestro estuviera disponible para todo el mundo.
 
-Today, pretty much everyone on the planet has the power to film strangers and share the footage with the whole world in an instant. But sadly, very few people take the responsibility that comes with this power seriously enough. We must change that.
+Hoy, prácticamente todo el mundo en el planeta tiene el poder de filmar a desconocidos y compartir el metraje con todo el mundo en un instante. Pero, lamentablemente, muy pocas personas se toman en serio la responsabilidad que conlleva este poder. Debemos cambiar eso.
 
-We must work together to develop and promote a culture of consent around data collection, both for organizations and individuals.
+Debemos trabajar juntos para desarrollar y promover una cultura del consentimiento en torno a la recopilación de datos, tanto para organizaciones como para personas.
 
-Here are a few practices to improve our culture surrounding data privacy that you can adopt yourself, and help promote in your advocacy work:
+Aquí tienes algunas prácticas para mejorar nuestra cultura en torno a la privacidad de los datos que puedes adoptar tú mismo, y ayudar a promover en tu trabajo de defensa:
 
-- [x] Never publish photos or information about children online.
+- [x] Nunca publiques fotos ni información sobre menores en línea.
 
-- [x] Don't post pictures of others online without their explicit consent.
+- [x] No publiques fotos de otras personas en línea sin su consentimiento explícito.
 
-- [x] If posting photos that include others cannot be avoided, blur the faces of non-consenting people before publication.
+- [x] Si no se pueden evitar las fotos que incluyan a otras personas, difumina los rostros de las personas que no han dado su consentimiento antes de publicarlas.
 
-- [x] Blur any visible vehicle license plates before publishing photos.
+- [x] Difumina cualquier matrícula de vehículo visible antes de publicar fotos.
 
-- [x] Avoid taking screenshots of other people's posts without their consent (as this prevents them from exercising their right to delete).
+- [x] Evita hacer capturas de pantalla de las publicaciones de otras personas sin su consentimiento (ya que esto les impide ejercer su derecho a eliminarlas).
 
-- [x] Never share the location or contact information of someone without their explicit consent.
+- [x] Nunca compartas la ubicación o la información de contacto de alguien sin su consentimiento explícito.
 
-- [x] Block external applications from accessing the contact information of others (e.g. don't allow the Facebook app to access your contacts).
+- [x] Bloquea a las aplicaciones externas el acceso a la información de contacto de otras personas (p. ej., no permitas que la aplicación de Facebook acceda a tus contactos).
 
-- [x] Be mindful of how one's computer or phone stores and records other people's information. Never use an application that scans content with potential information about others, such as AI note-takers, AI assistants, or applications like Microsoft's Recall.
+- [x] Sé consciente de cómo tu ordenador o teléfono almacena y registra la información de otras personas. No uses nunca una aplicación que escanee contenido con posible información sobre otros, como los asistentes de notas con IA, los asistentes de IA o aplicaciones como Microsoft Recall.
 
-- [x] Never share the files of others with a third-party person or application without their prior permission.
+- [x] No compartas nunca los archivos de otras personas con una tercera persona o aplicación sin su permiso previo.
 
-- [x] Unplug smart devices equipped with a microphone or camera at home before any guests enter. If this isn't possible for some reason, then inform your guests about these devices *before* they enter your home, and *before* the device collects any information about them.
+- [x] Desenchufa los dispositivos inteligentes equipados con micrófono o cámara en casa antes de que entren los invitados. Si esto no es posible por alguna razón, informa a tus invitados sobre estos dispositivos *antes* de que entren en tu casa, y *antes* de que el dispositivo recopile cualquier información sobre ellos.
 
-- [x] Never use devices like Meta's Ray-Ban glasses, i.e. devices equipped with a microphone and/or camera that might record others without their consent.
+- [x] No uses nunca dispositivos como las gafas Ray-Ban de Meta, es decir, dispositivos equipados con micrófono o cámara que puedan grabar a otros sin su consentimiento.
 
-## More resources
+## Más recursos
 
-- **Technology:** [Privacy tools and technology recommendations (*Privacy Guides*)](https://www.privacyguides.org/en/tools/)
+- **Tecnología:** [Recomendaciones de herramientas y tecnología de privacidad (*Privacy Guides*)](https://www.privacyguides.org/en/tools/)
 
-- **Legislative:** [How governments and laws shape our digital lives (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/02/03/the-future-of-privacy/)
+- **Legislativo:** [Cómo los gobiernos y las leyes dan forma a nuestras vidas digitales (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/02/03/the-future-of-privacy/)
 
-- **Culture:** [Why protecting the data of other is our responsibility (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/)
+- **Cultura:** [Por qué proteger los datos de los demás es nuestra responsabilidad (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/)

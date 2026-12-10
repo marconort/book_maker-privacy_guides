@@ -1,0 +1,293 @@
+/* Privacy Handbook — edición impresa tradicional (serif, justificada, márgenes amplios, índice con páginas) */
+
+:root {
+  --ink: #111111;
+  --accent: #222222;
+  --muted: #555555;
+  --rule: #999999;
+  --code-bg: #f5f5f5;
+}
+
+/* ---------- Página: A4 con margen de encuadernación ---------- */
+@page {
+  size: A4;
+  margin: 2.8cm 2.2cm 2.6cm 3.2cm; /* sup / der / inf / izq (izq = lomo en página derecha) */
+  @bottom-center {
+    content: counter(page);
+    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
+    font-size: 9pt;
+    color: var(--muted);
+  }
+  @top-center {
+    content: string(chaptertitle);
+    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
+    font-size: 8.5pt;
+    font-style: italic;
+    color: var(--muted);
+  }
+}
+@page :left {
+  margin-left: 2.2cm;
+  margin-right: 3.2cm; /* lomo a la derecha en páginas pares */
+  @top-center {
+    content: counter(page);
+    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
+    font-size: 9pt;
+    color: var(--muted);
+  }
+  @bottom-center { content: string(chaptertitle); font-style: italic; font-size: 8.5pt; color: var(--muted); }
+}
+@page :right {
+  @top-center {
+    content: counter(page);
+    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
+    font-size: 9pt;
+    color: var(--muted);
+  }
+  @bottom-center { content: string(chaptertitle); font-style: italic; font-size: 8.5pt; color: var(--muted); }
+}
+
+@page prelim {
+  @bottom-center { content: counter(page, lower-roman); }
+  @top-center { content: none; }
+}
+@page :left.prelim, @page prelim:left {
+  @top-center { content: counter(page, lower-roman); }
+  @bottom-center { content: none; }
+}
+
+@page portada {
+  margin: 0;
+  @bottom-center { content: none; }
+  @top-center { content: none; }
+}
+
+/* ---------- Tipografía base ---------- */
+html {
+  font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--ink);
+}
+body {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: justify;
+  hyphens: auto;
+  orphans: 3;
+  widows: 3;
+}
+p { margin: 0 0 0.55em 0; text-indent: 1.4em; }
+p + p { text-indent: 1.4em; }
+
+/* ---------- Portada ---------- */
+header#title-block-header {
+  page: portada;
+  page-break-after: always;
+  text-align: center;
+  padding-top: 30%;
+}
+header#title-block-header h1.title {
+  font-size: 34pt;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin-bottom: 0.5em;
+}
+header#title-block-header h2.subtitle {
+  font-size: 15pt;
+  font-weight: normal;
+  font-style: italic;
+  color: var(--muted);
+  margin-bottom: 3em;
+}
+header#title-block-header p.author,
+header#title-block-header p.date {
+  font-size: 11.5pt;
+  color: var(--ink);
+}
+
+/* ---------- Jerarquía de títulos ---------- */
+h1 {
+  font-size: 19pt;
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  text-align: center;
+  border-bottom: none;
+  margin: 0 0 1em 0;
+}
+h1[id^="parte-"] {
+  page-break-before: always;
+  string-set: chaptertitle "";
+  font-size: 26pt;
+  text-align: center;
+  padding-top: 32%;
+}
+h1[id^="cap-"], h1[id^="back-"] {
+  page-break-before: always;
+  string-set: chaptertitle content();
+  margin-top: 0;
+  padding-top: 1.5cm;
+}
+h1[id^="front-"] {
+  page: prelim;
+  page-break-before: always;
+}
+h2 {
+  font-size: 14pt;
+  font-variant: small-caps;
+  color: var(--ink);
+  text-align: left;
+  margin: 1.5em 0 0.6em 0;
+  page-break-after: avoid;
+}
+h3 {
+  font-size: 12pt;
+  font-style: italic;
+  color: var(--ink);
+  text-align: left;
+  margin: 1.2em 0 0.4em 0;
+  page-break-after: avoid;
+}
+h4 {
+  font-size: 11pt;
+  font-weight: bold;
+  text-align: left;
+  margin: 1em 0 0.3em 0;
+  page-break-after: avoid;
+}
+
+/* ---------- Índice con puntos y números de página ---------- */
+nav#TOC, #TOC {
+  page: prelim;
+  page-break-after: always;
+  text-align: left;
+}
+nav#TOC h1, #TOC h1 {
+  text-align: center;
+  font-variant: small-caps;
+}
+nav#TOC ul { list-style: none; padding-left: 1.2em; }
+nav#TOC > ul { padding-left: 0; }
+nav#TOC li { margin: 0.15em 0; }
+nav#TOC a {
+  color: var(--ink);
+  text-decoration: none;
+  display: block;
+}
+nav#TOC > ul > li > a { font-variant: small-caps; font-size: 11.5pt; }
+nav#TOC a::after {
+  content: leader('.') " " target-counter(attr(href url), page);
+  color: var(--ink);
+}
+
+/* ---------- Admonitions estilo libro clásico ---------- */
+.admonition {
+  border: 1px solid var(--rule);
+  background: none;
+  padding: 0.5em 1em;
+  margin: 1em 0;
+  page-break-inside: avoid;
+  border-radius: 0;
+}
+.admonition p:first-child { margin-top: 0; }
+.admonition p:last-child { margin-bottom: 0; }
+.admonition > p:first-child::before {
+  font-variant: small-caps;
+  font-weight: bold;
+}
+.admonition.recommendation > p:first-child::before { content: "Recomendación. "; }
+.admonition.warning > p:first-child::before { content: "Advertencia. "; }
+.admonition.danger > p:first-child::before { content: "Peligro. "; }
+.admonition.note > p:first-child::before { content: "Nota. "; }
+.admonition.info > p:first-child::before { content: "Nota. "; }
+.admonition.tip > p:first-child::before { content: "Consejo. "; }
+.admonition.example > p:first-child::before { content: "Ejemplo. "; }
+.admonition.quote > p:first-child::before { content: ""; }
+.admonition.quote { border: none; font-style: italic; padding-left: 1.5em; }
+
+.admonition img {
+  max-height: 2cm;
+  max-width: 25%;
+  float: right;
+  margin-left: 1em;
+}
+
+/* ---------- Details ---------- */
+.details {
+  border: 1px solid var(--rule);
+  padding: 0.4em 1em;
+  margin: 0.8em 0;
+  page-break-inside: avoid;
+}
+.details > p:first-child { font-variant: small-caps; font-weight: bold; }
+
+/* ---------- Código ---------- */
+pre, code {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 8.5pt;
+}
+code {
+  background: var(--code-bg);
+  padding: 0.05em 0.25em;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--rule);
+  padding: 0.7em 0.9em;
+  overflow-x: auto;
+  page-break-inside: avoid;
+  text-align: left;
+}
+pre code { background: none; padding: 0; }
+
+/* ---------- Tablas estilo libro (filetes horizontales) ---------- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 9pt;
+  margin: 1em 0;
+  text-align: left;
+}
+table thead {
+  border-top: 1.5pt solid var(--ink);
+  border-bottom: 0.75pt solid var(--ink);
+}
+table tbody { border-bottom: 1.5pt solid var(--ink); }
+th, td {
+  border: none;
+  padding: 0.3em 0.6em 0.3em 0;
+  text-align: left;
+  vertical-align: top;
+}
+thead th { font-variant: small-caps; }
+tr { page-break-inside: avoid; }
+
+/* ---------- Imágenes ---------- */
+img {
+  max-width: 100%;
+  max-height: 8cm;
+}
+p img { display: block; margin: 0.8em auto; }
+
+/* ---------- Enlaces ---------- */
+a { color: var(--ink); text-decoration: underline; }
+
+/* ---------- Listas y citas ---------- */
+ul, ol { margin: 0.4em 0 0.8em 0; padding-left: 1.6em; }
+li { margin: 0.15em 0; }
+blockquote {
+  border-left: none;
+  margin: 0.8em 1.5em;
+  padding-left: 0;
+  font-style: italic;
+  color: var(--ink);
+}
+hr {
+  border: none;
+  border-top: 0.75pt solid var(--rule);
+  margin: 2em 0;
+}
+.small { font-size: 9pt; color: var(--muted); }

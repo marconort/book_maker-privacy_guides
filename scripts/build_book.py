@@ -5,12 +5,13 @@ build_book.py — Orquestador de generación del libro en todos los formatos.
 Pipeline:
   1. Preprocesa src/ -> build/book.md (documento único limpio) y build/docs/ (páginas para MkDocs)
   2. PDF  : pandoc + WeasyPrint  -> output/privacy-handbook.pdf   (A4, sans-serif)
+  2b. PDF impresa tradicional    -> output/privacy-handbook-print.pdf (serif, justificado, índice con páginas)
   3. EPUB : pandoc               -> output/privacy-handbook.epub
   4. HTML : MkDocs Material       -> output/html/
   5. MD   : copia de src/         -> output/markdown/
 
 Uso:
-    python scripts/build_book.py [--format pdf|epub|html|md|all] [--validate]
+    python scripts/build_book.py [--format pdf|pdf-print|epub|html|md|all]
 """
 
 import argparse
@@ -66,6 +67,26 @@ def build_pdf() -> None:
         "-o", OUTPUT / "privacy-handbook.pdf",
     ])
     print("✅ PDF: output/privacy-handbook.pdf")
+
+
+def build_pdf_print() -> None:
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    run([
+        "pandoc", BUILD / "book.md",
+        "--standalone",
+        "--toc", "--toc-depth=2",
+        "--css", "templates/book-print.css",
+        "--resource-path", f"{ROOT}:{BUILD}",
+        "--metadata", f"title={TITLE}",
+        "--metadata", f"subtitle={SUBTITLE}",
+        "--metadata", f"author={AUTHOR}",
+        "--metadata", f"date={DATE}",
+        "--metadata", "lang=es",
+        "--metadata", "rights=CC BY-SA 4.0",
+        "--pdf-engine=weasyprint",
+        "-o", OUTPUT / "privacy-handbook-print.pdf",
+    ])
+    print("✅ PDF edición impresa: output/privacy-handbook-print.pdf")
 
 
 def build_epub() -> None:
@@ -149,11 +170,13 @@ def build_md() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--format", default="all", choices=["pdf", "epub", "html", "md", "all"])
+    ap.add_argument("--format", default="all", choices=["pdf", "pdf-print", "epub", "html", "md", "all"])
     args = ap.parse_args()
     prepare()
     if args.format in ("pdf", "all"):
         build_pdf()
+    if args.format in ("pdf-print", "all"):
+        build_pdf_print()
     if args.format in ("epub", "all"):
         build_epub()
     if args.format in ("html", "all"):

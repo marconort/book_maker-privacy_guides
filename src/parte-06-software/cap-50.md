@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/file-sharing.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: File Sharing and Sync
+title: Compartir y sincronizar archivos
 icon: material/share-variant
-description: Discover how to privately share your files between your devices, with your friends and family, or anonymously online.
+description: Descubre cómo compartir tus archivos de forma privada entre tus dispositivos, con tus amigos y familiares, o de forma anónima en línea.
 cover: file-sharing.webp
 ---
 
@@ -18,15 +19,15 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-Discover how to privately share your files between your devices, with your friends and family, or anonymously online.
+Descubre cómo compartir tus archivos de forma privada entre tus dispositivos, con tus amigos y familiares, o de forma anónima en línea.
 
-## File Sharing
+## Compartir archivos
 
-If you already use [Proton Drive](cloud.md#proton-drive)[^1] or have a [Bitwarden](passwords.md#bitwarden) Premium[^2] subscription, consider using the file sharing capabilities that they each offer, both of which use end-to-end encryption. Otherwise, the standalone options listed here ensure that the files you share are not read by a remote server.
+Si ya utilizas [Proton Drive](cap-36.md#proton-drive)[^1] o tienes una suscripción Premium de [Bitwarden](cap-08.md#bitwarden)[^2], considera usar las capacidades de compartición de archivos que cada uno ofrece, ambas con cifrado de extremo a extremo. En caso contrario, las opciones independientes listadas aquí garantizan que los archivos que compartes no sean leídos por un servidor remoto.
 
 ### Send
 
@@ -34,19 +35,19 @@ If you already use [Proton Drive](cloud.md#proton-drive)[^1] or have a [Bitwarde
 
 ![Send logo](assets/images/file-sharing-sync/send.svg){ align=right }
 
-**Send** is a fork of Mozilla's discontinued Firefox Send service which allows you to send files to others with a link. Files are encrypted on your device so that they cannot be read by the server, and they can be optionally password-protected as well. The maintainer of Send hosts a [public instance](https://send.vis.ee). You can use other public instances, or you can host Send yourself.
+**Send** es una bifurcación del servicio discontinuado Firefox Send de Mozilla que te permite enviar archivos a otras personas mediante un enlace. Los archivos se cifran en tu dispositivo para que el servidor no pueda leerlos, y también pueden protegerse opcionalmente con contraseña. El mantenedor de Send aloja una [instancia pública](https://send.vis.ee). Puedes usar otras instancias públicas, o puedes alojar Send tú mismo.
 
-[:octicons-home-16: Homepage](https://send.vis.ee){ .md-button .md-button--primary }
-[:octicons-server-16:](https://github.com/timvisee/send-instances){ .card-link title="Public Instances"}
-[:octicons-info-16:](https://github.com/timvisee/send#readme){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/timvisee/send){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://github.com/sponsors/timvisee){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://send.vis.ee){ .md-button .md-button--primary }
+[:octicons-server-16:](https://github.com/timvisee/send-instances){ .card-link title="Instancias públicas"}
+[:octicons-info-16:](https://github.com/timvisee/send#readme){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/timvisee/send){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://github.com/sponsors/timvisee){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-Send can be used via its web interface or via the [ffsend](https://github.com/timvisee/ffsend) CLI. If you are familiar with the command-line and send files frequently, we recommend using the CLI client to avoid JavaScript-based encryption. You can specify the `--host` flag to use a specific server:
+Send se puede usar a través de su interfaz web o mediante el CLI [ffsend](https://github.com/timvisee/ffsend). Si estás familiarizado con la línea de comandos y envías archivos con frecuencia, te recomendamos usar el cliente CLI para evitar el cifrado basado en JavaScript. Puedes especificar la opción `--host` para usar un servidor específico:
 
 ```bash
 ffsend upload --host https://send.vis.ee/ FILE
@@ -58,15 +59,15 @@ ffsend upload --host https://send.vis.ee/ FILE
 
 ![OnionShare logo](assets/images/file-sharing-sync/onionshare.svg){ align=right }
 
-**OnionShare** is an open-source tool that lets you securely and [:material-incognito: anonymously](basics/common-threats.md#anonymity-vs-privacy){ .pg-purple } share a file of any size. It works by starting a web server accessible as a Tor onion service, with an unguessable URL that you can share with the recipients to download or send files.
+**OnionShare** es una herramienta de código abierto que te permite compartir un archivo de cualquier tamaño de forma segura y [:material-incognito: anónima](cap-03.md#anonimato-frente-a-privacidad){ .pg-purple }. Funciona iniciando un servidor web accesible como un servicio onion de Tor, con una URL impredecible que puedes compartir con los destinatarios para descargar o enviar archivos.
 
-[:octicons-home-16: Homepage](https://onionshare.org){ .md-button .md-button--primary }
-[:simple-torbrowser:](http://lldan5gahapx5k7iafb3s4ikijc4ni7gx5iywdflkba5y2ezyg6sjgyd.onion){ .card-link title="Onion Service" }
-[:octicons-info-16:](https://docs.onionshare.org){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/onionshare/onionshare){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://onionshare.org){ .md-button .md-button--primary }
+[:simple-torbrowser:](http://lldan5gahapx5k7iafb3s4ikijc4ni7gx5iywdflkba5y2ezyg6sjgyd.onion){ .card-link title="Servicio onion" }
+[:octicons-info-16:](https://docs.onionshare.org){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/onionshare/onionshare){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://onionshare.org/#download)
 - [:simple-apple: macOS](https://onionshare.org/#download)
@@ -77,17 +78,17 @@ ffsend upload --host https://send.vis.ee/ FILE
 
 </div>
 
-OnionShare provides the option to connect via [Tor bridges](https://docs.onionshare.org/2.6.2/en/tor.html#automatic-censorship-circumvention) to circumvent [:material-close-outline: Censorship](basics/common-threats.md#avoiding-censorship){ .pg-blue-gray }.
+OnionShare ofrece la opción de conectarse a través de [puentes de Tor](https://docs.onionshare.org/2.6.2/en/tor.html#automatic-censorship-circumvention) para eludir la [:material-close-outline: censura](cap-03.md#evitar-la-censura){ .pg-blue-gray }.
 
-### Criteria
+### Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-- Must not store decrypted data on a remote server.
-- Must be open-source software.
-- Must either have clients for Linux, macOS, and Windows; or have a web interface.
+- No debe almacenar datos descifrados en un servidor remoto.
+- Debe ser software de código abierto.
+- Debe tener clientes para Linux, macOS y Windows, o bien una interfaz web.
 
-## File Sync
+## Sincronización de archivos
 
 ### Syncthing (P2P)
 
@@ -95,15 +96,15 @@ OnionShare provides the option to connect via [Tor bridges](https://docs.onionsh
 
 ![Syncthing logo](assets/images/file-sharing-sync/syncthing.svg){ align=right }
 
-**Syncthing** is an open-source peer-to-peer continuous file synchronization utility. It is used to synchronize files between two or more devices over the local network or the internet. Syncthing does not use a centralized server; it uses the [Block Exchange Protocol](https://docs.syncthing.net/specs/bep-v1.html#bep-v1) to transfer data between devices. All data is encrypted using TLS.
+**Syncthing** es una utilidad de código abierto de sincronización continua de archivos entre pares. Se utiliza para sincronizar archivos entre dos o más dispositivos a través de la red local o internet. Syncthing no utiliza un servidor centralizado; utiliza el [Protocolo de Intercambio de Bloques](https://docs.syncthing.net/specs/bep-v1.html#bep-v1) para transferir datos entre dispositivos. Todos los datos se cifran mediante TLS.
 
-[:octicons-home-16: Homepage](https://syncthing.net){ .md-button .md-button--primary }
-[:octicons-info-16:](https://docs.syncthing.net){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/syncthing){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://syncthing.net/donations){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://syncthing.net){ .md-button .md-button--primary }
+[:octicons-info-16:](https://docs.syncthing.net){ .card-link title=Documentación}
+[:octicons-code-16:](https://github.com/syncthing){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://syncthing.net/donations){ .card-link title=Contribuir }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://syncthing.net/downloads)
 - [:simple-apple: macOS](https://syncthing.net/downloads)
@@ -114,22 +115,22 @@ OnionShare provides the option to connect via [Tor bridges](https://docs.onionsh
 
 </div>
 
-### Criteria
+### Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-#### Minimum Requirements
+#### Requisitos mínimos
 
-- Must not require a third-party remote/cloud server.
-- Must be open-source software.
-- Must either have clients for Linux, macOS, and Windows; or have a web interface.
+- No debe requerir un servidor remoto/de terceros en la nube.
+- Debe ser software de código abierto.
+- Debe tener clientes para Linux, macOS y Windows, o bien una interfaz web.
 
-#### Best-Case
+#### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto de esta categoría. Nuestras recomendaciones pueden no incluir todas o alguna de estas funcionalidades, pero las que sí las incluyen pueden clasificarse mejor que otras en esta página.
 
-- Should have mobile clients for iOS and Android which at least support document previews.
-- Should support photo backups from iOS and Android, and optionally support file/folder sync on Android.
+- Debería tener clientes móviles para iOS y Android que al menos admitan vistas previas de documentos.
+- Debería admitir copias de seguridad de fotos desde iOS y Android, y opcionalmente admitir la sincronización de archivos y carpetas en Android.
 
-[^1]: Proton Drive allows you to [share files or folders](https://proton.me/support/drive-shareable-link) by generating a shareable public link or sending a unique link to a designated email address. Public links can be protected with a password, set to expire, and completely revoked, while links shared via email can have custom permissions and be similarly revoked. Per Proton Drive's [privacy policy](https://proton.me/drive/privacy-policy), file contents, file and folder names, and thumbnail previews are end-to-end encrypted.
-[^2]: With a [premium](https://bitwarden.com/help/about-bitwarden-plans/#compare-personal-plans) subscription, [Bitwarden Send](https://bitwarden.com/products/send) allows you to share files and text securely with [end-to-end encryption](https://bitwarden.com/help/send-encryption). A [password](https://bitwarden.com/help/send-privacy/#send-passwords) can be required along with the Send link. Bitwarden Send also features [automatic deletion](https://bitwarden.com/help/send-lifespan).
+[^1]: Proton Drive te permite [compartir archivos o carpetas](https://proton.me/support/drive-shareable-link) generando un enlace público compartible o enviando un enlace único a una dirección de correo electrónico designada. Los enlaces públicos se pueden proteger con contraseña, establecer para que caduquen y revocarse por completo, mientras que los enlaces compartidos por correo electrónico pueden tener permisos personalizados y revocarse igualmente. Según la [política de privacidad](https://proton.me/drive/privacy-policy) de Proton Drive, el contenido de los archivos, los nombres de archivos y carpetas y las vistas previas en miniatura están cifrados de extremo a extremo.
+[^2]: Con una suscripción [premium](https://bitwarden.com/help/about-bitwarden-plans/#compare-personal-plans), [Bitwarden Send](https://bitwarden.com/products/send) te permite compartir archivos y texto de forma segura con [cifrado de extremo a extremo](https://bitwarden.com/help/send-encryption). Se puede exigir una [contraseña](https://bitwarden.com/help/send-privacy/#send-passwords) junto con el enlace de Send. Bitwarden Send también ofrece [eliminación automática](https://bitwarden.com/help/send-lifespan).

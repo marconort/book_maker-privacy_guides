@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/pastebins.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
 title: "Pastebins"
 icon: material/content-paste
-description: These tools allow you to have full control of any pasted data you share to other parties.
+description: Estas herramientas te permiten tener control total sobre cualquier dato que pegues y compartas con terceros.
 cover: pastebins.webp
 ---
 
@@ -17,11 +18,11 @@ SPDX-FileCopyrightText: 2016-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-[**Pastebins**](https://en.wikipedia.org/wiki/Pastebin) are online services most commonly used to share large blocks of code in a convenient and efficient manner. The pastebins listed here employ client-side encryption and password protection for pasted content; both of these features prevent the website or server operator from reading or accessing the contents of any paste.
+Los [**pastebins**](https://en.wikipedia.org/wiki/Pastebin) son servicios en línea que se utilizan sobre todo para compartir grandes bloques de código de forma cómoda y eficiente. Los pastebins listados aquí emplean cifrado en el lado del cliente y protección con contraseña para el contenido pegado; ambas funciones impiden que el operador del sitio web o del servidor lea o acceda al contenido de cualquier paste.
 
 ## PrivateBin
 
@@ -29,12 +30,12 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ![PrivateBin logo](assets/images/pastebins/privatebin.svg){ align=right }
 
-**PrivateBin** is a minimalist, open-source, online pastebin where the server cannot decrypt and read any pasted data you submit. Data is encrypted/decrypted in the browser using 256-bit AES. It is the improved version of ZeroBin.
+**PrivateBin** es un pastebin en línea minimalista y de código abierto donde el servidor no puede descifrar ni leer ningún dato pegado que envíes. Los datos se cifran/descifran en el navegador usando AES de 256 bits. Es la versión mejorada de ZeroBin.
 
-[:octicons-home-16: Homepage](https://privatebin.info){ .md-button .md-button--primary }
-[:octicons-server-16:](https://privatebin.info/directory){ .card-link title="Public Instances"}
-[:octicons-info-16:](https://github.com/PrivateBin/PrivateBin/wiki/FAQ){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/PrivateBin/PrivateBin){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://privatebin.info){ .md-button .md-button--primary }
+[:octicons-server-16:](https://privatebin.info/directory){ .card-link title="Instancias públicas"}
+[:octicons-info-16:](https://github.com/PrivateBin/PrivateBin/wiki/FAQ){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/PrivateBin/PrivateBin){ .card-link title="Código fuente" }
 
 </div>
 
@@ -44,28 +45,28 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ![Paaster logo](assets/images/pastebins/paaster.svg){ align=right }
 
-**Paaster** is a secure and user-friendly pastebin application that prioritizes privacy and simplicity. With end-to-end encryption and paste history, Paaster ensures that your pasted code remains confidential and accessible.
+**Paaster** es una aplicación de pastebin segura y fácil de usar que da prioridad a la privacidad y la sencillez. Con cifrado de extremo a extremo e historial de pastes, Paaster garantiza que tu código pegado siga siendo confidencial y accesible.
 
-[:octicons-home-16: Homepage](https://paaster.io){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://paaster.io/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://github.com/WardPearce/paaster#security){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/WardPearce/paaster){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://github.com/sponsors/WardPearce){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://paaster.io){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://paaster.io/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://github.com/WardPearce/paaster#security){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/WardPearce/paaster){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://github.com/sponsors/WardPearce){ .card-link title="Contribuir" }
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-### Minimum Requirements
+### Requisitos mínimos
 
-- Must be open source.
-- Must encrypt pasted data on the client side before it is sent to the server.
-- Must support password-protected files.
+- Debe ser de código abierto.
+- Debe cifrar los datos pegados en el lado del cliente antes de enviarlos al servidor.
+- Debe admitir archivos protegidos con contraseña.
 
-### Best-Case
+### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto de esta categoría. Nuestras recomendaciones pueden no incluir todas o alguna de estas funcionalidades, pero las que sí las incluyen pueden clasificarse mejor que otras en esta página.
 
-- Should have a published audit from a reputable, independent third party.
+- Debería tener una auditoría publicada por un tercero independiente de reputación.

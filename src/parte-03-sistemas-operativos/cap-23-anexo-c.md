@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/android/obtaining-apps.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Obtaining Applications"
-description: We recommend these methods for obtaining applications on Android without interacting with Google Play Services.
+titulo: "Obtención de aplicaciones"
+descripcion: Recomendamos estos métodos para obtener aplicaciones en Android sin interactuar con Google Play Services.
 ---
 
 <!--
@@ -16,23 +17,23 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-There are many ways to obtain Android apps privately, even from the Play Store, without interacting with Google Play Services. We recommend the following methods of obtaining applications on Android, listed in order of preference.
+Hay muchas formas de obtener aplicaciones Android de forma privada, incluso desde la Play Store, sin interactuar con Google Play Services. Recomendamos los siguientes métodos para obtener aplicaciones en Android, listados en orden de preferencia.
 
 ## Obtainium
 
 <div class="admonition recommendation" markdown>
 
-![Obtainium logo](../assets/images/android/obtainium.svg){ align=right }
+![Logo de Obtainium](../assets/images/android/obtainium.svg){ align=right }
 
-**Obtainium** is an app manager which allows you to install and update apps directly from the developer's own releases page (i.e. GitHub, GitLab, the developer's website, etc.), rather than a centralized app store/repository. It supports automatic background updates on Android 12 and higher.
+**Obtainium** es un gestor de aplicaciones que te permite instalar y actualizar aplicaciones directamente desde la página de versiones del propio desarrollador (es decir, GitHub, GitLab, el sitio web del desarrollador, etc.), en lugar de una tienda/repositorio centralizado de aplicaciones. Admite actualizaciones automáticas en segundo plano en Android 12 y superior.
 
-[:octicons-repo-16: Repository](https://github.com/ImranR98/Obtainium#readme){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/ImranR98/Obtainium/wiki){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/ImranR98/Obtainium){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://github.com/sponsors/ImranR98){ .card-link title=Contribute }
+[:octicons-repo-16: Repositorio](https://github.com/ImranR98/Obtainium#readme){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/ImranR98/Obtainium/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/ImranR98/Obtainium){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://github.com/sponsors/ImranR98){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-github: GitHub](https://github.com/ImranR98/Obtainium/releases)
 
@@ -40,28 +41,28 @@ There are many ways to obtain Android apps privately, even from the Play Store, 
 
 </div>
 
-Obtainium allows you to download APK installer files from a wide variety of sources, and it is up to you to ensure those sources and apps are legitimate. For example, using Obtainium to install Signal from [Signal's APK landing page](https://signal.org/android/apk) should be fine, but installing from third-party APK repositories like Aptoide or APKPure may pose additional risks. The risk of installing a malicious *update* is lower, because Android itself verifies that all app updates are signed by the same developer as the existing app on your phone before installing them.
+Obtainium te permite descargar archivos APK instaladores de una amplia variedad de fuentes, y depende de ti asegurarte de que esas fuentes y aplicaciones sean legítimas. Por ejemplo, usar Obtainium para instalar Signal desde [la página de APK de Signal](https://signal.org/android/apk) debería estar bien, pero instalar desde repositorios APK de terceros como Aptoide o APKPure puede plantear riesgos adicionales. El riesgo de instalar una *actualización* maliciosa es menor, porque Android mismo verifica que todas las actualizaciones de aplicaciones estén firmadas por el mismo desarrollador que la aplicación existente en tu teléfono antes de instalarlas.
 
 ## GrapheneOS App Store
 
-GrapheneOS's app store is available on [GitHub](https://github.com/GrapheneOS/Apps/releases). It supports Android 12 and above and is capable of updating itself. The app store has standalone applications built by the GrapheneOS project such as the [Auditor](../device-integrity.md#auditor-android), [Camera](general-apps.md#secure-camera), and [PDF Viewer](general-apps.md#secure-pdf-viewer). If you are looking for these applications, we highly recommend that you get them from GrapheneOS's app store instead of the Play Store, as the apps on their store are signed by the GrapheneOS's project own signature that Google does not have access to.
+La tienda de aplicaciones de GrapheneOS está disponible en [GitHub](https://github.com/GrapheneOS/Apps/releases). Admite Android 12 y superior y es capaz de actualizarse a sí misma. La tienda de aplicaciones tiene aplicaciones independientes construidas por el proyecto GrapheneOS como el [Auditor](cap-12.md#auditor-android), la [Cámara](cap-23-anexo-b.md#secure-camera) y el [Visor de PDF](cap-23-anexo-b.md#secure-pdf-viewer). Si buscas estas aplicaciones, te recomendamos encarecidamente que las obtengas de la tienda de aplicaciones de GrapheneOS en lugar de la Play Store, ya que las aplicaciones en su tienda están firmadas por la propia firma del proyecto GrapheneOS a la que Google no tiene acceso.
 
 ## Aurora Store
 
-The Google Play Store requires a Google account to log in, which is not great for privacy. You can get around this by using an alternative client, such as Aurora Store.
+La Google Play Store requiere una cuenta de Google para iniciar sesión, lo cual no es bueno para la privacidad. Puedes evitar esto usando un cliente alternativo, como Aurora Store.
 
 <div class="admonition recommendation" markdown>
 
-![Aurora Store logo](../assets/images/android/aurora-store.webp){ align=right }
+![Logo de Aurora Store](../assets/images/android/aurora-store.webp){ align=right }
 
-**Aurora Store** is a Google Play Store client which does not require a Google account, Google Play Services, or microG to download apps.
+**Aurora Store** es un cliente de la Google Play Store que no requiere una cuenta de Google, Google Play Services ni microG para descargar aplicaciones.
 
-[:octicons-home-16: Homepage](https://auroraoss.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://gitlab.com/AuroraOSS/AuroraStore/-/blob/master/POLICY.md){ .card-link title="Privacy Policy" }
-[:octicons-code-16:](https://gitlab.com/AuroraOSS/AuroraStore){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://auroraoss.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://gitlab.com/AuroraOSS/AuroraStore/-/blob/master/POLICY.md){ .card-link title="Política de privacidad" }
+[:octicons-code-16:](https://gitlab.com/AuroraOSS/AuroraStore){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-gitlab: GitLab](https://gitlab.com/AuroraOSS/AuroraStore/-/releases)
 
@@ -69,35 +70,35 @@ The Google Play Store requires a Google account to log in, which is not great fo
 
 </div>
 
-Aurora Store does not allow you to download paid apps with their anonymous account feature. You can optionally log in with your Google account with Aurora Store to download apps you have purchased, which does give access to the list of apps you've installed to Google. However, you still benefit from not requiring the full Google Play client and Google Play Services or microG on your device.
+Aurora Store no te permite descargar aplicaciones de pago con su función de cuenta anónima. Opcionalmente puedes iniciar sesión con tu cuenta de Google con Aurora Store para descargar aplicaciones que hayas comprado, lo que sí da acceso a Google a la lista de aplicaciones que has instalado. Sin embargo, sigues beneficiándote de no requerir el cliente completo de Google Play y Google Play Services o microG en tu dispositivo.
 
-## Manually with RSS Notifications
+## Manualmente con notificaciones RSS
 
-For apps that are released on platforms like GitHub and GitLab, you may be able to add an RSS feed to your [news aggregator](../news-aggregators.md) that will help you keep track of new releases.
+Para aplicaciones que se lanzan en plataformas como GitHub y GitLab, puede que puedas añadir un feed RSS a tu [agregador de noticias](cap-42.md) que te ayudará a estar al tanto de las nuevas versiones.
 
-![RSS APK](../assets/images-localized/android/rss-apk-light.png#only-light) ![RSS APK](../assets/images-localized/android/rss-apk-dark.png#only-dark) ![APK Changes](../assets/images-localized/android/rss-changes-light.png#only-light) ![APK Changes](../assets/images-localized/android/rss-changes-dark.png#only-dark)
+![RSS APK](../assets/images-localized/android/rss-apk-light.png#only-light) ![RSS APK](../assets/images-localized/android/rss-apk-dark.png#only-dark) ![Cambios APK](../assets/images-localized/android/rss-changes-light.png#only-light) ![Cambios APK](../assets/images-localized/android/rss-changes-dark.png#only-dark)
 
 ### GitHub
 
-On GitHub, using [Secure Camera](general-apps.md#secure-camera) as an example, you would navigate to its [releases page](https://github.com/GrapheneOS/Camera/releases) and append `.atom` to the URL:
+En GitHub, usando [Secure Camera](cap-23-anexo-b.md#secure-camera) como ejemplo, navegarías a su [página de versiones](https://github.com/GrapheneOS/Camera/releases) y añadirías `.atom` a la URL:
 
 `https://github.com/GrapheneOS/Camera/releases.atom`
 
 ### GitLab
 
-On GitLab, using [Aurora Store](#aurora-store) as an example, you would navigate to its [project repository](https://gitlab.com/AuroraOSS/AuroraStore) and append `/-/tags?format=atom` to the URL:
+En GitLab, usando [Aurora Store](#aurora-store) como ejemplo, navegarías a su [repositorio del proyecto](https://gitlab.com/AuroraOSS/AuroraStore) y añadirías `/-/tags?format=atom` a la URL:
 
 `https://gitlab.com/AuroraOSS/AuroraStore/-/tags?format=atom`
 
-### Verifying APK Fingerprints
+### Verificación de huellas dactilares de APK
 
-If you download APK files to install manually, you can verify their signature with the [`apksigner`](https://developer.android.com/studio/command-line/apksigner) tool, which is a part of Android [build-tools](https://developer.android.com/studio/releases/build-tools).
+Si descargas archivos APK para instalar manualmente, puedes verificar su firma con la herramienta [`apksigner`](https://developer.android.com/studio/command-line/apksigner), que es parte de las [build-tools](https://developer.android.com/studio/releases/build-tools) de Android.
 
-1. Install [Java JDK](https://oracle.com/java/technologies/downloads).
+1. Instala [Java JDK](https://oracle.com/java/technologies/downloads).
 
-2. Download the [Android Studio command line tools](https://developer.android.com/studio#command-tools).
+2. Descarga las [herramientas de línea de comandos de Android Studio](https://developer.android.com/studio#command-tools).
 
-3. Extract the downloaded archive:
+3. Extrae el archivo descargado:
 
     ```bash
     unzip commandlinetools-*.zip
@@ -105,13 +106,13 @@ If you download APK files to install manually, you can verify their signature wi
     ./bin/sdkmanager --sdk_root=./ "build-tools;29.0.3"
     ```
 
-4. Run the signature verification command:
+4. Ejecuta el comando de verificación de firma:
 
     ```bash
     ./build-tools/29.0.3/apksigner verify --print-certs ../Camera-37.apk
     ```
 
-5. The resulting hashes can then be compared with another source. Some developers such as Signal [show the fingerprints](https://signal.org/android/apk) on their website.
+5. Los hashes resultantes se pueden comparar entonces con otra fuente. Algunos desarrolladores como Signal [muestran las huellas dactilares](https://signal.org/android/apk) en su sitio web.
 
     ```bash
     Signer #1 certificate DN: CN=GrapheneOS
@@ -122,19 +123,19 @@ If you download APK files to install manually, you can verify their signature wi
 
 ## F-Droid
 
-![F-Droid logo](../assets/images/android/f-droid.svg){ align=right width=120px }
+![Logo de F-Droid](../assets/images/android/f-droid.svg){ align=right width=120px }
 
-==We only recommend F-Droid as a way to obtain apps which cannot be obtained via the means above.== F-Droid is often recommended as an alternative to Google Play, particularly within the privacy community. The option to add third-party repositories and not be confined to Google's walled garden has led to its popularity. F-Droid additionally has [reproducible builds](https://f-droid.org/en/docs/Reproducible_Builds) for some applications and is dedicated to free and open-source software. However, there are some security-related downsides to how F-Droid builds, signs, and delivers packages:
+==Solo recomendamos F-Droid como una forma de obtener aplicaciones que no se pueden obtener mediante los medios anteriores.== F-Droid a menudo se recomienda como alternativa a Google Play, particularmente dentro de la comunidad de privacidad. La opción de añadir repositorios de terceros y no estar confinado al jardín amurallado de Google ha llevado a su popularidad. F-Droid además tiene [compilaciones reproducibles](https://f-droid.org/en/docs/Reproducible_Builds) para algunas aplicaciones y está dedicado al software libre y de código abierto. Sin embargo, hay algunas desventajas relacionadas con la seguridad en cómo F-Droid compila, firma y entrega paquetes:
 
-Due to their process of building apps, apps in the *official* F-Droid repository often fall behind on updates. F-Droid maintainers also reuse package IDs while signing apps with their own keys, which is not ideal as it gives the F-Droid team ultimate trust. Additionally, the requirements for an app to be included in the official F-Droid repo are less strict than other app stores like Google Play, meaning that F-Droid tends to host a lot more apps which are older, unmaintained, or otherwise no longer meet [modern security standards](https://developer.android.com/google/play/requirements/target-sdk).
+Debido a su proceso de compilar aplicaciones, las aplicaciones en el repositorio *oficial* de F-Droid a menudo se retrasan en las actualizaciones. Los mantenedores de F-Droid también reutilizan los ID de paquete mientras firman aplicaciones con sus propias claves, lo cual no es ideal ya que da al equipo de F-Droid la máxima confianza. Además, los requisitos para que una aplicación se incluya en el repositorio oficial de F-Droid son menos estrictos que otras tiendas de aplicaciones como Google Play, lo que significa que F-Droid tiende a alojar muchas más aplicaciones que son más antiguas, sin mantenimiento o que ya no cumplen con los [estándares de seguridad modernos](https://developer.android.com/google/play/requirements/target-sdk).
 
-Other popular third-party repositories for F-Droid such as [IzzyOnDroid](https://apt.izzysoft.de/fdroid) alleviate some of these concerns. The IzzyOnDroid repository pulls builds directly from code forges (GitHub, GitLab, etc.) and is the next best thing to the developers' own repositories. They also offer [reproducible builds](https://android.izzysoft.de/articles/named/iod-rbs-mirrors-clients) for hundreds of applications and have developers who verify the reproducibility of developer-signed APKs. Furthermore, the IzzyOnDroid team conducts [additional security scans](https://android.izzysoft.de/articles/named/iod-scan-apkchecks) of apps housed in the repo, which usually result in [deliberations](https://github.com/gouravkhunger/QuotesApp/issues/22) between them and app developers toward privacy improvements in their apps. Note that apps may be removed from the IzzyOnDroid repo in [certain circumstances](https://gitlab.com/IzzyOnDroid/repo#are-apps-removed-from-the-repo--and-when-does-that-happen).
+Otros repositorios populares de terceros para F-Droid como [IzzyOnDroid](https://apt.izzysoft.de/fdroid) alivian algunas de estas preocupaciones. El repositorio de IzzyOnDroid obtiene compilaciones directamente de forjas de código (GitHub, GitLab, etc.) y es lo más parecido a los propios repositorios de los desarrolladores. También ofrecen [compilaciones reproducibles](https://android.izzysoft.de/articles/named/iod-rbs-mirrors-clients) para cientos de aplicaciones y tienen desarrolladores que verifican la reproducibilidad de los APK firmados por los desarrolladores. Además, el equipo de IzzyOnDroid realiza [escaneos de seguridad adicionales](https://android.izzysoft.de/articles/named/iod-scan-apkchecks) de las aplicaciones alojadas en el repositorio, que usualmente resultan en [deliberaciones](https://github.com/gouravkhunger/QuotesApp/issues/22) entre ellos y los desarrolladores de aplicaciones hacia mejoras de privacidad en sus aplicaciones. Ten en cuenta que las aplicaciones pueden ser eliminadas del repositorio de IzzyOnDroid en [ciertas circunstancias](https://gitlab.com/IzzyOnDroid/repo#are-apps-removed-from-the-repo--and-when-does-that-happen).
 
-The [F-Droid](https://f-droid.org/en/packages) and [IzzyOnDroid](https://apt.izzysoft.de/fdroid) repositories are home to countless apps, so they can be useful places to search for and discover open-source apps that you can then download through other means such as the Play Store, Aurora Store, or by getting the APK directly from the developer. You should use your best judgment when looking for new apps via this method, and keep an eye on how frequently the app is updated. Outdated apps may rely on unsupported libraries, among other things, posing a potential security risk.
+Los repositorios de [F-Droid](https://f-droid.org/en/packages) e [IzzyOnDroid](https://apt.izzysoft.de/fdroid) albergan innumerables aplicaciones, por lo que pueden ser lugares útiles para buscar y descubrir aplicaciones de código abierto que luego puedes descargar a través de otros medios como la Play Store, Aurora Store, o obteniendo el APK directamente del desarrollador. Deberías usar tu buen juicio al buscar nuevas aplicaciones mediante este método, y estar atento a con qué frecuencia se actualiza la aplicación. Las aplicaciones desactualizadas pueden depender de bibliotecas no soportadas, entre otras cosas, planteando un riesgo potencial de seguridad.
 
 <div class="admonition note" markdown>
 <p class="admonition-title">F-Droid Basic</p>
 
-In some rare cases, an app may only be available through F-Droid. If you really need an app like that, we recommend using the newer [F-Droid Basic](https://f-droid.org/en/packages/org.fdroid.basic) client instead of the original F-Droid app to obtain it, as it has a reduced feature set (limiting attack surface).
+En algunos casos raros, una aplicación puede estar disponible solo a través de F-Droid. Si realmente necesitas una aplicación así, recomendamos usar el cliente más nuevo [F-Droid Basic](https://f-droid.org/en/packages/org.fdroid.basic) en lugar de la aplicación original de F-Droid para obtenerla, ya que tiene un conjunto de características reducido (limitando la superficie de ataque).
 
 </div>

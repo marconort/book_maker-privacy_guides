@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/os/qubes-overview.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Qubes Overview"
+titulo: "Visión general de Qubes"
 icon: simple/qubesos
-description: Qubes is an operating system built around isolating apps within *qubes* (formerly "VMs") for heightened security.
+descripcion: Qubes es un sistema operativo construido en torno al aislamiento de aplicaciones dentro de *qubes* (anteriormente «VM») para una seguridad reforzada.
 ---
 
 <!--
@@ -17,78 +18,78 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-[**Qubes OS**](../desktop.md#qubes-os) is an open-source operating system which uses the [Xen](https://en.wikipedia.org/wiki/Xen) hypervisor to provide strong security for desktop computing through isolated *qubes*, (which are Virtual Machines). You can assign each *qube* a level of trust based on its purpose. Qubes OS provides security by using isolation. It only permits actions on a per-case basis and therefore is the opposite of [badness enumeration](https://ranum.com/security/computer_security/editorials/dumb).
+[**Qubes OS**](cap-21-anexo.md#qubes-os) es un sistema operativo de código abierto que usa el hipervisor [Xen](https://es.wikipedia.org/wiki/Xen) para proporcionar una seguridad robusta para la computación de escritorio a través de *qubes* aislados (que son Máquinas Virtuales). Puedes asignar a cada *qube* un nivel de confianza basado en su propósito. Qubes OS proporciona seguridad mediante el aislamiento. Solo permite acciones caso por caso y, por tanto, es lo opuesto a la [enumeración de maldad](https://ranum.com/security/computer_security/editorials/dumb).
 
-## How does Qubes OS work?
+## ¿Cómo funciona Qubes OS?
 
-Qubes uses [compartmentalization](https://qubes-os.org/intro) to keep the system secure. Qubes are created from templates, the defaults being for Fedora, Debian and [Whonix](../desktop.md#whonix). Qubes OS also allows you to create once-use [disposable](https://qubes-os.org/doc/how-to-use-disposables) *qubes*.
+Qubes usa [compartimentación](https://qubes-os.org/intro) para mantener el sistema seguro. Los qubes se crean a partir de plantillas, siendo las predeterminadas para Fedora, Debian y [Whonix](cap-21-anexo.md#whonix). Qubes OS también te permite crear *qubes* desechables de un solo uso ([disposables](https://qubes-os.org/doc/how-to-use-disposables)).
 
 <details class="note" markdown>
-<summary>The term <em>qubes</em> is gradually being updated to avoid referring to them as "virtual machines".</summary>
+<summary>El término <em>qubes</em> se está actualizando gradualmente para evitar referirse a ellos como «máquinas virtuales».</summary>
 
-Some of the information here and on the Qubes OS documentation may contain conflicting language as the "appVM" term is gradually being changed to "qube". Qubes are not entire virtual machines, but maintain similar functionalities to VMs.
+Parte de la información aquí y en la documentación de Qubes OS puede contener lenguaje contradictorio ya que el término "appVM" se está cambiando gradualmente a "qube". Los qubes no son máquinas virtuales completas, pero mantienen funcionalidades similares a las VM.
 
 </details>
 
-![Qubes architecture](../assets/images-localized/qubes/qubes-trust-level-architecture.png)
-<figcaption>Qubes Architecture, Credit: What is Qubes OS Intro</figcaption>
+![Arquitectura de Qubes](../assets/images-localized/qubes/qubes-trust-level-architecture.png)
+<figcaption>Arquitectura de Qubes, Crédito: What is Qubes OS Intro</figcaption>
 
-Each qube has a [colored border](https://qubes-os.org/screenshots) that can help you keep track of the domain in which it runs. You could, for example, use a specific color for your banking browser, while using a different color for a general untrusted browser.
+Cada qube tiene un [borde de color](https://qubes-os.org/screenshots) que puede ayudarte a hacer un seguimiento del dominio en el que se ejecuta. Podrías, por ejemplo, usar un color específico para tu navegador bancario, mientras usas un color diferente para un navegador general no confiable.
 
-![Colored border](../assets/images-localized/qubes/r4.0-xfce-three-domains-at-work.png)
-<figcaption>Qubes window borders, Credit: Qubes Screenshots</figcaption>
+![Borde de color](../assets/images-localized/qubes/r4.0-xfce-three-domains-at-work.png)
+<figcaption>Bordes de ventana de Qubes, Crédito: Qubes Screenshots</figcaption>
 
-## Why Should I use Qubes?
+## ¿Por qué debería usar Qubes?
 
-Qubes OS is useful if your [threat model](../basics/threat-modeling.md) requires strong security and isolation, such as if you think you'll be opening untrusted files from untrusted sources. A typical reason for using Qubes OS is to open documents from unknown sources, but the idea is that if a single qube is compromised it won't affect the rest of the system.
+Qubes OS es útil si tu [modelo de amenazas](cap-02.md) requiere una seguridad y aislamiento robustos, como si crees que vas a abrir archivos no confiables de fuentes no confiables. Una razón típica para usar Qubes OS es abrir documentos de fuentes desconocidas, pero la idea es que si un solo qube se ve comprometido, no afectará al resto del sistema.
 
-Qubes OS utilizes [dom0](https://wiki.xenproject.org/wiki/Dom0) Xen VM for controlling other *qubes* on the host OS, all of which display individual application windows within dom0's desktop environment. There are many uses for this type of architecture. Here are some tasks you can perform. You can see just how much more secure these processes are made by incorporating multiple steps.
+Qubes OS utiliza el Xen VM [dom0](https://wiki.xenproject.org/wiki/Dom0) para controlar otros *qubes* en el sistema operativo anfitrión, todos los cuales muestran ventanas de aplicaciones individuales dentro del entorno de escritorio de dom0. Hay muchos usos para este tipo de arquitectura. Aquí hay algunas tareas que puedes realizar. Puedes ver cuán mucho más seguras se hacen estos procesos al incorporar múltiples pasos.
 
-### Copying and Pasting Text
+### Copiar y pegar texto
 
-You can [copy and paste text](https://qubes-os.org/doc/how-to-copy-and-paste-text) using `qvm-copy-to-vm` or the below instructions:
+Puedes [copiar y pegar texto](https://qubes-os.org/doc/how-to-copy-and-paste-text) usando `qvm-copy-to-vm` o las siguientes instrucciones:
 
-1. Press **Ctrl+C** to tell the *qube* you're in that you want to copy something.
-2. Press **Ctrl+Shift+C** to tell the *qube* to make this buffer available to the global clipboard.
-3. Press **Ctrl+Shift+V** in the destination *qube* to make the global clipboard available.
-4. Press **Ctrl+V** in the destination *qube* to paste the contents in the buffer.
+1. Pulsa **Ctrl+C** para decirle al *qube* en el que estás que quieres copiar algo.
+2. Pulsa **Ctrl+Shift+C** para decirle al *qube* que haga este búfer disponible para el portapapeles global.
+3. Pulsa **Ctrl+Shift+V** en el *qube* de destino para hacer que el portapapeles global esté disponible.
+4. Pulsa **Ctrl+V** en el *qube* de destino para pegar el contenido del búfer.
 
-### File Exchange
+### Intercambio de archivos
 
-To copy and paste files and directories (folders) from one *qube* to another, you can use the option **Copy to Other AppVM...** or **Move to Other AppVM...**. The difference is that the **Move** option will delete the original file. Either option will protect your clipboard from being leaked to any other *qubes*. This is more secure than air-gapped file transfer. An air-gapped computer will still be forced to parse partitions or file systems. That is not required with the inter-qube copy system.
+Para copiar y pegar archivos y directorios (carpetas) de un *qube* a otro, puedes usar la opción **Copiar a otra AppVM...** o **Mover a otra AppVM...**. La diferencia es que la opción **Mover** eliminará el archivo original. Cualquiera de las dos opciones protegerá tu portapapeles de ser filtrado a cualquier otro *qube*. Esto es más seguro que la transferencia de archivos air-gapped. Un ordenador air-gapped seguirá viéndose obligado a analizar particiones o sistemas de archivos. Eso no se requiere con el sistema de copia inter-qube.
 
 <details class="note" markdown>
-<summary>Qubes do not have their own filesystems.</summary>
+<summary>Los qubes no tienen sus propios sistemas de archivos.</summary>
 
-You can [copy and move files](https://qubes-os.org/doc/how-to-copy-and-move-files) between *qubes*. When doing so the changes aren't immediately made and can be easily undone in case of an accident. When you run a *qube*, it does not have a persistent filesystem. You can create and delete files, but these changes are ephemeral.
+Puedes [copiar y mover archivos](https://qubes-os.org/doc/how-to-copy-and-move-files) entre *qubes*. Al hacerlo, los cambios no se realizan inmediatamente y se pueden deshacer fácilmente en caso de accidente. Cuando ejecutas un *qube*, no tiene un sistema de archivos persistente. Puedes crear y eliminar archivos, pero estos cambios son efímeros.
 
 </details>
 
-### Inter-VM Interactions
+### Interacciones inter-VM
 
-The [qrexec framework](https://qubes-os.org/doc/qrexec) is a core part of Qubes which allows communication between domains. It is built on top of the Xen library *vchan*, which facilitates [isolation through policies](https://qubes-os.org/news/2020/06/22/new-qrexec-policy-system).
+El framework [qrexec](https://qubes-os.org/doc/qrexec) es una parte central de Qubes que permite la comunicación entre dominios. Está construido sobre la biblioteca Xen *vchan*, que facilita el [aislamiento mediante políticas](https://qubes-os.org/news/2020/06/22/new-qrexec-policy-system).
 
-## Connecting to Tor via a VPN
+## Conectarse a Tor vía una VPN
 
-We [recommend](../advanced/tor-overview.md) connecting to the Tor network via a [VPN](../vpn.md) provider, and luckily Qubes makes this easy to do with a combination of ProxyVMs and Whonix.
+[Recomendamos](cap-26-anexo.md) conectarse a la red Tor vía un proveedor de [VPN](cap-17-anexo.md), y afortunadamente Qubes hace esto fácil de hacer con una combinación de ProxyVMs y Whonix.
 
-After [creating a new ProxyVM](https://forum.qubes-os.org/t/configuring-a-proxyvm-vpn-gateway/19061) which connects to the VPN of your choice, you can chain your Whonix qubes to that ProxyVM **before** they connect to the Tor network, by setting the NetVM of your Whonix **Gateway** (`sys-whonix`) to the newly-created ProxyVM.
+Después de [crear una nueva ProxyVM](https://forum.qubes-os.org/t/configuring-a-proxyvm-vpn-gateway/19061) que se conecta a la VPN de tu elección, puedes encadenar tus qubes de Whonix a esa ProxyVM **antes** de que se conecten a la red Tor, estableciendo el NetVM de tu **Gateway** de Whonix (`sys-whonix`) a la ProxyVM recién creada.
 
-Your qubes should be configured in a manner similar to this:
+Tus qubes deberían estar configurados de manera similar a esta:
 
-| Qube name       | Qube description                                                                                                 | NetVM           |
-|-----------------|------------------------------------------------------------------------------------------------------------------|-----------------|
-| sys-net         | *Your default network qube (pre-installed)*                                                                      | *n/a*           |
-| sys-firewall    | *Your default firewall qube (pre-installed)*                                                                     | sys-net         |
-| ==sys-proxyvm== | The VPN ProxyVM you [created](https://forum.qubes-os.org/t/configuring-a-proxyvm-vpn-gateway/19061) | sys-firewall    |
-| sys-whonix      | Your Whonix Gateway VM                                                                                           | ==sys-proxyvm== |
-| anon-whonix     | Your Whonix Workstation VM                                                                                       | sys-whonix      |
+| Nombre del qube | Descripción del qube | NetVM |
+|-----------------|----------------------|-------|
+| sys-net | *Tu qube de red predeterminado (preinstalado)* | *n/a* |
+| sys-firewall | *Tu qube de cortafuegos predeterminado (preinstalado)* | sys-net |
+| ==sys-proxyvm== | La ProxyVM de VPN que [creaste](https://forum.qubes-os.org/t/configuring-a-proxyvm-vpn-gateway/19061) | sys-firewall |
+| sys-whonix | Tu VM Gateway de Whonix | ==sys-proxyvm== |
+| anon-whonix | Tu VM Workstation de Whonix | sys-whonix |
 
-## Additional Resources
+## Recursos adicionales
 
-For additional information we encourage you to consult the extensive Qubes OS documentation pages located on the [Qubes OS Website](https://qubes-os.org/doc). Offline copies can be downloaded from the Qubes OS [documentation repository](https://github.com/QubesOS/qubes-doc).
+Para información adicional te animamos a consultar las extensas páginas de documentación de Qubes OS ubicadas en el [Sitio web de Qubes OS](https://qubes-os.org/doc). Copias sin conexión se pueden descargar del [repositorio de documentación](https://github.com/QubesOS/qubes-doc) de Qubes OS.
 
-- [Arguably the world's most secure operating system](https://opentech.fund/news/qubes-os-arguably-the-worlds-most-secure-operating-system-motherboard) (Open Technology Fund)
-- [Software compartmentalization vs. physical separation](https://invisiblethingslab.com/resources/2014/Software_compartmentalization_vs_physical_separation.pdf) (J. Rutkowska)
-- [Partitioning my digital life into security domains](https://blog.invisiblethings.org/2011/03/13/partitioning-my-digital-life-into.html) (J. Rutkowska)
-- [Related Articles](https://qubes-os.org/news/categories/#articles) (Qubes OS)
+- [Posiblemente el sistema operativo más seguro del mundo](https://opentech.fund/news/qubes-os-arguably-the-worlds-most-secure-operating-system-motherboard) (Open Technology Fund)
+- [Compartimentación de software frente a separación física](https://invisiblethingslab.com/resources/2014/Software_compartmentalization_vs_physical_separation.pdf) (J. Rutkowska)
+- [Particionar mi vida digital en dominios de seguridad](https://blog.invisiblethings.org/2011/03/13/partitioning-my-digital-life-into.html) (J. Rutkowska)
+- [Artículos relacionados](https://qubes-os.org/news/categories/#articles) (Qubes OS)

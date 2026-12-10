@@ -1,37 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/android/general-apps.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "General Apps"
-description: The apps listed here are Android-exclusive and specifically enhance or replace key system functionality.
-schema:
-  -
-    "@context": http://schema.org
-    "@type": WebPage
-    name: General Android Apps
-    url: "./"
-  -
-    "@context": http://schema.org
-    "@type": MobileApplication
-    name: Shelter
-    applicationCategory: Utilities
-    operatingSystem: Android
-  -
-    "@context": http://schema.org
-    "@type": MobileApplication
-    name: Secure Camera
-    applicationCategory: Utilities
-    operatingSystem: Android
-  -
-    "@context": http://schema.org
-    "@type": MobileApplication
-    name: Secure PDF Viewer
-    applicationCategory: Utilities
-    operatingSystem: Android
-robots: nofollow, max-snippet:-1, max-image-preview:large
+titulo: "Aplicaciones generales"
+descripcion: Las aplicaciones listadas aquí son exclusivas de Android y mejoran o reemplazan específicamente funcionalidades clave del sistema.
 ---
 
 <!--
@@ -41,59 +17,59 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-bug-outline: Passive Attacks](../basics/common-threats.md#security-and-privacy){ .pg-orange }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
 
-We recommend a wide variety of Android apps throughout this site. The apps listed here are Android-exclusive and specifically enhance or replace key system functionality.
+Recomendamos una amplia variedad de aplicaciones Android en todo este sitio. Las aplicaciones listadas aquí son exclusivas de Android y mejoran o reemplazan específicamente funcionalidades clave del sistema.
 
 ## Shelter
 
-If your device is on Android 15 or greater, we recommend using the native [Private Space](../os/android-overview.md#private-space) feature instead, which provides nearly the same functionality without needing to place trust in and grant powerful permissions to a third-party app.
+Si tu dispositivo tiene Android 15 o superior, recomendamos usar la función nativa [Espacio privado](cap-22.md#espacio-privado) en su lugar, que proporciona casi la misma funcionalidad sin necesidad de depositar confianza y conceder permisos poderosos a una aplicación de terceros.
 
 <div class="admonition recommendation" markdown>
 
-![Shelter logo](../assets/images/android/shelter.svg){ align=right }
+![Logo de Shelter](../assets/images/android/shelter.svg){ align=right }
 
-**Shelter** is an app that helps you leverage Android's Work Profile functionality to isolate or duplicate apps on your device.
+**Shelter** es una aplicación que te ayuda a aprovechar la funcionalidad de Perfil de trabajo de Android para aislar o duplicar aplicaciones en tu dispositivo.
 
-Shelter supports blocking contact search cross profiles and sharing files across profiles via the default file manager ([DocumentsUI](https://source.android.com/devices/architecture/modular-system/documentsui)).
+Shelter admite el bloqueo de búsqueda de contactos entre perfiles y el compartir archivos entre perfiles a través del gestor de archivos predeterminado ([DocumentsUI](https://source.android.com/devices/architecture/modular-system/documentsui)).
 
-[:octicons-repo-16: Repository](https://gitea.angry.im/PeterCxy/Shelter#shelter){ .md-button .md-button--primary }
-[:octicons-code-16:](https://gitea.angry.im/PeterCxy/Shelter){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://patreon.com/PeterCxy){ .card-link title=Contribute }
+[:octicons-repo-16: Repositorio](https://gitea.angry.im/PeterCxy/Shelter#shelter){ .md-button .md-button--primary }
+[:octicons-code-16:](https://gitea.angry.im/PeterCxy/Shelter){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://patreon.com/PeterCxy){ .card-link title="Contribuir" }
 
 </div>
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-When using Shelter, you are placing complete trust in its developer, as Shelter acts as a [Device Admin](https://developer.android.com/guide/topics/admin/device-admin) to create the Work Profile, and it has extensive access to the data stored within the Work Profile.
+Al usar Shelter, estás depositando confianza completa en su desarrollador, ya que Shelter actúa como [Administrador del dispositivo](https://developer.android.com/guide/topics/admin/device-admin) para crear el Perfil de trabajo, y tiene acceso extenso a los datos almacenados dentro del Perfil de trabajo.
 
 </div>
 
-Shelter is recommended over [Insular](https://secure-system.gitlab.io/Insular) and [Island](https://github.com/oasisfeng/island) as it supports [contact search blocking](https://secure-system.gitlab.io/Insular/faq.html).
+Shelter se recomienda sobre [Insular](https://secure-system.gitlab.io/Insular) e [Island](https://github.com/oasisfeng/island) ya que admite [bloqueo de búsqueda de contactos](https://secure-system.gitlab.io/Insular/faq.html).
 
 ## Secure Camera
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-search: Public Exposure](../basics/common-threats.md#limiting-public-information){ .pg-green }
+- [:material-account-search: Exposición pública](cap-03.md#limitar-la-informacion-publica){ .pg-green }
 
 <div class="admonition recommendation" markdown>
 
-![Secure camera logo](../assets/images/android/secure_camera.svg#only-light){ align=right }
-![Secure camera logo](../assets/images/android/secure_camera-dark.svg#only-dark){ align=right }
+![Logo de Secure Camera](../assets/images/android/secure_camera.svg#only-light){ align=right }
+![Logo de Secure Camera](../assets/images/android/secure_camera-dark.svg#only-dark){ align=right }
 
-**Secure Camera** is a camera app focused on privacy and security which can capture images, videos, and QR codes. CameraX vendor extensions (Portrait, HDR, Night Sight, Face Retouch, and Auto) are also supported on available devices.
+**Secure Camera** es una aplicación de cámara centrada en la privacidad y la seguridad que puede capturar imágenes, vídeos y códigos QR. Las extensiones de proveedor de CameraX (Retrato, HDR, Night Sight, Retoque facial y Auto) también son compatibles en los dispositivos disponibles.
 
-[:octicons-repo-16: Repository](https://github.com/GrapheneOS/Camera#readme){ .md-button .md-button--primary }
-[:octicons-info-16:](https://grapheneos.org/usage#camera){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/GrapheneOS/Camera){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://grapheneos.org/donate){ .card-link title=Contribute }
+[:octicons-repo-16: Repositorio](https://github.com/GrapheneOS/Camera#readme){ .md-button .md-button--primary }
+[:octicons-info-16:](https://grapheneos.org/usage#camera){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/GrapheneOS/Camera){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://grapheneos.org/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=app.grapheneos.camera.play)
 - [:simple-github: GitHub](https://github.com/GrapheneOS/Camera/releases)
@@ -103,42 +79,42 @@ Shelter is recommended over [Insular](https://secure-system.gitlab.io/Insular) a
 
 </div>
 
-Main privacy features include:
+Las principales características de privacidad incluyen:
 
-- Auto removal of [Exif](https://en.wikipedia.org/wiki/Exif) metadata (enabled by default)
-- Use of the new [Media](https://developer.android.com/training/data-storage/shared/media) API, therefore [storage permissions](https://developer.android.com/training/data-storage) are not required
-- Microphone permission not required unless you want to record sound
+- Eliminación automática de metadatos [Exif](https://es.wikipedia.org/wiki/Exchangeable_image_file_format) (habilitada por defecto)
+- Uso de la nueva API [Media](https://developer.android.com/training/data-storage/shared/media), por lo tanto no se requieren [permisos de almacenamiento](https://developer.android.com/training/data-storage)
+- No se requiere permiso de micrófono a menos que quieras grabar sonido
 
 <div class="admonition note" markdown>
-<p class="admonition-title">Note</p>
+<p class="admonition-title">Nota</p>
 
-Metadata is not currently deleted from video files, but that is planned.
+Los metadatos no se eliminan actualmente de los archivos de vídeo, pero está planificado.
 
-The image orientation metadata is not deleted. If you enable location (in Secure Camera) that **won't** be deleted either. If you want to delete that later you will need to use an external app such as [ExifEraser](../data-redaction.md#exiferaser-android).
+Los metadatos de orientación de imagen no se eliminan. Si habilitas la ubicación (en Secure Camera) eso **tampoco** se eliminará. Si quieres eliminar eso más tarde necesitarás usar una aplicación externa como [ExifEraser](cap-53.md#exiferaser-android).
 
 </div>
 
 ## Secure PDF Viewer
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](../basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
 
 <div class="admonition recommendation" markdown>
 
-![Secure PDF Viewer logo](../assets/images/android/secure_pdf_viewer.svg#only-light){ align=right }
-![Secure PDF Viewer logo](../assets/images/android/secure_pdf_viewer-dark.svg#only-dark){ align=right }
+![Logo de Secure PDF Viewer](../assets/images/android/secure_pdf_viewer.svg#only-light){ align=right }
+![Logo de Secure PDF Viewer](../assets/images/android/secure_pdf_viewer-dark.svg#only-dark){ align=right }
 
-**Secure PDF Viewer** is a PDF viewer based on [pdf.js](https://en.wikipedia.org/wiki/PDF.js) that doesn't require any permissions. The PDF is fed into a [sandboxed](https://en.wikipedia.org/wiki/Sandbox_(software_development)) [WebView](https://developer.android.com/guide/webapps/webview). This means that it doesn't require permission directly to access content or files.
+**Secure PDF Viewer** es un visor de PDF basado en [pdf.js](https://es.wikipedia.org/wiki/PDF.js) que no requiere ningún permiso. El PDF se alimenta en un [WebView](https://developer.android.com/guide/webapps/webview) [aislado (sandboxed)](https://es.wikipedia.org/wiki/Sandbox_(desarrollo_de_software)). Esto significa que no requiere permiso directamente para acceder a contenido o archivos.
 
-[Content-Security-Policy](https://en.wikipedia.org/wiki/Content_Security_Policy) is used to enforce that the JavaScript and styling properties within the WebView are entirely static content.
+Se utiliza [Content-Security-Policy](https://es.wikipedia.org/wiki/Content_Security_Policy) para asegurar que las propiedades de JavaScript y estilo dentro del WebView sean contenido completamente estático.
 
-[:octicons-repo-16: Repository](https://github.com/GrapheneOS/PdfViewer#readme){ .md-button .md-button--primary }
-[:octicons-code-16:](https://github.com/GrapheneOS/PdfViewer){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://grapheneos.org/donate){ .card-link title=Contribute }
+[:octicons-repo-16: Repositorio](https://github.com/GrapheneOS/PdfViewer#readme){ .md-button .md-button--primary }
+[:octicons-code-16:](https://github.com/GrapheneOS/PdfViewer){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://grapheneos.org/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=app.grapheneos.pdfviewer.play)
 - [:simple-github: GitHub](https://github.com/GrapheneOS/PdfViewer/releases)
@@ -148,10 +124,10 @@ The image orientation metadata is not deleted. If you enable location (in Secure
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](../about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Applications on this page must not be applicable to any other software category on the site.
-- General applications should extend or replace core system functionality.
-- Applications should receive regular updates and maintenance.
+- Las aplicaciones en esta página no deben ser aplicables a ninguna otra categoría de software en el sitio.
+- Las aplicaciones generales deberían extender o reemplazar la funcionalidad básica del sistema.
+- Las aplicaciones deberían recibir actualizaciones y mantenimiento regulares.

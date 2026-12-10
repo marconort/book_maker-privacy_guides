@@ -1,31 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/android/distributions.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "The Best Android Operating Systems - Privacy Guides"
-title: Alternative Distributions
-description: You can replace the operating system on your Android phone with these secure and privacy-respecting alternatives.
-schema:
-  -
-    "@context": http://schema.org
-    "@type": WebPage
-    name: Private Android Operating Systems
-    url: "./"
-  -
-    "@context": http://schema.org
-    "@type": CreativeWork
-    name: GrapheneOS
-    image: /assets/images/android/grapheneos.svg
-    url: https://grapheneos.org/
-    sameAs: https://en.wikipedia.org/wiki/GrapheneOS
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-robots: nofollow, max-snippet:-1, max-image-preview:large
+meta_titulo: "Los mejores sistemas operativos Android"
+titulo: "Distribuciones alternativas"
+descripcion: Puedes reemplazar el sistema operativo de tu teléfono Android con estas alternativas seguras y respetuosas con la privacidad.
 ---
 
 <!--
@@ -35,59 +18,59 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](../basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
-- [:material-bug-outline: Passive Attacks](../basics/common-threats.md#security-and-privacy){ .pg-orange }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
 
-A **custom Android-based operating system** (sometimes referred to as a **custom ROM**) can be a way to achieve a higher level of privacy and security on your device. This is in contrast to the "stock" version of Android which comes with your phone from the factory, and is often deeply integrated with Google Play Services as well as other vendor software.
+Un **sistema operativo Android personalizado** (a veces denominado **ROM personalizada**) puede ser una forma de lograr un mayor nivel de privacidad y seguridad en tu dispositivo. Esto contrasta con la versión «de fábrica» de Android que viene con tu teléfono, y que a menudo está profundamente integrada con Google Play Services así como con otro software del fabricante.
 
-We recommend installing GrapheneOS if you have a Google Pixel as it provides improved security hardening and additional privacy features. The reasons we don't list other operating systems or devices are as follows:
+Recomendamos instalar GrapheneOS si tienes un Google Pixel, ya que proporciona un endurecimiento de seguridad mejorado y características adicionales de privacidad. Las razones por las que no listamos otros sistemas operativos o dispositivos son las siguientes:
 
-- They often have [weaker security](index.md#install-a-custom-distribution).
-- Support is frequently dropped when the maintainer loses interest or upgrades their device, which is in contrast to the predictable [support cycle](https://grapheneos.org/faq#device-lifetime) that GrapheneOS follows.
-- They generally have few or no notable privacy or security improvements that make installing them worthwhile.
+- A menudo tienen [seguridad más débil](cap-23.md#instalar-una-distribucion-personalizada).
+- El soporte se retira frecuentemente cuando el mantenedor pierde interés o actualiza su dispositivo, lo que contrasta con el [ciclo de soporte](https://grapheneos.org/faq#device-lifetime) predecible que sigue GrapheneOS.
+- Generalmente tienen pocas o ninguna mejora notable de privacidad o seguridad que haga que instalarlos valga la pena.
 
 ## GrapheneOS
 
 <div class="admonition recommendation" markdown>
 
-![GrapheneOS logo](../assets/images/android/grapheneos.svg#only-light){ align=right }
-![GrapheneOS logo](../assets/images/android/grapheneos-dark.svg#only-dark){ align=right }
+![Logo de GrapheneOS](../assets/images/android/grapheneos.svg#only-light){ align=right }
+![Logo de GrapheneOS](../assets/images/android/grapheneos-dark.svg#only-dark){ align=right }
 
-**GrapheneOS** is the best choice when it comes to privacy and security.
+**GrapheneOS** es la mejor opción cuando se trata de privacidad y seguridad.
 
-GrapheneOS provides additional [security hardening](https://en.wikipedia.org/wiki/Hardening_(computing)) and privacy improvements. It has a [hardened memory allocator](https://github.com/GrapheneOS/hardened_malloc), network and sensor permissions, and various other [security features](https://grapheneos.org/features). GrapheneOS also comes with full firmware updates and signed builds, so verified boot is fully supported.
+GrapheneOS proporciona [endurecimiento de seguridad](https://es.wikipedia.org/wiki/Hardening_(inform%C3%A1tica)) adicional y mejoras de privacidad. Tiene un [asignador de memoria endurecido](https://github.com/GrapheneOS/hardened_malloc), permisos de red y sensores, y otras varias [características de seguridad](https://grapheneos.org/features). GrapheneOS también viene con actualizaciones de firmware completas y compilaciones firmadas, por lo que el arranque verificado está totalmente admitido.
 
-[:octicons-home-16: Homepage](https://grapheneos.org){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://grapheneos.org/faq#privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://grapheneos.org/faq){ .card-link title="Documentation" }
-[:octicons-code-16:](https://grapheneos.org/source){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://grapheneos.org/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://grapheneos.org){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://grapheneos.org/faq#privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://grapheneos.org/faq){ .card-link title="Documentación" }
+[:octicons-code-16:](https://grapheneos.org/source){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://grapheneos.org/donate){ .card-link title="Contribuir" }
 
 </div>
 
-GrapheneOS supports [sandboxed Google Play](https://grapheneos.org/usage#sandboxed-google-play), which runs Google Play Services fully sandboxed like any other regular app. This means you can take advantage of most Google Play Services, such as push notifications, while giving you full control over their permissions and access, and while containing them to a specific [work profile](../os/android-overview.md#work-profile) or [user profile](../os/android-overview.md#user-profiles) of your choice.
+GrapheneOS admite [Google Play aislado (sandboxed)](https://grapheneos.org/usage#sandboxed-google-play), que ejecuta Google Play Services totalmente aislado como cualquier otra aplicación normal. Esto significa que puedes aprovechar la mayoría de Google Play Services, como las notificaciones push, dándote al mismo tiempo control total sobre sus permisos y acceso, y conteniéndolos en un [perfil de trabajo](cap-22.md#perfil-de-trabajo) o [perfil de usuario](cap-22.md#perfiles-de-usuario) específico de tu elección.
 
-[Google Pixel phones](../mobile-phones.md#google-pixel) are the only devices that currently meet GrapheneOS's [hardware security requirements](https://grapheneos.org/faq#future-devices). The Pixel 8 and later support ARM's Memory Tagging Extension (MTE), a hardware security enhancement that drastically lowers the probability of exploits occurring through memory corruption bugs. GrapheneOS greatly expands the coverage of MTE on supported devices. Whereas the stock OS only allows you to opt in to a limited implementation of MTE via a developer option or Google's Advanced Protection Program, GrapheneOS features a more robust implementation of MTE by default in the system kernel, default system components, and their Vanadium web browser and its WebView.
+Los [teléfonos Google Pixel](cap-11-anexo.md#google-pixel) son los únicos dispositivos que actualmente cumplen con los [requisitos de seguridad hardware](https://grapheneos.org/faq#future-devices) de GrapheneOS. El Pixel 8 y posteriores admiten la Extensión de Etiquetado de Memoria (MTE) de ARM, una mejora de seguridad hardware que reduce drásticamente la probabilidad de que ocurran exploits a través de errores de corrupción de memoria. GrapheneOS amplía enormemente la cobertura de MTE en los dispositivos compatibles. Mientras que el sistema operativo de fábrica solo te permite optar por una implementación limitada de MTE vía una opción de desarrollador o el Programa de Protección Avanzada de Google, GrapheneOS cuenta con una implementación más robusta de MTE por defecto en el kernel del sistema, los componentes del sistema por defecto, y su navegador web Vanadium y su WebView.
 
-GrapheneOS also provides a global toggle for enabling MTE on all user-installed apps at :gear: **Settings** → **Security & privacy** → **Exploit protection** → **Memory tagging** → **Enable by default**. The OS also features per-app toggles to opt out of MTE for apps which may crash due to compatibility issues.
+GrapheneOS también proporciona un interruptor global para habilitar MTE en todas las aplicaciones instaladas por el usuario en :gear: **Ajustes** → **Seguridad y privacidad** → **Protección contra exploits** → **Etiquetado de memoria** → **Habilitar por defecto**. El sistema operativo también cuenta con interruptores por aplicación para optar por no usar MTE en aplicaciones que puedan fallar debido a problemas de compatibilidad.
 
-### Connectivity Checks
+### Comprobaciones de conectividad
 
-By default, Android makes many network connections to Google to perform DNS connectivity checks, to sync with current network time, to check your network connectivity, and for many other background tasks. GrapheneOS replaces these with connections to servers operated by GrapheneOS and subject to their privacy policy. This hides information like your IP address [from Google](../basics/common-threats.md#privacy-from-service-providers), but means it is trivial for an admin on your network or ISP to see you are making connections to `grapheneos.network`, `grapheneos.org`, etc. and deduce what operating system you are using.
+Por defecto, Android realiza muchas conexiones de red a Google para realizar comprobaciones de conectividad DNS, para sincronizarse con la hora actual de la red, para comprobar tu conectividad de red, y para muchas otras tareas en segundo plano. GrapheneOS reemplaza estas con conexiones a servidores operados por GrapheneOS y sujetos a su política de privacidad. Esto oculta información como tu dirección IP [de Google](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios), pero significa que es trivial para un administrador en tu red o ISP ver que estás haciendo conexiones a `grapheneos.network`, `grapheneos.org`, etc. y deducir qué sistema operativo estás usando.
 
-If you want to hide information like this from an adversary on your network or ISP, you **must** use a [trusted VPN](../vpn.md) in addition to changing the connectivity check setting to **Standard (Google)**. It can be found in :gear: **Settings** → **Network & internet** → **Internet connectivity checks**. This option allows you to connect to Google's servers for connectivity checks, which, alongside the usage of a VPN, helps you blend in with a larger pool of Android devices.
+Si quieres ocultar información como esta de un adversario en tu red o ISP, **debes** usar una [VPN de confianza](cap-17-anexo.md) además de cambiar la configuración de comprobación de conectividad a **Estándar (Google)**. Se puede encontrar en :gear: **Ajustes** → **Red e internet** → **Comprobaciones de conectividad a internet**. Esta opción te permite conectarte a los servidores de Google para las comprobaciones de conectividad, que, junto con el uso de una VPN, te ayuda a mezclarte con un grupo mayor de dispositivos Android.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](../about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Must be open-source software.
-- Must support bootloader locking with custom AVB key support.
-- Must receive major Android updates within 0-1 months of release.
-- Must receive Android feature updates (minor version) within 0-14 days of release.
-- Must receive regular security patches within 0-5 days of release.
-- Must **not** be "rooted" out of the box.
-- Must **not** enable Google Play Services by default.
-- Must **not** require system modification to support Google Play Services.
+- Debe ser software de código abierto.
+- Debe admitir el bloqueo del bootloader con soporte para claves AVB personalizadas.
+- Debe recibir actualizaciones importantes de Android en un plazo de 0-1 meses desde su lanzamiento.
+- Debe recibir actualizaciones de funciones de Android (versión menor) en un plazo de 0-14 días desde su lanzamiento.
+- Debe recibir parches de seguridad regulares en un plazo de 0-5 días desde su lanzamiento.
+- **No** debe venir «rooteado» de fábrica.
+- **No** debe habilitar Google Play Services por defecto.
+- **No** debe requerir modificación del sistema para admitir Google Play Services.

@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/os/windows/group-policies.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Group Policy Settings
-description: A quick guide to configuring Group Policy to make Windows a bit more privacy respecting.
+titulo: "Configuración de directivas de grupo"
+descripcion: Una guía rápida para configurar las directivas de grupo para hacer que Windows sea un poco más respetuoso con la privacidad.
 ---
 
 <!--
@@ -16,144 +17,144 @@ SPDX-FileCopyrightText: 2024-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Outside modifying the registry itself, the **Local Group Policy Editor** is the most powerful way to change many aspects of your system without installing third-party tools. Changing these settings requires [Pro Edition](index.md#windows-editions) or better.
+Fuera de modificar el propio registro, el **Editor de directivas de grupo local** es la forma más potente de cambiar muchos aspectos de tu sistema sin instalar herramientas de terceros. Cambiar esta configuración requiere la [Edición Pro](cap-19.md#ediciones-de-windows) o superior.
 
-These settings should be set on a brand-new installation of Windows. Setting them on your existing installation should work, but may introduce unpredictable behavior and is done at your own risk.
+Esta configuración debería establecerse en una instalación nueva de Windows. Establecerla en tu instalación existente debería funcionar, pero puede introducir un comportamiento impredecible y se hace bajo tu propio riesgo.
 
-All of these settings have an explanation attached to them in the Group Policy editor which explains exactly what they do, usually in great detail. Please pay attention to those descriptions as you make changes, so you know exactly what we are recommending here. We've also explained some of our choices below whenever the explanation included with Windows is inadequate.
+Todas estas configuraciones tienen una explicación adjunta en el editor de directivas de grupo que explica exactamente qué hacen, generalmente con gran detalle. Presta atención a esas descripciones a medida que haces cambios, para que sepas exactamente qué estamos recomendando aquí. También hemos explicado algunas de nuestras elecciones a continuación siempre que la explicación incluida con Windows era inadecuada.
 
-## Administrative Templates
+## Plantillas administrativas
 
-You can find these settings by opening `gpedit.msc` and navigating to **Local Computer Policy** > **Computer Configuration** > **Administrative Templates** in the left sidebar. The headers on this page correspond to folders/subfolders within Administrative Templates, and the bullet points correspond to individual policies.
+Puedes encontrar esta configuración abriendo `gpedit.msc` y navegando a **Directiva de equipo local** > **Configuración del equipo** > **Plantillas administrativas** en la barra lateral izquierda. Los encabezados en esta página corresponden a carpetas/subcarpetas dentro de Plantillas administrativas, y los puntos de viñeta corresponden a directivas individuales.
 
-To change any group policy, double click it and select Enabled or Disabled at the top of the window that appears depending on the recommendations below. Some group policies have additional settings that can be configured, and if that's the case the appropriate settings are noted below as well.
+Para cambiar cualquier directiva de grupo, haz doble clic en ella y selecciona Habilitar o Deshabilitar en la parte superior de la ventana que aparece dependiendo de las recomendaciones a continuación. Algunas directivas de grupo tienen configuraciones adicionales que se pueden configurar, y si ese es el caso, la configuración adecuada se indica a continuación también.
 
-### System
+### Sistema
 
 #### Device Guard
 
-- Turn On Virtualization Based Security: **Enabled**
-    - Platform Security Level: **Secure Boot and DMA Protection**
-    - Secure Launch Configuration: **Enabled**
+- Activar la seguridad basada en virtualización: **Habilitada**
+    - Nivel de seguridad de la plataforma: **Arranque seguro y protección DMA**
+    - Configuración de lanzamiento seguro: **Habilitada**
 
-#### Internet Communication Management
+#### Administración de comunicaciones de internet
 
-- Turn off Windows Customer Experience Improvement Program: **Enabled**
-- Turn off Windows Error Reporting: **Enabled**
-- Turn off the Windows Messenger Customer Experience Improvement Program: **Enabled**
+- Desactivar el Programa de mejora de la experiencia del cliente de Windows: **Habilitada**
+- Desactivar el Informe de errores de Windows: **Habilitada**
+- Desactivar el Programa de mejora de la experiencia del cliente de Windows Messenger: **Habilitada**
 
-Note that disabling the Windows Customer Experience Improvement Program also disables some other tracking features that can be individually controlled with Group Policy as well. We don't list them all here or disable them because this setting covers that.
+Ten en cuenta que desactivar el Programa de mejora de la experiencia del cliente de Windows también desactiva algunas otras funciones de rastreo que también se pueden controlar individualmente con la directiva de grupo. No las listamos todas aquí ni las desactivamos porque esta configuración las cubre.
 
-#### OS Policies
+#### Directivas del sistema operativo
 
-- Allow Clipboard History: **Disabled**
-- Allow Clipboard synchronization across devices: **Disabled**
-- Enables Activity Feed: **Disabled**
-- Allow publishing of User Activities: **Disabled**
-- Allow upload of User Activities: **Disabled**
+- Permitir el historial del portapapeles: **Deshabilitada**
+- Permitir la sincronización del portapapeles entre dispositivos: **Deshabilitada**
+- Habilita el feed de actividad: **Deshabilitada**
+- Permitir la publicación de actividades del usuario: **Deshabilitada**
+- Permitir la subida de actividades del usuario: **Deshabilitada**
 
-#### User Profiles
+#### Perfiles de usuario
 
-- Turn off the advertising ID: **Enabled**
+- Desactivar el ID de publicidad: **Habilitada**
 
-### Windows Components
+### Componentes de Windows
 
-#### AutoPlay Policies
+#### Directivas de reproducción automática
 
-AutoRun and AutoPlay are features which allow Windows to run a script or perform some other task when a device is connected, sometimes avoiding security measures that involve user consent. This could allow untrusted devices to run malicious code without your knowledge. It's a security best practice to disable these features, and simply open files on your external disks manually.
+AutoRun y AutoPlay son funciones que permiten a Windows ejecutar un script o realizar otra tarea cuando se conecta un dispositivo, a veces evitando medidas de seguridad que implican el consentimiento del usuario. Esto podría permitir que dispositivos no confiables ejecuten código malicioso sin tu conocimiento. Es una mejor práctica de seguridad desactivar estas funciones, y simplemente abrir los archivos en tus discos externos manualmente.
 
-- Turn off AutoPlay: **Enabled**
-- Disallow Autoplay for nonvolume devices: **Enabled**
-- Set the default behavior for AutoRun: **Enabled**
-    - Default AutoRun Behavior: **Do not execute any AutoRun commands**
+- Desactivar AutoPlay: **Habilitada**
+- No permitir AutoRun para dispositivos no de volumen: **Habilitada**
+- Establecer el comportamiento predeterminado para AutoRun: **Habilitada**
+    - Comportamiento predeterminado de AutoRun: **No ejecutar ningún comando AutoRun**
 
-#### BitLocker Drive Encryption
+#### Cifrado de unidad BitLocker
 
-You may wish to re-encrypt your operating system drive after changing these settings.
+Puede que desees volver a cifrar tu unidad del sistema operativo después de cambiar esta configuración.
 
-- Choose drive encryption method and cipher strength (Windows Vista, Windows Server 2008, Windows 7): **Enabled**
-    - Select the encryption method: **AES-256**
+- Elegir el método de cifrado de unidad y la intensidad del cifrado (Windows Vista, Windows Server 2008, Windows 7): **Habilitada**
+    - Seleccionar el método de cifrado: **AES-256**
 
-Setting the cipher strength for the Windows 7 policy still applies that strength to newer versions of Windows.
+Establecer la intensidad del cifrado para la directiva de Windows 7 sigue aplicando esa intensidad a las versiones más nuevas de Windows.
 
-##### Operating System Drives
+##### Unidades del sistema operativo
 
-- Require additional authentication at startup: **Enabled**
-- Allow enhanced PINs for startup: **Enabled**
+- Requerir autenticación adicional al inicio: **Habilitada**
+- Permitir PIN mejorados para el inicio: **Habilitada**
 
-Despite the names of these policies, this doesn't *require* you to do anything by default, but it will unlock the *option* to have a more complex setup (such as requiring a PIN at startup in addition to the TPM) in the BitLocker setup wizard.
+A pesar de los nombres de estas directivas, esto no te *requiere* hacer nada por defecto, pero desbloqueará la *opción* de tener una configuración más compleja (como requerir un PIN al inicio además del TPM) en el asistente de configuración de BitLocker.
 
-#### Cloud Content
+#### Contenido en la nube
 
-- Turn off cloud optimized content: **Enabled**
-- Turn off cloud consumer account state content: **Enabled**
-- Do not show Windows tips: **Enabled**
-- Turn off Microsoft consumer experiences: **Enabled**
+- Desactivar contenido optimizado para la nube: **Habilitada**
+- Desactivar el estado de contenido de la cuenta de consumidor en la nube: **Habilitada**
+- No mostrar consejos de Windows: **Habilitada**
+- Desactivar las experiencias de consumidor de Microsoft: **Habilitada**
 
-#### Credential User Interface
+#### Interfaz de usuario de credenciales
 
-- Require trusted path for credential entry: **Enabled**
-- Prevent the use of security questions for local accounts: **Enabled**
+- Requerir ruta de confianza para la entrada de credenciales: **Habilitada**
+- Evitar el uso de preguntas de seguridad para cuentas locales: **Habilitada**
 
-#### Data Collection and Preview Builds
+#### Recopilación de datos y compilaciones de vista previa
 
-- Allow Diagnostic Data: **Enabled**
-    - Options: **Send required diagnostic data** (Pro Edition); or
-    - Options: **Diagnostic data off** (Enterprise or Education Edition)
-- Limit Diagnostic Log Collection: **Enabled**
-- Limit Dump Collection: **Enabled**
-- Limit optional diagnostic data for Desktop Analytics: **Enabled**
-    - Options: **Disable Desktop Analytics collection**
-- Do not show feedback notifications: **Enabled**
+- Permitir datos de diagnóstico: **Habilitada**
+    - Opciones: **Enviar datos de diagnóstico requeridos** (Edición Pro); o
+    - Opciones: **Datos de diagnóstico desactivados** (Edición Enterprise o Education)
+- Limitar la recopilación de registros de diagnóstico: **Habilitada**
+- Limitar la recopilación de volcados: **Habilitada**
+- Limitar los datos de diagnóstico opcionales para Desktop Analytics: **Habilitada**
+    - Opciones: **Deshabilitar la recopilación de Desktop Analytics**
+- No mostrar notificaciones de comentarios: **Habilitada**
 
-#### File Explorer
+#### Explorador de archivos
 
-- Turn off account-based insights, recent, favorite, and recommended files in File Explorer: **Enabled**
+- Desactivar las funciones basadas en cuenta, recientes, favoritos y archivos recomendados en el Explorador de archivos: **Habilitada**
 
 #### MDM
 
-- Disable MDM Enrollment: **Enabled**
+- Deshabilitar la inscripción MDM: **Habilitada**
 
 #### OneDrive
 
-- Save documents to OneDrive by default: **Disabled**
-- Prevent OneDrive from generating network traffic until the user signs in to OneDrive: **Enabled**
-- Prevent the usage of OneDrive for file storage: **Enabled**
+- Guardar documentos en OneDrive por defecto: **Deshabilitada**
+- Evitar que OneDrive genere tráfico de red hasta que el usuario inicie sesión en OneDrive: **Habilitada**
+- Evitar el uso de OneDrive para el almacenamiento de archivos: **Habilitada**
 
-This last setting disables OneDrive on your system; make sure to change it to **Disabled** if you use OneDrive.
+Esta última configuración deshabilita OneDrive en tu sistema; asegúrate de cambiarla a **Deshabilitada** si usas OneDrive.
 
 #### Push To Install
 
-- Turn off Push To Install service: **Enabled**
+- Desactivar el servicio Push To Install: **Habilitada**
 
-#### Search
+#### Búsqueda
 
-- Allow Cortana: **Disabled**
-- Don't search the web or display web results in Search: **Enabled**
-- Set what information is shared in Search: **Enabled**
-    - Type of information: **Anonymous info**
+- Permitir Cortana: **Deshabilitada**
+- No buscar en la web ni mostrar resultados web en la Búsqueda: **Habilitada**
+- Establecer qué información se comparte en la Búsqueda: **Habilitada**
+    - Tipo de información: **Información anónima**
 
-#### Sync your settings
+#### Sincronizar tu configuración
 
-- Do not sync: **Enabled**
+- No sincronizar: **Habilitada**
 
-#### Text input
+#### Entrada de texto
 
-- Improve inking and typing recognition: **Disabled**
+- Mejorar el reconocimiento de entintado y escritura: **Deshabilitada**
 
 #### Windows AI
 
 <div class="admonition info" markdown>
 <p class="admonition-title">Windows Recall</p>
 
-Windows 11 recently introduced a feature called **Recall**, which records all your activity and creates a searchable archive of that activity history. This is a massive privacy vulnerability, because those archives can potentially store highly sensitive information (essentially anything displayed on your screen), and malware without any special permissions or admin access can trivially [access](https://github.com/xaitax/TotalRecall) the full Recall database anytime after it is unlocked.
+Windows 11 introdujo recientemente una función llamada **Recall**, que registra toda tu actividad y crea un archivo buscable de ese historial de actividad. Esto es una vulnerabilidad masiva de privacidad, porque esos archivos pueden almacenar potencialmente información altamente sensible (esencialmente cualquier cosa mostrada en tu pantalla), y el malware sin permisos especiales ni acceso de administrador puede [acceder](https://github.com/xaitax/TotalRecall) trivialmente a toda la base de datos de Recall en cualquier momento después de que se desbloquee.
 
 </div>
 
-- Turn off saving snapshots for use with Recall: **Enabled**
+- Desactivar el guardado de instantáneas para usar con Recall: **Habilitada**
 
-#### Windows Error Reporting
+#### Informe de errores de Windows
 
-- Do not send additional data: **Enabled**
-- Consent > Configure Default consent: **Enabled**
-    - Consent level: **Always ask before sending data**
+- No enviar datos adicionales: **Habilitada**
+- Consentimiento > Configurar consentimiento predeterminado: **Habilitada**
+    - Nivel de consentimiento: **Preguntar siempre antes de enviar datos**

@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/desktop.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Desktop/PC"
+titulo: "Escritorio/PC"
 icon: simple/linux
-description: Linux distributions are commonly recommended for privacy protection and software freedom.
-cover: desktop.webp
+descripcion: Las distribuciones Linux se recomiendan comúnmente para la protección de la privacidad y la libertad del software.
 ---
 
 <!--
@@ -18,273 +18,220 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-Linux distributions are commonly recommended for privacy protection and software freedom. If you don't already use Linux, below are some distributions we suggest trying out, as well as some general privacy and security improvement tips that are applicable to many Linux distributions. Please note that some of our recommended software may not be packaged for your Linux distribution of choice.
+Las distribuciones Linux se recomiendan comúnmente para la protección de la privacidad y la libertad del software. Si aún no usas Linux, a continuación hay algunas distribuciones que sugerimos probar, así como algunos consejos generales de mejora de la privacidad y la seguridad que son aplicables a muchas distribuciones Linux. Ten en cuenta que algunos de nuestros logiciels recomendados pueden no estar empaquetados para tu distribución Linux elegida.
 
-- [General Linux Overview :material-arrow-right-drop-circle:](os/linux-overview.md)
+- [Visión general de Linux :material-arrow-right-drop-circle:](cap-21.md)
 
-## Traditional Distributions
+## Distribuciones tradicionales
 
 ### Fedora Linux
 
 <div class="admonition recommendation" markdown>
 
-![Fedora logo](assets/images/linux-desktop/fedora.svg){ align=right }
+![Logo de Fedora](assets/images/linux-desktop/fedora.svg){ align=right }
 
-**Fedora Linux** is our recommended desktop distribution for people new to Linux. Fedora generally adopts newer technologies (e.g., [Wayland](https://wayland.freedesktop.org) and [PipeWire](https://pipewire.org)) before other distributions. These new technologies often come with improvements in security, privacy, and usability in general.
+**Fedora Linux** es nuestra distribución de escritorio recomendada para personas nuevas en Linux. Fedora generalmente adopta tecnologías más nuevas (por ejemplo, [Wayland](https://wayland.freedesktop.org) y [PipeWire](https://pipewire.org)) antes que otras distribuciones. Estas nuevas tecnologías a menudo vienen con mejoras en seguridad, privacidad y usabilidad en general.
 
-[:octicons-home-16: Homepage](https://fedoraproject.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://docs.fedoraproject.org/en-US/docs){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://whatcanidoforfedora.org){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://fedoraproject.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://docs.fedoraproject.org/en-US/docs){ .card-link title="Documentación" }
+[:octicons-heart-16:](https://whatcanidoforfedora.org){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-Fedora comes in two primary desktop editions, [Fedora Workstation](https://fedoraproject.org/workstation), which uses the GNOME desktop environment, and [Fedora KDE Plasma Desktop](https://fedoraproject.org/kde), which uses KDE. Historically, Fedora Workstation has been more popular and widely recommended, but KDE has been gaining in popularity and provides an experience more similar to Windows, which may make transitioning to Linux easier for some. The security and privacy benefits of both editions are very similar, so it mostly comes down to personal preference.
+Fedora viene en dos ediciones principales de escritorio, [Fedora Workstation](https://fedoraproject.org/workstation), que usa el entorno de escritorio GNOME, y [Fedora KDE Plasma Desktop](https://fedoraproject.org/kde), que usa KDE. Históricamente, Fedora Workstation ha sido más popular y ampliamente recomendada, pero KDE ha estado ganando popularidad y proporciona una experiencia más similar a Windows, lo que puede hacer que la transición a Linux sea más fácil para algunos. Los beneficios de seguridad y privacidad de ambas ediciones son muy similares, por lo que en su mayoría se reduce a preferencia personal.
 
-Fedora has a semi-rolling release cycle. While some packages like the desktop environment are frozen until the next Fedora release, most packages (including the kernel) are updated frequently throughout the lifespan of the release. Each Fedora release is supported for one year, with a new version released every 6 months.
+Fedora tiene un ciclo de lanzamiento semi-continuo. Mientras que algunos paquetes como el entorno de escritorio se congelan hasta el siguiente lanzamiento de Fedora, la mayoría de los paquetes (incluido el kernel) se actualizan frecuentemente durante toda la vida útil del lanzamiento. Cada lanzamiento de Fedora tiene soporte durante un año, con una nueva versión lanzada cada 6 meses.
 
 ### openSUSE Tumbleweed
 
 <div class="admonition recommendation" markdown>
 
-![openSUSE Tumbleweed logo](assets/images/linux-desktop/opensuse-tumbleweed.svg){ align=right }
+![Logo de openSUSE Tumbleweed](assets/images/linux-desktop/opensuse-tumbleweed.svg){ align=right }
 
-**openSUSE Tumbleweed** is a stable rolling release distribution.
+**openSUSE Tumbleweed** es una distribución estable de lanzamiento continuo (rolling release).
 
-openSUSE Tumbleweed uses [Btrfs](https://en.wikipedia.org/wiki/Btrfs) and [Snapper](https://en.opensuse.org/openSUSE:Snapper_Tutorial) to ensure that snapshots can be rolled back should there be a problem.
+openSUSE Tumbleweed usa [Btrfs](https://es.wikipedia.org/wiki/Btrfs) y [Snapper](https://en.opensuse.org/openSUSE:Snapper_Tutorial) para garantizar que las instantáneas se puedan revertir en caso de que haya un problema.
 
-[:octicons-home-16: Homepage](https://get.opensuse.org/tumbleweed){ .md-button .md-button--primary }
-[:octicons-info-16:](https://doc.opensuse.org){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://shop.opensuse.org){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://get.opensuse.org/tumbleweed){ .md-button .md-button--primary }
+[:octicons-info-16:](https://doc.opensuse.org){ .card-link title="Documentación" }
+[:octicons-heart-16:](https://shop.opensuse.org){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-As with the recommendation to avoid X11 in our [criteria](#criteria) for Linux distributions, we recommend avoiding desktop environments that support only the legacy X11 window system (for example, Xfce). Currently, KDE Plasma defaults to X11, but Wayland is supported.
+Al igual que la recomendación de evitar X11 en nuestros [criterios](#criterios) para distribuciones Linux, recomendamos evitar los entornos de escritorio que solo admiten el sistema de ventanas X11 heredado (por ejemplo, Xfce). Actualmente, KDE Plasma usa X11 por defecto, pero Wayland es compatible.
 
-Tumbleweed follows a rolling release model where each update is released as a snapshot of the distribution. When you upgrade your system, a new snapshot is downloaded. Each snapshot is run through a series of automated tests by [openQA](https://openqa.opensuse.org) to ensure its quality.
+Tumbleweed sigue un modelo de lanzamiento continuo donde cada actualización se libera como una instantánea de la distribución. Cuando actualizas tu sistema, se descarga una nueva instantánea. Cada instantánea se ejecuta a través de una serie de pruebas automatizadas por [openQA](https://openqa.opensuse.org) para garantizar su calidad.
 
 ### Arch Linux
 
 <div class="admonition recommendation" markdown>
 
-![Arch logo](assets/images/linux-desktop/archlinux.svg){ align=right }
+![Logo de Arch](assets/images/linux-desktop/archlinux.svg){ align=right }
 
-**Arch Linux** is a lightweight, do-it-yourself (DIY) distribution, meaning that you only get what you install. For more information see their [FAQ](https://wiki.archlinux.org/title/Frequently_asked_questions).
+**Arch Linux** es una distribución ligera, de hazlo tú mismo (DIY), lo que significa que solo obtienes lo que instalas. Para más información consulta su [FAQ](https://wiki.archlinux.org/title/Frequently_asked_questions).
 
-[:octicons-home-16: Homepage](https://archlinux.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://wiki.archlinux.org){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://archlinux.org/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://archlinux.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://wiki.archlinux.org){ .card-link title="Documentación" }
+[:octicons-heart-16:](https://archlinux.org/donate){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-Arch Linux has a rolling release cycle. There is no fixed release schedule and packages are updated very frequently.
+Arch Linux tiene un ciclo de lanzamiento continuo. No hay un calendario de lanzamientos fijo y los paquetes se actualizan muy frecuentemente.
 
-Being a DIY distribution, you are [expected to set up and maintain](os/linux-overview.md#arch-based-distributions) your system on your own. Arch has an [official installer](https://wiki.archlinux.org/title/Archinstall) to make the installation process a little easier.
+Al ser una distribución DIY, se [espera que configures y mantengas](cap-21.md#distribuciones-basadas-en-arch) tu sistema por tu cuenta. Arch tiene un [instalador oficial](https://wiki.archlinux.org/title/Archinstall) para hacer el proceso de instalación un poco más fácil.
 
-A large portion of [Arch Linux’s packages](https://reproducible.archlinux.org) are [reproducible](https://reproducible-builds.org)[^1].
+Una gran parte de [los paquetes de Arch Linux](https://reproducible.archlinux.org) son [reproducibles](https://reproducible-builds.org)[^1].
 
-## Atomic Distributions
+## Distribuciones atómicas
 
-**Atomic distributions** (sometimes also referred to as **immutable distributions**) are operating systems which handle package installation and updates by layering changes atop your core system image, rather than by directly modifying the system. Advantages of atomic distros include increased stability and the ability to easily roll back updates. See [*Traditional vs. Atomic Updates*](os/linux-overview.md#traditional-vs-atomic-updates) for more info.
+Las **distribuciones atómicas** (a veces también denominadas **distribuciones inmutables**) son sistemas operativos que gestionan la instalación y actualización de paquetes superponiendo cambios sobre tu imagen de sistema central, en lugar de modificar directamente el sistema. Las ventajas de las distribuciones atómicas incluyen una mayor estabilidad y la capacidad de revertir fácilmente las actualizaciones. Consulta [*Tradicional frente a actualizaciones atómicas*](cap-21.md#tradicionales-frente-a-actualizaciones-atomicas) para más información.
 
 ### Fedora Atomic Desktops
 
 <div class="admonition recommendation" markdown>
 
-![Fedora logo](assets/images/linux-desktop/fedora.svg){ align=right }
+![Logo de Fedora](assets/images/linux-desktop/fedora.svg){ align=right }
 
-**Fedora Atomic Desktops** are variants of Fedora which use the `rpm-ostree` package manager and have a strong focus on containerized workflows and Flatpak for desktop applications. All of these variants follow the same release schedule as Fedora Workstation, benefiting from the same fast updates and staying very close to upstream.
+**Fedora Atomic Desktops** son variantes de Fedora que usan el gestor de paquetes `rpm-ostree` y tienen un fuerte enfoque en flujos de trabajo contenedorizados y Flatpak para aplicaciones de escritorio. Todas estas variantes siguen el mismo calendario de lanzamientos que Fedora Workstation, beneficiándose de las mismas actualizaciones rápidas y manteniéndose muy cerca del upstream.
 
-[:octicons-home-16: Homepage](https://fedoraproject.org/atomic-desktops){ .md-button .md-button--primary }
-[:octicons-info-16:](https://docs.fedoraproject.org/en-US/emerging){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://whatcanidoforfedora.org){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://fedoraproject.org/atomic-desktops){ .md-button .md-button--primary }
+[:octicons-info-16:](https://docs.fedoraproject.org/en-US/emerging){ .card-link title="Documentación" }
+[:octicons-heart-16:](https://whatcanidoforfedora.org){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-[Fedora Atomic Desktops](https://fedoramagazine.org/introducing-fedora-atomic-desktops) come in a variety of flavors depending on the desktop environment you prefer. As with the recommendation to avoid X11 in our [criteria](#criteria) for Linux distributions, we recommend avoiding flavors that support only the legacy X11 window system.
+[Fedora Atomic Desktops](https://fedoramagazine.org/introducing-fedora-atomic-desktops) vienen en una variedad de sabores dependiendo del entorno de escritorio que prefieras. Al igual que la recomendación de evitar X11 en nuestros [criterios](#criterios) para distribuciones Linux, recomendamos evitar los sabores que solo admiten el sistema de ventanas X11 heredado.
 
-These operating systems differ from Fedora Workstation as they replace the [DNF](https://docs.fedoraproject.org/en-US/quick-docs/dnf) package manager with a much more advanced alternative called [`rpm-ostree`](https://coreos.github.io/rpm-ostree). The `rpm-ostree` package manager works by downloading a base image for the system, then overlaying packages over it in a [git](https://en.wikipedia.org/wiki/Git)-like commit tree. When the system is updated, a new base image is downloaded and the overlays will be applied to that new image.
+Estos sistemas operativos difieren de Fedora Workstation en que reemplazan el gestor de paquetes [DNF](https://docs.fedoraproject.org/en-US/quick-docs/dnf) con una alternativa mucho más avanzada llamada [`rpm-ostree`](https://coreos.github.io/rpm-ostree). El gestor de paquetes `rpm-ostree` funciona descargando una imagen base para el sistema, y luego superponiendo paquetes sobre ella en un árbol de commits [git](https://es.wikipedia.org/wiki/Git)-like. Cuando el sistema se actualiza, se descarga una nueva imagen base y los overlays se aplicarán a esa nueva imagen.
 
-After the update is complete, you will reboot the system into the new deployment. `rpm-ostree` keeps two deployments of the system so that you can easily roll back if something breaks in the new deployment. There is also the option to pin more deployments as needed.
+Después de que la actualización se complete, reiniciarás el sistema en el nuevo despliegue. `rpm-ostree` mantiene dos despliegues del sistema para que puedas revertir fácilmente si algo se rompe en el nuevo despliegue. También existe la opción de fijar más despliegues según sea necesario.
 
-[Flatpak](https://flatpak.org) is the primary package installation method on these distributions, as `rpm-ostree` is only meant to overlay packages that cannot stay inside a container on top of the base image.
+[Flatpak](https://flatpak.org) es el método principal de instalación de paquetes en estas distribuciones, ya que `rpm-ostree` solo está destinado a superponer paquetes que no pueden permanecer dentro de un contenedor sobre la imagen base.
 
-As an alternative to Flatpaks, there is the option of [Toolbx](https://docs.fedoraproject.org/en-US/fedora-silverblue/toolbox) to create [Podman](https://podman.io) containers which mimic a traditional Fedora environment, a [useful feature](https://containertoolbx.org) for the discerning developer. These containers share a home directory with the host operating system.
+Como alternativa a los Flatpaks, existe la opción de [Toolbx](https://docs.fedoraproject.org/en-US/fedora-silverblue/toolbox) para crear contenedores [Podman](https://podman.io) que imitan un entorno tradicional de Fedora, una [función útil](https://containertoolbx.org) para el desarrollador exigente. Estos contenedores comparten un directorio home con el sistema operativo anfitrión.
 
 ### NixOS
 
 <div class="admonition recommendation" markdown>
 
-![NixOS logo](assets/images/linux-desktop/nixos.svg){ align=right }
+![Logo de NixOS](assets/images/linux-desktop/nixos.svg){ align=right }
 
-NixOS is an independent distribution based on the Nix package manager with a focus on reproducibility and reliability.
+NixOS es una distribución independiente basada en el gestor de paquetes Nix con un enfoque en la reproducibilidad y fiabilidad.
 
-[:octicons-home-16: Homepage](https://nixos.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://nixos.org/learn.html){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://nixos.org/donate.html){ .card-link title="Contribute" }
-
-</details>
-
-</div>
-
-NixOS’s package manager keeps every version of every package in a different folder in the **Nix store**. Due to this you can have different versions of the same package installed on your system. After the package contents have been written to the folder, the folder is made read-only.
-
-NixOS also provides atomic updates. It first downloads (or builds) the packages and files for the new system generation and then switches to it. There are different ways to switch to a new generation: you can tell NixOS to activate it after reboot, or you can switch to it at runtime. You can also *test* the new generation by switching to it at runtime, but not setting it as the current system generation. If something breaks during the update process, you can just reboot to return to a working version of your system.
-
-The Nix package manager uses a purely functional language—which is also called Nix—to define packages.
-
-[Nixpkgs](https://github.com/nixos/nixpkgs) (the main source of packages) are contained in a single GitHub repository. You can also define your own packages in the same language and then easily include them in your config.
-
-Nix is a source-based package manager; if there’s no pre-built available in the binary cache, Nix will just build the package from source using its definition. It builds each package in a sandboxed *pure* environment, which is as independent of the host system as possible. Binaries built with this method are reproducible[^1].
-
-## Anonymity-Focused Distributions
-
-### Whonix
-
-<div class="admonition recommendation" markdown>
-
-![Whonix logo](assets/images/linux-desktop/whonix.svg){ align=right }
-
-**Whonix** is based on [Kicksecure](#kicksecure), a security-focused fork of Debian. It aims to provide privacy, security, and [:material-incognito: Anonymity](basics/common-threats.md#anonymity-vs-privacy){ .pg-purple } on the internet. Whonix is best used in conjunction with [Qubes OS](#qubes-os).
-
-[:octicons-home-16: Homepage](https://whonix.org){ .md-button .md-button--primary }
-[:simple-torbrowser:](http://dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion){ .card-link title="Onion Service" }
-[:octicons-info-16:](https://whonix.org/wiki/Documentation){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://whonix.org/wiki/Donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://nixos.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://nixos.org/learn.html){ .card-link title="Documentación" }
+[:octicons-heart-16:](https://nixos.org/donate.html){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-Whonix is meant to run as two virtual machines: a “Workstation” and a Tor “Gateway.” All communications from the Workstation must go through the Tor gateway. This means that even if the Workstation is compromised by malware of some kind, the true IP address remains hidden.
+El gestor de paquetes de NixOS mantiene cada versión de cada paquete en una carpeta diferente en el **Nix store**. Debido a esto, puedes tener diferentes versiones del mismo paquete instaladas en tu sistema. Después de que el contenido del paquete se ha escrito en la carpeta, la carpeta se hace de solo lectura.
 
-Some of its features include Tor Stream Isolation, [keystroke anonymization](https://whonix.org/wiki/Keystroke_Deanonymization#Kloak), [encrypted swap](https://github.com/Whonix/swap-file-creator), and a hardened memory allocator. Future versions of Whonix will likely include [full system AppArmor policies](https://github.com/roddhjav/apparmor.d) and a [sandboxed app launcher](https://whonix.org/wiki/Sandbox-app-launcher) to fully confine all processes on the system.
+NixOS también proporciona actualizaciones atómicas. Primero descarga (o compila) los paquetes y archivos para la nueva generación del sistema y luego cambia a ella. Hay diferentes formas de cambiar a una nueva generación: puedes decirle a NixOS que la active después de reiniciar, o puedes cambiar a ella en tiempo de ejecución. También puedes *probar* la nueva generación cambiando a ella en tiempo de ejecución, pero no estableciéndola como la generación actual del sistema. Si algo se rompe durante el proceso de actualización, puedes simplemente reiniciar para volver a una versión funcional de tu sistema.
 
-Whonix is best used [in conjunction with Qubes](https://whonix.org/wiki/Qubes/Why_use_Qubes_over_other_Virtualizers). We have a [recommended guide](os/qubes-overview.md#connecting-to-tor-via-a-vpn) on configuring Whonix in conjunction with a VPN ProxyVM in Qubes to hide your Tor activities from your ISP.
+El gestor de paquetes Nix usa un lenguaje puramente funcional —que también se llama Nix— para definir paquetes.
 
-### Tails
+[Nixpkgs](https://github.com/nixos/nixpkgs) (la principal fuente de paquetes) está contenido en un único repositorio de GitHub. También puedes definir tus propios paquetes en el mismo lenguaje y luego incluirlos fácilmente en tu configuración.
 
-<div class="admonition recommendation" markdown>
+Nix es un gestor de paquetes basado en fuentes; si no hay una precompilada disponible en la caché binaria, Nix simplemente compilará el paquete desde la fuente usando su definición. Compila cada paquete en un entorno *puro* aislado (sandboxed), que es lo más independiente posible del sistema anfitrión. Los binarios compilados con este método son reproducibles[^1].
 
-![Tails logo](assets/images/linux-desktop/tails.svg){ align=right }
-
-**Tails** is a live operating system based on Debian that routes all communications through Tor, which can boot on on almost any computer from a DVD, USB stick, or SD card installation. It uses [Tor](tor.md) to preserve privacy and [:material-incognito: Anonymity](basics/common-threats.md#anonymity-vs-privacy){ .pg-purple } while circumventing censorship, and it leaves no trace of itself on the computer it is used on after it is powered off.
-
-[:octicons-home-16: Homepage](https://tails.net){ .md-button .md-button--primary }
-[:octicons-info-16:](https://tails.net/doc/index.en.html){ .card-link title="Documentation" }
-[:octicons-heart-16:](https://tails.net/donate){ .card-link title="Contribute" }
-
-</details>
-
-</div>
-
-<div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
-
-Tails [doesn't erase](https://gitlab.tails.boum.org/tails/tails/-/issues/5356) the [video memory](https://en.wikipedia.org/wiki/Dual-ported_video_RAM) when shutting down. When you restart your computer after using Tails, it might briefly display the last screen that was displayed in Tails. If you shut down your computer instead of restarting it, the video memory will erase itself automatically after being unpowered for some time.
-
-</div>
-
-Tails is great for counter forensics due to amnesia (meaning nothing is written to the disk); however, it is not a hardened distribution like Whonix. It lacks many anonymity and security features that Whonix has and gets updated much less often (only once every six weeks). A Tails system that is compromised by malware may potentially bypass the transparent proxy, allowing for the user to be deanonymized.
-
-Tails includes [uBlock Origin](browser-extensions.md#ublock-origin) in Tor Browser by default, which may potentially make it easier for adversaries to fingerprint Tails users. [Whonix](desktop.md#whonix) virtual machines may be more leak-proof, however they are not amnesic, meaning data may be recovered from your storage device.
-
-By design, Tails is meant to completely reset itself after each reboot. Encrypted [persistent storage](https://tails.net/doc/persistent_storage/index.en.html) can be configured to store some data between reboots.
-
-## Security-focused Distributions
-
-<small>Protects against the following threat(s):</small>
-
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
+## Distribuciones enfocadas en la seguridad
 
 ### Qubes OS
 
 <div class="admonition recommendation" markdown>
 
-![Qubes OS logo](assets/images/qubes/qubes_os.svg){ align=right }
+![Logo de Qubes OS](assets/images/qubes/qubes_os.svg){ align=right }
 
-**Qubes OS** is an open-source operating system designed to provide strong security for desktop computing through secure virtual machines (or "qubes"). Qubes is based on Xen, the X Window System, and Linux. It can run most Linux applications and use most of the Linux drivers.
+**Qubes OS** es una distribución de seguridad que aísla aplicaciones en *qubes* (VMs) para una seguridad reforzada. Consulta nuestra [visión general de Qubes](cap-25.md) para más información.
 
-[:octicons-home-16: Homepage](https://qubes-os.org){ .md-button .md-button--primary }
-[:simple-torbrowser:](http://qubesosfasa4zl44o4tws22di6kepyzfeqv3tg4e3ztknltfxqrymdad.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://qubes-os.org/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://qubes-os.org/doc){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/QubesOS){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://qubes-os.org/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://qubes-os.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://doc.qubes-os.org){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/QubesOS){ .card-link title="Código fuente" }
 
 </details>
 
 </div>
-
-Qubes OS secures the computer by isolating subsystems (e.g., networking, USB, etc.) and applications in separate *qubes*. Should one part of the system be compromised via an exploit in a [:material-target-account: Targeted Attack](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }, the extra isolation is likely to protect the rest of the *qubes* and the core system.
-
-For further information about how Qubes works, read our full [Qubes OS overview](os/qubes-overview.md) page.
-
-### Secureblue
-
-<div class="admonition recommendation" markdown>
-
-![Secureblue logo](assets/images/linux-desktop/secureblue.svg){ align=right }
-
-**Secureblue** is a security-focused operating system based on [Fedora Atomic Desktops](#fedora-atomic-desktops). It includes a number of [security features](https://secureblue.dev/features) intended to proactively defend against the exploitation of both known and unknown vulnerabilities, and ships with [Trivalent](https://github.com/secureblue/Trivalent), their hardened, Chromium-based web browser.
-
-[:octicons-home-16: Homepage](https://secureblue.dev){ .md-button .md-button--primary }
-[:octicons-info-16:](https://secureblue.dev/install){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/secureblue/secureblue){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://secureblue.dev/donate){ .card-link title="Contribute" }
-
-</div>
-
-**Trivalent** is Secureblue's hardened Chromium for desktop Linux inspired by [GrapheneOS](android/distributions.md#grapheneos)'s Vanadium browser.
-
-Secureblue also provides GrapheneOS's [hardened memory allocator](https://github.com/GrapheneOS/hardened_malloc) and enables it globally (including for Flatpaks).
 
 ### Kicksecure
 
-While we [recommend against](os/linux-overview.md#release-cycle) "perpetually outdated" distributions like Debian for desktop use in most cases, Kicksecure is a Debian-based operating system which has been hardened to be much more than a typical Linux install.
-
 <div class="admonition recommendation" markdown>
 
-![Kicksecure logo](assets/images/linux-desktop/kicksecure.svg){ align=right }
+![Logo de Kicksecure](assets/images/linux-desktop/kicksecure.svg){ align=right }
 
-**Kicksecure**—in oversimplified terms—is a set of scripts, configurations, and packages that substantially reduce the attack surface of Debian. It covers a lot of privacy and hardening recommendations by default. It also serves as the base OS for [Whonix](#whonix).
+**Kicksecure** es un fork de seguridad de Whonix basado en Debian, centrado en proporcionar un escritorio seguro y anónimo.
 
-[:octicons-home-16: Homepage](https://kicksecure.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://kicksecure.com/wiki/Privacy_Policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://kicksecure.com/wiki/Documentation){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/Kicksecure){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://kicksecure.com/wiki/Donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://kicksecure.com){ .md-button .md-button--primary }
+[:octicons-info-16:](https://www.kicksecure.com/wiki/Documentation){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/Kicksecure/security-misc){ .card-link title="Código fuente" }
 
 </details>
 
 </div>
 
-## Criteria
+### Whonix
 
-Choosing a Linux distro that is right for you will come down to a huge variety of personal preferences, and this page is **not** meant to be an exhaustive list of every viable distribution. Our Linux overview page has some advice on [choosing a distro](os/linux-overview.md#choosing-your-distribution) in more detail. The distros on *this* page do all generally follow the guidelines we covered there, and all meet these standards:
+<div class="admonition recommendation" markdown>
 
-- Free and open source.
-- Receives regular software and kernel updates.
-- Avoids X11, as its last major release was [more than a decade](https://x.org/wiki/Releases) ago.
-    - The notable exception here is Qubes, but the [isolation issues](https://blog.invisiblethings.org/2011/04/23/linux-security-circus-on-gui-isolation) which X11 typically has are avoided by virtualization. This isolation only applies to apps *running in different qubes* (virtual machines); apps running in the *same* qube are not protected from each other.
-- Supports full-disk encryption during installation.
-- Doesn't freeze regular releases for more than 1 year.
-    - We [recommend against](os/linux-overview.md#release-cycle) "Long Term Support" or "stable" distro releases for desktop usage.
-- Supports a wide variety of hardware.
-- Preference towards larger projects.
-    - Maintaining an operating system is a major challenge, and smaller projects have a tendency to make more avoidable mistakes, or delay critical updates (or worse, disappear entirely). We lean towards projects which will likely be around 10 years from now (whether that's due to corporate backing or very significant community support), and away from projects which are hand-built or have a small number of maintainers.
+![Logo de Whonix](assets/images/linux-desktop/whonix.svg){ align=right }
 
-In addition, [our standard criteria](about/criteria.md) for recommended projects still applies. **Please note we are not affiliated with any of the projects we recommend.**
+**Whonix** es un sistema operativo basado en Kicksecure diseñado para ejecutarse como una máquina virtual dentro de [Qubes OS](cap-25.md). Está diseñado para proporcionar anonimato usando Tor.
 
-[^1]: Reproducibility entails the ability to verify that packages and binaries made available to the end user match the source code, which can be useful against potential [:material-package-variant-closed-remove: Supply Chain Attacks](basics/common-threats.md#attacks-against-certain-organizations){ .pg-viridian }.
+[:octicons-home-16: Página principal](https://whonix.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://www.whonix.org/wiki/Documentation){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/Whonix){ .card-link title="Código fuente" }
+
+</details>
+
+</div>
+
+### Tails
+
+<div class="admonition recommendation" markdown>
+
+![Logo de Tails](assets/images/linux-desktop/tails.svg){ align=right }
+
+**Tails** es una distribución Linux independiente y portátil basada en Debian que enruta todo el tráfico a través de Tor. Se puede usar sin dejar rastro en el ordenador que estás usando.
+
+[:octicons-home-16: Página principal](https://tails.net){ .md-button .md-button--primary }
+[:octicons-info-16:](https://tails.net/doc){ .card-link title="Documentación" }
+[:octicons-code-16:](https://gitlab.tails.boum.org/tails/tails){ .card-link title="Código fuente" }
+
+</details>
+
+</div>
+
+## Criterios
+
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
+
+### Distribuciones tradicionales
+
+- Debe ser software de código abierto.
+- Debe proporcionar actualizaciones oportunas.
+- Debe usar Wayland como protocolo de visualización predeterminado.
+- Debe admitir actualizaciones atómicas o inmutables, como las imágenes inmutables (immutable) o un diseño de sistema de solo lectura con una capa de escritura superpuesta.
+- Debe admitir el cifrado de disco completo (FDE) con LUKS.
+- No debe congelar las actualizaciones. Las distribuciones de lanzamiento fijo (por ejemplo, Debian) no son recomendadas.
+
+### Distribuciones atómicas
+
+- Debe usar un sistema de archivos raíz de solo lectura (por ejemplo, con `rpm-ostree` o `git`-like commit tree).
+- Debe admitir actualizaciones atómicas mediante imágenes de sistema pre-construidas.
+- Debe admitir la reversión a imágenes anteriores.
+- Debe admitir el cifrado de disco completo (FDE) con LUKS.
+
+[^1]: Ver [reproducible-builds.org](https://reproducible-builds.org) para más información.

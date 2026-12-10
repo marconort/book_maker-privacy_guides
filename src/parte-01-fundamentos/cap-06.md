@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/account-deletion.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Account Deletion
+titulo: "Eliminación de cuentas"
 icon: material/account-remove
-description: It's easy to accumulate a large number of internet accounts. Here are some tips on how to prune your collection.
+descripcion: Es fácil acumular un gran número de cuentas en internet. Aquí tienes algunos consejos sobre cómo podar tu colección.
 ---
 
 <!--
@@ -17,58 +18,58 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Over time, it can be easy to accumulate a number of online accounts, many of which you may no longer use. Deleting these unused accounts is an important step in reclaiming your privacy, as dormant accounts are vulnerable to data breaches. A data breach occurs when a service's security is compromised and protected information is viewed, transmitted, or stolen by unauthorized actors. Data breaches are unfortunately all [too common](https://haveibeenpwned.com/PwnedWebsites) these days, and so practicing good digital hygiene is the best way to minimize the impact they have on your life. The goal of this guide then is to help navigate you through the irksome process of account deletion, often made difficult by [deceptive design](https://deceptive.design), for the betterment of your online presence.
+Con el tiempo, puede ser fácil acumular una serie de cuentas en línea, muchas de las cuales puede que ya no utilices. Eliminar estas cuentas no utilizadas es un paso importante para reclamar tu privacidad, ya que las cuentas inactivas son vulnerables a filtraciones de datos. Una filtración de datos ocurre cuando la seguridad de un servicio se ve comprometida y la información protegida es vista, transmitida o robada por actores no autorizados. Las filtraciones de datos son, lamentablemente, algo [demasiado común](https://haveibeenpwned.com/PwnedWebsites) hoy en día, por lo que practicar una buena higiene digital es la mejor manera de minimizar el impacto que tienen en tu vida. El objetivo de esta guía es, entonces, ayudarte a navegar por el irritante proceso de eliminación de cuentas, a menudo dificultado por el [diseño engañoso](https://deceptive.design), para mejorar tu presencia en línea.
 
-## Finding Old Accounts
+## Encontrar cuentas antiguas
 
-### Password Manager
+### Gestor de contraseñas
 
-If you have a password manager that you've used for your entire digital life, this part will be very easy. Oftentimes, they include built-in functionality for detecting if your credentials were exposed in a data breach—such as Bitwarden's [Data Breach Report](https://bitwarden.com/blog/have-you-been-pwned).
+Si tienes un gestor de contraseñas que has utilizado durante toda tu vida digital, esta parte será muy fácil. A menudo, incluyen funcionalidad incorporada para detectar si tus credenciales fueron expuestas en una filtración de datos —como el [Informe de Filtración de Datos](https://bitwarden.com/blog/have-you-been-pwned) de Bitwarden.
 
 <figure markdown>
-  ![Bitwarden's Data Breach Report feature](../assets/images-localized/account-deletion/exposed_passwords.png)
+  ![Función de Informe de Filtración de Datos de Bitwarden](../assets/images-localized/account-deletion/exposed_passwords.png)
 </figure>
 
-Even if you haven't explicitly used a password manager before, there's a chance you've used the one in your browser ([Firefox](https://support.mozilla.org/kb/password-manager-remember-delete-edit-logins), [Chrome](https://passwords.google.com/intro), [Edge](https://support.microsoft.com/microsoft-edge/save-or-forget-passwords-in-microsoft-edge-b4beecb0-f2a8-1ca0-f26f-9ec247a3f336)) or your phone ([Google](https://passwords.google.com/intro) on stock Android, [Passwords](https://support.apple.com/HT211146) on iOS) without even realizing it.
+Incluso si no has utilizado explícitamente un gestor de contraseñas antes, hay una posibilidad de que hayas usado el de tu navegador ([Firefox](https://support.mozilla.org/kb/password-manager-remember-delete-edit-logins), [Chrome](https://passwords.google.com/intro), [Edge](https://support.microsoft.com/microsoft-edge/save-or-forget-passwords-in-microsoft-edge-b4beecb0-f2a8-1ca0-f26f-9ec247a3f336)) o el de tu teléfono ([Google](https://passwords.google.com/intro) en Android de fábrica, [Contraseñas](https://support.apple.com/HT211146) en iOS) sin darte cuenta.
 
-Desktop platforms also often have a password manager which may help you recover passwords you've forgotten about:
+Las plataformas de escritorio también suelen tener un gestor de contraseñas que puede ayudarte a recuperar contraseñas que hayas olvidado:
 
-- Windows: [Credential Manager](https://support.microsoft.com/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
-- macOS: [Passwords](https://support.apple.com/HT211145)
-- Linux: Gnome Keyring (accessed through [Seahorse](https://gitlab.gnome.org/GNOME/seahorse#seahorse)) or [KDE Wallet Manager](https://userbase.kde.org/KDE_Wallet_Manager)
+- Windows: [Administrador de credenciales](https://support.microsoft.com/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0)
+- macOS: [Contraseñas](https://support.apple.com/HT211145)
+- Linux: Gnome Keyring (accedido a través de [Seahorse](https://gitlab.gnome.org/GNOME/seahorse#seahorse)) o [KDE Wallet Manager](https://userbase.kde.org/KDE_Wallet_Manager)
 
-### Email
+### Correo electrónico
 
-If you didn't use a password manager in the past, or you think you have accounts that were never added to your password manager, another option is to search the email account(s) that you believe you signed up on. On your email client, search for keywords such as "verify" or "welcome." Almost every time you make an online account, the service will send a verification link or an introductory message to your email. This can be a good way to find old, forgotten accounts.
+Si no usaste un gestor de contraseñas en el pasado, o crees que tienes cuentas que nunca se añadieron a tu gestor de contraseñas, otra opción es buscar en la(s) cuenta(s) de correo electrónico con la(s) que crees que te registraste. En tu cliente de correo, busca palabras clave como «verificar» o «bienvenido». Casi cada vez que creas una cuenta en línea, el servicio enviará un enlace de verificación o un mensaje introductorio a tu correo electrónico. Esta puede ser una buena manera de encontrar cuentas antiguas olvidadas.
 
-## Deleting Old Accounts
+## Eliminar cuentas antiguas
 
-### Log In
+### Iniciar sesión
 
-In order to delete your old accounts, you'll need to first make sure you can log in to them. Again, if the account was in your password manager, this step is easy. If not, you can try to guess your password. Failing that, there are typically options to regain access to your account, commonly available through a "forgot password" link on the login page. It may also be possible that accounts you've abandoned have already been deleted—sometimes services prune all old accounts.
+Para eliminar tus cuentas antiguas, primero tendrás que asegurarte de que puedes iniciar sesión en ellas. De nuevo, si la cuenta estaba en tu gestor de contraseñas, este paso es fácil. Si no, puedes intentar adivinar tu contraseña. Si eso falla, normalmente hay opciones para recuperar el acceso a tu cuenta, comúnmente disponibles a través de un enlace de «¿Olvidaste tu contraseña?» en la página de inicio de sesión. También puede ser posible que las cuentas que has abandonado ya hayan sido eliminadas —a veces los servicios podan todas las cuentas antiguas—.
 
-When attempting to regain access, if the site returns an error message saying that email is not associated with an account, or you never receive a reset link after multiple attempts, then you do not have an account under that email address and should try a different one. If you can't figure out which email address you used, or you no longer have access to that email, you can try contacting the service's customer support. Unfortunately, there is no guarantee that you will be able to reclaim access to your account.
+Al intentar recuperar el acceso, si el sitio devuelve un mensaje de error diciendo que el correo electrónico no está asociado a una cuenta, o nunca recibes un enlace de restablecimiento después de varios intentos, entonces no tienes una cuenta con esa dirección de correo electrónico y deberías probar con otra diferente. Si no puedes averiguar qué dirección de correo electrónico usaste, o ya no tienes acceso a ese correo electrónico, puedes intentar contactar con el soporte al cliente del servicio. Desafortunadamente, no hay garantía de que puedas recuperar el acceso a tu cuenta.
 
-### GDPR (EEA residents only)
+### RGPD (solo residentes en el EEE)
 
-Residents of the EEA have additional rights regarding data erasure specified in [Article 17](https://gdpr-info.eu/art-17-gdpr) of the GDPR. If it's applicable to you, read the privacy policy for any given service to find information on how to exercise your right to erasure. Reading the privacy policy can prove important, as some services have a "Delete Account" option that only disables your account and for real deletion you have to take additional action. Sometimes actual deletion may involve filling out surveys, emailing the data protection officer of the service or even proving your residence in the EEA. If you plan to go this way, do **not** overwrite account information—your identity as an EEA resident may be required. Note that the location of the service does not matter; GDPR applies to anyone serving European users. If the service does not respect your right to erasure, you can contact your national [Data Protection Authority](https://ec.europa.eu/info/law/law-topic/data-protection/reform/rights-citizens/redress/what-should-i-do-if-i-think-my-personal-data-protection-rights-havent-been-respected_en) and may be entitled to monetary compensation.
+Los residentes en el EEE tienen derechos adicionales en materia de supresión de datos especificados en el [Artículo 17](https://gdpr-info.eu/art-17-gdpr) del RGPD. Si te aplica, lee la política de privacidad de cualquier servicio dado para encontrar información sobre cómo ejercer tu derecho a la supresión. Leer la política de privacidad puede ser importante, ya que algunos servicios tienen una opción «Eliminar cuenta» que solo desactiva tu cuenta y para la eliminación real tienes que realizar una acción adicional. A veces la eliminación real puede implicar rellenar encuestas, enviar un correo electrónico al delegado de protección de datos del servicio o incluso demostrar tu residencia en el EEE. Si planeas seguir esta vía, **no** sobrescribas la información de la cuenta —tu identidad como residente en el EEE puede ser requerida—. Ten en cuenta que la ubicación del servicio no importa; el RGPD se aplica a cualquiera que sirva a usuarios europeos. Si el servicio no respeta tu derecho a la supresión, puedes contactar con tu [Autoridad de Protección de Datos](https://commission.europa.eu/law/law-topic/data-protection/reform/rights-citizens/redress/what-should-i-do-if-i-think-my-personal-data-protection-rights-havent-been-respected_es) nacional y podrías tener derecho a una compensación económica.
 
-### Overwriting Account information
+### Sobrescribir la información de la cuenta
 
-In some situations where you plan to abandon an account, it may make sense to overwrite the account information with fake data. Once you've made sure you can log in, change all the information in your account to falsified information. The reason for this is that many sites will retain information you previously had even after account deletion. The hope is that they will overwrite the previous information with the newest data you entered. However, there is no guarantee that there won't be backups with the prior information.
+En algunas situaciones en las que planeas abandonar una cuenta, puede tener sentido sobrescribir la información de la cuenta con datos falsos. Una vez que te hayas asegurado de que puedes iniciar sesión, cambia toda la información de tu cuenta por información falsificada. La razón de esto es que muchos sitios conservarán la información que tenías anteriormente incluso después de eliminar la cuenta. La esperanza es que sobrescriban la información anterior con los datos más recientes que hayas introducido. Sin embargo, no hay garantía de que no haya copias de seguridad con la información anterior.
 
-For the account email, either create a new alternate email account via your provider of choice or create an alias using an [email aliasing service](../email-aliasing.md). You can then delete your alternate email address once you are done. We recommend against using temporary email providers, as oftentimes it is possible to reactivate temporary emails.
+Para el correo electrónico de la cuenta, crea una nueva cuenta de correo electrónico alternativa a través de tu proveedor de elección o crea un alias usando un [servicio de alias de correo electrónico](../email-aliasing.md). Puedes eliminar tu dirección de correo electrónico alternativa una vez que hayas terminado. Recomendamos no usar proveedores de correo electrónico temporales, ya que a menudo es posible reactivar los correos temporales.
 
-### Delete
+### Eliminar
 
-You can check [JustDeleteMe](https://justdeleteme.xyz) for instructions on deleting the account for a specific service. Some sites will graciously have a "Delete Account" option, while others will go as far as to force you to speak with a support agent. The deletion process can vary from site to site, with account deletion being impossible on some.
+Puedes consultar [JustDeleteMe](https://justdeleteme.xyz) para obtener instrucciones sobre cómo eliminar la cuenta de un servicio específico. Algunos sitios tendrán amablemente una opción «Eliminar cuenta», mientras que otros llegarán hasta obligarte a hablar con un agente de soporte. El proceso de eliminación puede variar de un sitio a otro, siendo la eliminación de cuentas imposible en algunos.
 
-For services that don't allow account deletion, the best thing to do is falsify all your information as previously mentioned and strengthen account security. To do so, enable [MFA](multi-factor-authentication.md) and any extra security features offered. As well, change the password to a randomly-generated one that is the maximum allowed size (a [password manager](../passwords.md) can be useful for this).
+Para los servicios que no permiten la eliminación de cuentas, lo mejor que puedes hacer es falsificar toda tu información como se mencionó anteriormente y reforzar la seguridad de la cuenta. Para ello, activa [MFA](../multi-factor-authentication.md) y cualquier función de seguridad adicional que se ofrezca. Asimismo, cambia la contraseña por una generada aleatoriamente que tenga el tamaño máximo permitido (un [gestor de contraseñas](../passwords.md) puede ser útil para esto).
 
-If you're satisfied that all information you care about is removed, you can safely forget about this account. If not, it might be a good idea to keep the credentials stored with your other passwords and occasionally re-login to reset the password.
+Si estás satisfecho de que toda la información que te importa ha sido eliminada, puedes olvidar con seguridad esta cuenta. Si no, podría ser una buena idea mantener las credenciales almacenadas con tus otras contraseñas y volver a iniciar sesión ocasionalmente para restablecer la contraseña.
 
-Even when you are able to delete an account, there is no guarantee that all your information will be removed. In fact, some companies are required by law to keep certain information, particularly when related to financial transactions. It's mostly out of your control what happens to your data when it comes to websites and cloud services.
+Incluso cuando puedas eliminar una cuenta, no hay garantía de que toda tu información sea eliminada. De hecho, algunas empresas están obligadas por ley a conservar cierta información, particularmente cuando está relacionada con transacciones financieras. Está mayormente fuera de tu control lo que le ocurre a tus datos cuando se trata de sitios web y servicios en la nube.
 
-## Avoid New Accounts
+## Evitar nuevas cuentas
 
-As the old saying goes, "an ounce of prevention is worth a pound of cure." Whenever you feel tempted to sign up for a new account, ask yourself, "Do I really need this? Can I accomplish what I need to without an account?" It can often be much harder to delete an account than to create one. And even after deleting or changing the info on your account, there might be a cached version from a third-party—like the [Internet Archive](https://archive.org). Avoid the temptation when you're able to—your future self will thank you!
+Como dice el viejo refrán, «más vale prevenir que curar». Cada vez que sientas la tentación de registrarte en una nueva cuenta, pregúntate: «¿De verdad necesito esto? ¿Puedo lograr lo que necesito sin una cuenta?». A menudo puede ser mucho más difícil eliminar una cuenta que crearla. Y incluso después de eliminar o cambiar la información de tu cuenta, podría quedar una versión en caché de un tercero —como el [Internet Archive](https://archive.org). ¡Evita la tentación cuando puedas —tu yo futuro te lo agradecerá!

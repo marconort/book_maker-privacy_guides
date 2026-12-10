@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/why-privacy-matters.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Why Privacy Matters"
+titulo: "Por qué importa la privacidad"
 icon: 'material/shield-account'
-description: In the modern age of digital data exploitation, your privacy has never been more critical, and yet many believe it is already a lost cause. It is not.
+descripcion: En la era moderna de la explotación de datos digitales, tu privacidad nunca ha sido tan crítica, y sin embargo muchos creen que ya es una causa perdida. No lo es.
 ---
 
 <!--
@@ -17,59 +18,59 @@ SPDX-FileCopyrightText: 2020-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-In the modern age of digital data exploitation, your privacy has never been more critical, and yet many believe it is already a lost cause. It is not. ==Your privacy is up for grabs==, and you need to care about it. Privacy is about power, and it is so important that this power ends up in the right hands.
+En la era moderna de la explotación de datos digitales, tu privacidad nunca ha sido tan crítica, y sin embargo muchos creen que ya es una causa perdida. No lo es. ==Tu privacidad está en juego==, y debes preocuparte por ella. La privacidad es cuestión de poder, y es tan importante que este poder acabe en las manos adecuadas.
 
-Privacy is ultimately about human information, and this is important because we know that human information confers power over human beings. If we care about our ability to be authentic, fulfilled, and free humans, we have to care about the rules that apply to information about us. So much of our modern society is structured around **information**. When you shop online, read the news, look something up, vote, seek directions, or really anything else, you are relying on information. If we live in an information society, our information matters, and therefore privacy matters.
+La privacidad, en última instancia, trata sobre la información humana, y esto es importante porque sabemos que la información sobre las personas otorga poder sobre ellas. Si nos importa nuestra capacidad de ser personas auténticas, plenas y libres, tenemos que preocuparnos por las normas que se aplican a la información sobre nosotros. Gran parte de nuestra sociedad moderna está estructurada en torno a la **información**. Cuando compras por internet, lees las noticias, buscas algo, votas, pides direcciones o haces cualquier otra cosa, dependes de la información. Si vivimos en una sociedad de la información, nuestra información importa y, por tanto, la privacidad importa.
 
-## What is Privacy?
+## ¿Qué es la privacidad?
 
-Many people get the concepts of **privacy**, **security**, and **anonymity** confused. You'll see people criticize various products as "not private" when really they mean it doesn't provide anonymity, for example. On this website, we cover all three of these topics, but it is important you understand the difference between them, and when each one comes into play.
+Mucha gente confunde los conceptos de **privacidad**, **seguridad** y **anonimato**. Verás a gente criticar diversos productos como «no privados» cuando en realidad quieren decir que no proporcionan anonimato, por ejemplo. En este sitio web tratamos los tres temas, pero es importante que entiendas la diferencia entre ellos y cuándo entra en juego cada uno.
 
-[:material-movie-open-play-outline: Video: Stop Confusing Privacy, Anonymity, and Security](https://www.privacyguides.org/videos/2025/03/14/stop-confusing-privacy-anonymity-and-security){ .md-button }
-
-<!-- markdownlint-disable-next-line -->
-**Privacy**
-
-:   ==Privacy is the assurance that your data is only seen by the parties you intend to view it.== In the context of an instant messenger, for example, end-to-end encryption provides privacy by keeping your message visible only to yourself and the recipient.
+[:material-movie-open-play-outline: Vídeo: Deja de confundir privacidad, anonimato y seguridad](https://www.privacyguides.org/videos/2025/03/14/stop-confusing-privacy-anonymity-and-security){ .md-button }
 
 <!-- markdownlint-disable-next-line -->
-**Security**
+**Privacidad**
 
-:   Security is the ability to trust the applications you use—that the parties involved are who they say they are—and keep those applications safe. In the context of browsing the web, for example, security can be provided by HTTPS certificates.
-
-:   Certificates prove you are talking directly to the website you're visiting, and keep attackers on your network from reading or modifying the data sent to or from the website.
+:   ==La privacidad es la garantía de que tus datos solo son vistos por las partes que tú pretendes que los vean.== En el contexto de un servicio de mensajería instantánea, por ejemplo, el cifrado de extremo a extremo proporciona privacidad manteniendo tu mensaje visible solo para ti y para el destinatario.
 
 <!-- markdownlint-disable-next-line -->
-**Anonymity**
+**Seguridad**
 
-:   Anonymity is the ability to act without a persistent identifier. You might achieve this online with [Tor](../tor.md), which allows you to browse the internet with a random IP address and network connection instead of your own.
+:   La seguridad es la capacidad de confiar en las aplicaciones que utilizas —que las partes implicadas son quienes dicen ser— y mantener esas aplicaciones a salvo. En el contexto de la navegación por internet, por ejemplo, la seguridad puede proporcionarla los certificados HTTPS.
 
-:   **Pseudonymity** is a similar concept, but it allows you to have a persistent identifier without it being tied to your real identity. If everybody knows you as `@GamerGuy12` online, but nobody knows your real name, that is your pseudonym.
+:   Los certificados demuestran que estás hablando directamente con el sitio web que visitas, e impiden que los atacantes en tu red puedan leer o modificar los datos enviados hacia o desde el sitio web.
 
-All of these concepts overlap, but it is possible to have any combination of these. The sweet spot for most people is when all three of these concepts overlap. However, it's trickier to achieve than many initially believe. Sometimes, you have to compromise on some of these, and that's okay too. This is where **threat modeling** comes into play, allowing you to make informed decisions about the [software and services](../tools.md) you use.
+<!-- markdownlint-disable-next-line -->
+**Anonimato**
 
-[:material-book-outline: Learn More About Threat Modeling](threat-modeling.md){ .md-button }
+:   El anonimato es la capacidad de actuar sin un identificador persistente. Puedes lograrlo en internet con [Tor](../tor.md), que te permite navegar por internet con una dirección IP y una conexión de red aleatorias en lugar de las tuyas propias.
 
-## Privacy vs. Secrecy
+:   La **pseudonimia** es un concepto similar, pero te permite tener un identificador persistente sin que esté vinculado a tu identidad real. Si todo el mundo te conoce en internet como `@GamerGuy12`, pero nadie sabe tu nombre real, ese es tu pseudónimo.
 
-A common counter-argument to pro-privacy movements is the notion that one doesn't need privacy if they have **"nothing to hide."** This is a dangerous misconception, because it creates a sense that people who demand privacy must be deviant, criminal, or wrong.
+Todos estos conceptos se solapan, pero es posible tener cualquier combinación de ellos. El punto óptimo para la mayoría de la gente es cuando los tres conceptos se solapan. Sin embargo, es más difícil de lograr de lo que muchos creen inicialmente. A veces tienes que ceder en algunos de ellos, y eso también está bien. Aquí es donde entra en juego el **modelado de amenazas**, que te permite tomar decisiones informadas sobre el [software y los servicios](../tools.md) que utilizas.
 
-==You shouldn't confuse privacy with secrecy.== We know what happens in the bathroom, but you still close the door. That's because you want privacy, not secrecy. There are always certain facts about us—say, personal health information, or sexual behavior—that we wouldn't want the whole world to know, and that's okay. The need for privacy is legitimate, and that's what makes us human. Privacy is about empowering your rights over your own information, not about hiding secrets.
+[:material-book-outline: Más información sobre el modelado de amenazas](cap-02.md){ .md-button }
 
-## Is Privacy About Control?
+## Privacidad frente a secreto
 
-A common definition of privacy is that it is the ability to *control* who has access to your data. This is an easy trap to fall into, in fact it is the definition of privacy we operated this website on for a long time. It sounds nice, and it appeals to many people, but in practice it just doesn't work.
+Un contraargumento habitual a los movimientos a favor de la privacidad es la idea de que uno no necesita privacidad si no tiene **«nada que ocultar»**. Se trata de una idea equivocada y peligrosa, porque crea la sensación de que las personas que exigen privacidad deben ser desviadas, delincuentes o estar equivocadas.
 
-Take cookie consent forms, for example. You may encounter these dozens of times per day on the various websites you visit, with a nice array of checkboxes and sliders which allow you to "curate" your preferences to exactly fit your needs. In the end, we just hit the "I Agree" button, because we just want to read the article or make a purchase. Nobody wants to complete a personal privacy audit on every single website they visit. This is an exercise in [choice architecture](https://en.wikipedia.org/wiki/Choice_architecture), designed to make you take the easy route out instead of delving into a maze of configuration options that don't need to exist in the first place.
+==No debes confundir privacidad con secreto.== Sabemos lo que ocurre en el cuarto de baño, pero aun así cierras la puerta. Eso es porque quieres privacidad, no secreto. Siempre hay ciertos datos sobre nosotros —por ejemplo, información sanitaria personal o conducta sexual— que no querríamos que todo el mundo conociera, y eso está bien. La necesidad de privacidad es legítima, y eso es lo que nos hace humanos. La privacidad consiste en empoderar tus derechos sobre tu propia información, no en ocultar secretos.
 
-==Control over your privacy inside most apps is an illusion.== It's a shiny dashboard with all sorts of choices you can make about your data, but rarely the choices you're looking for, like "only use my data to help me." This type of control is meant to make you feel guilty about your choices, that you "had the choice" to make the apps you use more private, and you chose not to.
+## ¿Trata la privacidad sobre el control?
 
-Privacy is something we need to have baked into the [software and services](../tools.md) we use by default, you can't bend most apps into being private on your own.
+Una definición habitual de privacidad es que es la capacidad de *controlar* quién tiene acceso a tus datos. Es una trampa fácil en la que caer; de hecho, es la definición de privacidad en la que hemos basado esta web durante mucho tiempo. Suena bien y atrae a mucha gente, pero en la práctica simplemente no funciona.
 
-[:material-movie-open-play-outline: Video: 5 Steps to Improve Your Privacy](https://www.privacyguides.org/videos/2025/02/14/5-easy-steps-to-protect-yourself-online){ class="md-button" }
+Piensa, por ejemplo, en los formularios de consentimiento de cookies. Puedes encontrarte con ellos docenas de veces al día en los diversos sitios web que visitas, con un bonito conjunto de casillas y controles deslizantes que te permiten «curar» tus preferencias para que se ajusten exactamente a tus necesidades. Al final, solo pulsamos el botón «Acepto», porque solo queremos leer el artículo o hacer una compra. Nadie quiere completar una auditoría personal de privacidad en cada sitio web que visita. Esto es un ejercicio de [arquitectura de la elección](https://es.wikipedia.org/wiki/Arquitectura_de_la_elecci%C3%B3n), diseñado para que tomes la salida fácil en lugar de adentrarte en un laberinto de opciones de configuración que no deberían existir en primer lugar.
 
-## Sources
+==El control sobre tu privacidad dentro de la mayoría de las aplicaciones es una ilusión.== Es un panel brillante con todo tipo de opciones que puedes tomar sobre tus datos, pero rara vez las opciones que buscas, como «utiliza mis datos solo para ayudarme». Este tipo de control está pensado para que te sientas culpable por tus elecciones, para que pienses que «tenías la opción» de hacer que las aplicaciones que usas fueran más privadas y elegiste no hacerlo.
 
-- [Why Privacy Matters](https://amazon.com/dp/0190939044) (2021) by Neil Richards
+La privacidad es algo que debe estar integrado por defecto en el [software y los servicios](../tools.md) que utilizamos; no puedes forzar a la mayoría de las aplicaciones a ser privadas por tu cuenta.
+
+[:material-movie-open-play-outline: Vídeo: 5 pasos para mejorar tu privacidad](https://www.privacyguides.org/videos/2025/02/14/5-easy-steps-to-protect-yourself-online){ class="md-button" }
+
+## Fuentes
+
+- [Why Privacy Matters](https://amazon.com/dp/0190939044) (2021) de Neil Richards
 - [The New Oil: Why Privacy & Security Matter](https://thenewoil.org/en/guides/prologue/why)
-- [@Thorin-Oakenpants on Anonymity vs Privacy vs Security](https://code.privacyguides.dev/privacyguides/privacytools.io/issues/1760#issuecomment-10452)
+- [@Thorin-Oakenpants sobre anonimato frente a privacidad frente a seguridad](https://code.privacyguides.dev/privacyguides/privacytools.io/issues/1760#issuecomment-10452)

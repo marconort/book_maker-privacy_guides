@@ -1,47 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/common-misconceptions.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Common Misconceptions"
+titulo: "Conceptos erróneos comunes"
 icon: 'material/robot-confused'
-description: Privacy isn't a straightforward topic, and it's easy to get caught up in marketing claims and other disinformation.
-schema:
-  -
-    "@context": https://schema.org
-    "@type": FAQPage
-    mainEntity:
-    -
-      "@type": Question
-      name: Is open-source software inherently secure?
-      acceptedAnswer:
-          "@type": Answer
-          text: |
-            Whether the source code is available and how software is licensed does not inherently affect its security in any way. Open-source software has the potential to be more secure than proprietary software, but there is absolutely no guarantee this is the case. When you evaluate software, you should look at the reputation and security of each tool on an individual basis.
-    -
-      "@type": Question
-      name: Can shifting trust to another provider increase privacy?
-      acceptedAnswer:
-          "@type": Answer
-          text: |
-            We talk about "shifting trust" a lot when discussing solutions like VPNs (which shift the trust you place in your ISP to the VPN provider). While this protects your browsing data from your ISP specifically, the VPN provider you choose still has access to your browsing data: Your data isn't completely secured from all parties.
-    -
-      "@type": Question
-      name: Are privacy-focused solutions inherently trustworthy?
-      acceptedAnswer:
-          "@type": Answer
-          text: |
-            Focusing solely on the privacy policies and marketing of a tool or provider can blind you to its weaknesses. When you're looking for a more private solution, you should determine what the underlying problem is and find technical solutions to that problem. For example, you may want to avoid Google Drive, which gives Google access to all of your data. The underlying problem in this case is lack of E2EE, so you should make sure that the provider you switch to actually implements E2EE, or use a tool (like Cryptomator) which provides E2EE on any cloud provider. Switching to a "privacy-focused" provider (that doesn't implement E2EE) doesn't solve your problem: it just shifts trust from Google to that provider.
-    -
-      "@type": Question
-      name: How complicated should my threat model be?
-      acceptedAnswer:
-          "@type": Answer
-          text: |
-            We often see people describing privacy threat models that are overly complex. Often, these solutions include problems like many different email accounts or complicated setups with lots of moving parts and conditions. The replies are usually answers to "What is the best way to do X?"
-            Finding the "best" solution for yourself doesn't necessarily mean you are after an infallible solution with dozens of conditions—these solutions are often difficult to work with realistically. As we discussed previously, security often comes at the cost of convenience.
+descripcion: La privacidad no es un tema sencillo, y es fácil dejarse llevar por afirmaciones de marketing y otra desinformación.
 ---
 
 <!--
@@ -51,60 +18,60 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-## "Open-source software is always secure" or "Proprietary software is more secure"
+## «El software de código abierto siempre es seguro» o «El software propietario es más seguro»
 
-These myths stem from a number of prejudices, but whether the source code is available and how software is licensed does not inherently affect its security in any way. ==Open-source software has the *potential* to be more secure than proprietary software, but there is absolutely no guarantee this is the case.== When you evaluate software, you should look at the reputation and security of each tool on an individual basis.
+Estos mitos provienen de una serie de prejuicios, pero el hecho de que el código fuente esté disponible y cómo se licencia el software no afecta inherentemente a su seguridad de ninguna manera. ==El software de código abierto tiene el *potencial* de ser más seguro que el software propietario, pero no hay absolutamente ninguna garantía de que sea así.== Cuando evalúes software, deberías fijarte en la reputación y la seguridad de cada herramienta de forma individual.
 
-Open-source software *can* be audited by third-parties, and is often more transparent about potential vulnerabilities than proprietary counterparts. It also allows you to review the code and disable any suspicious functionality you find yourself. However, *unless you do so*, there is no guarantee that code has ever been evaluated, especially with smaller software projects. The open development process has also sometimes been exploited to introduce new vulnerabilities known as [:material-package-variant-closed-remove: Supply Chain Attacks](common-threats.md#attacks-against-certain-organizations){ .pg-viridian }, which are discussed further in our [Common Threats](common-threats.md) page.[^1]
+El software de código abierto *puede* ser auditado por terceros, y a menudo es más transparente sobre posibles vulnerabilidades que sus equivalentes propietarios. También te permite revisar el código y desactivar cualquier funcionalidad sospechosa que encuentres. Sin embargo, *a menos que lo hagas*, no hay garantía de que el código haya sido evaluado alguna vez, especialmente en proyectos de software más pequeños. El proceso de desarrollo abierto también ha sido a veces explotado para introducir nuevas vulnerabilidades conocidas como [:material-package-variant-closed-remove: Ataques a la cadena de suministro](cap-03.md#ataques-certain-organizations){ .pg-viridian }, que se discuten más a fondo en nuestra página de [Amenazas comunes](cap-03.md).[^1]
 
-On the flip side, proprietary software is less transparent, but that doesn't imply that it's not secure. Major proprietary software projects can be audited internally and by third-party agencies, and independent security researchers can still find vulnerabilities with techniques like reverse engineering.
+Por otro lado, el software propietario es menos transparente, pero eso no implica que no sea seguro. Los grandes proyectos de software propietario pueden ser auditados internamente y por agencias de terceros, y los investigadores de seguridad independientes todavía pueden encontrar vulnerabilidades con técnicas como la ingeniería inversa.
 
-To avoid biased decisions, it's *vital* that you evaluate the privacy and security standards of the software you use.
+Para evitar decisiones sesgadas, es *vital* que evalúes los estándares de privacidad y seguridad del software que utilizas.
 
-## "Shifting trust can increase privacy"
+## «Cambiar la confianza puede aumentar la privacidad»
 
-We talk about "shifting trust" a lot when discussing solutions like VPNs (which shift the trust you place in your ISP to the VPN provider). While this protects your browsing data from your ISP *specifically*, the VPN provider you choose still has access to your browsing data: Your data isn't completely secured from all parties. This means that:
+Hablamos mucho de «cambiar la confianza» cuando discutimos soluciones como las VPN (que desplazan la confianza que depositas en tu ISP al proveedor de la VPN). Aunque esto protege tus datos de navegación de tu ISP *específicamente*, el proveedor de VPN que elijas sigue teniendo acceso a tus datos de navegación: tus datos no están completamente seguros frente a todas las partes. Esto significa que:
 
-1. You must exercise caution when choosing a provider to shift trust to.
-2. You should still use other techniques, like E2EE, to protect your data completely. Merely distrusting one provider to trust another is not securing your data.
+1. Debes tener precaución al elegir un proveedor al que trasladar la confianza.
+2. Aun así deberías usar otras técnicas, como el cifrado de extremo a extremo, para proteger tus datos por completo. Simplemente desconfiar de un proveedor para confiar en otro no asegura tus datos.
 
-## "Privacy-focused solutions are inherently trustworthy"
+## «Las soluciones centradas en la privacidad son inherentemente confiables»
 
-Focusing solely on the privacy policies and marketing of a tool or provider can blind you to its weaknesses. When you're looking for a more private solution, you should determine what the underlying problem is and find technical solutions to that problem. For example, you may want to avoid Google Drive, which gives Google access to all of your data. The underlying problem in this case is lack of E2EE, so you should make sure that the provider you switch to actually implements E2EE, or use a tool (like [Cryptomator](../encryption.md#cryptomator-cloud)) which provides E2EE on any cloud provider. Switching to a "privacy-focused" provider (that doesn't implement E2EE) doesn't solve your problem: it just shifts trust from Google to that provider.
+Centrarse únicamente en las políticas de privacidad y el marketing de una herramienta o proveedor puede cegarte ante sus debilidades. Cuando busques una solución más privada, deberías determinar cuál es el problema subyacente y encontrar soluciones técnicas a ese problema. Por ejemplo, puede que quieras evitar Google Drive, que da a Google acceso a todos tus datos. El problema subyacente en este caso es la falta de cifrado de extremo a extremo, así que deberías asegurarte de que el proveedor al que cambies realmente implemente cifrado de extremo a extremo, o usar una herramienta (como [Cryptomator](../encryption.md#cryptomator-cloud)) que proporcione cifrado de extremo a extremo en cualquier proveedor de nube. Cambiar a un proveedor «centrado en la privacidad» (que no implemente cifrado de extremo a extremo) no resuelve tu problema: simplemente desplaza la confianza de Google a ese proveedor.
 
-The privacy policies and business practices of providers you choose are very important, but should be considered secondary to technical guarantees of your privacy: You shouldn't shift trust to another provider when trusting a provider isn't a requirement at all.
+Las políticas de privacidad y las prácticas empresariales de los proveedores que elijas son muy importantes, pero deben considerarse secundarias a las garantías técnicas de tu privacidad: no deberías trasladar la confianza a otro proveedor cuando confiar en un proveedor no es un requisito en absoluto.
 
-## "Complicated is better"
+## «Complicado es mejor»
 
-We often see people describing privacy threat models that are overly complex. Often, these solutions include problems like multiple email accounts or complicated setups with lots of moving parts and conditions. The replies are usually answers to "What is the best way to do *X*?"
+A menudo vemos a gente describiendo modelos de amenazas de privacidad que son excesivamente complejos. A menudo, estas soluciones incluyen problemas como múltiples cuentas de correo electrónico o configuraciones complicadas con muchas piezas móviles y condiciones. Las respuestas suelen ser respuestas a «¿Cuál es la mejor manera de hacer *X*?»
 
-Finding the "best" solution for yourself doesn't necessarily mean you are after an infallible solution with dozens of conditions—these solutions are often difficult to work with realistically. As we discussed previously, security often comes at the cost of convenience. Below, we provide some tips:
+Encontrar la «mejor» solución para ti no significa necesariamente que busques una solución infalible con docenas de condiciones —estas soluciones a menudo son difíciles de usar de forma realista—. Como discutimos anteriormente, la seguridad a menudo conlleva un coste en comodidad. A continuación, ofrecemos algunos consejos:
 
-1. ==Actions need to serve a particular purpose:== think about how to do what you want with the fewest actions.
-2. ==Remove human failure points:== We fail, get tired, and forget things. To maintain security, avoid relying on manual conditions and processes that you have to remember.
-3. ==Use the right level of protection for what you intend.== We often see recommendations of so-called law-enforcement or subpoena-proof solutions. These often require specialist knowledge and generally aren't what people want. There's no point in building an intricate threat model for anonymity if you can be easily deanonymized by a simple oversight.
+1. ==Las acciones deben servir a un propósito concreto:== piensa en cómo hacer lo que quieres con la menor cantidad de acciones.
+2. ==Elimina los puntos de fallo humano:== fallamos, nos cansamos y olvidamos cosas. Para mantener la seguridad, evita depender de condiciones y procesos manuales que tengas que recordar.
+3. ==Usa el nivel de protección adecuado para lo que pretendes.== A menudo vemos recomendaciones de soluciones supuestamente a prueba de fuerzas del orden o citaciones judiciales. Estas a menudo requieren conocimientos especializados y generalmente no son lo que la gente quiere. No tiene sentido construir un modelo de amenazas intrincado para el anonimato si puedes ser desanonimizado fácilmente por un simple descuido.
 
-So, how might this look?
+Entonces, ¿cómo podría ser esto?
 
-One of the clearest threat models is one where people *know who you are* and one where they do not. There will always be situations where you must declare your legal name and there are others where you don't need to.
+Uno de los modelos de amenazas más claros es aquel en el que la gente *sabe quién eres* y otro en el que no lo saben. Siempre habrá situaciones en las que debas declarar tu nombre legal y otras en las que no sea necesario.
 
-1. **Known identity** - A known identity is used for things where you must declare your name. There are many legal documents and contracts where a legal identity is required. This could range from opening a bank account, signing a property lease, obtaining a passport, customs declarations when importing items, or otherwise dealing with your government. These things will usually lead to credentials such as credit cards, credit rating checks, account numbers, and possibly physical addresses.
+1. **Identidad conocida** - Una identidad conocida se usa para cosas en las que debes declarar tu nombre. Hay muchos documentos legales y contratos en los que se requiere una identidad legal. Esto puede ir desde abrir una cuenta bancaria, firmar un contrato de alquiler, obtener un pasaporte, declaraciones aduaneras al importar artículos, o tratar con tu gobierno de cualquier otra forma. Estas cosas suelen dar lugar a credenciales como tarjetas de crédito, comprobaciones de crédito, números de cuenta y posiblemente direcciones físicas.
 
-   We don't suggest using a VPN or Tor for any of these things, as your identity is already known through other means.
+   No sugerimos usar una VPN o Tor para ninguna de estas cosas, ya que tu identidad ya es conocida por otros medios.
 
     <div class="admonition tip" markdown>
-    <p class="admonition-title">Tip</p>
+    <p class="admonition-title">Consejo</p>
 
-    When shopping online, the use of a [parcel locker](https://en.wikipedia.org/wiki/Parcel_locker) can help keep your physical address private.
+    Al comprar por internet, el uso de una [taquilla de paquetería](https://es.wikipedia.org/wiki/Taquilla_de_paqueter%C3%ADa) puede ayudar a mantener privada tu dirección física.
 
     </div>
 
-2. **Unknown identity** - An unknown identity could be a stable pseudonym that you regularly use. It is not anonymous because it doesn't change. If you're part of an online community, you may wish to retain a persona that others know. This pseudonym isn't anonymous because—if monitored for long enough—details about the owner can reveal further information, such as the way they write, their general knowledge about topics of interest, etc.
+2. **Identidad desconocida** - Una identidad desconocida podría ser un seudónimo estable que uses regularmente. No es anónima porque no cambia. Si formas parte de una comunidad en línea, puede que desees conservar una persona que otros conocen. Este seudónimo no es anónimo porque —si se vigila durante el tiempo suficiente— los detalles sobre el propietario pueden revelar más información, como su forma de escribir, sus conocimientos generales sobre temas de interés, etc.
 
-   You may wish to use a VPN for this, to mask your IP address. Financial transactions are more difficult to mask: You could consider using anonymous cryptocurrencies, such as [Monero](../cryptocurrency.md#monero). Employing altcoin shifting may also help to disguise where your currency originated. Typically, exchanges require KYC (know your customer) to be completed before they'll allow you to exchange fiat currency into any kind of cryptocurrency. Local meet-up options may also be a solution; however, those are often more expensive and sometimes also require KYC.
+   Puede que desees usar una VPN para esto, para enmascarar tu dirección IP. Las transacciones financieras son más difíciles de enmascarar: podrías considerar el uso de criptomonedas anónimas, como [Monero](../cryptocurrency.md#monero). Emplear el cambio de altcoins también puede ayudar a disfrazar de dónde proviene tu moneda. Normalmente, los exchanges exigen que se complete KYC (conoce a tu cliente) antes de permitirte intercambiar moneda fiduciaria por cualquier tipo de criptomoneda. Las opciones de encuentro local también pueden ser una solución; sin embargo, a menudo son más caras y a veces también requieren KYC.
 
-3. **Anonymous identity** - Even with experience, anonymous identities are difficult to maintain over long periods of time. They should be short-term and short-lived identities which are rotated regularly.
+3. **Identidad anónima** - Incluso con experiencia, las identidades anónimas son difíciles de mantener durante largos periodos de tiempo. Deben ser identidades a corto plazo y de corta duración que se rotenen regularmente.
 
-   Using Tor can help with this. It is also worth noting that greater anonymity is possible through asynchronous communication: Real-time communication is vulnerable to analysis of typing patterns (i.e. more than a paragraph of text, distributed on a forum, via email, etc.)
+   Usar Tor puede ayudar con esto. También vale la pena señalar que es posible un mayor anonimato a través de la comunicación asíncrona: la comunicación en tiempo real es vulnerable al análisis de patrones de escritura (es decir, más de un párrafo de texto, distribuido en un foro, vía correo electrónico, etc.).
 
-[^1]: A notable supply chain attack occurred in March 2024, when a malicious maintainer added an obfuscated backdoor into `xz`, a popular compression library. The backdoor ([CVE-2024-3094](https://cve.org/CVERecord?id=CVE-2024-3094)) was intended to give an unknown party remote access to most Linux servers via SSH, but it was discovered before it had been widely deployed.
+[^1]: Un ataque notable a la cadena de suministro ocurrió en marzo de 2024, cuando un mantenedor malicioso añadió una puerta trasera ofuscada en `xz`, una popular librería de compresión. La puerta trasera ([CVE-2024-3094](https://cve.org/CVERecord?id=CVE-2024-3094)) estaba destinada a dar a una parte desconocida acceso remoto a la mayoría de los servidores Linux vía SSH, pero fue descubierta antes de que se hubiera desplegado ampliamente.

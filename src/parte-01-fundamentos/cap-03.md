@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/common-threats.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Common Threats"
+titulo: "Amenazas comunes"
 icon: 'material/eye-outline'
-description: Your threat model is personal to you, but these are some of the things many visitors to this site care about.
+descripcion: Tu modelo de amenazas es personal, pero estas son algunas de las cosas que le importan a muchos visitantes de este sitio.
 ---
 
 <!--
@@ -17,219 +18,219 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Broadly speaking, we categorize our recommendations into the [threats](threat-modeling.md) or goals that apply to most people. ==You may be concerned with none, one, a few, or all of these possibilities==, and the tools and services you use depend on what your goals are. You may have specific threats outside these categories as well, which is perfectly fine! The important part is developing an understanding of the benefits and shortcomings of the tools you choose to use, because virtually none of them will protect you from every threat.
+En términos generales, categorizamos nuestras recomendaciones según las [amenazas](cap-02.md) u objetivos que aplican a la mayoría de la gente. ==Puede que te preocupen ninguna, una, algunas o todas estas posibilidades==, y las herramientas y servicios que utilices dependerán de cuáles sean tus objetivos. Puede que tengas amenazas específicas fuera de estas categorías, lo cual está perfectamente bien. Lo importante es desarrollar una comprensión de los beneficios y carencias de las herramientas que elijas usar, porque prácticamente ninguna de ellas te protegerá de todas las amenazas.
 
-<span class="pg-purple">:material-incognito: **Anonymity**</span>
+<span class="pg-purple">:material-incognito: **Anonimato**</span>
 
-:   Shielding your online activity from your real identity, protecting you from people who are trying to uncover *your* identity specifically.
+:   Proteger tu actividad en línea de tu identidad real, protegiéndote de personas que intentan descubrir *tu* identidad específicamente.
 
-<span class="pg-red">:material-target-account: **Targeted Attacks**</span>
+<span class="pg-red">:material-target-account: **Ataques dirigidos**</span>
 
-:   Being protected from hackers or other malicious actors who are trying to gain access to *your* data or devices specifically.
+:   Estar protegido de piratas informáticos u otros actores maliciosos que intentan obtener acceso a *tus* datos o dispositivos específicamente.
 
-<span class="pg-viridian">:material-package-variant-closed-remove: **Supply Chain Attacks**</span>
+<span class="pg-viridian">:material-package-variant-closed-remove: **Ataques a la cadena de suministro**</span>
 
-:    Typically, a form of <span class="pg-red">:material-target-account: Targeted Attack</span> that centers around a vulnerability or exploit introduced into otherwise good software either directly or through a dependency from a third party.
+:    Normalmente, una forma de <span class="pg-red">:material-target-account: Ataque dirigido</span> que se centra en una vulnerabilidad o explotación introducida en un software por lo demás bueno, ya sea directamente o a través de una dependencia de un tercero.
 
-<span class="pg-orange">:material-bug-outline: **Passive Attacks**</span>
+<span class="pg-orange">:material-bug-outline: **Ataques pasivos**</span>
 
-:   Being protected from things like malware, data breaches, and other attacks that are made against many people at once.
+:   Estar protegido de cosas como el malware, las filtraciones de datos y otros ataques que se realizan contra muchas personas a la vez.
 
-<span class="pg-teal">:material-server-network: **Service Providers**</span>
+<span class="pg-teal">:material-server-network: **Proveedores de servicios**</span>
 
-:   Protecting your data from service providers (e.g. with E2EE, which renders your data unreadable to the server).
+:   Proteger tus datos de los proveedores de servicios (por ejemplo, con cifrado de extremo a extremo, que hace que tus datos sean ilegibles para el servidor).
 
-<span class="pg-blue">:material-eye-outline: **Mass Surveillance**</span>
+<span class="pg-blue">:material-eye-outline: **Vigilancia masiva**</span>
 
-:  Protection from government agencies, organizations, websites, and services which work together to track your activities.
+:  Protección frente a agencias gubernamentales, organizaciones, sitios web y servicios que colaboran para rastrear tus actividades.
 
-<span class="pg-brown">:material-account-cash: **Surveillance Capitalism**</span>
+<span class="pg-brown">:material-account-cash: **Capitalismo de vigilancia**</span>
 
-:   Protecting yourself from big advertising networks, like Google and Facebook, as well as a myriad of other third-party data collectors.
+:   Protegerte de las grandes redes publicitarias, como las de Google y Facebook, así como de una infinidad de otros recolectores de datos de terceros.
 
-<span class="pg-green">:material-account-search: **Public Exposure**</span>
+<span class="pg-green">:material-account-search: **Exposición pública**</span>
 
-:   Limiting the information about you that is accessible online—to search engines or the public.
+:   Limitar la información sobre ti que es accesible en línea —para los motores de búsqueda o el público en general—.
 
-<span class="pg-blue-gray">:material-close-outline: **Censorship**</span>
+<span class="pg-blue-gray">:material-close-outline: **Censura**</span>
 
-:   Avoiding censored access to information or being censored yourself when speaking online.
+:   Evitar el acceso censurado a la información o ser censurado tú mismo al expresarte en línea.
 
-Some of these threats may be more important to you than others, depending on your specific concerns. For example, a software developer with access to valuable or critical data may be primarily concerned with <span class="pg-viridian">:material-package-variant-closed-remove: Supply Chain Attacks</span> and <span class="pg-red">:material-target-account: Targeted Attacks</span>. They will likely still want to protect their personal data from being swept up in <span class="pg-blue">:material-eye-outline: Mass Surveillance</span> programs. Similarly, many people may be primarily concerned with <span class="pg-green">:material-account-search: Public Exposure</span> of their personal data, but they should still be wary of security-focused issues, such as <span class="pg-orange">:material-bug-outline: Passive Attacks</span>—like malware affecting their devices.
+Algunas de estas amenazas pueden ser más importantes para ti que otras, dependiendo de tus preocupaciones específicas. Por ejemplo, un desarrollador de software con acceso a datos valiosos o críticos puede estar principalmente preocupado por los <span class="pg-viridian">:material-package-variant-closed-remove: Ataques a la cadena de suministro</span> y los <span class="pg-red">:material-target-account: Ataques dirigidos</span>. Probablemente seguirá queriendo proteger sus datos personales para que no sean recogidos en programas de <span class="pg-blue">:material-eye-outline: Vigilancia masiva</span>. Del mismo modo, mucha gente puede estar principalmente preocupada por la <span class="pg-green">:material-account-search: Exposición pública</span> de sus datos personales, pero aun así debería desconfiar de los problemas centrados en la seguridad, como los <span class="pg-orange">:material-bug-outline: Ataques pasivos</span> —por ejemplo, el malware que afecta a sus dispositivos—.
 
-## Anonymity vs. Privacy
+## Anonimato frente a privacidad
 
-<span class="pg-purple">:material-incognito: Anonymity</span>
+<span class="pg-purple">:material-incognito: Anonimato</span>
 
-Anonymity is often confused with privacy, but they're distinct concepts. While privacy is a set of choices you make about how your data is used and shared, anonymity is the complete disassociation of your online activities from your real identity.
+El anonimato a menudo se confunde con la privacidad, pero son conceptos distintos. Mientras que la privacidad es un conjunto de decisiones que tomas sobre cómo se utilizan y comparten tus datos, el anonimato es la disociación completa de tus actividades en línea de tu identidad real.
 
-Whistleblowers and journalists, for example, can have a much more extreme threat model which requires total anonymity. That's not only hiding what they do, what data they have, and not getting hacked by malicious actors or governments, but also hiding who they are entirely. They will often sacrifice any kind of convenience if it means protecting their anonymity, privacy, or security, because their lives could depend on it. Most people don't need to go so far.
+Los denunciantes y periodistas, por ejemplo, pueden tener un modelo de amenazas mucho más extremo que requiere anonimato total. Eso no es solo ocultar lo que hacen, qué datos tienen y no ser pirateados por actores maliciosos o gobiernos, sino también ocultar quiénes son por completo. A menudo sacrificarán cualquier tipo de comodidad si eso significa proteger su anonimato, privacidad o seguridad, porque sus vidas podrían depender de ello. La mayoría de la gente no necesita llegar tan lejos.
 
-## Security and Privacy
+## Seguridad y privacidad
 
-<span class="pg-orange">:material-bug-outline: Passive Attacks</span>
+<span class="pg-orange">:material-bug-outline: Ataques pasivos</span>
 
-Security and privacy are also often confused, because you need security to obtain any semblance of privacy: Using tools—even if they're private by design—is futile if they could be easily exploited by attackers who later release your data. However, the inverse isn't necessarily true: The most secure service in the world *isn't necessarily* private. The best example of this is trusting data to Google who, given their scale, have had few security incidents by employing industry-leading security experts to secure their infrastructure. Even though Google provides very secure services, very few people would consider their data private in Google's free consumer products (Gmail, YouTube, etc.)
+La seguridad y la privacidad también se confunden a menudo, porque necesitas seguridad para obtener cualquier atisbo de privacidad: utilizar herramientas —incluso si son privadas por diseño— es inútil si los atacantes pudieran explotarlas fácilmente y luego publicaran tus datos. Sin embargo, lo contrario no es necesariamente cierto: el servicio más seguro del mundo *no es necesariamente* privado. El mejor ejemplo de esto es confiar tus datos a Google, que, dada su escala, ha tenido pocos incidentes de seguridad al emplear a expertos en seguridad líderes en la industria para proteger su infraestructura. Aunque Google ofrece servicios muy seguros, muy poca gente consideraría que sus datos son privados en los productos gratuitos de consumo de Google (Gmail, YouTube, etc.).
 
-When it comes to application security, we generally don't (and sometimes can't) know if the software we use is malicious, or might one day become malicious. Even with the most trustworthy developers, there's generally no guarantee that their software doesn't have a serious vulnerability that could later be exploited.
+Cuando se trata de la seguridad de las aplicaciones, generalmente no sabemos (y a veces no podemos saber) si el software que utilizamos es malicioso o podría volverse malicioso algún día. Incluso con los desarrolladores más confiables, generalmente no hay garantía de que su software no tenga una vulnerabilidad grave que más tarde pueda ser explotada.
 
-To minimize the damage that a malicious piece of software *could* do, you should employ security by compartmentalization. For example, this could come in the form of using different computers for different jobs, using virtual machines to separate different groups of related applications, or using a secure operating system with a strong focus on application sandboxing and mandatory access control.
+Para minimizar el daño que *podría* hacer un programa malicioso, deberías emplear seguridad mediante compartimentación. Por ejemplo, esto podría venir en forma de usar diferentes ordenadores para diferentes trabajos, usar máquinas virtuales para separar diferentes grupos de aplicaciones relacionadas, o usar un sistema operativo seguro con un fuerte enfoque en el aislamiento de aplicaciones y el control de acceso obligatorio.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Tip</p>
+<p class="admonition-title">Consejo</p>
 
-Mobile operating systems generally have better application sandboxing than desktop operating systems: Apps can't obtain root access, and require permission for access to system resources.
+Los sistemas operativos móviles generalmente tienen un mejor aislamiento de aplicaciones que los sistemas operativos de escritorio: las aplicaciones no pueden obtener acceso root y requieren permiso para acceder a los recursos del sistema.
 
-Desktop operating systems generally lag behind on proper sandboxing. ChromeOS has similar sandboxing capabilities to Android, and macOS has full system permission control (and developers can opt in to sandboxing for applications). However, these operating systems do transmit identifying information to their respective OEMs. Linux tends to not submit information to system vendors, but it has poor protection against exploits and malicious apps. This can be mitigated somewhat with specialized distributions which make significant use of virtual machines or containers, such as [Qubes OS](../desktop.md#qubes-os).
+Los sistemas operativos de escritorio generalmente van por detrás en cuanto a un aislamiento adecuado. ChromeOS tiene capacidades de aislamiento similares a Android, y macOS tiene control total de permisos del sistema (y los desarrolladores pueden optar por el aislamiento para las aplicaciones). Sin embargo, estos sistemas operativos sí transmiten información identificativa a sus respectivos fabricantes. Linux tiende a no enviar información a los proveedores del sistema, pero tiene una protección deficiente contra exploits y aplicaciones maliciosas. Esto se puede mitigar en cierta medida con distribuciones especializadas que hacen un uso significativo de máquinas virtuales o contenedores, como [Qubes OS](../desktop.md#qubes-os).
 
 </div>
 
-## Attacks against Specific Individuals
+## Ataques contra individuos específicos
 
-<span class="pg-red">:material-target-account: Targeted Attacks</span>
+<span class="pg-red">:material-target-account: Ataques dirigidos</span>
 
-Targeted attacks against a specific person are more problematic to deal with. Common attacks include sending malicious documents via email, exploiting vulnerabilities (e.g. in browsers and operating systems), and physical attacks. If this is a concern for you, you should employ more advanced threat mitigation strategies.
+Los ataques dirigidos contra una persona específica son más problemáticos de abordar. Los ataques comunes incluyen el envío de documentos maliciosos por correo electrónico, la explotación de vulnerabilidades (por ejemplo, en navegadores y sistemas operativos) y los ataques físicos. Si esto te preocupa, deberías emplear estrategias de mitigación de amenazas más avanzadas.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Tip</p>
+<p class="admonition-title">Consejo</p>
 
-By design, **web browsers**, **email clients**, and **office applications** typically run untrusted code, sent to you from third parties. Running multiple virtual machines—to separate applications like these from your host system, as well as each other—is one technique you can use to mitigate the chance of an exploit in these applications compromising the rest of your system. For example, technologies like Qubes OS or Microsoft Defender Application Guard on Windows provide convenient methods to do this.
+Por diseño, los **navegadores web**, los **clientes de correo electrónico** y las **aplicaciones ofimáticas** normalmente ejecutan código no confiable, enviado a ti por terceros. Ejecutar múltiples máquinas virtuales —para separar aplicaciones como estas de tu sistema anfitrión, así como entre sí— es una técnica que puedes usar para mitigar la probabilidad de que un exploit en estas aplicaciones comprometa el resto de tu sistema. Por ejemplo, tecnologías como Qubes OS o Microsoft Defender Application Guard en Windows proporcionan métodos convenientes para hacer esto.
 
 </div>
 
-If you are concerned about **physical attacks** you should use an operating system with a secure verified boot implementation, such as Android, iOS, macOS, or [Windows (with TPM)](https://learn.microsoft.com/windows/security/information-protection/secure-the-windows-10-boot-process). You should also make sure that your drive is encrypted, and that the operating system uses a TPM or Secure [Enclave](https://support.apple.com/guide/security/secure-enclave-sec59b0b31ff/1/web/1) or [Element](https://developers.google.com/android/security/android-ready-se) to rate limit attempts to enter the encryption passphrase. You should avoid sharing your computer with people you don't trust, because most desktop operating systems don't encrypt data separately per-user.
+Si te preocupan los **ataques físicos**, deberías usar un sistema operativo con una implementación de arranque verificado seguro, como Android, iOS, macOS o [Windows (con TPM)](https://learn.microsoft.com/windows/security/information-protection/secure-the-windows-10-boot-process). También deberías asegurarte de que tu unidad está cifrada y de que el sistema operativo utiliza un TPM o un Secure [Enclave](https://support.apple.com/guide/security/secure-enclave-sec59b0b31ff/1/web/1) o [Element](https://developers.google.com/android/security/android-ready-se) para limitar los intentos de introducir la contraseña de cifrado. Deberías evitar compartir tu ordenador con personas en las que no confías, porque la mayoría de los sistemas operativos de escritorio no cifran los datos por separado para cada usuario.
 
-## Attacks against Certain Organizations
+## Ataques contra ciertas organizaciones
 
-<span class="pg-viridian">:material-package-variant-closed-remove: Supply Chain Attacks</span>
+<span class="pg-viridian">:material-package-variant-closed-remove: Ataques a la cadena de suministro</span>
 
-Supply chain attacks are frequently a form of <span class="pg-red">:material-target-account: Targeted Attack</span> towards businesses, governments, and activists, although they can end up compromising the public at large as well.
+Los ataques a la cadena de suministro son frecuentemente una forma de <span class="pg-red">:material-target-account: Ataque dirigido</span> hacia empresas, gobiernos y activistas, aunque también pueden acabar comprometiendo al público en general.
 
 <div class="admonition example" markdown>
-<p class="admonition-title">Example</p>
+<p class="admonition-title">Ejemplo</p>
 
-A notable example of this occurred in 2017 when M.E.Doc, a popular accounting software in Ukraine, was infected with the *NotPetya* virus, subsequently infecting people who downloaded that software with ransomware. NotPetya itself was a ransomware attack which impacted 2000+ companies in various countries, and was based on the *EternalBlue* exploit developed by the NSA to attack Windows computers over the network.
+Un ejemplo notable de esto ocurrió en 2017 cuando M.E.Doc, un popular software de contabilidad en Ucrania, fue infectado con el virus *NotPetya*, infectando posteriormente con ransomware a las personas que descargaron ese software. NotPetya en sí era un ataque de ransomware que impactó a más de 2000 empresas en varios países, y se basaba en el exploit *EternalBlue* desarrollado por la NSA para atacar ordenadores Windows a través de la red.
 
 </div>
 
-There are few ways in which this type of attack might be carried out:
+Hay pocas formas en las que este tipo de ataque podría llevarse a cabo:
 
-1. A contributor or employee might first work their way into a position of power within a project or organization, and then abuse that position by adding malicious code.
-2. A developer may be coerced by an outside party to add malicious code.
-3. An individual or group might identify a third party software dependency (also known as a library) and work to infiltrate it with the above two methods, knowing that it will be used by "downstream" software developers.
+1. Un colaborador o empleado podría primero abrirse camino hasta una posición de poder dentro de un proyecto u organización, y luego abusar de esa posición añadiendo código malicioso.
+2. Un desarrollador puede ser coaccionado por una parte externa para añadir código malicioso.
+3. Un individuo o grupo podría identificar una dependencia de software de terceros (también conocida como librería) y trabajar para infiltrarla con los dos métodos anteriores, sabiendo que será utilizada por desarrolladores de software «aguas abajo».
 
-These sorts of attacks can require a lot of time and preparation to perform and are risky because they can be detected, particularly in open source projects if they are popular and have outside interest. Unfortunately they're also one of the most dangerous as they are very hard to mitigate entirely. We would encourage readers to only use software which has a good reputation and makes an effort to reduce risk by:
+Estos tipos de ataques pueden requerir mucho tiempo y preparación para realizarlos y son arriesgados porque pueden ser detectados, particularmente en proyectos de código abierto si son populares y tienen interés externo. Desafortunadamente, también son uno de los más peligrosos, ya que son muy difíciles de mitigar por completo. Animaríamos a los lectores a usar únicamente software que tenga buena reputación y haga un esfuerzo por reducir el riesgo:
 
-1. Only adopting popular software that has been around for a while. The more interest in a project, the greater likelihood that external parties will notice malicious changes. A malicious actor will also need to spend more time gaining community trust with meaningful contributions.
-2. Finding software which releases binaries with widely-used, trusted build infrastructure platforms, as opposed to developer workstations or self-hosted servers. Some systems like GitHub Actions let you inspect the build script that runs publicly for extra confidence. This lessens the likelihood that malware on a developer's machine could infect their packages, and gives confidence that the binaries produced are in fact produced correctly.
-3. Looking for code signing on individual source code commits and releases, which creates an auditable trail of who did what. For example: Was the malicious code in the software repository? Which developer added it? Was it added during the build process?
-4. Checking whether the source code has meaningful commit messages (such as [conventional commits](https://conventionalcommits.org)) which explain what each change is supposed to accomplish. Clear messages can make it easier for outsiders to the project to verify, audit, and find bugs.
-5. Noting the number of contributors or maintainers a program has. A lone developer may be more susceptible to being coerced into adding malicious code by an external party, or to negligently enabling undesirable behavior. This may very well mean software developed by "Big Tech" has more scrutiny than a lone developer who doesn't answer to anyone.
+1. Adoptar únicamente software popular que lleve un tiempo disponible. Cuanto más interés haya en un proyecto, mayor será la probabilidad de que partes externas noten cambios maliciosos. Un actor malicioso también necesitará gastar más tiempo ganando la confianza de la comunidad con contribuciones significativas.
+2. Buscar software que publique binarios con plataformas de infraestructura de compilación ampliamente utilizadas y confiables, en lugar de estaciones de trabajo de desarrolladores o servidores autoalojados. Algunos sistemas como GitHub Actions te permiten inspeccionar el script de compilación que se ejecuta públicamente para mayor confianza. Esto disminuye la probabilidad de que el malware en la máquina de un desarrollador pueda infectar sus paquetes, y da confianza de que los binarios producidos se producen de hecho correctamente.
+3. Buscar la firma de código en commits individuales del código fuente y en las publicaciones, lo que crea un rastro auditable de quién hizo qué. Por ejemplo: ¿Estaba el código malicioso en el repositorio de software? ¿Qué desarrollador lo añadió? ¿Se añadió durante el proceso de compilación?
+4. Comprobar si el código fuente tiene mensajes de commit significativos (como [commits convencionales](https://conventionalcommits.org)) que expliquen qué se supone que debe lograr cada cambio. Los mensajes claros pueden facilitar que personas externas al proyecto verifiquen, auditen y encuentren errores.
+5. Tener en cuenta el número de colaboradores o mantenedores que tiene un programa. Un desarrollador solitario puede ser más susceptible de ser coaccionado para añadir código malicioso por una parte externa, o de habilitar negligentemente un comportamiento indeseable. Esto puede significar que el software desarrollado por «Big Tech» tiene más escrutinio que un desarrollador solitario que no responde ante nadie.
 
-## Privacy from Service Providers
+## Privacidad frente a los proveedores de servicios
 
-<span class="pg-teal">:material-server-network: Service Providers</span>
+<span class="pg-teal">:material-server-network: Proveedores de servicios</span>
 
-We live in a world where almost everything is connected to the internet. Our "private" messages, emails, and social interactions are typically stored on a server, somewhere. Generally, when you send someone a message it's stored on a server, and when your friend wants to read the message the server will show it to them.
+Vivimos en un mundo donde casi todo está conectado a internet. Nuestros mensajes, correos electrónicos e interacciones sociales «privados» se almacenan típicamente en un servidor, en algún lugar. Generalmente, cuando envías un mensaje a alguien, se almacena en un servidor, y cuando tu amigo quiere leer el mensaje, el servidor se lo mostrará.
 
-The obvious problem with this is that the service provider (or a hacker who has compromised the server) can access your conversations whenever and however they want, without you ever knowing. This applies to many common services, like SMS messaging, Telegram, and Discord.
+El problema obvio con esto es que el proveedor de servicios (o un pirata informático que haya comprometido el servidor) puede acceder a tus conversaciones cuando y como quiera, sin que tú lo sepas nunca. Esto se aplica a muchos servicios comunes, como los mensajes SMS, Telegram y Discord.
 
-Thankfully, E2EE can alleviate this issue by encrypting communications between you and your desired recipients before they are even sent to the server. The confidentiality of your messages is guaranteed, assuming the service provider doesn't have access to the private keys of either party.
+Afortunadamente, el cifrado de extremo a extremo puede aliviar este problema cifrando las comunicaciones entre tú y tus destinatarios deseados antes de que se envíen siquiera al servidor. La confidencialidad de tus mensajes está garantizada, asumiendo que el proveedor de servicios no tiene acceso a las claves privadas de ninguna de las partes.
 
 <div class="admonition note" markdown>
-<p class="admonition-title">Note on Web-based Encryption</p>
+<p class="admonition-title">Nota sobre el cifrado basado en web</p>
 
-In practice, the effectiveness of different E2EE implementations varies. Applications, such as [Signal](../real-time-communication.md#signal), run natively on your device, and every copy of the application is the same across different installations. If the service provider were to introduce a [backdoor](https://en.wikipedia.org/wiki/Backdoor_(computing)) in their application—in an attempt to steal your private keys—it could later be detected with [reverse engineering](https://en.wikipedia.org/wiki/Reverse_engineering).
+En la práctica, la efectividad de las diferentes implementaciones de cifrado de extremo a extremo varía. Las aplicaciones, como [Signal](../real-time-communication.md#signal), se ejecutan de forma nativa en tu dispositivo, y cada copia de la aplicación es la misma en las diferentes instalaciones. Si el proveedor de servicios introdujera una [puerta trasera](https://es.wikipedia.org/wiki/Puerta_trasera_(inform%C3%A1tica)) en su aplicación —en un intento de robar tus claves privadas— podría detectarse más tarde mediante [ingeniería inversa](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_inversa).
 
-On the other hand, web-based E2EE implementations, such as Proton Mail's web app or Bitwarden's *Web Vault*, rely on the server dynamically serving JavaScript code to the browser to handle cryptography. A malicious server can target you and send you malicious JavaScript code to steal your encryption key (and it would be extremely hard to notice). Because the server can choose to serve different web clients to different people—even if you noticed the attack—it would be incredibly hard to prove the provider's guilt.
+Por otro lado, las implementaciones de cifrado de extremo a extremo basadas en web, como la aplicación web de Proton Mail o el *Web Vault* de Bitwarden, dependen de que el servidor sirva dinámicamente código JavaScript al navegador para gestionar la criptografía. Un servidor malicioso puede dirigirse a ti y enviarte código JavaScript malicioso para robar tu clave de cifrado (y sería extremadamente difícil de notar). Debido a que el servidor puede optar por servir diferentes clientes web a diferentes personas —incluso si notaras el ataque— sería increíblemente difícil demostrar la culpabilidad del proveedor.
 
-Therefore, you should use native applications over web clients whenever possible.
+Por tanto, deberías usar aplicaciones nativas en lugar de clientes web siempre que sea posible.
 
 </div>
 
-Even with E2EE, service providers can still profile you based on **metadata**, which typically isn't protected. While the service provider can't read your messages, they can still observe important things, such as whom you're talking to, how often you message them, and when you're typically active. Protection of metadata is fairly uncommon, and—if it's within your [threat model](threat-modeling.md)—you should pay close attention to the technical documentation of the software you're using to see if there's any metadata minimization or protection at all.
+Incluso con cifrado de extremo a extremo, los proveedores de servicios pueden seguir elaborando un perfil sobre ti basándose en los **metadatos**, que normalmente no están protegidos. Aunque el proveedor de servicios no puede leer tus mensajes, puede seguir observando cosas importantes, como con quién hablas, con qué frecuencia les escribes y cuándo sueles estar activo. La protección de los metadatos es bastante poco común y —si está dentro de tu [modelo de amenazas](cap-02.md)— deberías prestar mucha atención a la documentación técnica del software que estás utilizando para ver si hay alguna minimización o protección de metadatos.
 
-## Mass Surveillance Programs
+## Programas de vigilancia masiva
 
-<span class="pg-blue">:material-eye-outline: Mass Surveillance</span>
+<span class="pg-blue">:material-eye-outline: Vigilancia masiva</span>
 
-Mass surveillance is the intricate effort to monitor the "behavior, many activities, or information" of an entire (or substantial fraction of a) population.[^1] It often refers to government programs, such as the ones [disclosed by Edward Snowden in 2013](https://en.wikipedia.org/wiki/Global_surveillance_disclosures_(2013%E2%80%93present)). However, it can also be carried out by corporations, either on behalf of government agencies or by their own initiative.
+La vigilancia masiva es el intrincado esfuerzo por monitorizar el «comportamiento, muchas actividades o información» de toda una población (o una fracción sustancial de ella).[^1] A menudo se refiere a programas gubernamentales, como los [divulgados por Edward Snowden en 2013](https://es.wikipedia.org/wiki/Revelaciones_sobre_la_vigilancia_global_(2013-presente)). Sin embargo, también puede ser llevada a cabo por corporaciones, ya sea en nombre de agencias gubernamentales o por iniciativa propia.
 
 <div class="admonition abstract" markdown>
 <p class="admonition-title">Atlas of Surveillance</p>
 
-If you want to learn more about surveillance methods and how they're implemented in your city you can also take a look at the [Atlas of Surveillance](https://atlasofsurveillance.org) by the [Electronic Frontier Foundation](https://eff.org).
+Si quieres saber más sobre los métodos de vigilancia y cómo se implementan en tu ciudad, también puedes echar un vistazo al [Atlas of Surveillance](https://atlasofsurveillance.org) de la [Electronic Frontier Foundation](https://eff.org).
 
-In France, you can take a look at the [Technopolice website](https://technopolice.fr/villes) maintained by the non-profit association La Quadrature du Net.
+En Francia, puedes consultar el sitio web [Technopolice](https://technopolice.fr/villes) mantenido por la asociación sin ánimo de lucro La Quadrature du Net.
 
 </div>
 
-Governments often justify mass surveillance programs as necessary means to combat terrorism and prevent crime. However, as breaches of human rights, they're most often used to disproportionately target minority groups and political dissidents, among others.
+Los gobiernos a menudo justifican los programas de vigilancia masiva como medios necesarios para combatir el terrorismo y prevenir delitos. Sin embargo, como violaciones de los derechos humanos, se utilizan con mayor frecuencia para dirigirse de manera desproporcionada a grupos minoritarios y disidentes políticos, entre otros.
 
 <div class="admonition quote" markdown>
-<p class="admonition-title">ACLU: <em><a href="https://aclu.org/news/national-security/the-privacy-lesson-of-9-11-mass-surveillance-is-not-the-way-forward">The Privacy Lesson of 9/11: Mass Surveillance is Not the Way Forward</a></em></p>
+<p class="admonition-title">ACLU: <em><a href="https://aclu.org/news/national-security/the-privacy-lesson-of-9-11-mass-surveillance-is-not-the-way-forward">La lección de privacidad del 11-S: la vigilancia masiva no es el camino a seguir</a></em></p>
 
-In the face of Edward Snowden's disclosures of government programs such as [PRISM](https://en.wikipedia.org/wiki/PRISM) and [Upstream](https://en.wikipedia.org/wiki/Upstream_collection), intelligence officials also admitted that the NSA had for years been secretly collecting records about virtually every American’s phone calls — who’s calling whom, when those calls are made, and how long they last. This kind of information, when amassed by the NSA day after day, can reveal incredibly sensitive details about people’s lives and associations, such as whether they have called a pastor, an abortion provider, an addiction counselor, or a suicide hotline.
+Ante las revelaciones de Edward Snowden sobre programas gubernamentales como [PRISM](https://es.wikipedia.org/wiki/PRISM) y [Upstream](https://es.wikipedia.org/wiki/Upstream_(NSA)), altos cargos de inteligencia también admitieron que la NSA llevaba años recopilando en secreto registros sobre prácticamente todas las llamadas telefónicas de estadounidenses —quién llama a quién, cuándo se realizan esas llamadas y cuánto duran—. Este tipo de información, cuando es acumulada por la NSA día tras día, puede revelar detalles increíblemente sensibles sobre las vidas y asociaciones de las personas, como si han llamado a un pastor, a un proveedor de abortos, a un consejero de adicciones o a una línea de prevención del suicidio.
 
 </div>
 
-Despite growing mass surveillance in the United States, the government has found that mass surveillance programs like Section 215 have had "little unique value" with respect to stopping actual crimes or terrorist plots, with efforts largely duplicating the FBI's own targeted surveillance programs.[^2]
+A pesar de la creciente vigilancia masiva en Estados Unidos, el gobierno ha descubierto que programas de vigilancia masiva como la Sección 215 han tenido «poco valor único» con respecto a la hora de detener delitos reales o complots terroristas, con esfuerzos que en gran medida duplican los propios programas de vigilancia selectiva del FBI.[^2]
 
-Online, you can be tracked via a variety of methods, including but not limited to:
+En línea, pueden rastrearte mediante una variedad de métodos, que incluyen, entre otros:
 
-- Your IP address
-- Browser cookies
-- The data you submit to websites
-- Your browser or device fingerprint
-- Payment method correlation
+- Tu dirección IP
+- Las cookies del navegador
+- Los datos que envías a los sitios web
+- La huella digital de tu navegador o dispositivo
+- La correlación del método de pago
 
-If you're concerned about mass surveillance programs, you can use strategies like compartmentalizing your online identities, blending in with other users, or, whenever possible, simply avoiding giving out identifying information.
+Si te preocupan los programas de vigilancia masiva, puedes usar estrategias como compartimentar tus identidades en línea, mezclarte con otros usuarios o, siempre que sea posible, simplemente evitar dar información identificativa.
 
-## Surveillance as a Business Model
+## La vigilancia como modelo de negocio
 
-<span class="pg-brown">:material-account-cash: Surveillance Capitalism</span>
+<span class="pg-brown">:material-account-cash: Capitalismo de vigilancia</span>
 
-> Surveillance capitalism is an economic system centered around the capture and commodification of personal data for the core purpose of profit-making.[^3]
+> El capitalismo de vigilancia es un sistema económico centrado en la captura y mercantilización de datos personales con el propósito principal de obtener beneficios.[^3]
 
-For many people, tracking and surveillance by private corporations is a growing concern. Pervasive ad networks, such as those operated by Google and Facebook, span the internet far beyond just the sites they control, tracking your actions along the way. Using tools like content blockers to limit network requests to their servers, and reading the privacy policies of the services you use can help you avoid many basic adversaries (although it can't completely prevent tracking).[^4]
+Para mucha gente, el rastreo y la vigilancia por parte de corporaciones privadas es una preocupación creciente. Las redes publicitarias omnipresentes, como las operadas por Google y Facebook, abarcan internet mucho más allá de los sitios que controlan, rastreando tus acciones a lo largo del camino. Utilizar herramientas como los bloqueadores de contenido para limitar las solicitudes de red a sus servidores, y leer las políticas de privacidad de los servicios que utilizas puede ayudarte a evitar muchos adversarios básicos (aunque no puede prevenir completamente el rastreo).[^4]
 
-Additionally, even companies outside the *AdTech* or tracking industry can share your information with [data brokers](https://en.wikipedia.org/wiki/Information_broker) (such as Cambridge Analytica, Experian, or Datalogix) or other parties. You can't automatically assume your data is safe just because the service you're using doesn't fall within the typical AdTech or tracking business model. The strongest protection against corporate data collection is to encrypt or obfuscate your data whenever possible, making it difficult for different providers to correlate data with each other and build a profile on you.
+Además, incluso las empresas fuera de la industria *AdTech* o del rastreo pueden compartir tu información con [corredores de datos](https://es.wikipedia.org/wiki/Corredor_de_datos) (como Cambridge Analytica, Experian o Datalogix) u otras partes. No puedes suponer automáticamente que tus datos están seguros solo porque el servicio que estás utilizando no se enmarca en el modelo de negocio típico de AdTech o rastreo. La protección más fuerte contra la recolección corporativa de datos es cifrar u ofuscar tus datos siempre que sea posible, dificultando que diferentes proveedores correlacionen datos entre sí y construyan un perfil sobre ti.
 
-## Limiting Public Information
+## Limitar la información pública
 
-<span class="pg-green">:material-account-search: Public Exposure</span>
+<span class="pg-green">:material-account-search: Exposición pública</span>
 
-The best way to keep your data private is simply not making it public in the first place. Deleting unwanted information you find about yourself online is one of the best first steps you can take to regain your privacy.
+La mejor manera de mantener tus datos privados es simplemente no hacerlos públicos en primer lugar. Eliminar la información no deseada que encuentres sobre ti en línea es uno de los mejores primeros pasos que puedes dar para recuperar tu privacidad.
 
-- [View our guide on account deletion :material-arrow-right-drop-circle:](account-deletion.md)
+- [Consulta nuestra guía sobre eliminación de cuentas :material-arrow-right-drop-circle:](cap-06.md)
 
-On sites where you do share information, checking the privacy settings of your account to limit how widely that data is spread is very important. For example, enable "private mode" on your accounts if given the option: This ensures that your account isn't being indexed by search engines, and that it can't be viewed without your permission.
+En los sitios donde sí compartes información, comprobar la configuración de privacidad de tu cuenta para limitar lo ampliamente que se difunden esos datos es muy importante. Por ejemplo, activa el «modo privado» en tus cuentas si se te da la opción: esto asegura que tu cuenta no sea indexada por los motores de búsqueda y que no pueda verse sin tu permiso.
 
-If you've already submitted your real information to sites which shouldn't have it, consider using disinformation tactics, like submitting fictitious information related to that online identity. This makes your real information indistinguishable from the false information.
+Si ya has enviado tu información real a sitios que no deberían tenerla, considera usar tácticas de desinformación, como enviar información ficticia relacionada con esa identidad en línea. Esto hace que tu información real sea indistinguible de la información falsa.
 
-## Avoiding Censorship
+## Evitar la censura
 
-<span class="pg-blue-gray">:material-close-outline: Censorship</span>
+<span class="pg-blue-gray">:material-close-outline: Censura</span>
 
-Censorship online can be carried out (to varying degrees) by actors including totalitarian governments, network administrators, and service providers. These efforts to control communication and restrict access to information will always be incompatible with the human right to Freedom of Expression.[^5]
+La censura en línea puede ser llevada a cabo (en diversos grados) por actores que incluyen gobiernos totalitarios, administradores de red y proveedores de servicios. Estos esfuerzos por controlar la comunicación y restringir el acceso a la información siempre serán incompatibles con el derecho humano a la Libertad de Expresión.[^5]
 
-Censorship on corporate platforms is increasingly common, as platforms like Twitter and Facebook give in to public demand, market pressures, and pressures from government agencies. Government pressures can be covert requests to businesses, such as the White House [requesting the takedown](https://nytimes.com/2012/09/17/technology/on-the-web-a-fine-line-on-free-speech-across-globe.html) of a provocative YouTube video, or overt, such as the Chinese government requiring companies to adhere to a strict regime of censorship.
+La censura en plataformas corporativas es cada vez más común, ya que plataformas como Twitter y Facebook ceden ante la demanda pública, las presiones del mercado y las presiones de agencias gubernamentales. Las presiones gubernamentales pueden ser solicitudes encubiertas a empresas, como la [petición de la Casa Blanca](https://nytimes.com/2012/09/17/technology/on-the-web-a-fine-line-on-free-speech-across-globe.html) de retirar un vídeo provocador de YouTube, o abiertos, como el gobierno chino exigiendo a las empresas que se adhieran a un estricto régimen de censura.
 
-People concerned with the threat of censorship can use technologies like [Tor](../advanced/tor-overview.md) to circumvent it, and support censorship-resistant communication platforms like [Matrix](../social-networks.md#element), which doesn't have a centralized account authority that can close accounts arbitrarily.
+Las personas preocupadas por la amenaza de la censura pueden usar tecnologías como [Tor](../advanced/tor-overview.md) para eludirla, y apoyar plataformas de comunicación resistentes a la censura como [Matrix](../social-networks.md#element), que no tiene una autoridad de cuentas centralizada que pueda cerrar cuentas arbitrariamente.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Tip</p>
+<p class="admonition-title">Consejo</p>
 
-While evading censorship itself can be easy, hiding the fact that you are doing it can be very problematic.
+Aunque eludir la censura en sí puede ser fácil, ocultar el hecho de que lo estás haciendo puede ser muy problemático.
 
-You should consider which aspects of the network your adversary can observe, and whether you have plausible deniability for your actions. For example, using [encrypted DNS](../advanced/dns-overview.md#what-is-encrypted-dns) can help you bypass rudimentary, DNS-based censorship systems, but it can't truly hide what you are visiting from your ISP. A VPN or Tor can help hide what you are visiting from network administrators, but can't hide that you're using those networks in the first place. Pluggable transports (such as Obfs4proxy, Meek, or Shadowsocks) can help you evade firewalls that block common VPN protocols or Tor, but your circumvention attempts can still be detected by methods like probing or [deep packet inspection](https://en.wikipedia.org/wiki/Deep_packet_inspection).
+Deberías considerar qué aspectos de la red puede observar tu adversario, y si tienes una negación plausible de tus acciones. Por ejemplo, usar [DNS cifrado](../advanced/dns-overview.md#what-is-encrypted-dns) puede ayudarte a eludir sistemas de censura rudimentarios basados en DNS, pero no puede ocultar realmente lo que estás visitando a tu ISP. Una VPN o Tor pueden ayudar a ocultar lo que estás visitando a los administradores de red, pero no pueden ocultar que estás usando esas redes en primer lugar. Los transportes conectables (como Obfs4proxy, Meek o Shadowsocks) pueden ayudarte a eludir cortafuegos que bloquean protocolos comunes de VPN o Tor, pero tus intentos de elusión aún pueden ser detectados por métodos como el sondeo o la [inspección profunda de paquetes](https://es.wikipedia.org/wiki/Inspecci%C3%B3n_profunda_de_paquetes).
 
 </div>
 
-You must always consider the risks of trying to bypass censorship, the potential consequences, and how sophisticated your adversary may be. You should be cautious with your software selection, and have a backup plan in case you are caught.
+Siempre debes considerar los riesgos de intentar eludir la censura, las consecuencias potenciales y cuán sofisticado puede ser tu adversario. Deberías ser cauteloso con tu selección de software y tener un plan de respaldo en caso de que te descubran.
 
-[^1]: Wikipedia: [*Mass Surveillance*](https://en.wikipedia.org/wiki/Mass_surveillance) and [*Surveillance*](https://en.wikipedia.org/wiki/Surveillance).
+[^1]: Wikipedia: [*Mass Surveillance*](https://en.wikipedia.org/wiki/Mass_surveillance) y [*Surveillance*](https://en.wikipedia.org/wiki/Surveillance).
 [^2]: United States Privacy and Civil Liberties Oversight Board: [*Report on the Telephone Records Program Conducted under Section 215*](https://documents.pclob.gov/prod/Documents/OversightReport/ec542143-1079-424a-84b3-acc354698560/215-Report_on_the_Telephone_Records_Program.pdf)
-[^3]: Wikipedia: [*Surveillance capitalism*](https://en.wikipedia.org/wiki/Surveillance_capitalism)
-[^4]: "[Enumerating badness](https://ranum.com/security/computer_security/editorials/dumb)" (or, "listing all the bad things that we know about"), as many content blockers and antivirus programs do, fails to adequately protect you from new and unknown threats because they have not yet been added to the filter list. You should also employ other mitigation techniques.
-[^5]: United Nations: [*Universal Declaration of Human Rights*](https://un.org/en/about-us/universal-declaration-of-human-rights).
+[^3]: Wikipedia: [*Capitalismo de vigilancia*](https://es.wikipedia.org/wiki/Capitalismo_de_vigilancia)
+[^4]: «[Enumerar la maldad](https://ranum.com/security/computer_security/editorials/dumb)» (o «listar todas las cosas malas que sabemos»), como hacen muchos bloqueadores de contenido y programas antivirus, no logra protegerte adecuadamente de amenazas nuevas y desconocidas porque aún no se han añadido a la lista de filtros. También deberías emplear otras técnicas de mitigación.
+[^5]: Naciones Unidas: [*Declaración Universal de Derechos Humanos*](https://www.un.org/es/about-us/universal-declaration-of-human-rights).

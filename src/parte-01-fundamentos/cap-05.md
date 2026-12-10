@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/account-creation.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "How to Create Internet Accounts Privately - Privacy Guides"
-title: "Account Creation"
+meta_titulo: "Cómo crear cuentas en internet de forma privada"
+titulo: "Creación de cuentas"
 icon: 'material/account-plus'
-description: Creating accounts online is practically an internet necessity, take these steps to make sure you stay private.
+descripcion: Crear cuentas en internet es prácticamente una necesidad, toma estos pasos para asegurarte de mantener la privacidad.
 ---
 
 <!--
@@ -18,81 +19,81 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Often people sign up for services without thinking. Maybe it's a streaming service to watch that new show everyone's talking about, or an account that gives you a discount for your favorite fast food place. Whatever the case may be, you should consider the implications for your data now and later on down the line.
+A menudo la gente se registra en servicios sin pensarlo. Quizás sea un servicio de streaming para ver esa nueva serie de la que todo el mundo habla, o una cuenta que te da un descuento en tu cadena de comida rápida favorita. Sea cual sea el caso, deberías considerar las implicaciones para tus datos ahora y más adelante.
 
-There are risks associated with every new service that you use. Data breaches; disclosure of customer information to third parties; rogue employees accessing data; all are possibilities that must be considered when giving your information out. You need to be confident that you can trust the service, which is why we don't recommend storing valuable data on anything but the most mature and battle-tested products. That usually means services which provide E2EE and have undergone a cryptographic audit. An audit increases assurance that the product was designed without glaring security issues caused by an inexperienced developer.
+Existen riesgos asociados con cada nuevo servicio que utilizas. Filtraciones de datos; divulgación de información de clientes a terceros; empleados deshonestos accediendo a datos; todas son posibilidades que deben tenerse en cuenta cuando facilitas tu información. Necesitas tener la confianza de que puedes confiar en el servicio, y por eso no recomendamos almacenar datos valiosos en nada que no sean los productos más maduros y probados en batalla. Eso suele significar servicios que proporcionan cifrado de extremo a extremo y han sido sometidos a una auditoría criptográfica. Una auditoría aumenta la garantía de que el producto fue diseñado sin fallos de seguridad evidentes causados por un desarrollador inexperto.
 
-It can also be difficult to delete the accounts on some services. Sometimes [overwriting data](account-deletion.md#overwriting-account-information) associated with an account can be possible, but in other cases the service will keep an entire history of changes to the account.
+También puede resultar difícil eliminar las cuentas en algunos servicios. A veces puede ser posible [sobrescribir los datos](cap-06.md#sobrescribir-informacion-de-la-cuenta) asociados a una cuenta, pero en otros casos el servicio mantendrá un historial completo de los cambios realizados en la cuenta.
 
-## Terms of Service & Privacy Policy
+## Condiciones del servicio y política de privacidad
 
-The ToS are the rules that you agree to follow when using the service. With larger services these rules are often enforced by automated systems. Sometimes these automated systems can make mistakes. For example, you may be banned or locked out of your account on some services for using a VPN or VoIP number. Appealing such bans is often difficult, and involves an automated process too, which isn't always successful. This would be one of the reasons why we wouldn't suggest using Gmail for email as an example. Email is crucial for access to other services you might have signed up for.
+Las Condiciones del Servicio (CdS) son las normas que aceptas seguir al usar el servicio. En los servicios más grandes, estas normas a menudo se aplican mediante sistemas automatizados. A veces estos sistemas automatizados pueden cometer errores. Por ejemplo, puedes ser baneado o bloqueado de tu cuenta en algunos servicios por usar una VPN o un número VoIP. Apelar tales baneos suele ser difícil, e implica un proceso automatizado también, que no siempre tiene éxito. Esta sería una de las razones por las que no sugeriríamos usar Gmail para el correo electrónico como ejemplo. El correo electrónico es crucial para el acceso a otros servicios en los que podrías haberte registrado.
 
-The Privacy Policy is how the service says they will use your data, and it is worth reading so that you understand how your data will be used. A company or organization might not be legally obligated to follow everything contained in the policy (it depends on the jurisdiction). We would recommend having some idea what your local laws are and what they permit a provider to collect.
+La Política de Privacidad es la forma en que el servicio dice que utilizará tus datos, y vale la pena leerla para que entiendas cómo se utilizarán tus datos. Una empresa u organización podría no estar legalmente obligada a cumplir todo lo contenido en la política (depende de la jurisdicción). Recomendamos tener alguna idea de cuáles son tus leyes locales y qué permiten a un proveedor recopilar.
 
-We recommend looking for particular terms such as "data collection", "data analysis", "cookies", "ads" or "3rd-party" services. Sometimes you will be able to opt out from data collection or from sharing your data, but it is best to choose a service that respects your privacy from the start.
+Recomendamos buscar términos particulares como «recopilación de datos», «análisis de datos», «cookies», «anuncios» o servicios de «terceros». A veces podrás darte de baja de la recopilación de datos o de compartir tus datos, pero es mejor elegir un servicio que respete tu privacidad desde el principio.
 
-Keep in mind you're also placing your trust in the company or organization and that they will comply with their own privacy policy.
+Ten en cuenta que también estás depositando tu confianza en la empresa u organización y en que cumplirán con su propia política de privacidad.
 
-## Authentication methods
+## Métodos de autenticación
 
-There are usually multiple ways to sign up for an account, each with their own benefits and drawbacks.
+Normalmente hay varias formas de registrarse en una cuenta, cada una con sus propias ventajas e inconvenientes.
 
-### Email and password
+### Correo electrónico y contraseña
 
-The most common way to create a new account is by an email address and password. When using this method, you should use a password manager and follow [best practices](passwords-overview.md) regarding passwords.
+La forma más común de crear una nueva cuenta es mediante una dirección de correo electrónico y una contraseña. Al usar este método, deberías usar un gestor de contraseñas y seguir las [mejores prácticas](../passwords-overview.md) en materia de contraseñas.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Tip</p>
+<p class="admonition-title">Consejo</p>
 
-You can use your password manager to organize other authentication methods too! Just add the new entry and fill the appropriate fields, you can add notes for things like security questions or a backup key.
+¡También puedes usar tu gestor de contraseñas para organizar otros métodos de autenticación! Simplemente añade la nueva entrada y rellena los campos apropiados; puedes añadir notas para cosas como preguntas de seguridad o una clave de respaldo.
 
 </div>
 
-You will be responsible for managing your login credentials. For added security, you can set up [MFA](multi-factor-authentication.md) on your accounts.
+Serás responsable de gestionar tus credenciales de inicio de sesión. Para mayor seguridad, puedes configurar [MFA](../multi-factor-authentication.md) en tus cuentas.
 
-[Recommended password managers](../passwords.md){ .md-button }
+[Gestores de contraseñas recomendados](../passwords.md){ .md-button }
 
-#### Email aliases
+#### Alias de correo electrónico
 
-If you don't want to give your real email address to a service, you have the option to use an alias. We describe them in more detail on our email services recommendation page. Essentially, alias services allow you to generate new email addresses that forward all emails to your main address. This can help prevent tracking across services and help you manage the marketing emails that sometimes come with the sign-up process. Those can be filtered automatically based on the alias they are sent to.
+Si no quieres dar tu dirección de correo electrónico real a un servicio, tienes la opción de usar un alias. Los describimos con más detalle en nuestra página de recomendación de servicios de correo electrónico. Esencialmente, los servicios de alias te permiten generar nuevas direcciones de correo electrónico que reenvían todos los correos a tu dirección principal. Esto puede ayudar a prevenir el rastreo entre servicios y ayudarte a gestionar los correos de marketing que a veces acompañan al proceso de registro. Estos pueden filtrarse automáticamente según el alias al que se envían.
 
-Should a service get hacked, you might start receiving phishing or spam emails to the address you used to sign up. Using unique aliases for each service can assist in identifying exactly what service was hacked.
+Si un servicio sufre un pirateo, podrías empezar a recibir correos de phishing o spam en la dirección que usaste para registrarte. Usar alias únicos para cada servicio puede ayudar a identificar exactamente qué servicio fue pirateado.
 
-[Recommended email aliasing services](../email-aliasing.md){ .md-button }
+[Servicios de alias de correo recomendados](../email-aliasing.md){ .md-button }
 
-### "Sign in with..." (OAuth)
+### «Iniciar sesión con...» (OAuth)
 
-[Open Authorization (OAuth)](https://en.wikipedia.org/wiki/OAuth) is an authentication protocol that allows you to register for a service without sharing much information with the service provider, if any, by using an existing account you have with another service instead. Whenever you see something along the lines of "Sign in with *provider name*" on a registration form, it's typically using OAuth.
+[Open Authorization (OAuth)](https://es.wikipedia.org/wiki/OAuth) es un protocolo de autenticación que te permite registrarte en un servicio sin compartir mucha información con el proveedor del servicio, si es que compartes alguna, utilizando una cuenta existente que tengas en otro servicio. Cada vez que veas algo como «Iniciar sesión con *nombre del proveedor*» en un formulario de registro, normalmente está usando OAuth.
 
-When you sign in with OAuth, it will open a login page with the provider you choose, and your existing account and new account will be connected. Your password won't be shared, but some basic information typically will (you can review it during the login request). This process is needed every time you want to log in to the same account.
+Cuando inicias sesión con OAuth, se abrirá una página de inicio de sesión con el proveedor que elijas, y tu cuenta existente y tu nueva cuenta quedarán conectadas. Tu contraseña no se compartirá, pero normalmente sí se compartirá alguna información básica (puedes revisarla durante la solicitud de inicio de sesión). Este proceso es necesario cada vez que quieras iniciar sesión en la misma cuenta.
 
-The main advantages are:
+Las principales ventajas son:
 
-- **Security**: You don't have to trust the security practices of the service you're logging into when it comes to storing your login credentials because they are stored with the external OAuth provider. Common OAuth providers like Apple and Google typically follow the best security practices, continuously audit their authentication systems, and don't store credentials inappropriately (such as in plain text).
-- **Ease-of-use**: Multiple accounts are managed by a single login.
+- **Seguridad**: no tienes que confiar en las prácticas de seguridad del servicio en el que inicias sesión en lo que respecta al almacenamiento de tus credenciales de inicio de sesión, porque se almacenan con el proveedor externo de OAuth. Los proveedores de OAuth más comunes, como Apple y Google, suelen seguir las mejores prácticas de seguridad, auditan continuamente sus sistemas de autenticación y no almacenan las credenciales de forma inapropiada (como en texto plano).
+- **Facilidad de uso**: varias cuentas se gestionan con un único inicio de sesión.
 
-But there are disadvantages:
+Pero hay desventajas:
 
-- **Privacy**: The OAuth provider you log in with will know the services you use.
-- **Centralization**: If the account you use for OAuth is compromised, or you aren't able to log in to it, all other accounts connected to it are affected.
+- **Privacidad**: el proveedor de OAuth con el que inicias sesión sabrá los servicios que utilizas.
+- **Centralización**: si la cuenta que utilizas para OAuth se ve comprometida, o no puedes iniciar sesión en ella, todas las demás cuentas conectadas a ella también se ven afectadas.
 
-OAuth can be especially useful in those situations where you could benefit from deeper integration between services. Our recommendation is to limit using OAuth to only where you need it, and always protect the main account with [MFA](multi-factor-authentication.md).
+OAuth puede ser especialmente útil en aquellas situaciones en las que podrías beneficiarte de una integración más profunda entre servicios. Nuestra recomendación es limitar el uso de OAuth solo a donde lo necesites, y proteger siempre la cuenta principal con [MFA](../multi-factor-authentication.md).
 
-All the services that use OAuth will be as secure as your underlying OAuth provider's account. For example, if you want to secure an account with a hardware key, but that service doesn't support hardware keys, you can secure the account you use with OAuth with a hardware key instead, and now you essentially have hardware MFA on all your accounts. It is worth noting though that weak authentication on your OAuth provider account means that any account tied to that login will also be weak.
+Todos los servicios que usan OAuth serán tan seguros como la cuenta de tu proveedor de OAuth subyacente. Por ejemplo, si quieres asegurar una cuenta con una clave de hardware, pero ese servicio no admite claves de hardware, puedes asegurar la cuenta que utilizas con OAuth con una clave de hardware en su lugar, y ahora esencialmente tienes MFA con hardware en todas tus cuentas. Cabe señalar, sin embargo, que una autenticación débil en la cuenta de tu proveedor de OAuth significa que cualquier cuenta vinculada a ese inicio de sesión también será débil.
 
-There is an additional danger when using *Sign in with Google*, *Facebook*, or another service, which is that typically the OAuth process allows for *bidirectional* data sharing. For example, logging in to a forum with your Twitter account could grant that forum access to do things on your Twitter account such as post, read your messages, or access other personal data. OAuth providers will typically present you with a list of things you are granting the external service access to, and you should always ensure that you read through that list and don't inadvertently grant the external service access to anything it doesn't require.
+Existe un peligro adicional al usar *Iniciar sesión con Google*, *Facebook* u otro servicio, y es que típicamente el proceso de OAuth permite el intercambio de datos *bidireccional*. Por ejemplo, iniciar sesión en un foro con tu cuenta de Twitter podría conceder a ese foro acceso para hacer cosas en tu cuenta de Twitter, como publicar, leer tus mensajes o acceder a otros datos personales. Los proveedores de OAuth típicamente te presentarán una lista de cosas a las que estás concediendo acceso al servicio externo, y siempre deberías asegurarte de leer esa lista y no conceder inadvertidamente al servicio externo acceso a nada que no requiera.
 
-Malicious applications, particularly on mobile devices where the application has access to the WebView session used for logging in to the OAuth provider, can also abuse this process by hijacking your session with the OAuth provider and gaining access to your OAuth account through those means. Using the *Sign in with* option with any provider should usually be considered a matter of convenience that you only use with services you trust to not be actively malicious.
+Las aplicaciones maliciosas, particularmente en dispositivos móviles donde la aplicación tiene acceso a la sesión de WebView utilizada para iniciar sesión en el proveedor de OAuth, también pueden abusar de este proceso secuestrando tu sesión con el proveedor de OAuth y obteniendo acceso a tu cuenta de OAuth a través de esos medios. Usar la opción *Iniciar sesión con* con cualquier proveedor debería considerarse generalmente una cuestión de comodidad que solo usas con servicios en los que confías para no ser activamente maliciosos.
 
-### Phone number
+### Número de teléfono
 
-We recommend avoiding services that require a phone number for sign up. A phone number can identify you across multiple services and depending on data sharing agreements this will make your usage easier to track, particularly if one of those services is breached as the phone number is often **not** encrypted.
+Recomendamos evitar los servicios que requieren un número de teléfono para registrarse. Un número de teléfono puede identificarte a través de múltiples servicios y, dependiendo de los acuerdos de intercambio de datos, esto hará que tu uso sea más fácil de rastrear, particularmente si uno de esos servicios sufre una filtración, ya que el número de teléfono a menudo **no** está cifrado.
 
-You should avoid giving out your real phone number if you can. Some services will allow the use of VoIP numbers, however these often trigger fraud detection systems, causing an account to be locked down, so we don't recommend that for important accounts.
+Deberías evitar dar tu número de teléfono real si puedes. Algunos servicios permitirán el uso de números VoIP, sin embargo estos a menudo activan sistemas de detección de fraude, haciendo que una cuenta sea bloqueada, por lo que no lo recomendamos para cuentas importantes.
 
-In many cases you will need to provide a number that you can receive SMS or calls from, particularly when shopping internationally, in case there is a problem with your order at border screening. It's common for services to use your number as a verification method; don't let yourself get locked out of an important account because you wanted to be clever and give a fake number!
+En muchos casos necesitarás proporcionar un número desde el que puedas recibir SMS o llamadas, particularmente al comprar internacionalmente, en caso de que haya un problema con tu pedido en el control aduanero. Es común que los servicios utilicen tu número como método de verificación; ¡no te quedes bloqueado de una cuenta importante porque quisiste ser listo y dar un número falso!
 
-### Username and password
+### Nombre de usuario y contraseña
 
-Some services allow you to register without using an email address and only require you to set a username and password. These services may provide increased anonymity when combined with a VPN or Tor. Keep in mind that for these accounts there will most likely be **no way to recover your account** in the event you forget your username or password.
+Algunos servicios te permiten registrarte sin usar una dirección de correo electrónico y solo te exigen que establezcas un nombre de usuario y una contraseña. Estos servicios pueden proporcionar un mayor anonimato cuando se combinan con una VPN o Tor. Ten en cuenta que para estas cuentas lo más probable es que **no haya forma de recuperar tu cuenta** en caso de que olvides tu nombre de usuario o contraseña.

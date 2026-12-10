@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/threat-modeling.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Threat Modeling: The First Step on Your Privacy Journey - Privacy Guides"
-title: "Threat Modeling"
+meta_titulo: "Modelado de amenazas: el primer paso en tu camino hacia la privacidad"
+titulo: "Modelado de amenazas"
 icon: 'material/target-account'
-description: Balancing security, privacy, and usability is one of the first and most difficult tasks you'll face on your privacy journey.
+descripcion: Equilibrar seguridad, privacidad y usabilidad es una de las primeras y más difíciles tareas a las que te enfrentarás en tu camino hacia la privacidad.
 ---
 
 <!--
@@ -18,102 +19,102 @@ SPDX-FileCopyrightText: 2020-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Balancing security, privacy, and usability is one of the first and most difficult tasks you'll face on your privacy journey. Everything is a trade-off: The more secure something is, the more restricting or inconvenient it generally is, etc. Often, people find that the problem with the tools they see recommended is that they're just too hard to start using!
+Equilibrar seguridad, privacidad y usabilidad es una de las primeras y más difíciles tareas a las que te enfrentarás en tu camino hacia la privacidad. Todo es una compensación: cuanto más segura es una cosa, más restrictiva o incómoda suele ser, etc. A menudo, la gente descubre que el problema con las herramientas que ve recomendadas es que simplemente son demasiado difíciles de empezar a usar.
 
-If you wanted to use the **most** secure tools available, you'd have to sacrifice *a lot* of usability. And, even then, ==nothing is ever fully secure.== There's **high** security, but never **full** security. That's why threat models are important.
+Si quisieras usar las herramientas **más** seguras disponibles, tendrías que sacrificar *mucho* en usabilidad. Y, aun así, ==nada es nunca totalmente seguro.== Hay seguridad **alta**, pero nunca seguridad **plena**. Por eso los modelos de amenazas son importantes.
 
-**So, what are these threat models, anyway?**
+**Entonces, ¿qué son exactamente estos modelos de amenazas?**
 
-==A threat model is a list of the most probable threats to your security and privacy endeavors.== Since it's impossible to protect yourself against **every** attack(er), you should focus on the **most probable** threats. In computer security, a threat is an event that could undermine your efforts to stay private and secure.
+==Un modelo de amenazas es una lista de las amenazas más probables para tus esfuerzos de seguridad y privacidad.== Dado que es imposible protegerte contra **todos** los ataques (ni atacantes), deberías centrarte en las amenazas **más probables**. En seguridad informática, una amenaza es un evento que podría socavar tus esfuerzos por mantener la privacidad y la seguridad.
 
-Focusing on the threats that matter to you narrows down your thinking about the protection you need, so you can choose the tools that are right for the job.
+Centrarte en las amenazas que te importan reduce tu forma de pensar sobre la protección que necesitas, para que puedas elegir las herramientas adecuadas para el trabajo.
 
-## Creating Your Threat Model
+## Crear tu modelo de amenazas
 
-To identify what could happen to the things you value and determine from whom you need to protect them, you should answer these five questions:
+Para identificar qué podría ocurrir con las cosas que valoras y determinar de quién necesitas protegerlas, deberías responder a estas cinco preguntas:
 
-1. What do I want to protect?
-2. Who do I want to protect it from?
-3. How likely is it that I will need to protect it?
-4. How bad are the consequences if I fail?
-5. How much trouble am I willing to go through to try to prevent potential consequences?
+1. ¿Qué quiero proteger?
+2. ¿De quién quiero protegerlo?
+3. ¿Qué probabilidad hay de que necesite protegerlo?
+4. ¿De qué gravedad son las consecuencias si fallo?
+5. ¿Cuántas molestias estoy dispuesto a soportar para intentar prevenir las consecuencias potenciales?
 
-### What do I want to protect?
+### ¿Qué quiero proteger?
 
-An “asset” is something you value and want to protect. In the context of digital security, ==an asset is usually some kind of information.== For example, your emails, contact lists, instant messages, location, and files are all possible assets. Your devices themselves may also be assets.
+Un «activo» es algo que valoras y quieres proteger. En el contexto de la seguridad digital, ==un activo suele ser algún tipo de información.== Por ejemplo, tus correos electrónicos, listas de contactos, mensajes instantáneos, ubicación y archivos son todos activos posibles. Tus propios dispositivos también pueden ser activos.
 
-*Make a list of your assets: data that you keep, where it's kept, who has access to it, and what stops others from accessing it.*
+*Haz una lista de tus activos: datos que guardas, dónde se guardan, quién tiene acceso a ellos y qué impide que otros accedan a ellos.*
 
-### Who do I want to protect it from?
+### ¿De quién quiero protegerlo?
 
-To answer this question, it's important to identify who might want to target you or your information. ==A person or entity that poses a threat to your assets is an “adversary”.== Examples of potential adversaries are your boss, your former partner, your business competition, your government, or a hacker on a public network.
+Para responder a esta pregunta, es importante identificar quién podría querer atacarte a ti o a tu información. ==Una persona o entidad que supone una amenaza para tus activos es un «adversario».== Ejemplos de adversarios potenciales son tu jefe, tu expareja, tu competencia empresarial, tu gobierno o un pirata informático en una red pública.
 
-*Make a list of your adversaries or those who might want to get hold of your assets. Your list may include individuals, a government agency, or corporations.*
+*Haz una lista de tus adversarios o de quienes podrían querer hacerse con tus activos. Tu lista puede incluir individuos, una agencia gubernamental o corporaciones.*
 
-Depending on who your adversaries are, this list might be something you want to destroy after you've finished developing your threat model.
+Dependiendo de quiénes sean tus adversarios, esta lista podría ser algo que quieras destruir después de haber terminado de desarrollar tu modelo de amenazas.
 
-### How likely is it that I will need to protect it?
+### ¿Qué probabilidad hay de que necesite protegerlo?
 
-==Risk is the likelihood that a particular threat against a particular asset will actually occur.== It goes hand-in-hand with capability. While your mobile phone provider has the capability to access all of your data, the risk of them posting your private data online to harm your reputation is low.
+==El riesgo es la probabilidad de que una amenaza concreta contra un activo concreto llegue a producirse.== Va de la mano de la capacidad. Mientras que tu operador de telefonía móvil tiene la capacidad de acceder a todos tus datos, el riesgo de que publiquen tus datos privados en internet para dañar tu reputación es bajo.
 
-It is important to distinguish between what might happen and the probability it may happen. For instance, there is a threat that your building might collapse, but the risk of this happening is far greater in San Francisco (where earthquakes are common) than in Stockholm (where they are not).
+Es importante distinguir entre lo que podría ocurrir y la probabilidad de que ocurra. Por ejemplo, existe la amenaza de que tu edificio se derrumbe, pero el riesgo de que esto ocurra es mucho mayor en San Francisco (donde los terremotos son frecuentes) que en Estocolmo (donde no lo son).
 
-Assessing risks is both a personal and subjective process. Many people find certain threats unacceptable, no matter the likelihood they will occur, because the mere presence of the threat is not worth the cost. In other cases, people disregard high risks because they don't view the threat as a problem.
+Evaluar los riesgos es un proceso personal y subjetivo. Mucha gente considera inaceptables ciertas amenazas, sin importar la probabilidad de que ocurran, porque la mera presencia de la amenaza no vale el coste. En otros casos, la gente ignora riesgos altos porque no ve la amenaza como un problema.
 
-*Write down which threats you are going to take seriously, and which may be too rare or too harmless (or too difficult to combat) to worry about.*
+*Escribe qué amenazas vas a tomarte en serio y cuáles pueden ser demasiado raras o demasiado inofensivas (o demasiado difíciles de combatir) como para preocuparte por ellas.*
 
-### How bad are the consequences if I fail?
+### ¿De qué gravedad son las consecuencias si fallo?
 
-There are many ways that an adversary could gain access to your data. For example, an adversary can read your private communications as they pass through the network, or they can delete or corrupt your data.
+Hay muchas formas en que un adversario podría obtener acceso a tus datos. Por ejemplo, un adversario puede leer tus comunicaciones privadas mientras pasan por la red, o puede eliminar o corromper tus datos.
 
-==The motives of adversaries differ widely, as do their tactics.== A government trying to prevent the spread of a video showing police violence may be content to simply delete or reduce the availability of that video. In contrast, a political opponent may wish to gain access to secret content and publish that content without you knowing.
+==Los motivos de los adversarios difieren enormemente, al igual que sus tácticas.== Un gobierno que intenta impedir la difusión de un vídeo que muestra violencia policial puede contentarse con simplemente eliminar o reducir la disponibilidad de ese vídeo. En cambio, un oponente político puede desear obtener acceso a contenido secreto y publicar ese contenido sin que tú lo sepas.
 
-Security planning involves understanding how bad the consequences could be if an adversary successfully gains access to one of your assets. To determine this, you should consider the capability of your adversary. For example, your mobile phone provider has access to all of your phone records. A hacker on an open Wi-Fi network can access your unencrypted communications. Your government might have stronger capabilities.
+La planificación de la seguridad implica comprender qué gravedad podrían tener las consecuencias si un adversario consigue acceder a uno de tus activos. Para determinar esto, deberías considerar la capacidad de tu adversario. Por ejemplo, tu operador de telefonía móvil tiene acceso a todos tus registros telefónicos. Un pirata informático en una red Wi-Fi abierta puede acceder a tus comunicaciones no cifradas. Tu gobierno podría tener capacidades más potentes.
 
-*Write down what your adversary might want to do with your private data.*
+*Escribe lo que tu adversario podría querer hacer con tus datos privados.*
 
-### How much trouble am I willing to go through to try to prevent potential consequences?
+### ¿Cuántas molestias estoy dispuesto a soportar para intentar prevenir las consecuencias potenciales?
 
-==There is no perfect option for security.== Not everyone has the same priorities, concerns, or access to resources. Your risk assessment will allow you to plan the right strategy for you, balancing convenience, cost, and privacy.
+==No existe una opción perfecta para la seguridad.== No todo el mundo tiene las mismas prioridades, preocupaciones o acceso a recursos. Tu evaluación de riesgos te permitirá planificar la estrategia adecuada para ti, equilibrando comodidad, coste y privacidad.
 
-For example, an attorney representing a client in a national security case may be willing to go to greater lengths to protect communications about that case, such as using encrypted email, than a mother who regularly emails her daughter funny cat videos.
+Por ejemplo, un abogado que representa a un cliente en un caso de seguridad nacional puede estar dispuesto a llegar más lejos para proteger las comunicaciones sobre ese caso, como utilizando correo electrónico cifrado, que una madre que envía regularmente a su hija vídeos divertidos de gatos por correo electrónico.
 
-*Write down what options you have available to you to help mitigate your unique threats. Note if you have any financial constraints, technical constraints, or social constraints.*
+*Escribe qué opciones tienes disponibles para ayudarte a mitigar tus amenazas únicas. Anota si tienes alguna limitación financiera, técnica o social.*
 
-### Try it yourself: Protecting Your Belongings
+### Pruébalo tú mismo: proteger tus pertenencias
 
-These questions can apply to a wide variety of situations, online and offline. As a generic demonstration of how these questions work, let's build a plan to keep your house and possessions safe.
+Estas preguntas pueden aplicarse a una amplia variedad de situaciones, en línea y fuera de línea. Como demostración genérica de cómo funcionan estas preguntas, vamos a elaborar un plan para mantener segura tu casa y tus pertenencias.
 
-**What do you want to protect? (Or, *what do you have that is worth protecting?*)**
+**¿Qué quieres proteger? (O, *¿qué tienes que merezca la pena proteger?*)**
 
-:   Your assets might include jewelry, electronics, important documents, or photos.
+:   Tus activos podrían incluir joyas, aparatos electrónicos, documentos importantes o fotos.
 
-**Who do you want to protect it from?**
+**¿De quién quieres protegerlo?**
 
-:   Your adversaries might include burglars, roommates, or guests.
+:   Tus adversarios podrían incluir ladrones, compañeros de piso o invitados.
 
-**How likely is it that you will need to protect it?**
+**¿Qué probabilidad hay de que necesites protegerlo?**
 
-:   Does your neighborhood have a history of burglaries? How trustworthy are your roommates or guests? What are the capabilities of your adversaries? What are the risks you should consider?
+:   ¿Tu barrio tiene antecedentes de robos? ¿Qué fiabilidad tienen tus compañeros de piso o invitados? ¿Cuáles son las capacidades de tus adversarios? ¿Cuáles son los riesgos que deberías considerar?
 
-**How bad are the consequences if you fail?**
+**¿De qué gravedad son las consecuencias si fallas?**
 
-:   Do you have anything in your house that you cannot replace? Do you have the time or money to replace those things? Do you have insurance that covers goods stolen from your home?
+:   ¿Tienes algo en tu casa que no puedas reemplazar? ¿Tienes tiempo o dinero para reemplazar esas cosas? ¿Tienes un seguro que cubra los bienes robados de tu hogar?
 
-**How much trouble are you willing to go through to prevent these consequences?**
+**¿Cuántas molestias estás dispuesto a soportar para prevenir estas consecuencias?**
 
-:   Are you willing to buy a safe for sensitive documents? Can you afford to buy a high-quality lock? Do you have time to open a security box at your local bank and keep your valuables there?
+:   ¿Estás dispuesto a comprar una caja fuerte para documentos sensibles? ¿Puedes permitirte comprar una cerradura de alta calidad? ¿Tienes tiempo para abrir una caja de seguridad en tu banco local y guardar allí tus objetos de valor?
 
-Only once you have asked yourself these questions will you be in a position to assess what measures to take. If your possessions are valuable, but the probability of a break-in is low, then you may not want to invest too much money in a lock. But, if the probability of a break-in is high, you'll want to get the best lock on the market and consider adding a security system.
+Solo cuando te hayas hecho estas preguntas estarás en posición de evaluar qué medidas tomar. Si tus pertenencias son valiosas, pero la probabilidad de un allanamiento es baja, entonces puede que no quieras invertir demasiado dinero en una cerradura. Pero, si la probabilidad de un allanamiento es alta, querrás conseguir la mejor cerradura del mercado y considerar añadir un sistema de seguridad.
 
-Making a security plan will help you to understand the threats that are unique to you and to evaluate your assets, your adversaries, and your adversaries' capabilities, along with the likelihood of risks you face.
+Elaborar un plan de seguridad te ayudará a comprender las amenazas que son únicas para ti y a evaluar tus activos, tus adversarios y las capacidades de tus adversarios, junto con la probabilidad de los riesgos a los que te enfrentas.
 
-## Further Reading
+## Lecturas adicionales
 
-For people looking to increase their privacy and security online, we've compiled a list of common threats our visitors face or goals our visitors have, to give you some inspiration and demonstrate the basis of our recommendations.
+Para las personas que buscan aumentar su privacidad y seguridad en línea, hemos recopilado una lista de amenazas comunes a las que se enfrentan nuestros visitantes u objetivos que tienen nuestros visitantes, para darte algo de inspiración y demostrar la base de nuestras recomendaciones.
 
-- [Common Goals and Threats :material-arrow-right-drop-circle:](common-threats.md)
+- [Objetivos y amenazas comunes :material-arrow-right-drop-circle:](cap-03.md)
 
-## Sources
+## Fuentes
 
 - [EFF Surveillance Self Defense: Your Security Plan](https://ssd.eff.org/en/module/your-security-plan)

@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/router.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Router Firmware"
+title: "Firmware del router"
 icon: material/router-wireless
-description: Alternative operating systems for securing your router or Wi-Fi access point.
+description: Sistemas operativos alternativos para securizar tu router o punto de acceso Wi-Fi.
 cover: router.webp
 ---
 
@@ -18,12 +19,12 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
 
-Below are a few alternative operating systems that can be used on routers, Wi-Fi access points, etc.
+A continuación se indican algunos sistemas operativos alternativos que se pueden usar en routers, puntos de acceso Wi-Fi, etc.
 
 ## OpenWrt
 
@@ -32,18 +33,18 @@ Below are a few alternative operating systems that can be used on routers, Wi-Fi
 ![OpenWrt logo](assets/images/router/openwrt.svg#only-light){ align=right }
 ![OpenWrt logo](assets/images/router/openwrt-dark.svg#only-dark){ align=right }
 
-**OpenWrt** is a Linux-based operating system; it's primarily used on embedded devices to route network traffic. It includes util-linux, uClibc, and BusyBox. All the components have been optimized for home routers.
+**OpenWrt** es un sistema operativo basado en Linux; se utiliza principalmente en dispositivos embebidos para enrutar el tráfico de red. Incluye util-linux, uClibc y BusyBox. Todos los componentes se han optimizado para routers domésticos.
 
-[:octicons-home-16: Homepage](https://openwrt.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://openwrt.org/docs/start){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/openwrt/openwrt){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://openwrt.org/donate){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://openwrt.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://openwrt.org/docs/start){ .card-link title=Documentación}
+[:octicons-code-16:](https://github.com/openwrt/openwrt){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://openwrt.org/donate){ .card-link title=Contribuir }
 
 </details>
 
 </div>
 
-You can consult OpenWrt's [table of hardware](https://openwrt.org/toh/start) to check if your device is supported.
+Puedes consultar la [tabla de hardware](https://openwrt.org/toh/start) de OpenWrt para comprobar si tu dispositivo es compatible.
 
 ## OPNsense
 
@@ -51,23 +52,23 @@ You can consult OpenWrt's [table of hardware](https://openwrt.org/toh/start) to 
 
 ![OPNsense logo](assets/images/router/opnsense.svg){ align=right }
 
-**OPNsense** is an open-source, FreeBSD-based firewall and routing platform which incorporates many advanced features such as traffic shaping, load balancing, and VPN capabilities, with many more features available in the form of plugins. OPNsense is commonly deployed as a perimeter firewall, router, wireless access point, DHCP server, DNS server, and VPN endpoint.
+**OPNsense** es una plataforma de cortafuegos y enrutamiento de código abierto basada en FreeBSD que incorpora muchas funciones avanzadas como la conformación del tráfico, el balanceo de carga y capacidades de VPN, con muchas más funciones disponibles en forma de plugins. OPNsense se despliega habitualmente como cortafuegos perimetral, router, punto de acceso inalámbrico, servidor DHCP, servidor DNS y punto final de VPN.
 
-[:octicons-home-16: Homepage](https://opnsense.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://docs.opnsense.org/index.html){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/opnsense){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://opnsense.org/donate){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://opnsense.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://docs.opnsense.org/index.html){ .card-link title=Documentación}
+[:octicons-code-16:](https://github.com/opnsense){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://opnsense.org/donate){ .card-link title=Contribuir }
 
 </details>
 
 </div>
 
-OPNsense was originally developed as a fork of [pfSense](https://en.wikipedia.org/wiki/PfSense), and both projects are noted for being free and reliable firewall distributions which offer features often only found in expensive commercial firewalls. Launched in 2015, the developers of OPNsense [cited](https://docs.opnsense.org/history/thefork.html) a number of security and code-quality issues with pfSense which they felt necessitated a fork of the project, as well as concerns about Netgate's majority acquisition of pfSense and the future direction of the pfSense project.
+OPNsense se desarrolló originalmente como una bifurcación de [pfSense](https://en.wikipedia.org/wiki/PfSense), y ambos proyectos son conocidos por ser distribuciones de cortafuegos gratuitas y fiables que ofrecen funciones que a menudo solo se encuentran en cortafuegos comerciales caros. Lanzado en 2015, los desarrolladores de OPNsense [citaron](https://docs.opnsense.org/history/thefork.html) una serie de problemas de seguridad y de calidad del código en pfSense que consideraron que hacían necesaria una bifurcación del proyecto, así como preocupaciones sobre la adquisición mayoritaria de pfSense por parte de Netgate y la dirección futura del proyecto pfSense.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-- Must be open source.
-- Must receive regular updates.
-- Must support a wide variety of hardware.
+- Debe ser de código abierto.
+- Debe recibir actualizaciones periódicas.
+- Debe admitir una amplia variedad de hardware.

@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-level-up-assemble-and-organize.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Level Up! Assemble and Organize
-description: If you've been a privacy advocate for a while, maybe it's time to level up and grow as a leader in your community. Good leaders can benefit the whole movement.
+title: ¡Sube de nivel! Reúne y organiza
+description: Si llevas un tiempo siendo defensor de la privacidad, quizás sea hora de subir de nivel y crecer como líder en tu comunidad. Los buenos líderes pueden beneficiar a todo el movimiento.
 icon: fontawesome/solid/fist-raised
 cover: activism/banner-toolbox-tip-organize.webp
 ---
@@ -18,70 +19,70 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-If you've been a privacy advocate for a while, maybe it's time to level up and **grow as a leader** in your community.
+Si llevas un tiempo siendo defensor de la privacidad, quizás sea hora de subir de nivel y **crecer como líder** en tu comunidad.
 
-Becoming a leader can mean many things. Maybe for you, it's starting a local meetup, preparing educational workshops, organizing an event or protest, initiating online projects with a team, or even starting your own organization!
+Convertirse en líder puede significar muchas cosas. Quizás para ti signifique iniciar una quedada local, preparar talleres educativos, organizar un evento o una protesta, iniciar proyectos en línea con un equipo, ¡o incluso fundar tu propia organización!
 
-Here's what you can do to become a *good* leader in the privacy rights movement:
+Esto es lo que puedes hacer para convertirte en un *buen* líder en el movimiento de derechos de privacidad:
 
-## Becoming a leader
+## Convertirse en líder
 
-There are many styles and scales of leadership. It could mean starting small by initiating actions that require fewer resources, or it can scale up to directing larger campaigns and organizations.
+Hay muchos estilos y escalas de liderazgo. Podría significar empezar en pequeño iniciando acciones que requieran menos recursos, o puede escalar hasta dirigir campañas y organizaciones más grandes.
 
-Regardless of the scale, it's important to become a *good* leader to lift your community up, which will benefit the whole movement.
+Independientemente de la escala, es importante convertirse en un *buen* líder para elevar a tu comunidad, lo que beneficiará a todo el movimiento.
 
-Becoming a positive leader in your community doesn't mean running everything, and it doesn't mean being the only one taking decisions while telling others what to do either. First and foremost, ==it means supporting and inspiring people== to become the best privacy advocates they can be.
+Convertirse en un líder positivo en tu comunidad no significa dirigirlo todo, y tampoco significa ser el único que toma decisiones mientras dice a los demás lo que tienen que hacer. Ante todo, ==significa apoyar e inspirar a las personas== para que se conviertan en los mejores defensores de la privacidad que puedan ser.
 
-## Supporting others
+## Apoyar a los demás
 
-Being a good leader is primarily being a good listener. A good leader will be attuned to their community, and support community members in reaching their full potential.
+Ser un buen líder es principalmente ser un buen oyente. Un buen líder estará atento a su comunidad, y apoyará a los miembros de la comunidad para que alcancen su máximo potencial.
 
-A good leader maximizes the activism strength and energy of each member. This allows the community to thrive, and multiplies the positive impact of everyone's effort.
+Un buen líder maximiza la fuerza y la energía del activismo de cada miembro. Esto permite que la comunidad prospere, y multiplica el impacto positivo del esfuerzo de cada uno.
 
 <div class="admonition quote toolbox-quote" markdown>
-<p class="admonition-title toolbox-quote">Good leaders are the key to community organizing. They do not tell other people what to do, but help others to take charge. They do not grab center stage, but nudge others into the limelight.</p>
+<p class="admonition-title toolbox-quote">Los buenos líderes son la clave de la organización comunitaria. No dicen a otras personas lo que tienen que hacer, sino que ayudan a otros a tomar las riendas. No acaparan el protagonismo, sino que empujan a otros a brillar.</p>
 
-<p class="toolbox-quote-source" markdown>Source: [The Citizen's Handbook](https://citizenshandbook.org/1_08_lead.html)</p>
+<p class="toolbox-quote-source" markdown>Fuente: [The Citizen's Handbook](https://citizenshandbook.org/1_08_lead.html)</p>
 
 </div>
 
-## Keys to positive leadership
+## Claves del liderazgo positivo
 
-Good leaders are like conductors. An orchestra conductor doesn't try to play each instrument by themselves, they trust the musicians to play each part on their own.
+Los buenos líderes son como directores de orquesta. Un director de orquesta no intenta tocar cada instrumento él mismo, confía en que los músicos toquen cada parte por su cuenta.
 
-A good conductor ensures that each part is played in harmony with each other, to form a coherent whole, by communicating clearly and transparently with the musicians. They make sure that each musician has the tools and conditions they need to perform at the best of their skills, and always thank the musicians first when the audience applauds.
+Un buen director se asegura de que cada parte se toque en armonía con las demás, para formar un todo coherente, comunicándose de forma clara y transparente con los músicos. Se asegura de que cada músico tenga las herramientas y las condiciones que necesita para actuar al máximo de sus capacidades, y agradece siempre primero a los músicos cuando el público aplaude.
 
-Here are a few tips that can help you become a positive leader in your community:
+Aquí tienes algunos consejos que pueden ayudarte a convertirte en un líder positivo en tu comunidad:
 
-- [x] **Learn to delegate work** and split-up tasks. Do not try to do it all by yourself. Delegating and trusting others to do the work will also help prevent activism burnout.
+- [x] **Aprende a delegar el trabajo** y a repartir las tareas. No intentes hacerlo todo tú mismo. Delegar y confiar en otros para hacer el trabajo también ayudará a prevenir el agotamiento del activista.
 
-- [x] **Trust the members of your group** according to their unique skill sets, and reach out to them when their [unique expertise](tip-value-allies-with-complementary-expertise.md) or experience is relevant to another part of the project.
+- [x] **Confía en los miembros de tu grupo** según sus conjuntos de habilidades únicos, y recurre a ellos cuando su [experiencia única](cap-62-anexo-24.md) o experiencia sea relevante para otra parte del proyecto.
 
-- [x] **Show appreciation** both in private and in public, and [give credit](tip-give-credit-where-credit-is-due.md) where credit is due. This is incredibly important to retain the dedicated members of your group, and to attract new advocates.
+- [x] **Muestra aprecio** tanto en privado como en público, y [da crédito](cap-62-anexo-07.md) donde se debe. Esto es increíblemente importante para retener a los miembros dedicados de tu grupo, y para atraer a nuevos defensores.
 
-- [x] **Inspire and support** your group members to reach their full potential, and to become the best privacy advocates they can be. Make sure their needs are met, and that they feel safe coming to you for requests.
+- [x] **Inspira y apoya** a los miembros de tu grupo para que alcancen su máximo potencial, y para que se conviertan en los mejores defensores de la privacidad que puedan ser. Asegúrate de que sus necesidades estén cubiertas, y de que se sientan seguros acudiendo a ti con sus peticiones.
 
-- [x] **Build a team that is inclusive and diverse.** A [diverse team](tip-keep-your-posts-and-community-inclusive.md) will help your group gain a broader perspective, and be able to do more by having access to a diversity of experiences, skills, and networks. It will also help your message reach more people.
+- [x] **Construye un equipo que sea inclusivo y diverso.** Un [equipo diverso](cap-62-anexo-10.md) ayudará a tu grupo a ganar una perspectiva más amplia, y a poder hacer más al tener acceso a una diversidad de experiencias, habilidades y redes. También ayudará a que tu mensaje llegue a más gente.
 
-- [x] **Lead by example** adopting principles of [integrity](tip-stay-true-to-your-principles.md), transparency, and work-life balance. Valorize and exemplify these behaviors within your group.
+- [x] **Da ejemplo** adoptando principios de [integridad](cap-62-anexo-21.md), transparencia y conciliación laboral. Valora y ejemplifica estos comportamientos dentro de tu grupo.
 
-- [x] **Plan and organize projects transparently.** Make sure the members of your group are aware of the direction you have in mind, and that they support it. Avoiding surprises internally will make your members feel safer, and will help with retention and satisfaction.
+- [x] **Planifica y organiza los proyectos de forma transparente.** Asegúrate de que los miembros de tu grupo conozcan la dirección que tienes en mente, y de que la apoyen. Evitar sorpresas internas hará que tus miembros se sientan más seguros, y ayudará a la retención y la satisfacción.
 
-- [x] **Regularly ask** the members of your group which tasks they prefer to do, and in which direction they want to go. Your group members should enjoy what they are doing, otherwise they will not stick around. Review this regularly, as situations can change and evolve.
+- [x] **Pregunta regularmente** a los miembros de tu grupo qué tareas prefieren hacer, y en qué dirección quieren ir. Tus miembros deberían disfrutar lo que están haciendo, de lo contrario no se quedarán. Revisa esto regularmente, ya que las situaciones pueden cambiar y evolucionar.
 
-- [x] **Make sure your group members have all the rest and resources they need.** This is essential if you want a motivated team, with members that will invest the best of themselves in your group projects.
+- [x] **Asegúrate de que los miembros de tu grupo tengan todo el descanso y los recursos que necesiten.** Esto es esencial si quieres un equipo motivado, con miembros que inviertan lo mejor de sí mismos en los proyectos de tu grupo.
 
-- [x] **Organize leisure opportunities** for your group to discuss together about things other than work, and bound as a team. This will help improve communication, increase morale, and build better relationships within your group, as well as nurture a sense of belonging. Don't make this mandatory, however. Respect everyone's personal availabilities and boundaries.
+- [x] **Organiza oportunidades de ocio** para que tu grupo converse junto sobre cosas distintas del trabajo, y se una como equipo. Esto ayudará a mejorar la comunicación, aumentar la moral y construir mejores relaciones dentro de tu grupo, así como a fomentar un sentido de pertenencia. Sin embargo, no lo hagas obligatorio. Respeta la disponibilidad y los límites personales de todos.
 
-- [x] **Be (temporarily) replaceable.** If all the work your group does depends on your presence, all your projects will stop when you need to rest. This is a recipe for disaster, because you need to be able to [take time off](tip-take-time-to-rest.md) as much as any other members of your group. Have a backup plan ready, and communicate it with your group in advance. That way, if you fall sick, have to travel, or need time to take care of your family for a while, you will be able to take the time you need. Until you come back, you will be able to rest fully without stress, knowing your projects will keep running well despite your absence.
+- [x] **Sé (temporalmente) reemplazable.** Si todo el trabajo que hace tu grupo depende de tu presencia, todos tus proyectos se detendrán cuando necesites descansar. Esta es una receta para el desastre, porque necesitas poder [tomarte tiempo libre](cap-62-anexo-23.md) tanto como cualquier otro miembro de tu grupo. Ten un plan de respaldo listo, y comunícalo a tu grupo con antelación. Así, si caes enfermo, tienes que viajar, o necesitas tiempo para cuidar a tu familia durante un tiempo, podrás tomarte el tiempo que necesites. Hasta que vuelvas, podrás descansar completamente sin estrés, sabiendo que tus proyectos seguirán funcionando bien a pesar de tu ausencia.
 
-## Bigger projects to organize
+## Proyectos más grandes que organizar
 
-There are so many ways to be a privacy activist, and so many types of actions that can help our movement.
+Hay tantas formas de ser un activista de la privacidad, y tantos tipos de acciones que pueden ayudar a nuestro movimiento.
 
-In fact, it's important that we have a wide variety of initiatives to make this works. The more diverse our activism, the further we can spread the word and bring positive changes.
+De hecho, es importante que tengamos una amplia variedad de iniciativas para que esto funcione. Cuanto más diverso sea nuestro activismo, más podremos difundir el mensaje y traer cambios positivos.
 
-Here are a few ideas of actions you might want to consider in your privacy work:
+Aquí tienes algunas ideas de acciones que podrías considerar en tu trabajo por la privacidad:
 
 <style>
 .emoji-list-a ul {
@@ -91,35 +92,36 @@ Here are a few ideas of actions you might want to consider in your privacy work:
   system: fixed;
   symbols: "🙌" "🔍" "✊" "✍️" "📃" "🗣️" "🎞️" "📖" "💛" "📚";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- **Form a group to develop a website** to inform and facilitate concrete action from the public to fight against a privacy issue. As an example, visit this impactful [web project](https://fightchatcontrol.eu/) to fight Chat Control developed by Joachim.
+- **Forma un grupo para desarrollar un sitio web** para informar y facilitar la acción concreta del público para luchar contra un problema de privacidad. Como ejemplo, visita este impactante [proyecto web](https://fightchatcontrol.eu/) para luchar contra Chat Control desarrollado por Joachim.
 
-- **Develop a web page to inform the public on a privacy issues**, and conduct research to provide a list of which businesses or institutions are participating in the invasive practice, and which ones have pledged not to. As an example, check out this amazing [web page](https://www.banfacialrecognition.com/stores/#scorecard) to ban facial recognition in stores created by Fight for The Future.
+- **Desarrolla una página web para informar al público sobre un problema de privacidad**, e investiga para proporcionar una lista de qué empresas o instituciones participan en la práctica invasiva, y cuáles se han comprometido a no hacerlo. Como ejemplo, echa un vistazo a esta increíble [página web](https://www.banfacialrecognition.com/stores/#scorecard) para prohibir el reconocimiento facial en tiendas creada por Fight for The Future.
 
-- **Organize a campaign** to fight a specific issue, and reach out to other organizations to take part in a coalition. As an example, check this [website](https://stopscanningme.eu/en/) to push back against Chat Control developed by European Digital Rights (EDRi).
+- **Organiza una campaña** para luchar contra un problema específico, y contacta con otras organizaciones para que formen parte de una coalición. Como ejemplo, consulta este [sitio web](https://stopscanningme.eu/en/) para hacer frente a Chat Control desarrollado por European Digital Rights (EDRi).
 
-- **Start a petition** collecting citizen signatures to push against a privacy-invasive law or legislative proposal. As an example, read about the [petition](https://www.openrightsgroup.org/publications/joint-briefing-petition-debate-on-repealing-the-online-safety-act/) to repeal the invasive UK Online Safety Act, signed by over 550,000 people.
+- **Inicia una petición** recogiendo firmas de ciudadanos para oponerse a una ley o propuesta legislativa invasiva para la privacidad. Como ejemplo, lee sobre la [petición](https://www.openrightsgroup.org/publications/joint-briefing-petition-debate-on-repealing-the-online-safety-act/) para derogar la invasiva Ley de Seguridad en Línea del Reino Unido, firmada por más de 550.000 personas.
 
-- **Gather experts to publicly support an open letter** opposing a privacy issue or supporting a privacy solution, and share it with the media. As an example, read this [open letter](https://csa-scientist-open-letter.org/Sep2025) opposing a Chat Control proposal, signed by over 800 scientists and researchers.
+- **Reúne a expertos para que apoyen públicamente una carta abierta** oponiéndose a un problema de privacidad o apoyando una solución de privacidad, y compártela con los medios de comunicación. Como ejemplo, lee esta [carta abierta](https://csa-scientist-open-letter.org/Sep2025) oponiéndose a una propuesta de Chat Control, firmada por más de 800 científicos e investigadores.
 
-- **Speak publicly** to raise awareness on privacy issues and educate the public, if you are comfortable doing so. As an example, watch this moving TEDx [talk](https://www.youtube.com/watch?v=xSPRouBvgFE) by Carissa Véliz.
+- **Habla públicamente** para concienciar sobre los problemas de privacidad y educar al público, si te sientes cómodo haciéndolo. Como ejemplo, mira esta conmovedora charla TEDx [talk](https://www.youtube.com/watch?v=xSPRouBvgFE) de Carissa Véliz.
 
-- **Start a privacy rights video channel** on your preferred privacy-preserving platform. As an example, check out Privacy Guides' [PeerTube](https://neat.tube/c/privacyguides/videos) and [Loops](https://loops.video/@privacyguides) channels.
+- **Inicia un canal de vídeo de derechos de privacidad** en tu plataforma de preservación de la privacidad preferida. Como ejemplo, echa un vistazo a los canales de [PeerTube](https://neat.tube/c/privacyguides/videos) y [Loops](https://loops.video/@privacyguides) de Privacy Guides.
 
-- **Design educational online or printed material** to provide information about a specific privacy issue or protections. As an example, visit this [website](https://sls.eff.org/) about street level surveillance, or this border search pocket [guide](https://www.eff.org/document/eff-border-search-pocket-guide), both developed by the Electronic Frontier Foundation (EFF).
+- **Diseña material educativo en línea o impreso** para proporcionar información sobre un problema de privacidad o protecciones específicas. Como ejemplo, visita este [sitio web](https://sls.eff.org/) sobre vigilancia a pie de calle, o esta guía de bolsillo de la EFF sobre [registros fronterizos](https://www.eff.org/document/eff-border-search-pocket-guide), ambos desarrollados por la Electronic Frontier Foundation (EFF).
 
-- **Write content to share your knowledge** about solutions to push back against Big Tech and surveillance capitalism, and encourage others to join your journey. As an example, explore this [blog](https://blog.elenarossini.com/tag/the-future-is-federated/) about joining the Fediverse written by Elena Rossini.
+- **Escribe contenido para compartir tus conocimientos** sobre soluciones para hacer frente a las grandes tecnológicas y al capitalismo de vigilancia, y anima a otros a unirse a tu camino. Como ejemplo, explora este [blog](https://blog.elenarossini.com/tag/the-future-is-federated/) sobre unirse al Fediverso escrito por Elena Rossini.
 
-- Learn about more [types of actions](https://museumofprotest.org/methods/) you can use in your privacy activist work.
+- Aprende sobre más [tipos de acciones](https://museumofprotest.org/methods/) que puedes usar en tu trabajo como activista de la privacidad.
 
 </div>
 
-## Tools that can help you to assemble and organize
+## Herramientas que pueden ayudarte a reunir y organizar
 
-Here are a few privacy-focused tools and services that can help you to organize your groups and actions:
+Aquí tienes algunas herramientas y servicios centrados en la privacidad que pueden ayudarte a organizar tus grupos y acciones:
 
 <div class="grid" markdown>
 
@@ -127,13 +129,13 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 ![CryptPad logo](../../assets/images/document-collaboration/cryptpad.svg){ align=right }
 
-**CryptPad** is a free open-source collaborative office suite that uses end-to-end encryption.
+**CryptPad** es una suite ofimática colaborativa gratuita y de código abierto que utiliza cifrado de extremo a extremo.
 
-:page_with_curl: Use it as an alternative to Google Docs!
+:page_with_curl: ¡Úsala como alternativa a Google Docs!
 
-[More info](../../document-collaboration.md#cryptpad){ .md-button .md-button--primary }
-[:octicons-home-16:](https://cryptpad.fr/){ .card-link title="Homepage" }
-[:octicons-feed-star-16:](https://www.privacyguides.org/articles/2025/02/07/cryptpad-review/){ .card-link title="Our CryptPad review" }
+[Más información](cap-49.md#cryptpad){ .md-button .md-button--primary }
+[:octicons-home-16:](https://cryptpad.fr/){ .card-link title="Página principal" }
+[:octicons-feed-star-16:](https://www.privacyguides.org/articles/2025/02/07/cryptpad-review/){ .card-link title="Nuestra reseña de CryptPad" }
 
 </div>
 
@@ -141,13 +143,13 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 ![Mastodon logo](../../assets/images/social-networks/mastodon.svg){ align=right }
 
-**Mastodon** is a free and open-source microblogging social network.
+**Mastodon** es una red social de microblogging gratuita y de código abierto.
 
-:speech_balloon: Use it as an [alternative](tip-improve-your-social-media-and-build-resilient-communities.md) to commercial social media such as *X*, *Facebook*, *Instagram*, *Threads*, *TikTok*, or *Bluesky*.
+:speech_balloon: Úsala como [alternativa](cap-62-anexo-08.md) a las redes sociales comerciales como *X*, *Facebook*, *Instagram*, *Threads*, *TikTok* o *Bluesky*.
 
-[More info](../../social-networks.md#mastodon){ .md-button .md-button--primary }
-[:octicons-home-16:](https://joinmastodon.org/){ .card-link title="Homepage" }
-[:octicons-feed-star-16:](https://www.privacyguides.org/articles/2025/07/15/mastodon-privacy-and-security/){ .card-link title="Notes on Mastodon Privacy & Security" }
+[Más información](cap-33.md#mastodon){ .md-button .md-button--primary }
+[:octicons-home-16:](https://joinmastodon.org/){ .card-link title="Página principal" }
+[:octicons-feed-star-16:](https://www.privacyguides.org/articles/2025/07/15/mastodon-privacy-and-security/){ .card-link title="Notas sobre la privacidad y seguridad de Mastodon" }
 
 </div>
 
@@ -155,12 +157,12 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 ![Element logo](../../assets/images/social-networks/element.svg){ align=right }
 
-**Element** is a free open-source client for the [Matrix](https://matrix.org/) open standard for chat-room group communication.
+**Element** es un cliente gratuito y de código abierto para el estándar abierto [Matrix](https://matrix.org/) de comunicación en salas de chat grupales.
 
-:loudspeaker: Use it as a privacy-preserving alternative to *Slack* or *Discord*.
+:loudspeaker: Úsalo como alternativa respetuosa con la privacidad a *Slack* o *Discord*.
 
-[More info](../../social-networks.md#element){ .md-button .md-button--primary }
-[:octicons-home-16:](https://element.io/){ .card-link title="Homepage" }
+[Más información](cap-33.md#element){ .md-button .md-button--primary }
+[:octicons-home-16:](https://element.io/){ .card-link title="Página principal" }
 
 </div>
 
@@ -168,11 +170,11 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 ![PeerTube logo](../../assets/images/social-networks/peertube.svg){ align=right }
 
-**PeerTube** is a free open-source video platform developed by the French nonprofit [Framasoft](https://framasoft.org/en/).
+**PeerTube** es una plataforma de vídeo gratuita y de código abierto desarrollada por la organización sin ánimo de lucro francesa [Framasoft](https://framasoft.org/en/).
 
-:video_camera: Use it to share videos with your community free from *YouTube*'s control.
+:video_camera: Úsala para compartir vídeos con tu comunidad libre del control de *YouTube*.
 
-[:octicons-home-16: Homepage](https://joinpeertube.org/){ .md-button .md-button--primary }
+[:octicons-home-16: Página principal](https://joinpeertube.org/){ .md-button .md-button--primary }
 
 </div>
 
@@ -186,42 +188,43 @@ Here are a few privacy-focused tools and services that can help you to organize 
   system: fixed;
   symbols: "🗺️" "📅" "☁️" "📂";
   suffix: "  ";
+}
 </style>
 
 <details class="info emoji-list-b" markdown>
-<summary>More Alternatives &nbsp;📗</summary>
+<summary>Más alternativas &nbsp;📗</summary>
 
-- **Maps & Navigation:** [Organic Maps](../../maps.md#organic-maps) or [OsmAnd](../../maps.md#osmand)
-- **Calendar Sync:** [Tuta](../../calendar.md#tuta) or [Proton](../../calendar.md#proton-calendar)
-- **Cloud Storage:** [Proton Drive](../../cloud.md#proton-drive), [Tresorit](../../cloud.md#tresorit), or [Peergos](../../cloud.md#peergos)
-- **File Sharing:** [OnionShare](../../file-sharing.md#onionshare), [Send](../../file-sharing.md#send), or [Syncthing](../../file-sharing.md#syncthing-p2p)
+- **Mapas y navegación:** [Organic Maps](cap-41.md#organic-maps) u [OsmAnd](cap-41.md#osmand)
+- **Sincronización de calendarios:** [Tuta](cap-46.md#tuta) o [Proton](cap-46.md#proton-calendar)
+- **Almacenamiento en la nube:** [Proton Drive](cap-36.md#proton-drive), [Tresorit](cap-36.md#tresorit) o [Peergos](cap-36.md#peergos)
+- **Compartir archivos:** [OnionShare](cap-50.md#onionshare), [Send](cap-50.md#send) o [Syncthing](cap-50.md#syncthing-p2p)
 
-More tools for community organization could include [LAUTI](https://lauti.org/) for community calendars, and [Mobilizon](https://mobilizon.org/) for events and groups. For more on better alternatives to use, you can check this [tip on why and how to migrate away from Big Tech](tip-migrate-outside-the-surveillance-ecosystem.md) for your privacy advocacy work.
+Más herramientas para la organización comunitaria podrían incluir [LAUTI](https://lauti.org/) para calendarios comunitarios, y [Mobilizon](https://mobilizon.org/) para eventos y grupos. Para más información sobre mejores alternativas que usar, puedes consultar este [consejo sobre por qué y cómo migrar fuera del ecosistema de vigilancia](cap-62-anexo-15.md) para tu trabajo de defensa de la privacidad.
 
 </details>
 
-## More resources
+## Más recursos
 
-### Leadership
+### Liderazgo
 
-- [Tips to become a good leader (*The Citizen's Handbook*)](https://citizenshandbook.org/1_08_lead.html)
+- [Consejos para convertirse en un buen líder (*The Citizen's Handbook*)](https://citizenshandbook.org/1_08_lead.html)
 
-- [Start a movement guide: Social movement building (*Activist Handbook*)](https://activisthandbook.org/organising/movement)
+- [Guía para iniciar un movimiento: construcción de movimientos sociales (*Activist Handbook*)](https://activisthandbook.org/organising/movement)
 
-- [Positive leadership: 30 must-have traits and skills (*Positive Psychology*)](https://positivepsychology.com/positive-leadership/)
+- [Liderazgo positivo: 30 rasgos y habilidades imprescindibles (*Positive Psychology*)](https://positivepsychology.com/positive-leadership/)
 
-### Campaigns and Actions
+### Campañas y acciones
 
-- [New to activism, organising and campaigning? Start here! (*The Commons Social Change Library*)](https://commonslibrary.org/new-to-activism-organising-and-campaigning-start-here/)
+- [¿Nuevo en el activismo, la organización y las campañas? ¡Empieza aquí! (*The Commons Social Change Library*)](https://commonslibrary.org/new-to-activism-organising-and-campaigning-start-here/)
 
-- [How do we begin taking action in the community (*Community Tool Box*)](https://ctb.ku.edu/en/get-started)
+- [¿Cómo empezamos a actuar en la comunidad? (*Community Tool Box*)](https://ctb.ku.edu/en/get-started)
 
-- [The methods of nonviolent action (*Museum of Protest*)](https://museumofprotest.org/methods/)
+- [Los métodos de la acción no violenta (*Museum of Protest*)](https://museumofprotest.org/methods/)
 
-- [Lobbying and advocacy: Start here (*The Commons Social Change Library*)](https://commonslibrary.org/lobbying-and-advocacy-start-here/)
+- [Lobbying y defensa: empieza aquí (*The Commons Social Change Library*)](https://commonslibrary.org/lobbying-and-advocacy-start-here/)
 
-- [Develop your activist strategy: Writing a strategy for your movement (*Activist Handbook*)](https://activisthandbook.org/strategy/develop)
+- [Desarrolla tu estrategia de activista: escribir una estrategia para tu movimiento (*Activist Handbook*)](https://activisthandbook.org/strategy/develop)
 
-- [Campaign accelerator training (*Mobilisation Lab*)](https://mobilisationlab.org/training-coaching/campaign-accelerator-training/)
+- [Formación aceleradora de campañas (*Mobilisation Lab*)](https://mobilisationlab.org/training-coaching/campaign-accelerator-training/)
 
-<button class="toolbox-tip-button-next">[Go back to toolbox index :material-toolbox:](index.md)</button>
+<button class="toolbox-tip-button-next">[Volver al índice de la caja de herramientas :material-toolbox:](cap-62.md)</button>

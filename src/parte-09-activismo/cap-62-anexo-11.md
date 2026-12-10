@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-know-your-privacy-laws.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Know Your Privacy Laws
-description: Being well-informed about the data protection regulations in your own jurisdiction can be a significant asset in your battles for better privacy rights.
+title: Conoce tus leyes de privacidad
+description: Estar bien informado sobre las regulaciones de protección de datos de tu propia jurisdicción puede ser un activo significativo en tus batallas por mejores derechos de privacidad.
 icon: fontawesome/solid/balance-scale
 cover: activism/banner-toolbox-tip-laws.webp
 ---
@@ -18,61 +19,61 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Being well-informed about the **data protection regulations** in your own jurisdiction can be a significant asset for your personal and collective battles to improve privacy, for yourself and for others.
+Estar bien informado sobre las **regulaciones de protección de datos** de tu propia jurisdicción puede ser un activo significativo para tus batallas personales y colectivas por mejorar la privacidad, para ti y para los demás.
 
-Unfortunately, many people lucky enough to live in jurisdictions benefiting from such regulations often aren't aware of them, or of how to use them.
+Lamentablemente, muchas personas lo suficientemente afortunadas de vivir en jurisdicciones que se benefician de dichas regulaciones a menudo no son conscientes de ellas, o de cómo usarlas.
 
-Here's what to look for when searching information about your local privacy laws:
+Esto es lo que debes buscar cuando investigues información sobre tus leyes de privacidad locales:
 
-## Where is the data subject
+## Dónde está el titular de los datos
 
-For most privacy regulations, legal protections will be applicable to **data subjects** who are citizens or reside in a specific region or country.
+Para la mayoría de las regulaciones de privacidad, las protecciones legales serán aplicables a los **titulares de datos** que sean ciudadanos o residan en una región o país específico.
 
 <div class="admonition info inline end" markdown>
-<p class="admonition-title">What is a data subject?</p>
+<p class="admonition-title">¿Qué es un titular de datos?</p>
 
-Different laws might use different terms for this. Sometimes, a regulation might simply refer to a *person*, an *individual*, a *consumer*, a *patient*, or a *customer*.
+Diferentes leyes pueden usar términos diferentes para esto. A veces, una regulación puede referirse simplemente a una *persona*, un *individuo*, un *consumidor*, un *paciente* o un *cliente*.
 
-Other times, the equivalent expression used will be a *data subject*.
+Otras veces, la expresión equivalente utilizada será un *titular de datos*.
 
-A data subject is simply anyone from whom personal information is collected by an organization. **Data subject** will be used as an umbrella term on this page.
+Un titular de datos es simplemente cualquier persona de la que una organización recopila información personal. **Titular de datos** se utilizará como término paraguas en esta página.
 
 </div>
 
-Contrary to what many believe, it's generally *your* local regulations that protect you, regardless of where the organization collecting your personal data is located (in addition, organizations are also subjected to their own local regulations).
+Contrariamente a lo que muchos creen, generalmente son *tus* regulaciones locales las que te protegen, independientemente de dónde esté ubicada la organización que recopila tus datos personales (además, las organizaciones también están sujetas a sus propias regulaciones locales).
 
-Organizations that meet the data subject's local privacy law criteria are legally bound to comply with the laws of each region or country where their data subjects are residing (i.e. where they are conducting business).
+Las organizaciones que cumplen los criterios de la ley de privacidad local del titular de los datos están legalmente obligadas a cumplir las leyes de cada región o país donde residen sus titulares de datos (es decir, donde realizan sus actividades).
 
-There are a lot of nuances and regional variations to this, but in general you should focus on *where* the data subject is residing.
+Hay muchos matices y variaciones regionales en esto, pero en general deberías centrarte en *dónde* reside el titular de los datos.
 
-## Finding your local regulations
+## Encontrar tus regulaciones locales
 
-If your jurisdiction is protected by one or more privacy laws, it should be relatively easy to find this information online.
+Si tu jurisdicción está protegida por una o más leyes de privacidad, debería ser relativamente fácil encontrar esta información en línea.
 
-To start your research, you can look at [Privacy Guides' DPA Directory](../legal/dpa-directory.md) and check if your region is listed there. If it is, you will see what is the main consumer privacy law for this region, and you can click on the link to learn more about it.
+Para empezar tu investigación, puedes consultar el [Directorio de DPA de Privacy Guides](cap-63.md) y comprobar si tu región está incluida allí. Si lo está, verás cuál es la principal ley de privacidad del consumidor para esta región, y puedes hacer clic en el enlace para aprender más sobre ella.
 
-If your region isn't listed in our DPA Directory, or if you are looking for another more specific privacy-related law, you should be able to find this information online simply using a [trustworthy search engine](../../search-engines.md). Look for keywords with your location (be specific about country + states/provinces/region) and "privacy laws" or "data protection regulations."
+Si tu región no está incluida en nuestro Directorio de DPA, o si buscas otra ley más específica relacionada con la privacidad, deberías poder encontrar esta información en línea simplemente usando un [motor de búsqueda de confianza](cap-30.md). Busca palabras clave con tu ubicación (sé específico sobre país + estados/provincias/región) y «leyes de privacidad» o «regulaciones de protección de datos».
 
-Always make sure to find a result that is from an official government source.
+Asegúrate siempre de encontrar un resultado que sea de una fuente gubernamental oficial.
 
 <div class="admonition warning inline end" markdown>
-<p class="admonition-title">Beware of AI-generated information!</p>
+<p class="admonition-title">¡Cuidado con la información generada por IA!</p>
 
-Be careful to research this *without* using an automated chatbot or AI-generated information. These tools can have a high error rate, and the information displayed might not be reliable. Be sure to find the official government documentation in order to get the proper *legal* information.
+Ten cuidado de investigar esto *sin* usar un chatbot automatizado o información generada por IA. Estas herramientas pueden tener una tasa de error alta, y la información mostrada podría no ser fiable. Asegúrate de encontrar la documentación oficial del gobierno para obtener la información *legal* adecuada.
 
 </div>
 
-While researching about your privacy protections, keep in mind that:
+Mientras investigas sobre tus protecciones de privacidad, ten en cuenta que:
 
-- [x] You might benefit from multiple privacy laws at once. For example, many regions have separate regulations specifically designed to protect health data, children's data, or employees' data.
+- [x] Podrías beneficiarte de múltiples leyes de privacidad a la vez. Por ejemplo, muchas regiones tienen regulaciones separadas diseñadas específicamente para proteger datos de salud, datos de menores o datos de empleados.
 
-- [x] You might benefit from protections by different government levels at once, such as federal, provincial, state level, etc. Look for them all!
+- [x] Podrías beneficiarte de protecciones de diferentes niveles gubernamentales a la vez, como federal, provincial, estatal, etc. ¡Búscalas todas!
 
-- [ ] Your region might unfortunately not be protected by any significant privacy regulations at this time. If this is the case for you: It's time to contact your local representatives and advocate for a local privacy law!
+- [ ] Tu región podría, lamentablemente, no estar protegida por ninguna regulación de privacidad significativa en este momento. Si este es tu caso: ¡es hora de contactar con tus representantes locales y abogar por una ley de privacidad local!
 
-## What to look for in a privacy law
+## Qué buscar en una ley de privacidad
 
-Once you've found the official governmental documentation describing the data protection regulation that applies to your region, read it carefully to find:
+Una vez que hayas encontrado la documentación oficial del gobierno que describe la regulación de protección de datos que se aplica a tu región, léela atentamente para encontrar:
 
 <style>
 .emoji-list-a ul {
@@ -82,30 +83,31 @@ Once you've found the official governmental documentation describing the data pr
   system: fixed;
   symbols: "👤" "🏢" "💛" "📦" "🔍" "🧑‍⚖️" "☑️";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- Who is protected by the law, and in which situations?
+- ¿Quién está protegido por la ley, y en qué situaciones?
 
-- Which types of organizations are bound to comply with the law?
+- ¿Qué tipos de organizaciones están obligadas a cumplir la ley?
 
-- What are your data subject rights? (Right to Delete? Right to Access? Right to Opt-out?)
+- ¿Cuáles son tus derechos como titular de datos? (¿Derecho de supresión? ¿Derecho de acceso? ¿Derecho de oposición?)
 
-- Does the law include special protections for specific types of sensitive data?
+- ¿Incluye la ley protecciones especiales para tipos específicos de datos sensibles?
 
-- Which types of data might be exempt from the law?
+- ¿Qué tipos de datos podrían quedar exentos de la ley?
 
-- Which entity is responsible for enforcing the law?
+- ¿Qué entidad es responsable de hacer cumplir la ley?
 
-- What is the process to file a complaint?
+- ¿Cuál es el proceso para presentar una reclamación?
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Directory of comprehensive consumer privacy laws worldwide (*Privacy Guides*)](../legal/dpa-directory.md)
+- [Directorio de leyes integrales de privacidad del consumidor en todo el mundo (*Privacy Guides*)](cap-63.md)
 
-- [Map of data protection and privacy legislation worldwide (*UN Trade and Development*)](https://unctad.org/page/data-protection-and-privacy-legislation-worldwide)
+- [Mapa de la legislación de protección de datos y privacidad en todo el mundo (*ONU Comercio y Desarrollo*)](https://unctad.org/page/data-protection-and-privacy-legislation-worldwide)
 
-- [The future of privacy: How governments shape your digital life (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/02/03/the-future-of-privacy/)
+- [El futuro de la privacidad: cómo los gobiernos dan forma a tu vida digital (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/02/03/the-future-of-privacy/)

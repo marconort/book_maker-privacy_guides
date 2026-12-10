@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-keep-your-posts-and-community-inclusive.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Keep Your Posts and Community Inclusive
-description: Inclusivity is essential to grow our privacy movement. If we want privacy rights to succeed, we must build communities where everyone feels safe and welcomed.
+title: Mantén tus publicaciones y tu comunidad inclusivos
+description: La inclusividad es esencial para hacer crecer nuestro movimiento de privacidad. Si queremos que los derechos de privacidad tengan éxito, debemos construir comunidades donde todo el mundo se sienta seguro y bienvenido.
 icon: fontawesome/solid/heart-circle-plus
 cover: activism/banner-toolbox-tip-inclusivity.webp
 ---
@@ -18,41 +19,41 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-**Inclusivity** is not only the right thing to do, it's also essential to grow our movement. If we want privacy rights to succeed, it's imperative that we build communities where *everyone* feels safe and welcomed, regardless of who they are or where they come from.
+La **inclusividad** no es solo lo correcto, también es esencial para hacer crecer nuestro movimiento. Si queremos que los derechos de privacidad tengan éxito, es imperativo que construyamos comunidades donde *todos* se sientan seguros y bienvenidos, independientemente de quiénes sean o de dónde vengan.
 
-Here's how you can keep your communications and communities inclusive:
+Así es como puedes mantener tus comunicaciones y tus comunidades inclusivas:
 
-## Why you need communities that are diverse and inclusive
+## Por qué necesitas comunidades diversas e inclusivas
 
-In privacy, **diversity** is an incredible strength, a necessity even. When people with different lived experiences, identities, localities, specialties, and mentalities join our group, we benefit from a broader perspective as a whole.
+En privacidad, la **diversidad** es una fortaleza increíble, una necesidad incluso. Cuando personas con diferentes experiencias vividas, identidades, localidades, especialidades y mentalidades se unen a nuestro grupo, nos beneficiamos de una perspectiva más amplia en conjunto.
 
-Having a broad perspective is essential to understand the scope and impact of privacy issues, as well as the actionable solutions for diverse situations.
+Tener una perspectiva amplia es esencial para comprender el alcance y el impacto de los problemas de privacidad, así como las soluciones accionables para situaciones diversas.
 
-When people with different lived experiences and identities join our group, it expands our understanding of numerous [threat models](../../basics/threat-modeling.md), and allows us to adapt our message in ways that will be more inclusive.
+Cuando personas con diferentes experiencias vividas e identidades se unen a nuestro grupo, amplía nuestra comprensión de numerosos [modelos de amenazas](cap-02.md), y nos permite adaptar nuestro mensaje de formas que serán más inclusivas.
 
-When people from different localities join our group, this helps us to regionalize our content and communication to make it accessible to people all around the world, and expand our network. And when people with different mentalities join our group, it helps us to reach out to people with different ways of thinking more easily.
+Cuando personas de diferentes localidades se unen a nuestro grupo, esto nos ayuda a regionalizar nuestro contenido y nuestra comunicación para hacerlos accesibles a personas de todo el mundo, y a ampliar nuestra red. Y cuando personas con diferentes mentalidades se unen a nuestro grupo, nos ayuda a llegar más fácilmente a personas con diferentes formas de pensar.
 
-==The more diverse is a team, the more resources it has to understand and support a diverse population of people== interested (or potentially interested) in privacy rights.
+==Cuanto más diverso es un equipo, más recursos tiene para entender y apoyar a una población diversa de personas== interesadas (o potencialmente interesadas) en los derechos de privacidad.
 
-Inclusivity allows diversity to thrive, and diversity will make it easier for your group to be inclusive.
+La inclusividad permite que la diversidad prospere, y la diversidad hará que a tu grupo le resulte más fácil ser inclusivo.
 
-Of course, for all those benefits to happen, it's crucial that [group leaders](tip-level-up-assemble-and-organize.md) be good listeners, and actively nurture diversity and inclusivity.
+Por supuesto, para que todos esos beneficios ocurran, es crucial que los [líderes del grupo](cap-62-anexo-12.md) sean buenos oyentes, y fomenten activamente la diversidad y la inclusividad.
 
-## Beware of gatekeeping
+## Cuidado con el gatekeeping
 
-**Gatekeeping** is sadly a common social phenomenon in niche communities, especially in tech communities.
+El **gatekeeping** es lamentablemente un fenómeno social común en las comunidades de nicho, especialmente en las comunidades tecnológicas.
 
-Gatekeeping happens when a group tend to restrict who can join it, or who gets opportunities within it. It can be done maliciously to exclude marginalized people, or inadvertently when it emerges from unconscious biases.
+El gatekeeping ocurre cuando un grupo tiende a restringir quién puede unirse a él, o quién obtiene oportunidades dentro de él. Puede hacerse maliciosamente para excluir a personas marginadas, o de forma inadvertida cuando surge de prejuicios inconscientes.
 
-Many of us have had experiences where we felt excluded from other social groups where our privacy values weren't understood. Once we finally find a group that makes us feel like we belong, it's easy to quickly occupy the whole space and forget that newcomers might feel pushed aside if we do not actively try to include them.
+Muchos hemos tenido experiencias en las que nos sentimos excluidos de otros grupos sociales donde nuestros valores de privacidad no eran comprendidos. Una vez que finalmente encontramos un grupo que nos hace sentir que pertenecemos, es fácil ocupar rápidamente todo el espacio y olvidar que los recién llegados pueden sentirse desplazados si no tratamos activamente de incluirlos.
 
-Sometimes, gatekeeping happens unconsciously when we get overexcited about our own space, and when we tend to only communicate with the people we already know, or who look or sound like us.
+A veces, el gatekeeping ocurre inconscientemente cuando nos emocionamos demasiado con nuestro propio espacio, y cuando tendemos a comunicarnos solo con las personas que ya conocemos, o que se parecen o suenan como nosotros.
 
-To counter this bias, we must actively and continuously examine our own behaviors, and make sure to course correct to leave the doors of our communities opened, and welcoming to all. This isn't always an easy thing to do, but it's critical for our movement to grow.
+Para contrarrestar este sesgo, debemos examinar activa y continuamente nuestros propios comportamientos, y asegurarnos de corregir el rumbo para dejar las puertas de nuestras comunidades abiertas, y acogedoras para todos. No siempre es fácil de hacer, pero es fundamental para que nuestro movimiento crezca.
 
-## What can help keep your community inclusive
+## Qué puede ayudar a mantener tu comunidad inclusiva
 
-There are many things you can do to keep your community inclusive and diverse. Here are a few easy tips you can start implementing right now in your privacy advocacy practice, to make more people feel safe and welcomed:
+Hay muchas cosas que puedes hacer para mantener tu comunidad inclusiva y diversa. Aquí tienes algunos consejos sencillos que puedes empezar a implementar ahora mismo en tu práctica de defensa de la privacidad, para que más personas se sientan seguras y bienvenidas:
 
 <style>
 .emoji-list-a ul {
@@ -62,42 +63,43 @@ There are many things you can do to keep your community inclusive and diverse. H
   system: fixed;
   symbols: "🗣️" "👤" "🏷️" "🏳️‍🌈" "👍" "♿️" "💛" "📆" "🙌" "⛔️" "💬";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- **Keep your language inclusive:** Make sure to keep the door wide open in your communications. Be mindful of the language you use to make newcomers from all origins feel like they could belong in your community. Limit the use of technical jargon, regionalisms, and unnecessarily gendered language.
+- **Mantén tu lenguaje inclusivo:** Asegúrate de mantener la puerta completamente abierta en tus comunicaciones. Sé consciente del lenguaje que usas para que los recién llegados de todos los orígenes sientan que podrían pertenecer a tu comunidad. Limita el uso de jerga técnica, regionalismos y lenguaje innecesariamente genderizado.
 
-- **Listen to others:** Listen to people with experiences and identities different from yours, and try to genuinely understand their perspectives. If they don't feel safe sharing, make sure the space is safe enough for them to do so. Regularly reach out to them to ask questions, while not pressuring them to give answers if they prefer not to.
+- **Escucha a los demás:** Escucha a personas con experiencias e identidades diferentes a las tuyas, e intenta comprender genuinamente sus perspectivas. Si no se sienten seguras compartiendo, asegúrate de que el espacio sea lo suficientemente seguro para que puedan hacerlo. Comunícate regularmente con ellas para hacerles preguntas, sin presionarlas para que den respuestas si prefieren no hacerlo.
 
-- **Ask people their preferred name(s):** Always ask people how they want something attributed to them (or not), and what their preferred public name is before publishing it anywhere. Never assume someone is comfortable sharing their legal name publicly, and never assume someone is comfortable using publicly the name they use privately. This is doubly important for any transgender or gender diverse persons, but it's also true for anyone who might have privacy concerns. Always ask for consent first.
+- **Pregunta a la gente su(s) nombre(s) preferido(s):** Pregunta siempre a las personas cómo quieren que se les atribuya algo (o no), y cuál es su nombre público preferido antes de publicarlo en cualquier sitio. Nunca asumas que alguien se siente cómodo compartiendo públicamente su nombre legal, y nunca asumas que alguien se siente cómodo usando públicamente el nombre que usa en privado. Esto es doblemente importante para cualquier persona transgénero o de diversidad de género, pero también es cierto para cualquier persona que pueda tener preocupaciones de privacidad. Pide siempre el consentimiento primero.
 
-- **Normalize the use of pronouns:** If you are in a leadership position, it's especially important to lead by example and display your preferred pronouns in your social media profiles, email signatures, and other relevant contexts. Encourage everyone on your team or in your group to do the same. This helps to normalize the practice, and makes a clear statement that your community is inclusive and welcoming to transgender and gender diverse people.
+- **Normaliza el uso de pronombres:** Si estás en una posición de liderazgo, es especialmente importante dar ejemplo y mostrar tus pronombres preferidos en tus perfiles de redes sociales, firmas de correo electrónico y otros contextos relevantes. Anima a todos en tu equipo o en tu grupo a hacer lo mismo. Esto ayuda a normalizar la práctica, y hace una declaración clara de que tu comunidad es inclusiva y acogedora para las personas transgénero y de diversidad de género.
 
-- **Give credit:** Make sure to appropriately [give credit](tip-give-credit-where-credit-is-due.md) where credit is due, and make people feel supported and seen. Recognition and appreciation are fundamental to inclusion.
+- **Da crédito:** Asegúrate de [dar crédito](cap-62-anexo-07.md) adecuadamente donde se debe, y haz que la gente se sienta apoyada y vista. El reconocimiento y el aprecio son fundamentales para la inclusión.
 
-- **Prioritize accessibility:** [Accessibility](tip-be-mindful-of-accessibility.md) should never be an afterthought, it should be designed in your content and events right from the start. Make sure that your website or software follows [accessibility standards](https://www.w3.org/WAI/standards-guidelines/wcag/), uses [alt text](https://webaim.org/techniques/alttext/) everywhere you can, and ensure that your [in-person events](https://parkpeople.ca/make-your-event-accessible-and-inclusive/) are accessible and enjoyable for everyone. Reach out to people experiencing disabilities to ask how you could improve accessibility for your content and events.
+- **Prioriza la accesibilidad:** La [accesibilidad](cap-62-anexo-02.md) nunca debería ser una idea tardía, debería estar diseñada en tu contenido y tus eventos desde el principio. Asegúrate de que tu sitio web o software siga los [estándares de accesibilidad](https://www.w3.org/WAI/standards-guidelines/wcag/), use [texto alternativo](https://webaim.org/techniques/alttext/) donde puedas, y asegúrate de que tus [eventos presenciales](https://parkpeople.ca/make-your-event-accessible-and-inclusive/) sean accesibles y agradables para todos. Ponte en contacto con personas con discapacidades para preguntarles cómo podrías mejorar la accesibilidad de tu contenido y tus eventos.
 
-- **Moderate your community:** To keep your spaces inclusive, it's important to remove bad actors promptly. This is critical if you host a platform where people exchange together such as a forum, but it's also true for replies to your social media posts, your Signal groups, or your in-person gatherings. Whenever you become aware of a reply or answer that is abusive or bigoted, make sure to intervene quickly. If you neglect to moderate the community you are responsible for adequately, marginalized people targeted by these attacks will leave your community, and bad actors will prosper and multiply.
+- **Modera tu comunidad:** Para mantener tus espacios inclusivos, es importante eliminar con prontitud a los malos actores. Esto es fundamental si gestionas una plataforma donde la gente intercambia junta como un foro, pero también es cierto para las respuestas a tus publicaciones en redes sociales, tus grupos de Signal o tus reuniones presenciales. Siempre que tengas conocimiento de una respuesta o comentario abusivo o sectario, asegúrate de intervenir rápidamente. Si descuidas moderar adecuadamente la comunidad de la que eres responsable, las personas marginadas objeto de estos ataques dejarán tu comunidad, y los malos actores prosperarán y se multiplicarán.
 
-- **Observe special days:** Make sure that your group observes or celebrates special days that are relevant to members in your community. For example, people might have different religious celebrations that are important to them. Make sure you mention these celebrations, and give your members the time they need to observe them. Celebrating special days and months such as Pride Month, Black History Month, National Day for Truth and Reconciliation, and International Women's Day are also important events to acknowledge in your community.
+- **Observa días especiales:** Asegúrate de que tu grupo observe o celebre los días especiales que sean relevantes para los miembros de tu comunidad. Por ejemplo, la gente puede tener diferentes celebraciones religiosas que son importantes para ellos. Asegúrate de mencionar estas celebraciones, y da a tus miembros el tiempo que necesiten para observarlas. Celebrar días y meses especiales como el Mes del Orgullo, el Mes de la Historia Afroamericana, el Día Nacional de la Verdad y la Reconciliación y el Día Internacional de la Mujer también son eventos importantes que reconocer en tu comunidad.
 
-- **Representation:** Pay special attention to the diversity of representation within your group, especially for people in positions of power. For your community to be inclusive, it's important for members to see that diverse people can access leadership, and to feel like your community leaders are aware of a diversity of experiences.
+- **Representación:** Presta especial atención a la diversidad de representación dentro de tu grupo, especialmente para las personas en posiciones de poder. Para que tu comunidad sea inclusiva, es importante que los miembros vean que personas diversas pueden acceder al liderazgo, y que sientan que los líderes de tu comunidad son conscientes de una diversidad de experiencias.
 
-- **Be mindful of invisible barriers:** If you find your community to be quite homogeneous, take the time to think about what might keep people from different identities and origins to join your group. Perhaps there are some invisible barriers that you could identify and reduce, in order to make your group more inclusive and welcoming. If there are already a few members with diverse identities in your group, try to reach out to them for feedback on ways to improve inclusivity in your community.
+- **Sé consciente de las barreras invisibles:** Si descubres que tu comunidad es bastante homogénea, tómate el tiempo de pensar qué podría impedir que personas de diferentes identidades y orígenes se unan a tu grupo. Quizás haya algunas barreras invisibles que podrías identificar y reducir, para hacer tu grupo más inclusivo y acogedor. Si ya hay algunos miembros con identidades diversas en tu grupo, intenta contactar con ellos para pedirles comentarios sobre formas de mejorar la inclusividad en tu comunidad.
 
-- **Ask for feedback:** Regularly ask the members of your community and people from diverse groups what you could do to improve inclusivity. Genuinely listen, and be careful not to answer defensively if you receive negative criticism. Stay open and keep in mind that constructive feedback is important to make your group more inclusive and more diverse.
+- **Pide comentarios:** Pregunta regularmente a los miembros de tu comunidad y a personas de grupos diversos qué podrías hacer para mejorar la inclusividad. Escucha genuinamente, y ten cuidado de no responder a la defensiva si recibes críticas negativas. Mantente abierto y ten en cuenta que los comentarios constructivos son importantes para hacer tu grupo más inclusivo y más diverso.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Justice, diversity, and inclusion: Start here guide (*The Commons Social Change Library*)](https://commonslibrary.org/diversity-inclusion-start-here/)
+- [Justicia, diversidad e inclusión: guía para empezar (*The Commons Social Change Library*)](https://commonslibrary.org/diversity-inclusion-start-here/)
 
-- [Do better and win bigger by taking on marginalisation (*Mobilisation Lab*)](https://mobilisationlab.org/resources/taking-on-marginalisation/)
+- [Hazlo mejor y gana más abordando la marginación (*Mobilisation Lab*)](https://mobilisationlab.org/resources/taking-on-marginalisation/)
 
-- [Navigating differences in identity, ideology, and experience (*Museum of Protest*)](https://museumofprotest.org/guides/guide-navigating-differences/)
+- [Navegar las diferencias de identidad, ideología y experiencia (*Museum of Protest*)](https://museumofprotest.org/guides/guide-navigating-differences/)
 
-- [How to make your social justice event accessible (*The Commons Social Change Library*)](https://commonslibrary.org/how-to-make-your-social-justice-event-accessible/)
+- [Cómo hacer que tu evento de justicia social sea accesible (*The Commons Social Change Library*)](https://commonslibrary.org/how-to-make-your-social-justice-event-accessible/)
 
-- [Diversity, equity, and inclusion resources and tools (*Nonprofit Learning Lab*)](https://www.nonprofitlearninglab.org/dei)
+- [Recursos y herramientas de diversidad, equidad e inclusión (*Nonprofit Learning Lab*)](https://www.nonprofitlearninglab.org/dei)

@@ -6,6 +6,9 @@ on:
     - cron: "0 6 * * 1"
   workflow_dispatch: # Ejecución manual
 
+permissions:
+  contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -17,16 +20,29 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Instalar dependencias del build
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc poppler-utils \
+            libglib2.0-0 libpango-1.0-0 libpangocairo-1.0-0 libcairo2 libgdk-pixbuf-2.0-0
+          pip install pypandoc-binary mkdocs-material weasyprint pypdf pillow
+
       - name: Descargar upstream
         run: python scripts/fetch_upstream.py
 
-      - name: Detectar cambios
+      - name: Detectar cambios y marcar capítulos afectados
         run: python scripts/diff_content.py
 
-      - name: Commit del informe de cambios
+      - name: Regenerar el libro (PDF, EPUB, HTML, Markdown)
+        run: python scripts/build_book.py --format all
+
+      - name: Validar antes de publicar
+        run: python scripts/validate.py
+
+      - name: Commit del informe de cambios y capítulos marcados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add changelog/
-          git diff --staged --quiet || git commit -m "chore: actualizar informe de cambios upstream"
+          git add changelog/ src/
+          git diff --staged --quiet || git commit -m "chore: sync upstream — informe de cambios y capítulos marcados [skip ci]"
           git push

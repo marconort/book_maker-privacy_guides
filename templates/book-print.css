@@ -1,59 +1,39 @@
-/* Privacy Handbook — edición impresa tradicional (serif, justificada, márgenes amplios, índice con páginas) */
+/* Privacy Handbook — edición impresa tradicional A5
+   (Cambria/serif, justificada, lomo, índice con páginas, enlaces como notas a pie) */
 
 :root {
   --ink: #111111;
-  --accent: #222222;
   --muted: #555555;
   --rule: #999999;
   --code-bg: #f5f5f5;
+  --serif: "Cambria", "Caladea", "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
 }
 
-/* ---------- Página: A4 con margen de encuadernación ---------- */
+/* ---------- Página A5 con margen de encuadernación ---------- */
 @page {
-  size: A4;
-  margin: 2.8cm 2.2cm 2.6cm 3.2cm; /* sup / der / inf / izq (izq = lomo en página derecha) */
+  size: A5;
+  margin: 1.9cm 1.5cm 1.9cm 2.1cm; /* sup / der / inf / izq (izq = lomo en página impar) */
   @bottom-center {
     content: counter(page);
-    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
-    font-size: 9pt;
+    font-family: var(--serif);
+    font-size: 8.5pt;
     color: var(--muted);
   }
   @top-center {
     content: string(chaptertitle);
-    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
-    font-size: 8.5pt;
-    font-style: italic;
+    font-family: var(--serif);
+    font-size: 8pt;
     color: var(--muted);
   }
 }
 @page :left {
-  margin-left: 2.2cm;
-  margin-right: 3.2cm; /* lomo a la derecha en páginas pares */
-  @top-center {
-    content: counter(page);
-    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
-    font-size: 9pt;
-    color: var(--muted);
-  }
-  @bottom-center { content: string(chaptertitle); font-style: italic; font-size: 8.5pt; color: var(--muted); }
-}
-@page :right {
-  @top-center {
-    content: counter(page);
-    font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
-    font-size: 9pt;
-    color: var(--muted);
-  }
-  @bottom-center { content: string(chaptertitle); font-style: italic; font-size: 8.5pt; color: var(--muted); }
+  margin-left: 1.5cm;
+  margin-right: 2.1cm; /* lomo a la derecha en páginas pares */
 }
 
 @page prelim {
   @bottom-center { content: counter(page, lower-roman); }
   @top-center { content: none; }
-}
-@page :left.prelim, @page prelim:left {
-  @top-center { content: counter(page, lower-roman); }
-  @bottom-center { content: none; }
 }
 
 @page portada {
@@ -64,9 +44,9 @@
 
 /* ---------- Tipografía base ---------- */
 html {
-  font-family: "Liberation Serif", "Noto Serif", "DejaVu Serif", serif;
-  font-size: 11pt;
-  line-height: 1.5;
+  font-family: var(--serif);
+  font-size: 10.5pt;
+  line-height: 1.45;
   color: var(--ink);
 }
 body {
@@ -78,25 +58,31 @@ body {
   orphans: 3;
   widows: 3;
 }
-p { margin: 0 0 0.55em 0; text-indent: 1.4em; }
-p + p { text-indent: 1.4em; }
+p { margin: 0 0 0.5em 0; text-indent: 1.3em; }
+
+/* Primer párrafo sin sangría tras títulos y bloques */
+h1 + p, h2 + p, h3 + p, h4 + p,
+.admonition + p, .details + p, pre + p, table + p,
+blockquote + p, ul + p, ol + p, hr + p, figure + p {
+  text-indent: 0;
+}
 
 /* ---------- Portada ---------- */
 header#title-block-header {
   page: portada;
   page-break-after: always;
   text-align: center;
-  padding-top: 30%;
+  padding-top: 26%;
 }
 header#title-block-header h1.title {
-  font-size: 34pt;
+  font-size: 28pt;
   font-variant: small-caps;
   letter-spacing: 0.04em;
   color: var(--ink);
   margin-bottom: 0.5em;
 }
 header#title-block-header h2.subtitle {
-  font-size: 15pt;
+  font-size: 12.5pt;
   font-weight: normal;
   font-style: italic;
   color: var(--muted);
@@ -104,58 +90,57 @@ header#title-block-header h2.subtitle {
 }
 header#title-block-header p.author,
 header#title-block-header p.date {
-  font-size: 11.5pt;
+  font-size: 10.5pt;
   color: var(--ink);
 }
 
 /* ---------- Jerarquía de títulos ---------- */
 h1 {
-  font-size: 19pt;
+  font-size: 16pt;
   font-variant: small-caps;
   letter-spacing: 0.03em;
   color: var(--ink);
   text-align: center;
-  border-bottom: none;
-  margin: 0 0 1em 0;
+  margin: 0 0 0.9em 0;
 }
 h1[id^="parte-"] {
   page-break-before: always;
   string-set: chaptertitle "";
-  font-size: 26pt;
+  font-size: 21pt;
   text-align: center;
-  padding-top: 32%;
+  padding-top: 30%;
 }
 h1[id^="cap-"], h1[id^="back-"] {
   page-break-before: always;
   string-set: chaptertitle content();
   margin-top: 0;
-  padding-top: 1.5cm;
+  padding-top: 1.2cm;
 }
 h1[id^="front-"] {
   page: prelim;
   page-break-before: always;
 }
 h2 {
-  font-size: 14pt;
+  font-size: 12.5pt;
   font-variant: small-caps;
   color: var(--ink);
   text-align: left;
-  margin: 1.5em 0 0.6em 0;
+  margin: 1.3em 0 0.5em 0;
   page-break-after: avoid;
 }
 h3 {
-  font-size: 12pt;
+  font-size: 11pt;
   font-style: italic;
   color: var(--ink);
   text-align: left;
-  margin: 1.2em 0 0.4em 0;
+  margin: 1.1em 0 0.4em 0;
   page-break-after: avoid;
 }
 h4 {
-  font-size: 11pt;
+  font-size: 10.5pt;
   font-weight: bold;
   text-align: left;
-  margin: 1em 0 0.3em 0;
+  margin: 0.9em 0 0.3em 0;
   page-break-after: avoid;
 }
 
@@ -164,35 +149,78 @@ nav#TOC, #TOC {
   page: prelim;
   page-break-after: always;
   text-align: left;
+  font-size: 9.5pt;
 }
 nav#TOC h1, #TOC h1 {
   text-align: center;
   font-variant: small-caps;
 }
-nav#TOC ul { list-style: none; padding-left: 1.2em; }
+nav#TOC ul { list-style: none; padding-left: 1.1em; }
 nav#TOC > ul { padding-left: 0; }
-nav#TOC li { margin: 0.15em 0; }
+nav#TOC li { margin: 0.12em 0; padding-left: 0; position: static; }
+nav#TOC li::before { content: none; }
 nav#TOC a {
   color: var(--ink);
   text-decoration: none;
   display: block;
 }
-nav#TOC > ul > li > a { font-variant: small-caps; font-size: 11.5pt; }
+nav#TOC > ul > li > a { font-variant: small-caps; font-size: 10.5pt; }
 nav#TOC a::after {
   content: leader('.') " " target-counter(attr(href url), page);
   color: var(--ink);
+}
+
+/* ---------- Viñetas de impresión (explícitas, sin depender de la fuente) ---------- */
+ul, ol { margin: 0.3em 0 0.7em 0; padding-left: 0; }
+ul { list-style: none; }
+ul li {
+  position: relative;
+  padding-left: 1.3em;
+  margin: 0.18em 0;
+  text-indent: 0;
+}
+ul li::before {
+  content: "\2022"; /* ● punto redondo sólido */
+  position: absolute;
+  left: 0.15em;
+}
+ul ul li::before { content: "\2013"; }  /* – guion medio */
+ul ul ul li::before { content: "\00B7"; } /* · punto medio */
+ol { list-style: decimal; padding-left: 1.6em; }
+ol li { margin: 0.18em 0; text-indent: 0; }
+ol ol { list-style: lower-alpha; }
+
+/* ---------- Enlaces: el texto en línea, la URL como nota a pie ---------- */
+a { color: var(--ink); text-decoration: none; }
+.fn {
+  float: footnote;
+  font-size: 7pt;
+  line-height: 1.25;
+  color: var(--ink);
+}
+::footnote-call {
+  content: counter(footnote);
+  font-size: 6.5pt;
+  vertical-align: super;
+  line-height: 0;
+}
+::footnote-marker {
+  content: counter(footnote) ".\2002";
+  font-size: 7pt;
 }
 
 /* ---------- Admonitions estilo libro clásico ---------- */
 .admonition {
   border: 1px solid var(--rule);
   background: none;
-  padding: 0.5em 1em;
-  margin: 1em 0;
+  padding: 0.45em 0.9em;
+  margin: 0.9em 0;
   page-break-inside: avoid;
   border-radius: 0;
+  text-align: justify;
 }
-.admonition p:first-child { margin-top: 0; }
+.admonition p { text-indent: 1.3em; }
+.admonition p:first-child { margin-top: 0; text-indent: 0; }
 .admonition p:last-child { margin-bottom: 0; }
 .admonition > p:first-child::before {
   font-variant: small-caps;
@@ -206,28 +234,30 @@ nav#TOC a::after {
 .admonition.tip > p:first-child::before { content: "Consejo. "; }
 .admonition.example > p:first-child::before { content: "Ejemplo. "; }
 .admonition.quote > p:first-child::before { content: ""; }
-.admonition.quote { border: none; font-style: italic; padding-left: 1.5em; }
+.admonition.quote { border: none; font-style: italic; padding-left: 1.2em; }
 
+/* Logos dentro de admonitions: reducidos para A5 */
 .admonition img {
-  max-height: 2cm;
-  max-width: 25%;
+  max-height: 1.2cm;
+  max-width: 22%;
   float: right;
-  margin-left: 1em;
+  margin-left: 0.8em;
 }
 
 /* ---------- Details ---------- */
 .details {
   border: 1px solid var(--rule);
-  padding: 0.4em 1em;
-  margin: 0.8em 0;
+  padding: 0.35em 0.9em;
+  margin: 0.7em 0;
   page-break-inside: avoid;
+  text-align: justify;
 }
-.details > p:first-child { font-variant: small-caps; font-weight: bold; }
+.details > p:first-child { font-variant: small-caps; font-weight: bold; text-indent: 0; }
 
 /* ---------- Código ---------- */
 pre, code {
   font-family: "DejaVu Sans Mono", monospace;
-  font-size: 8.5pt;
+  font-size: 7.5pt;
 }
 code {
   background: var(--code-bg);
@@ -236,7 +266,7 @@ code {
 pre {
   background: var(--code-bg);
   border: 1px solid var(--rule);
-  padding: 0.7em 0.9em;
+  padding: 0.6em 0.8em;
   overflow-x: auto;
   page-break-inside: avoid;
   text-align: left;
@@ -247,8 +277,8 @@ pre code { background: none; padding: 0; }
 table {
   border-collapse: collapse;
   width: 100%;
-  font-size: 9pt;
-  margin: 1em 0;
+  font-size: 8.5pt;
+  margin: 0.9em 0;
   text-align: left;
 }
 table thead {
@@ -258,29 +288,24 @@ table thead {
 table tbody { border-bottom: 1.5pt solid var(--ink); }
 th, td {
   border: none;
-  padding: 0.3em 0.6em 0.3em 0;
+  padding: 0.28em 0.5em 0.28em 0;
   text-align: left;
   vertical-align: top;
 }
 thead th { font-variant: small-caps; }
 tr { page-break-inside: avoid; }
 
-/* ---------- Imágenes ---------- */
+/* ---------- Imágenes: tamaño reducido según el tipo ---------- */
 img {
   max-width: 100%;
-  max-height: 8cm;
+  max-height: 5.5cm; /* figuras e ilustraciones generales */
 }
-p img { display: block; margin: 0.8em auto; }
+p img { display: block; margin: 0.7em auto; }
 
-/* ---------- Enlaces ---------- */
-a { color: var(--ink); text-decoration: underline; }
-
-/* ---------- Listas y citas ---------- */
-ul, ol { margin: 0.4em 0 0.8em 0; padding-left: 1.6em; }
-li { margin: 0.15em 0; }
+/* ---------- Citas ---------- */
 blockquote {
   border-left: none;
-  margin: 0.8em 1.5em;
+  margin: 0.7em 1.3em;
   padding-left: 0;
   font-style: italic;
   color: var(--ink);
@@ -288,6 +313,6 @@ blockquote {
 hr {
   border: none;
   border-top: 0.75pt solid var(--rule);
-  margin: 2em 0;
+  margin: 1.6em 0;
 }
-.small { font-size: 9pt; color: var(--muted); }
+.small { font-size: 8.5pt; color: var(--muted); }

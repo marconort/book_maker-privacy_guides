@@ -15,6 +15,7 @@ Uso:
 """
 
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -70,21 +71,36 @@ def build_pdf() -> None:
 
 
 def build_pdf_print() -> None:
+    """Edición impresa A5: pandoc -> HTML -> enlaces externos como notas a pie -> WeasyPrint."""
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    run([
-        "pandoc", BUILD / "book.md",
+    title = "Manual de privacidad"
+    subtitle = "Guía práctica de anonimato y seguridad digital"
+    html = subprocess.run([
+        "pandoc", str(BUILD / "book.md"),
         "--standalone",
         "--toc", "--toc-depth=2",
         "--css", "templates/book-print.css",
         "--resource-path", f"{ROOT}:{BUILD}",
-        "--metadata", f"title={TITLE}",
-        "--metadata", f"subtitle={SUBTITLE}",
+        "--metadata", f"title={title}",
+        "--metadata", f"subtitle={subtitle}",
         "--metadata", f"author={AUTHOR}",
         "--metadata", f"date={DATE}",
         "--metadata", "lang=es",
         "--metadata", "rights=CC BY-SA 4.0",
-        "--pdf-engine=weasyprint",
-        "-o", OUTPUT / "privacy-handbook-print.pdf",
+        "-t", "html",
+    ], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    # WeasyPrint no admite float:footnote en pseudo-elementos: se inyecta un span
+    # tras cada enlace externo para que la URL aparezca como nota a pie de página.
+    html = re.sub(
+        r'<a href="(https?://[^"]+)">(.*?)</a>',
+        r'<a href="\1">\2</a><span class="fn">\1</span>',
+        html,
+    )
+    html_path = BUILD / "book-print.html"
+    html_path.write_text(html, encoding="utf-8")
+    run([
+        "weasyprint", str(html_path), str(OUTPUT / "privacy-handbook-print.pdf"),
+        "--base-url", str(ROOT),
     ])
     print("✅ PDF edición impresa: output/privacy-handbook-print.pdf")
 

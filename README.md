@@ -38,15 +38,24 @@ validation/   Informes de control de calidad
 ## Uso rápido
 
 ```bash
-# Descargar/actualizar fuente upstream
-python scripts/fetch_upstream.py
+# Generar el libro (PDF + EPUB + HTML + Markdown)
+python scripts/build_book.py --format all
 
-# Detectar cambios respecto a la versión anterior
-python scripts/diff_content.py
-
-# Validar calidad del contenido en src/
+# Validar antes de publicar
 python scripts/validate.py
 
-# Generar el libro (PDF + EPUB + HTML)
-python scripts/build_book.py --format all
+# Actualizar desde upstream (local)
+python scripts/fetch_upstream.py   # descarga privacyguides.org → upstream/
+python scripts/diff_content.py      # detecta cambios y marca capítulos en src/
 ```
+
+## Automatización de actualización
+
+El workflow `.github/workflows/update.yml` se ejecuta cada lunes (y manualmente desde la pestaña *Actions*):
+
+1. `fetch_upstream.py` descarga el último `main` de privacyguides.org y registra el commit en `changelog/upstream-version.txt`.
+2. `diff_content.py` compara con la versión anterior, genera `changelog/last-diff.md` y marca los capítulos afectados en `src/` como `estado: pendiente-actualizar`.
+3. `build_book.py` regenera los cuatro formatos y `validate.py` verifica la calidad.
+4. Se hace commit automático del informe y de los capítulos marcados.
+
+Para aplicar una actualización: revisa los capítulos marcados, re-tradúcelos, pasa su frontmatter a `estado: traducido` con el nuevo `ultima-sync`, y regenera.

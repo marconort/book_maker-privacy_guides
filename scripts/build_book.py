@@ -50,22 +50,38 @@ def prepare() -> None:
     print(f"   build/book.md ({book.stat().st_size} bytes), {len(list(docs.rglob('*.md')))} páginas")
 
 
+def strip_literal_fences(html: str) -> str:
+    """Elimina párrafos <p>::: ...</p> que pandoc no pudo parsear como divs."""
+    return re.sub(r"(?s)<p>:::.*?</p>\n?", "", html)
+
+
+def pandoc_to_html(css: str | None, meta: list[tuple[str, str]]) -> str:
+    cmd = [
+        "pandoc", str(BUILD / "book.md"),
+        "--standalone", "--toc", "--toc-depth=2",
+        "--resource-path", f"{ROOT}:{BUILD}",
+        "--metadata", "lang=es",
+        "-t", "html",
+    ]
+    if css:
+        cmd += ["--css", css]
+    for k, v in meta:
+        cmd += ["--metadata", f"{k}={v}"]
+    html = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return strip_literal_fences(html)
+
+
 def build_pdf() -> None:
     OUTPUT.mkdir(parents=True, exist_ok=True)
+    html = pandoc_to_html("templates/book.css", [
+        ("title", TITLE), ("subtitle", SUBTITLE), ("author", AUTHOR),
+        ("date", DATE), ("rights", "CC BY-SA 4.0"),
+    ])
+    html_path = BUILD / "book.html"
+    html_path.write_text(html, encoding="utf-8")
     run([
-        "pandoc", BUILD / "book.md",
-        "--standalone",
-        "--toc", "--toc-depth=2",
-        "--css", "templates/book.css",
-        "--resource-path", f"{ROOT}:{BUILD}",
-        "--metadata", f"title={TITLE}",
-        "--metadata", f"subtitle={SUBTITLE}",
-        "--metadata", f"author={AUTHOR}",
-        "--metadata", f"date={DATE}",
-        "--metadata", "lang=es",
-        "--metadata", "rights=CC BY-SA 4.0",
-        "--pdf-engine=weasyprint",
-        "-o", OUTPUT / "privacy-handbook.pdf",
+        "weasyprint", str(html_path), str(OUTPUT / "privacy-handbook.pdf"),
+        "--base-url", str(ROOT),
     ])
     print("✅ PDF: output/privacy-handbook.pdf")
 
@@ -75,20 +91,10 @@ def build_pdf_print() -> None:
     OUTPUT.mkdir(parents=True, exist_ok=True)
     title = "Manual de privacidad"
     subtitle = "Guía práctica de anonimato y seguridad digital"
-    html = subprocess.run([
-        "pandoc", str(BUILD / "book.md"),
-        "--standalone",
-        "--toc", "--toc-depth=2",
-        "--css", "templates/book-print.css",
-        "--resource-path", f"{ROOT}:{BUILD}",
-        "--metadata", f"title={title}",
-        "--metadata", f"subtitle={subtitle}",
-        "--metadata", f"author={AUTHOR}",
-        "--metadata", f"date={DATE}",
-        "--metadata", "lang=es",
-        "--metadata", "rights=CC BY-SA 4.0",
-        "-t", "html",
-    ], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    html = pandoc_to_html("templates/book-print.css", [
+        ("title", title), ("subtitle", subtitle), ("author", AUTHOR),
+        ("date", DATE), ("rights", "CC BY-SA 4.0"),
+    ])
     # WeasyPrint no admite float:footnote en pseudo-elementos: se inyecta un span
     # tras cada enlace externo para que la URL aparezca como nota a pie de página.
     html = re.sub(
@@ -99,16 +105,25 @@ def build_pdf_print() -> None:
     # Las casillas de las listas de tareas se sustituyen por el punto de viñeta
     # que ya dibuja el CSS (ul li::before).
     html = re.sub(r'<input type="checkbox"[^>]*/>', "", html)
-    # Las imágenes cuyo texto alternativo contiene «logo» reciben class="logo"
-    # para que el CSS de impresión las reduzca.
-    def _tag_logo(m: re.Match) -> str:
-        attrs = m.group(1)
+    # Las imágenes cuyo alt contiene «logo»/«icon» o cuya ruta contiene /icons/
+    # reciben class="logo"/"icono" para reducirlas en la edición impresa.
+    def _tag_img(m: re.Match) -> str:
+        attrs = m.group(1).rstrip()
+        selfclose = attrs.endswith("/")
+        if selfclose:
+            attrs = attrs[:-1].rstrip()
         if 'class="' in attrs:
-            attrs = attrs.replace('class="', 'class="logo ', 1)
+            return m.group(0)
+        low = attrs.lower()
+        if "logo" in low:
+            cls = "logo"
+        elif "icon" in low or "/icons/" in low:
+            cls = "icono"
         else:
-            attrs = attrs + ' class="logo"'
-        return f"<img{attrs}>"
-    html = re.sub(r'<img([^>]*alt="[^"]*[Ll]ogo[^"]*"[^>]*)>', _tag_logo, html)
+            return m.group(0)
+        attrs += f' class="{cls}"'
+        return f"<img{attrs} />" if selfclose else f"<img{attrs}>"
+    html = re.sub(r"<img([^>]*)>", _tag_img, html)
     html_path = BUILD / "book-print.html"
     html_path.write_text(html, encoding="utf-8")
     tmp_pdf = BUILD / "book-print-pass1.pdf"
@@ -164,8 +179,14 @@ def idem_repeated_links(html: str, pass1_pdf: Path) -> str:
 
 def build_epub() -> None:
     OUTPUT.mkdir(parents=True, exist_ok=True)
+    html = pandoc_to_html("templates/book.css", [
+        ("title", f"{TITLE}: {SUBTITLE}"), ("author", AUTHOR),
+        ("date", DATE), ("rights", "CC BY-SA 4.0"),
+    ])
+    html_path = BUILD / "book-epub.html"
+    html_path.write_text(html, encoding="utf-8")
     run([
-        "pandoc", BUILD / "book.md",
+        "pandoc", str(html_path),
         "--toc", "--toc-depth=2",
         "--metadata", f"title={TITLE}: {SUBTITLE}",
         "--metadata", f"author={AUTHOR}",

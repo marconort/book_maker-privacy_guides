@@ -112,6 +112,37 @@ def book_files() -> list[tuple[str, Path]]:
     return out
 
 
+def html_tables_to_pipe(body: str) -> str:
+    """Convierte bloques <table> HTML en tablas pipe de Markdown."""
+    def _cell(c: str) -> str:
+        c = re.sub(r'<a href="([^"]+)"[^>]*>(.*?)</a>', r"[\2](\1)", c, flags=re.DOTALL)
+        c = re.sub(r"<br\s*/?>", " ", c)
+        c = re.sub(r"<[^>]+>", "", c)
+        c = (c.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+              .replace("&quot;", '"').replace("&#39;", "'"))
+        return " ".join(c.split()).replace("|", "\\|")
+
+    def _convert(m: re.Match) -> str:
+        tbl = m.group(0)
+        rows = []
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tbl, flags=re.DOTALL):
+            cells = re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", tr, flags=re.DOTALL)
+            if cells:
+                rows.append([_cell(c) for c in cells])
+        if not rows:
+            return tbl
+        ncol = max(len(r) for r in rows)
+        rows = [r + [""] * (ncol - len(r)) for r in rows]
+        lines = []
+        for i, r in enumerate(rows):
+            lines.append("| " + " | ".join(r) + " |")
+            if i == 0:
+                lines.append("|" + "|".join(["---"] * ncol) + "|")
+        return "\n" + "\n".join(lines) + "\n"
+
+    return re.sub(r"(?ms)^[ \t]*<table\b.*?</table>[ \t]*$", _convert, body)
+
+
 def convert_html_blocks(body: str) -> str:
     """Convierte admonitions/details MkDocs en divs pandoc y limpia HTML decorativo."""
     # Quitar comentarios HTML
@@ -122,6 +153,8 @@ def convert_html_blocks(body: str) -> str:
     body = re.sub(r"<button[^>]*>.*?</button>", "", body, flags=re.DOTALL)
     # Quitar enlaces envolventes a otros capítulos (se conserva el contenido)
     body = re.sub(r'<a href="cap-[^"]+\.md[^"]*">(.*?)</a>', r"\1", body, flags=re.DOTALL)
+    # Tablas HTML -> tablas pipe de pandoc (con enlaces como markdown)
+    body = html_tables_to_pipe(body)
     # admonition-title (con o sin clases extra)
     body = re.sub(r'<p class="admonition-title[^"]*">(.*?)</p>', r"**\1**", body, flags=re.DOTALL)
     # <small> en línea propia -> bloque div; en línea -> quitar etiquetas
@@ -194,10 +227,22 @@ def convert_html_blocks(body: str) -> str:
 def clean_body(body: str, titulo: str) -> str:
     # Iconos tipo :material-...: :octicons-...: -> fuera
     body = re.sub(r":[a-z][a-z0-9-]*-[a-z0-9-]+:\s*", "", body)
+    # «Sigue leyendo» huérfano (el enlace envolvente ya se eliminó) -> fuera
+    body = re.sub(r"(?m)^\s*Sigue leyendo(?:\s*\{[^{}]*\})?\s*$\n?", "", body)
+    # Líneas que solo contienen atributos sueltos { ... } -> fuera
+    body = re.sub(r"(?m)^\s*\{[^{}]*\}\s*$\n?", "", body)
     # Spans sueltos rompen el parseo markdown de pandoc -> fuera
     body = re.sub(r"</?span[^>]*>", "", body)
-    # Atributos mkdocs sueltos { ... } tras imágenes/enlaces
-    body = re.sub(r"\s*\{[^{}]*\}", "", body)
+    # Atributos mkdocs sueltos { ... } tras imágenes/enlaces (conservar los de
+    # divs pandoc ::: {.clase} y los ids {#...} de los encabezados)
+    body = re.sub(r"(\]|\))\s*\{[^{}]*\}", r"\1", body)
+    # Resto de atributos sueltos { ... } (tablas, iconos, tarjetas) -> fuera,
+    # excepto los de los fences ::: {...} y los ids {#...}
+    body = re.sub(
+        r"(?<!::: )\{([^{}]*)\}",
+        lambda m: m.group(0) if m.group(1).startswith("#") else "",
+        body,
+    )
     # ==mark== -> negrita
     body = re.sub(r"==(.+?)==", r"**\1**", body, flags=re.DOTALL)
     # Normalizar rutas de imágenes
@@ -254,6 +299,8 @@ def process_chapter(path: Path, parte_titulo: str | None) -> tuple[str, str]:
     body = convert_html_blocks(body)
     body = clean_body(body, titulo)
     body = add_header_ids(body)
+    # Fences ::: indentados (dentro de listas) -> columna 0 para que pandoc los parsee
+    body = re.sub(r"(?m)^[ \t]+(:::+.*)$", r"\1", body)
     body = re.sub(r"\n{3,}", "\n\n", body).strip("\n")
     # Restaurar bloques de código
     def _restore(m):

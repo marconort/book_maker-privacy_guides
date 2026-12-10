@@ -222,18 +222,10 @@ a { color: var(--ink); text-decoration: none; }
 .admonition p { text-indent: 1.3em; }
 .admonition p:first-child { margin-top: 0; text-indent: 0; }
 .admonition p:last-child { margin-bottom: 0; }
-.admonition > p:first-child::before {
+.admonition > p:first-child {
   font-variant: small-caps;
   font-weight: bold;
 }
-.admonition.recommendation > p:first-child::before { content: "Recomendación. "; }
-.admonition.warning > p:first-child::before { content: "Advertencia. "; }
-.admonition.danger > p:first-child::before { content: "Peligro. "; }
-.admonition.note > p:first-child::before { content: "Nota. "; }
-.admonition.info > p:first-child::before { content: "Nota. "; }
-.admonition.tip > p:first-child::before { content: "Consejo. "; }
-.admonition.example > p:first-child::before { content: "Ejemplo. "; }
-.admonition.quote > p:first-child::before { content: ""; }
 .admonition.quote { border: none; font-style: italic; padding-left: 1.2em; }
 
 /* Logos dentro de admonitions: muy reducidos para A5 */
@@ -302,12 +294,12 @@ img {
 }
 p img { display: block; margin: 0.7em auto; }
 
-/* Logos de productos (alt contiene «logo»): muy pequeños, centrados */
-img.logo {
+/* Logos de productos e iconos (alt contiene «logo»/«icon»): muy pequeños, centrados */
+img.logo, img.icono {
   max-height: 1.6cm;
   max-width: 30%;
 }
-p img.logo { margin: 0.4em auto; }
+p img.logo, p img.icono { margin: 0.4em auto; }
 
 /* ---------- Citas ---------- */
 blockquote {

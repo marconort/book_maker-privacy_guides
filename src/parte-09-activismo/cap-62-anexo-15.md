@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-migrate-outside-the-surveillance-ecosystem.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Migrate Outside The Surveillance Ecosystem
-description: As privacy activists, it's important to lead by example and support the tools and organizations with good privacy practices, by moving away from Big Tech.
+title: Migra fuera del ecosistema de vigilancia
+description: Como activistas de la privacidad, es importante dar ejemplo y apoyar las herramientas y organizaciones con buenas prácticas de privacidad, alejándonos de las grandes tecnológicas.
 icon: fontawesome/solid/arrow-right-from-bracket
 cover: activism/banner-toolbox-tip-migrate.webp
 ---
@@ -18,13 +19,13 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-As privacy activists, it's not only important to support the tools and organizations with good privacy practices, but also to lead by example when it comes to **moving away from the surveillance ecosystem**. We cannot afford to compromise our principles simply for [convenience](https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/).
+Como activistas de la privacidad, no solo es importante apoyar las herramientas y organizaciones con buenas prácticas de privacidad, sino también dar ejemplo cuando se trata de **alejarnos del ecosistema de vigilancia**. No podemos permitirnos comprometer nuestros principios simplemente por [comodidad](https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/).
 
-Here's why and how to move away from Big Tech and embrace alternatives:
+Por qué y cómo alejarse de las grandes tecnológicas y adoptar alternativas:
 
-## The cost of using Big Tech in our privacy work
+## El coste de usar grandes tecnológicas en nuestro trabajo de privacidad
 
-While using the most popular mainstream tools and platforms for our work might seem efficient at first, there can be an immense cost to it, if these tools and platforms aren't aligned with our privacy values.
+Aunque usar las herramientas y plataformas convencionales más populares para nuestro trabajo pueda parecer eficiente al principio, puede haber un coste inmenso si estas herramientas y plataformas no están alineadas con nuestros valores de privacidad.
 
 <style>
 .emoji-list-a ol {
@@ -34,46 +35,47 @@ While using the most popular mainstream tools and platforms for our work might s
   system: cyclic;
   symbols: "👁️‍🗨️" "⚠️" "🚨" "⛔️" "💛";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-1. The first drawback is that by using products that are antithetical to our values, we are directly participating in sustaining anti-privacy corporations and contributing to [surveillance capitalism](../../basics/common-threats.md/#surveillance-as-a-business-model).
+1. El primer inconveniente es que, al usar productos que son antitéticos a nuestros valores, estamos participando directamente en el sostenimiento de corporaciones contrarias a la privacidad y contribuyendo al [capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio).
 
-2. The second drawback is that simply by using Big Tech tools, we are indirectly promoting the usage of services that are horrible for everyone's privacy.
+2. El segundo inconveniente es que, simplemente al usar herramientas de grandes tecnológicas, estamos promoviendo indirectamente el uso de servicios que son horribles para la privacidad de todo el mundo.
 
-3. The third drawback is that if we use these tools in our action and communications, we are then endangering the data of others who rely on our expertise to keep their data safe. They might think: "If this privacy advocate asks me to fill a Google form, it's probably safe enough to use Google products for sensitive data."
+3. El tercer inconveniente es que si usamos estas herramientas en nuestra acción y comunicaciones, entonces estamos poniendo en peligro los datos de otras personas que confían en nuestra experiencia para mantener sus datos a salvo. Podrían pensar: «Si este defensor de la privacidad me pide que rellene un formulario de Google, probablemente sea suficientemente seguro usar productos de Google para datos sensibles».
 
-    With great *knowledge* comes great responsibility. We must protect the data people share with us, even more than we would our own.
+    Con un gran *conocimiento* viene una gran responsabilidad. Debemos proteger los datos que la gente comparte con nosotros, incluso más de lo que protegeríamos los nuestros propios.
 
-4. The fourth drawback is that, as privacy activists, demanding that others use tools violating their privacy rights to communicate with us can damage our credibility, and have a negative impact on the whole community. Observers might think: "If all these privacy advocates use Facebook groups, why should I listen when they recommend that I move away from Facebook?"
+4. El cuarto inconveniente es que, como activistas de la privacidad, exigir que otros usen herramientas que violan sus derechos de privacidad para comunicarse con nosotros puede dañar nuestra credibilidad, y tener un impacto negativo en toda la comunidad. Los observadores podrían pensar: «Si todos estos defensores de la privacidad usan grupos de Facebook, ¿por qué debería hacerles caso cuando me recomiendan que me vaya de Facebook?»
 
-5. Finally, the fifth drawback is that we need to be *leading by example* and demonstrate that it **is** possible to live a connected life without using privacy-invasive tech.
+5. Finalmente, el quinto inconveniente es que necesitamos *dar ejemplo* y demostrar que **sí** es posible vivir una vida conectada sin usar tecnología invasiva para la privacidad.
 
-    Because a better world *is* actually possible, right now. It might not be as easy and as convenient, but it's certainly possible to thrive outside the Big Tech surveillance apparatus, especially for privacy activists and digital rights organizations.
+    Porque un mundo mejor *sí* es posible de verdad, ahora mismo. Puede que no sea tan fácil y tan cómodo, pero sin duda es posible prosperar fuera del aparato de vigilancia de las grandes tecnológicas, especialmente para activistas de la privacidad y organizaciones de derechos digitales.
 
-    As the saying goes: ==If not us, then who? If not now, then when?==
+    Como dice el refrán: ==Si no somos nosotros, ¿quién? Si no es ahora, ¿cuándo?==
 
 </div>
 
-## How to migrate away from privacy-harmful tools and choose better alternatives
+## Cómo migrar de herramientas perjudiciales para la privacidad y elegir mejores alternativas
 
 <div class="admonition question inline end" markdown>
-<p class="admonition-title">What is the best tool?</p>
+<p class="admonition-title">¿Cuál es la mejor herramienta?</p>
 
-For each proposed alternative, you should always first consider your own [threat model](../../basics/threat-modeling.md). One tool might be ideal for one person or organization, but another tool might be better for another. Make sure to understand well your threat model in order to choose the tools that are the best for your unique situation.
+Para cada alternativa propuesta, siempre deberías considerar primero tu propio [modelo de amenazas](cap-02.md). Una herramienta puede ser ideal para una persona u organización, pero otra herramienta puede ser mejor para otra. Asegúrate de entender bien tu modelo de amenazas para elegir las herramientas que sean mejores para tu situación única.
 
 </div>
 
-There are two good news about this:
+Hay dos buenas noticias sobre esto:
 
-- First, there are many wonderful alternatives that already exist to support all kind of tasks, and that will preserve your privacy and the privacy of the people you communicate with.
+- Primera, existen muchas alternativas maravillosas que ya existen para admitir todo tipo de tareas, y que preservarán tu privacidad y la privacidad de las personas con las que te comunicas.
 
-- Second, you don't have to do it all at once! Start your migration process slowly, but be persistent about it over the whole year.
+- Segunda, ¡no tienes que hacerlo todo de golpe! Empieza tu proceso de migración poco a poco, pero sé persistente durante todo el año.
 
-Here's a list of alternative solutions you can start adopting to improve data privacy in your advocacy work:
+Aquí tienes una lista de soluciones alternativas que puedes empezar a adoptar para mejorar la privacidad de los datos en tu trabajo de defensa:
 
-### For individuals and organizations
+### Para personas y organizaciones
 
 <style>
 .emoji-list-b ul {
@@ -83,61 +85,62 @@ Here's a list of alternative solutions you can start adopting to improve data pr
   system: fixed;
   symbols: "💬" "🧅" "📧" "📑" "☁️" "❓" "📆" "🗣️" "🍪" "🔇" "🤖" "💼" "📞" "🐘";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-b" markdown>
 
-- **[Messaging communication](../../real-time-communication.md):** Move your text message communication, audio calls, and video calls to a secure messenger like Signal. Enable features like Signal's username option, and disappearing messages.
+- **[Comunicación por mensajería](cap-32.md):** Traslada tu comunicación por mensajes de texto, llamadas de audio y videollamadas a un mensajero seguro como Signal. Activa funciones como la opción de nombre de usuario de Signal, y los mensajes que desaparecen.
 
-- **Sensitive messaging communication:** If your threat model requires a peer-to-peer solution that doesn't need a phone number and transits over the [Tor network](https://www.privacyguides.org/articles/2025/04/30/in-praise-of-tor/), you might want to use an application such as [Cwtch](https://docs.cwtch.im/) or [Briar](../../real-time-communication.md/#briar).
+- **Comunicación por mensajería sensible:** Si tu modelo de amenazas requiere una solución entre pares que no necesite un número de teléfono y que transite por la [red Tor](https://www.privacyguides.org/articles/2025/04/30/in-praise-of-tor/), podrías querer usar una aplicación como [Cwtch](https://docs.cwtch.im/) o [Briar](cap-32.md#briar).
 
-- **[Email communication](../../email.md):** Migrate to a privacy-respectful email service that offers end-to-end encryption, such as Proton Mail or Tuta. Make sure to inform yourself about the limitations of email privacy when using email for sensitive communication.
+- **[Comunicación por correo electrónico](cap-14.md):** Migra a un servicio de correo electrónico respetuoso con la privacidad que ofrezca cifrado de extremo a extremo, como Proton Mail o Tuta. Asegúrate de informarte sobre las limitaciones de la privacidad del correo electrónico cuando uses el correo para comunicaciones sensibles.
 
     <section class="admonition success inline end" markdown>
-    <p class="admonition-title">Service providers disclosure and compatibility</p>
+    <p class="admonition-title">Divulgación y compatibilidad de los proveedores de servicios</p>
 
-    If you use your own custom domain name for email addresses, let the people you communicate with know what your service provider is.
+    Si usas tu propio nombre de dominio personalizado para las direcciones de correo electrónico, haz saber a las personas con las que te comunicas quién es tu proveedor de servicios.
 
-    That way, they will know that if they use a compatible service provider, they might benefit from end-to-end encryption protections for the content of their communications with you without requiring any additional steps.
+    Así, sabrán que si usan un proveedor de servicios compatible, podrían beneficiarse de las protecciones de cifrado de extremo a extremo para el contenido de sus comunicaciones contigo sin necesidad de pasos adicionales.
 
-    For example, this is the case when emailing from a Proton Mail account to another Proton Mail account, or from a Tuta Mail account to another Tuta Mail account.
+    Por ejemplo, este es el caso al enviar correos desde una cuenta de Proton Mail a otra cuenta de Proton Mail, o desde una cuenta de Tuta Mail a otra cuenta de Tuta Mail.
 
     </section>
 
-- **[Document storing and sharing](../../document-collaboration.md):** Move away from privacy-invasive Google products to store and share documents. Instead, use an end-to-end encrypted solution such as [CryptPad](https://www.privacyguides.org/articles/2025/02/07/cryptpad-review/) for your collaborative documents and forms. Proton Drive also offers collaborative documents with *Proton Docs* and *Sheets*.
+- **[Almacenamiento y compartición de documentos](cap-49.md):** Aléjate de los productos de Google invasivos para la privacidad para almacenar y compartir documentos. En su lugar, usa una solución cifrada de extremo a extremo como [CryptPad](https://www.privacyguides.org/articles/2025/02/07/cryptpad-review/) para tus documentos colaborativos y formularios. Proton Drive también ofrece documentos colaborativos con *Proton Docs* y *Sheets*.
 
-- **[Storing files](../../cloud.md):** Choose an end-to-end encrypted cloud solution to store and share files. Always keep in mind that if a cloud service provider doesn't offer solid end-to-end encryption, then it can potentially access any of your stored files.
+- **[Almacenar archivos](cap-36.md):** Elige una solución de nube cifrada de extremo a extremo para almacenar y compartir archivos. Ten siempre en cuenta que si un proveedor de servicios en la nube no ofrece un cifrado de extremo a extremo sólido, entonces puede potencialmente acceder a cualquiera de tus archivos almacenados.
 
-- **Surveys:** Stop using products such as Google Forms to poll your community. Instead, choose a privacy-focused alternative such as [CryptPad Form](https://www.privacyguides.org/articles/2025/02/07/cryptpad-review/#form) or [Framaforms](https://framaforms.org/abc/en/).
+- **Encuestas:** Deja de usar productos como Google Forms para sondear a tu comunidad. En su lugar, elige una alternativa centrada en la privacidad como [CryptPad Form](https://www.privacyguides.org/articles/2025/02/07/cryptpad-review/#form) o [Framaforms](https://framaforms.org/abc/en/).
 
-- **[Online calendar](../../calendar.md):** Your online calendar can be an important source of sensitive data. Moreover, you might store other's people data in it, or use it to share event links with collaborators. It's essential to make sure to use a privacy-protecting solution for online and collaborative calendars.
+- **[Calendario en línea](cap-46.md):** Tu calendario en línea puede ser una fuente importante de datos sensibles. Además, podrías almacenar en él datos de otras personas, o usarlo para compartir enlaces de eventos con colaboradores. Es esencial asegurarte de usar una solución de protección de la privacidad para calendarios en línea y colaborativos.
 
-- **Groups and events:** When organizing groups or events, be careful to choose platforms that are privacy-respectful and don't require participants to register personal information. Keep in mind that if you only use Facebook groups, you are contributing to people staying on a privacy-invasive platform. If you only use a closed Meetup group, you are demanding people create an account and share their sensitive data in order to join. Instead, use privacy-respectful platforms such as [Mobilizon](https://mobilizon.org/) or [LAUTI](https://lauti.org/) for groups and events, [Discourse](https://www.discourse.org/) for forums, or simply use your own website to advertise in-person events.
+- **Grupos y eventos:** Al organizar grupos o eventos, ten cuidado de elegir plataformas respetuosas con la privacidad y que no requieran que los participantes registren información personal. Ten en cuenta que si solo usas grupos de Facebook, estás contribuyendo a que la gente se quede en una plataforma invasiva para la privacidad. Si solo usas un grupo cerrado de Meetup, estás exigiendo a la gente que cree una cuenta y comparta sus datos sensibles para poder unirse. En su lugar, usa plataformas respetuosas con la privacidad como [Mobilizon](https://mobilizon.org/) o [LAUTI](https://lauti.org/) para grupos y eventos, [Discourse](https://www.discourse.org/) para foros, o simplemente usa tu propio sitio web para anunciar eventos presenciales.
 
-- **Website analytics and cookies:** If you own a website for your organization or for your individual advocacy, make sure to remove from it any [tracking technologies](https://blog.mozilla.org/en/firefox/cross-site-tracking-lets-unpack-that/) that could be sending your visitors' data to Google, Facebook, or other advertising corporations. You shouldn't need a cookie banner for your website, because *your website shouldn't use any non-essential cookies*. If you really need website analytics, try using a privacy-respectful alternative such as [Umami](https://umami.is/) or [Plausible Analytics](https://plausible.io/).
+- **Analítica web y cookies:** Si tienes un sitio web para tu organización o para tu defensa individual, asegúrate de eliminar de él cualquier [tecnología de rastreo](https://blog.mozilla.org/en/firefox/cross-site-tracking-lets-unpack-that/) que pudiera estar enviando los datos de tus visitantes a Google, Facebook u otras corporaciones publicitarias. No deberías necesitar un banner de cookies para tu sitio web, porque *tu sitio web no debería usar ninguna cookie no esencial*. Si realmente necesitas analítica web, intenta usar una alternativa respetuosa con la privacidad como [Umami](https://umami.is/) o [Plausible Analytics](https://plausible.io/).
 
-- **Smart devices:** Whether you are meeting with other advocates at home or organizing an event, make sure the location is free from Big Tech [surveillance devices](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/#notify-guests-if-you-are-using-a-smart-speaker) that might get easily forgotten. This may include a doorbell equipped with a camera, a smart speaker such as Amazon Echo, Google Home or Google Nest, or any other audio or video recording devices that is on. Physically unplug any such devices in the location *before* guests arrive. If you cannot unplug them, at least provide a proper warning to any guests before they enter the location and the device collects their audio or video data.
+- **Dispositivos inteligentes:** Tanto si te reúnes con otros defensores en casa como si organizas un evento, asegúrate de que el lugar esté libre de [dispositivos de vigilancia](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/#notify-guests-if-you-are-using-a-smart-speaker) de grandes tecnológicas que podrían olvidarse fácilmente. Esto puede incluir un timbre equipado con una cámara, un altavoz inteligente como Amazon Echo, Google Home o Google Nest, o cualquier otro dispositivo de grabación de audio o vídeo que esté encendido. Desenchufa físicamente cualquiera de estos dispositivos en el lugar *antes* de que lleguen los invitados. Si no puedes desenchufarlos, al menos proporciona una advertencia adecuada a cualquier invitado antes de que entre en el lugar y el dispositivo recopile sus datos de audio o vídeo.
 
-- **Usage of AI:** Be extremely careful if you are using AI platforms. Most current mainstream AI products will send at least some data or metadata to the company's remote server. This can create many privacy issues, ranging from mild to severe. Never use these products to upload data about another person without their *prior explicit consent*. Ideally, refrain from using any AI tools in your advocacy work entirely.
+- **Uso de IA:** Sé extremadamente cuidadoso si usas plataformas de IA. La mayoría de los productos de IA convencionales actuales enviarán al menos algunos datos o metadatos al servidor remoto de la empresa. Esto puede crear muchos problemas de privacidad, que van de leves a graves. Nunca uses estos productos para subir datos sobre otra persona sin su *consentimiento explícito previo*. Idealmente, abstente de usar cualquier herramienta de IA en tu trabajo de defensa por completo.
 
-- **Candidates data:** If your organization hires people, be mindful of how you handle candidates' data. Try to select privacy-respecting solutions such as email communication instead of using commercial platforms that might share candidates' data with third-parties. Only request the minimum information required from applicants, and always delete all data you are no longer required to keep as soon as you don't need it anymore.
+- **Datos de candidatos:** Si tu organización contrata a personas, sé consciente de cómo gestionas los datos de los candidatos. Intenta seleccionar soluciones respetuosas con la privacidad como la comunicación por correo electrónico en lugar de usar plataformas comerciales que pudieran compartir los datos de los candidatos con terceros. Solicita únicamente la información mínima requerida a los solicitantes, y elimina siempre todos los datos que ya no estés obligado a conservar tan pronto como ya no los necesites.
 
-- **Availability:** Make sure you or your organization is reachable outside the Big Tech ecosystem. If your organization only has a Facebook page, then people without a Facebook account cannot reach out to you. The same is true for other commercial social media. Instead, try to rely on a website you control yourself, or a social network page you can host yourself.
+- **Disponibilidad:** Asegúrate de que tú o tu organización seáis accesibles fuera del ecosistema de las grandes tecnológicas. Si tu organización solo tiene una página de Facebook, entonces las personas sin cuenta de Facebook no pueden contactar contigo. Lo mismo ocurre con otras redes sociales comerciales. En su lugar, intenta confiar en un sitio web que controles tú mismo, o en una página de red social que puedas alojar tú mismo.
 
-- **[Social media](../../social-networks.md):** Move away from commercial social media platforms. Mainstream platforms are almost all abusing their users' data. By keeping an account there, you are indirectly encouraging your followers to stay there as well, perpetuating the platform's abuse.
+- **[Redes sociales](cap-33.md):** Aléjate de las plataformas comerciales de redes sociales. Las plataformas convencionales casi todas abusan de los datos de sus usuarios. Al mantener una cuenta allí, estás animando indirectamente a tus seguidores a quedarse también allí, perpetuando el abuso de la plataforma.
 
-    While you may want to keep a minimal presence to advertise that you have now moved your activity to a more privacy-respectful platform, you should keep your engagement there to a minimum.
+    Aunque puede que quieras mantener una presencia mínima para anunciar que ahora has trasladado tu actividad a una plataforma más respetuosa con la privacidad, deberías mantener tu participación allí al mínimo.
 
-    Instead, migrate your advocacy work to better social networks that aren't abusing users' data, and encourage your followers to migrate with you. Choose and support a platform that is more aligned with your privacy values, such as [Mastodon](https://www.privacyguides.org/articles/2025/07/15/mastodon-privacy-and-security/) or any other open-source non-commercial applications connected to the [Fediverse](https://blog.elenarossini.com/fediverse-video/).
+    En su lugar, migra tu trabajo de defensa a mejores redes sociales que no abusen de los datos de los usuarios, y anima a tus seguidores a migrar contigo. Elige y apoya una plataforma que esté más alineada con tus valores de privacidad, como [Mastodon](https://www.privacyguides.org/articles/2025/07/15/mastodon-privacy-and-security/) o cualquier otra aplicación de código abierto no comercial conectada al [Fediverso](https://blog.elenarossini.com/fediverse-video/).
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Alternatives to Big Tech that have been vetted by our community (*Privacy Guides*)](../../tools.md)
+- [Alternativas a las grandes tecnológicas verificadas por nuestra comunidad (*Privacy Guides*)](../tools.md)
 
-- [Privacy-respecting European tech alternatives (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/19/private-european-alternatives/)
+- [Alternativas tecnológicas europeas respetuosas con la privacidad (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/19/private-european-alternatives/)
 
-- [Helpful articles and tips to migrate out of Big Tech (*The Opt Out Project*)](https://www.optoutproject.net/)
+- [Artículos y consejos útiles para migrar fuera de las grandes tecnológicas (*The Opt Out Project*)](https://www.optoutproject.net/)
 
-- [More advices on how to improve your privacy if you are just getting started (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/07/24/privacy-is-like-broccoli/#tools-and-services-you-can-start-using)
+- [Más consejos sobre cómo mejorar tu privacidad si acabas de empezar (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/07/24/privacy-is-like-broccoli/#tools-and-services-you-can-start-using)

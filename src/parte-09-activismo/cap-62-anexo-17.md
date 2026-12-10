@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-refuse-to-participate.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Refuse to Participate
-description: As privacy activists, we must be a voice for resistance and take a stand against abusive practices, by refusing to comply with privacy-intrusive requests.
+title: Niégate a participar
+description: Como activistas de la privacidad, debemos ser una voz de resistencia y plantar cara contra las prácticas abusivas, negándonos a cumplir con las solicitudes intrusivas para la privacidad.
 icon: fontawesome/solid/xmark-circle
 cover: activism/banner-toolbox-tip-refuse.webp
 ---
@@ -18,29 +19,29 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-As privacy advocates and activists, it's important to **be a voice for resistance** and take a stand against abusive practices. One substantial way to do this is to refuse to participate in privacy-intrusive requests, or use invasive software.
+Como defensores y activistas de la privacidad, es importante **ser una voz de resistencia** y plantar cara contra las prácticas abusivas. Una forma sustancial de hacerlo es negarse a participar en solicitudes intrusivas para la privacidad, o a usar software invasivo.
 
-Here's how you can refuse to comply with privacy-abusive practices, and why it's imperative that you do whenever possible:
+Así es como puedes negarte a cumplir con prácticas abusivas para la privacidad, y por qué es imperativo que lo hagas siempre que sea posible:
 
-## The risk of complying with privacy-invasive requests
+## El riesgo de cumplir con solicitudes invasivas para la privacidad
 
-Requests to invade our privacy are part of our daily lives in today's world. Whether it's a store cashier banally asking for our phone number after a purchase, or a prominent facial scan at the airport with no clear instructions on how to opt out, ==privacy-invasive requests have become so normalized== that most people barely notice them anymore.
+Las solicitudes para invadir nuestra privacidad forman parte de nuestra vida cotidiana en el mundo actual. Ya sea un cajero de una tienda que nos pide banalamente nuestro número de teléfono después de una compra, o un destacado escaneo facial en el aeropuerto sin instrucciones claras sobre cómo darse de baja, ==las solicitudes invasivas para la privacidad se han normalizado tanto== que la mayoría de la gente ya apenas las nota.
 
-The problem is, each time we mindlessly comply because we are tired, rushed, or failed to even notice how unnecessary and intrusive this is, we directly contribute in normalizing bad practices even more.
+El problema es que, cada vez que cumplimos sin pensar porque estamos cansados, tenemos prisa, o ni siquiera nos hemos dado cuenta de lo innecesaria e intrusiva que es, contribuimos directamente a normalizar aún más las malas prácticas.
 
-While it might be ambitious to expect people who aren't even aware of privacy issues to say no, as privacy advocates we have a responsibility to lead by example, and refuse every single time we legally can. Ideally, we should also document and report on our experience, as this presents a unique opportunity to raise awareness on the issue.
+Aunque puede ser ambicioso esperar que las personas que ni siquiera son conscientes de los problemas de privacidad digan que no, como defensores de la privacidad tenemos la responsabilidad de dar ejemplo, y negarnos cada vez que podamos legalmente. Lo ideal sería también documentar e informar sobre nuestra experiencia, ya que esto presenta una oportunidad única para concienciar sobre el problema.
 
-## The risk of using privacy-abusive platforms
+## El riesgo de usar plataformas abusivas para la privacidad
 
-Each time we use a platform, tool, or service that is privacy-invasive in our practice, we also contribute in normalizing the use of privacy-abusive software.
+Cada vez que usamos una plataforma, herramienta o servicio que es invasivo para la privacidad en nuestra práctica, también contribuimos a normalizar el uso de software abusivo para la privacidad.
 
-It's not always easy to [leave Big Tech](tip-migrate-outside-the-surveillance-ecosystem.md) and adopt more privacy-preserving technologies in our daily work. Nevertheless, it's an essential part of our advocacy.
+No siempre es fácil [irse de las grandes tecnológicas](cap-62-anexo-15.md) y adoptar tecnologías más respetuosas con la privacidad en nuestro trabajo diario. Sin embargo, es una parte esencial de nuestra defensa.
 
-When we use products that do not reflect the values we are asking people to adopt, we not only undermine our own credibility as privacy advocates, but we also harm the privacy rights movement as a whole. It's crucial to lead by example and publicly refuse to use and participate in privacy-abusive platforms, as much as feasible for our situation.
+Cuando usamos productos que no reflejan los valores que pedimos a la gente que adopte, no solo socavamos nuestra propia credibilidad como defensores de la privacidad, sino que también dañamos al movimiento de derechos de privacidad en su conjunto. Es crucial dar ejemplo y negarse públicamente a usar y participar en plataformas abusivas para la privacidad, tanto como sea factible para nuestra situación.
 
-## How to refuse to participate in abusive practices, and take a stand for privacy rights
+## Cómo negarse a participar en prácticas abusivas, y plantar cara por los derechos de privacidad
 
-There are many ways to refuse to participate in privacy-invasive practices and platforms. Here are a few things you can try to do in your daily life, and in your privacy advocacy work:
+Hay muchas formas de negarse a participar en prácticas y plataformas invasivas para la privacidad. Aquí tienes algunas cosas que puedes probar a hacer en tu vida diaria, y en tu trabajo de defensa de la privacidad:
 
 <style>
 .emoji-list-a ul {
@@ -50,44 +51,45 @@ There are many ways to refuse to participate in privacy-invasive practices and p
   system: fixed;
   symbols: "⛔️" "🍪" "🏷️" "📦" "🌱" "⚙️" "🙅" "ℹ️" "🪪" "🚨" "🔒" "🤖" "📢";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- Use an [ad blocker](https://www.privacyguides.org/en/browser-extensions/) everywhere you can.
+- Usa un [bloqueador de anuncios](https://www.privacyguides.org/en/browser-extensions/) dondequiera que puedas.
 
-- Categorically and obstinately reject all cookies, every single time.
+- Rechaza categórica y obstinadamente todas las cookies, cada vez.
 
-- Read apps' privacy-labels, and always favor applications that are the least intrusive.
+- Lee las etiquetas de privacidad de las aplicaciones, y favorece siempre las aplicaciones que sean las menos intrusivas.
 
-- Migrate [away from abusive Big Tech](tip-migrate-outside-the-surveillance-ecosystem.md) products and platforms.
+- Migra [lejos de los productos y plataformas abusivos de las grandes tecnológicas](cap-62-anexo-15.md).
 
-- Try to move out or reduce your usage of [privacy-exploiting social media](tip-improve-your-social-media-and-build-resilient-communities.md).
+- Intenta irte o reducir tu uso de las [redes sociales que explotan la privacidad](cap-62-anexo-08.md).
 
-- Each time you install a new application or create a new account, go through the settings to disable all the privacy-invasive features you can disable. Make sure to disable any AI features as well.
+- Cada vez que instales una nueva aplicación o crees una nueva cuenta, revisa los ajustes para desactivar todas las funciones invasivas para la privacidad que puedas desactivar. Asegúrate de desactivar también cualquier función de IA.
 
-- When requested to provide unnecessary personal information by a cashier or an online form, firmly refuse to provide anything that isn't legally necessary.
+- Cuando un cajero o un formulario en línea te pida información personal innecesaria, niégate rotundamente a proporcionar cualquier cosa que no sea legalmente necesaria.
 
-- Inform yourself in advance about potential legal options to opt out of privacy-invasive technologies such as airport facial scanner.
+- Infórmate con antelación sobre las posibles opciones legales para darte de baja de tecnologías invasivas para la privacidad como el escáner facial de aeropuertos.
 
-- Refuse to provide an official piece of ID online for purposes that aren't strictly necessary, such as government requests. Do not comply with intrusive [age-verification](https://www.privacyguides.org/articles/2025/05/06/age-verification-wants-your-face/) processes. Leave your account abandoned instead, or [delete it](../../basics/account-deletion.md) if you still can. Additionally, consider contacting your government representatives and the platform's complaint email to voice your privacy concerns about such practice.
+- Niégate a proporcionar un documento oficial de identidad en línea para fines que no sean estrictamente necesarios, como solicitudes gubernamentales. No cumplas con procesos intrusivos de [verificación de edad](https://www.privacyguides.org/articles/2025/05/06/age-verification-wants-your-face/). Deja tu cuenta abandonada en su lugar, o [elimínala](cap-06.md) si todavía puedes. Además, considera contactar con tus representantes gubernamentales y el correo electrónico de quejas de la plataforma para expresar tus preocupaciones de privacidad sobre dicha práctica.
 
-- [Report privacy violations](tip-report-privacy-violations.md) of your local privacy laws whenever you can.
+- [Denuncia las violaciones de la privacidad](cap-62-anexo-18.md) de tus leyes locales de privacidad siempre que puedas.
 
-- Depending on your position, refuse to collect or share personal information on others without their prior, explicit, and informed consent (unless you are *legally* required). Be mindful of the software or third-party partners you use that could inadvertently share more information about others than you intended, such as [website telemetry](https://sebastiangreger.net/2014/02/privacy-aware-design-replacing-google-analytics/) or [social media buttons](https://www.tunnelbear.com/blog/why-we-created-our-own-social-media-buttons-on-our-website/).
+- Dependiendo de tu posición, niégate a recopilar o compartir información personal sobre otros sin su consentimiento previo, explícito e informado (a menos que estés *legalmente* obligado). Sé consciente del software o los socios terceros que usas que podrían compartir inadvertidamente más información sobre otros de la que pretendías, como la [telemetría del sitio web](https://sebastiangreger.net/2014/02/privacy-aware-design-replacing-google-analytics/) o los [botones de redes sociales](https://www.tunnelbear.com/blog/why-we-created-our-own-social-media-buttons-on-our-website/).
 
-- Never share the personal information of others with an AI chatbot or platform. Decline to do this in your work, whenever possible.
+- Nunca compartas la información personal de otros con un chatbot o plataforma de IA. Niégate a hacer esto en tu trabajo, siempre que sea posible.
 
-- Promote refusal around you. Inform others of their rights and responsibilities to opt out. Create accessible guides to educate the public on how they can also refuse to participate.
+- Promueve la negativa a tu alrededor. Informa a otros de sus derechos y responsabilidades para darse de baja. Crea guías accesibles para educar al público sobre cómo también pueden negarse a participar.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [*Privacy Guides* tools and services recommendations](../../tools.md)
+- [Recomendaciones de herramientas y servicios de *Privacy Guides*](../tools.md)
 
-- [You can say NO (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/06/17/you-can-say-no/)
+- [Puedes decir NO (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/06/17/you-can-say-no/)
 
-- [Selling surveillance as convenience (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/)
+- [Vender la vigilancia como comodidad (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/06/07/selling-surveillance-as-convenience/)
 
-- [6 effective tips to politely say no (*Science of People*)](https://www.scienceofpeople.com/how-to-say-no/)
+- [6 consejos eficaces para decir que no educadamente (*Science of People*)](https://www.scienceofpeople.com/how-to-say-no/)

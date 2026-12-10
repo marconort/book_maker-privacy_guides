@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-small-actions-matter.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Small Actions Matter
-description: There is so much to do to improve privacy rights. So much, that it's sometimes easy to feel discouraged. But everything helps, and even small action matters.
+title: Las pequeñas acciones importan
+description: Hay tanto que hacer para mejorar los derechos de privacidad. Tanto, que a veces es fácil desanimarse. Pero todo ayuda, y hasta la acción más pequeña importa.
 icon: fontawesome/solid/puzzle-piece
 cover: activism/banner-toolbox-tip-small.webp
 ---
@@ -18,41 +19,41 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-There is so much to do in the movement for better privacy rights. So much, that it's sometimes easy to feel discouraged when facing the scale of what's left to accomplish. But **everything helps**. Every small improvement counts, and every small victory should be celebrated.
+Hay tanto que hacer en el movimiento por mejores derechos de privacidad. Tanto, que a veces es fácil desanimarse ante la escala de lo que queda por conseguir. Pero **todo ayuda**. Cada pequeña mejora cuenta, y cada pequeña victoria debería celebrarse.
 
-Even if you don't feel like you have the [energy](tip-take-time-to-rest.md) to move a mountain today, there are plenty of small actions you can do.
+Incluso si no sientes que tengas la [energía](cap-62-anexo-23.md) para mover una montaña hoy, hay muchas pequeñas acciones que puedes hacer.
 
-Moreover, you don't have to move this mountain alone! If you push on it a little today, and a thousand people join you tomorrow, then a thousand more the day after, this mountain will eventually move.
+¡Además, no tienes que mover esta montaña solo! Si empujas un poco hoy, y mil personas se unen a ti mañana, y mil más al día siguiente, esta montaña acabará moviéndose.
 
-Here's why every action and each victory matter, no matter how small:
+Por eso cada acción y cada victoria importan, por pequeña que sea:
 
-## Small actions cumulate over time, and with numbers
+## Las pequeñas acciones se acumulan con el tiempo, y con los números
 
-Discouragement often emerges from envisioning too much of what's left to do at once. While it's important to [expand your perspective](tip-dont-stop-at-individual-solutions.md), when it comes to action, it's also important to segment the task at hand into smaller bites.
+El desánimo a menudo surge de imaginar demasiado de lo que queda por hacer de golpe. Si bien es importante [ampliar tu perspectiva](cap-62-anexo-05.md), cuando se trata de actuar, también es importante segmentar la tarea en trozos más pequeños.
 
-Even if you do not have the resources to organize a large campaign around a privacy issue, do not minimize the power that you have.
+Incluso si no tienes los recursos para organizar una gran campaña en torno a un problema de privacidad, no minimices el poder que tienes.
 
-All the ==small contributions you can make will culminate over time==, and end up having a significant impact overall.
+Todas las ==pequeñas contribuciones que puedas hacer se acumularán con el tiempo==, y acabarán teniendo un impacto significativo en conjunto.
 
-Additionally, you are [not alone](tip-lift-your-allies-up.md) in this battle. If you can make a small contribution today, and perhaps convince one or two other advocates to do the same, you have already contributed significantly to the movement.
+Además, [no estás solo](cap-62-anexo-13.md) en esta batalla. Si puedes hacer una pequeña contribución hoy, y quizás convencer a uno o dos defensores más para que hagan lo mismo, ya has contribuido significativamente al movimiento.
 
-## Divide your big ideas in small bites
+## Divide tus grandes ideas en trozos pequeños
 
-Whenever you have a big idea to attack a privacy issue, make sure to [plan out your action](https://commonslibrary.org/effective-activist-strategic-plans/) by splitting up the task over time, and delegating to allies.
+Siempre que tengas una gran idea para atacar un problema de privacidad, asegúrate de [planificar tu acción](https://commonslibrary.org/effective-activist-strategic-plans/) dividiendo la tarea en el tiempo, y delegando en aliados.
 
-For example, if you want to organize a petition, perhaps ask one person to help with the website infrastructure, another with the design, another with the text, and another with the backend. Then, instead of trying to collect one million signatures by yourself, try to find allies and ask if they can help collect a few signatures each. Multiply your small impact by delegating to many.
+Por ejemplo, si quieres organizar una petición, quizás pide a una persona que ayude con la infraestructura del sitio web, a otra con el diseño, a otra con el texto, y a otra con el backend. Entonces, en lugar de intentar recoger un millón de firmas tú solo, intenta encontrar aliados y pídeles si pueden ayudar a recoger unas pocas firmas cada uno. Multiplica tu pequeño impacto delegando en muchos.
 
-Each person who signs the petition is contributing their own small action. Each person who helps spread the word about the petition is adding another small action. And each person who contributes to promoting the petition on their own channels helps as well. All this counts, and it all matters.
+Cada persona que firma la petición está contribuyendo con su propia pequeña acción. Cada persona que ayuda a difundir la palabra sobre la petición está añadiendo otra pequeña acción. Y cada persona que contribuye a promover la petición en sus propios canales también ayuda. Todo esto cuenta, y todo esto importa.
 
-What can seem like a large project at first can become much more realistic and manageable after delegating and splitting up the tasks.
+Lo que puede parecer un proyecto grande al principio puede volverse mucho más realista y manejable después de delegar y dividir las tareas.
 
-## Evaluate your resources, and see what's possible within these limitations
+## Evalúa tus recursos, y ve qué es posible dentro de estas limitaciones
 
-What you can accomplish will, of course, depend on the resources you have access to. If you are an individual, or a small organization with a very tight budget, you will not be able to commit as many resources as a large organization with lots of employees and stable funding.
+Lo que puedas conseguir dependerá, por supuesto, de los recursos a los que tengas acceso. Si eres una persona individual, o una organización pequeña con un presupuesto muy ajustado, no podrás comprometer tantos recursos como una organización grande con muchos empleados y financiación estable.
 
-But regardless of the resources you have, there's always something you can do to contribute.
+Pero, independientemente de los recursos que tengas, siempre hay algo que puedes hacer para contribuir.
 
-Here are examples of some actions you might be able to do, from small tasks to larger projects:
+Aquí tienes ejemplos de algunas acciones que podrías hacer, desde tareas pequeñas hasta proyectos más grandes:
 
 <style>
 .emoji-list-a ul {
@@ -62,36 +63,37 @@ Here are examples of some actions you might be able to do, from small tasks to l
   system: fixed;
   symbols: "✍️" "💬" "🗣️" "📮" "💛" "🙌" "📗" "📢" "✊" "📚";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- Sign a petition related to an ongoing privacy issue, and encourage others to do the same.
+- Firma una petición relacionada con un problema de privacidad en curso, y anima a otros a hacer lo mismo.
 
-- Write a social media post about an ongoing campaign from a digital rights organization you care about.
+- Escribe una publicación en redes sociales sobre una campaña en curso de una organización de derechos digitales que te importe.
 
-- Write a social media post about an ongoing privacy issue you care about.
+- Escribe una publicación en redes sociales sobre un problema de privacidad en curso que te preocupe.
 
-- Contact your local representatives to tell them how privacy rights are important to you or your organization.
+- Contacta con tus representantes locales para decirles lo importantes que son los derechos de privacidad para ti o tu organización.
 
-- Donate to a privacy organization and promote a privacy project you like.
+- Dona a una organización de privacidad y promueve un proyecto de privacidad que te guste.
 
-- Contribute to a privacy project you like that is looking for volunteers.
+- Contribuye a un proyecto de privacidad que te guste y que busque voluntarios.
 
-- Build a web page to inform the public on a privacy issue (e.g. [Patrick Breyer's Chat Control page](https://www.patrick-breyer.de/en/posts/chat-control/)).
+- Crea una página web para informar al público sobre un problema de privacidad (p. ej., la [página sobre Chat Control de Patrick Breyer](https://www.patrick-breyer.de/en/posts/chat-control/)).
 
-- Build a web form or application to inform the public and facilitate taking action against a specific privacy issue (e.g. [Fight Chat Control](https://fightchatcontrol.eu/), [Stop Online ID Checks](https://www.stoponlineidchecks.org/)).
+- Crea un formulario web o una aplicación para informar al público y facilitar la acción contra un problema de privacidad específico (p. ej., [Fight Chat Control](https://fightchatcontrol.eu/), [Stop Online ID Checks](https://www.stoponlineidchecks.org/)).
 
-- Find organizations sharing your values to sign a public joint statement about an ongoing privacy issue.
+- Busca organizaciones que compartan tus valores para firmar una declaración pública conjunta sobre un problema de privacidad en curso.
 
-- Read more on small and big [tactics you can use for your privacy activism](https://activisthandbook.org/tactics#list-of-tactics) from the Activist Handbook.
+- Lee más sobre [tácticas pequeñas y grandes que puedes usar para tu activismo de la privacidad](https://activisthandbook.org/tactics#list-of-tactics) del Activist Handbook.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Privacy is not dead: Beware the all-or-nothing mindset (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/02/17/privacy-is-not-dead/)
+- [La privacidad no está muerta: cuidado con la mentalidad de todo o nada (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/02/17/privacy-is-not-dead/)
 
-- [Learn about Points of Intervention to better plan and divide your actions (*The Commons Social Change Library*)](https://commonslibrary.org/points-of-intervention/)
+- [Aprende sobre los Puntos de Intervención para planificar y dividir mejor tus acciones (*The Commons Social Change Library*)](https://commonslibrary.org/points-of-intervention/)
 
-- [Social change myths: What is a movement (*The Commons Social Change Library*)](https://commonslibrary.org/social-change-myths/)
+- [Mitos del cambio social: qué es un movimiento (*The Commons Social Change Library*)](https://commonslibrary.org/social-change-myths/)

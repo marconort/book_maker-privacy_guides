@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-protect-your-allies.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Protect Your Allies
-description: Through your privacy work, it's crucial to protect the data of your allies in all that you do, whether it's individual action or leading an organization.
+title: Protege a tus aliados
+description: A través de tu trabajo de privacidad, es crucial proteger los datos de tus aliados en todo lo que hagas, ya sea acción individual o liderar una organización.
 icon: fontawesome/solid/shield-heart
 cover: activism/banner-toolbox-tip-protect.webp
 ---
@@ -18,103 +19,103 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Through your privacy advocacy work, be careful to never collect or share the data of others without their prior explicit consent. It's crucial to **protect your allies' data** in all that you do, whether it's individual action, organizing an event, or leading an organization.
+A través de tu trabajo de defensa de la privacidad, ten cuidado de no recopilar ni compartir nunca los datos de otros sin su consentimiento explícito previo. Es crucial **proteger los datos de tus aliados** en todo lo que hagas, ya sea acción individual, organizar un evento o liderar una organización.
 
-Here's what you can do to safeguard the data of your privacy comrades:
+Esto es lo que puedes hacer para salvaguardar los datos de tus compañeros de privacidad:
 
-## Where we might collect and share the data of others
+## Dónde podríamos recopilar y compartir los datos de otros
 
-There are many ways we might collect the data of others in the course of our advocacy, sometimes without even realizing it.
+Hay muchas formas en las que podríamos recopilar los datos de otros en el transcurso de nuestra defensa, a veces incluso sin darnos cuenta.
 
-It's important to develop an awareness of the data we collect and share ourselves, and protect the data of others with the greatest care. Not only is this critical for [integrity](tip-stay-true-to-your-principles.md), but it's also fundamental to build and keep the trust of our allies. This in return is essential to build and grow our movement.
+Es importante desarrollar una conciencia de los datos que recopilamos y compartimos nosotros mismos, y proteger los datos de otros con el mayor cuidado. No solo es fundamental para la [integridad](cap-62-anexo-21.md), sino que también es fundamental para construir y mantener la confianza de nuestros aliados. Esto, a su vez, es esencial para construir y hacer crecer nuestro movimiento.
 
-Here are a some examples of other people's data we might collect or share in the context of our privacy advocacy work, whether intentionally or inadvertently:
+Aquí tienes algunos ejemplos de datos de otras personas que podríamos recopilar o compartir en el contexto de nuestro trabajo de defensa de la privacidad, ya sea intencionadamente o inadvertidamente:
 
 <div class="grid" markdown>
 
 <div markdown>
 
-- [ ] Contact information (personal advocacy or professional work)
-- [ ] Donation information (including legal names, emails, and phone numbers)
-- [ ] Purchase information (including legal names and shipping addresses)
-- [ ] Mailing list email addresses
-- [ ] Email content
-- [ ] Instant messaging content
-- [ ] Forum post content
-- [ ] Login credentials
-- [ ] Internet Protocol (IP) addresses
-- [ ] Website telemetry data
-- [ ] Website cookies and fingerprinting data
-- [ ] Chatbot logs
-- [ ] Survey answers
-- [ ] Shared documents
+- [ ] Información de contacto (defensa personal o trabajo profesional)
+- [ ] Información de donaciones (incluidos nombres legales, correos electrónicos y números de teléfono)
+- [ ] Información de compras (incluidos nombres legales y direcciones de envío)
+- [ ] Direcciones de correo electrónico de listas de correo
+- [ ] Contenido de correos electrónicos
+- [ ] Contenido de mensajes instantáneos
+- [ ] Contenido de publicaciones en foros
+- [ ] Credenciales de inicio de sesión
+- [ ] Direcciones de Protocolo de Internet (IP)
+- [ ] Datos de telemetría del sitio web
+- [ ] Datos de cookies y de huella digital (fingerprinting) del sitio web
+- [ ] Registros de chatbots
+- [ ] Respuestas a encuestas
+- [ ] Documentos compartidos
 
 </div>
 
 <div markdown>
 
-- [ ] Shared photos and images
-- [ ] Legal names of people on work contracts or partnership agreements
-- [ ] Home addresses of people on work contracts or partnership agreements
-- [ ] Resumes and cover letters from job applicants
-- [ ] Recordings or screenshots of video or audio meetings
-- [ ] Behind-the-scene video footage from interviews
-- [ ] Videos we take during meetups, events, or protests
-- [ ] Photos we take during meetups, events, or protests
-- [ ] License plates information from event photos or event parking lot management
-- [ ] Security camera footage
-- [ ] Dietary restrictions/preferences and health information for events
-- [ ] Screenshots of people's social media posts
-- [ ] And so much more
+- [ ] Fotos e imágenes compartidas
+- [ ] Nombres legales de personas en contratos de trabajo o acuerdos de asociación
+- [ ] Direcciones de casa de personas en contratos de trabajo o acuerdos de asociación
+- [ ] Currículums y cartas de presentación de solicitantes de empleo
+- [ ] Grabaciones o capturas de pantalla de reuniones de vídeo o audio
+- [ ] Material de vídeo tras bambalinas de entrevistas
+- [ ] Vídeos que grabamos durante quedadas, eventos o protestas
+- [ ] Fotos que hacemos durante quedadas, eventos o protestas
+- [ ] Información de matrículas de fotos de eventos o gestión del aparcamiento del evento
+- [ ] Grabaciones de cámaras de seguridad
+- [ ] Restricciones/preferencias dietéticas e información de salud para eventos
+- [ ] Capturas de pantalla de publicaciones en redes sociales de personas
+- [ ] Y mucho más
 
 </div>
 
 </div>
 
-## How to protect the data of others
+## Cómo proteger los datos de otros
 
-Each time we collect data from others, we become its guardian. This isn't a small responsibility, and we should always treat the data of others as [toxic asset](https://www.schneier.com/blog/archives/2016/03/data_is_a_toxic.html).
+Cada vez que recopilamos datos de otros, nos convertimos en sus guardianes. Esta no es una responsabilidad pequeña, y deberíamos tratar siempre los datos de otros como un [activo tóxico](https://www.schneier.com/blog/archives/2016/03/data_is_a_toxic.html).
 
-We should always only collect and keep what was obtained consensually, and what is strictly required for operations.
+Siempre deberíamos recopilar y conservar únicamente lo que se obtuvo con consentimiento, y lo que es estrictamente necesario para las operaciones.
 
-Regardless of the data we have to collect, we should always make sure to:
+Independientemente de los datos que tengamos que recopilar, siempre deberíamos asegurarnos de:
 
-1. **Minimize** data collection by verifying that it is absolutely necessary for the task ([data minimization](https://en.wikipedia.org/wiki/Data_minimization)).
+1. **Minimizar** la recopilación de datos verificando que es absolutamente necesaria para la tarea ([minimización de datos](https://en.wikipedia.org/wiki/Data_minimization)).
 
-2. **Ask for consent** from the data subject *before* collecting any data, and make sure consent is explicit and informed.
+2. **Pedir consentimiento** al titular de los datos *antes* de recopilar cualquier dato, y asegurarnos de que el consentimiento sea explícito e informado.
 
-3. **Protect** the collected data with adequate and proportional security measures, ideally using [end-to-end encryption](https://en.wikipedia.org/wiki/End-to-end_encryption) every time this is possible.
+3. **Proteger** los datos recopilados con medidas de seguridad adecuadas y proporcionales, idealmente usando [cifrado de extremo a extremo](https://en.wikipedia.org/wiki/End-to-end_encryption) siempre que sea posible.
 
-    - If this data needs to be shared with a third-party or a service provider, obtain data subject's consent prior to sharing, and verify the third-party or service provider offers adequate protections and proper deletion mechanisms.
+    - Si estos datos necesitan compartirse con un tercero o un proveedor de servicios, obtén el consentimiento del titular de los datos antes de compartirlos, y verifica que el tercero o proveedor de servicios ofrezca protecciones adecuadas y mecanismos de eliminación adecuados.
 
-4. **Delete** the data as soon as it isn't needed anymore, and ensure deletion is done thoroughly.
+4. **Eliminar** los datos tan pronto como ya no se necesiten, y asegurarte de que la eliminación se haga de forma exhaustiva.
 
-### Some practices to normalize in our advocacy work
+### Algunas prácticas para normalizar en nuestro trabajo de defensa
 
-- [x] Asking for consent before sharing someone's information (legal name, location, contact information, photos, etc.).
+- [x] Pedir consentimiento antes de compartir la información de alguien (nombre legal, ubicación, información de contacto, fotos, etc.).
 
-- [x] Asking people what name and pronouns they want to be referred to publicly.
+- [x] Preguntar a la gente qué nombre y pronombres quieren que usemos para referirnos públicamente a ellos.
 
-- [x] Asking people how (and if) they would like to be credited publicly.
+- [x] Preguntar a la gente cómo (y si) les gustaría ser citados públicamente.
 
-- [x] Asking for permission before using the quote of someone else in our own work.
+- [x] Pedir permiso antes de usar la cita de otra persona en nuestro propio trabajo.
 
-- [x] Asking for permission before publishing a screenshot of someone else's post.
+- [x] Pedir permiso antes de publicar una captura de pantalla de la publicación de otra persona.
 
-- [x] Respecting people's choices to show their face publicly or not.
+- [x] Respetar las decisiones de la gente de mostrar su cara públicamente o no.
 
-- [x] Asking for consent before taking photos at meetups or events.
+- [x] Pedir consentimiento antes de hacer fotos en quedadas o eventos.
 
-- [x] Blurring the faces of strangers in crowd photos (especially for children).
+- [x] Difuminar los rostros de desconocidos en fotos de multitudes (especialmente de menores).
 
-- [x] Using consent badges for photo permission at event, or ideally forbidding taking nonconsensual photos entirely.
+- [x] Usar insignias de consentimiento para el permiso de fotos en eventos, o idealmente prohibir por completo hacer fotos no consentidas.
 
-- [x] Warning people in advance when there are recording technologies on premise (such as smart speakers or other recording devices).
+- [x] Advertir a la gente con antelación cuando haya tecnologías de grabación en el lugar (como altavoces inteligentes u otros dispositivos de grabación).
 
-- [x] Not requiring guests to sign up for events. Making sure all the information is public, without requiring to provide any personal information in order to participate.
+- [x] No exigir a los invitados que se registren para los eventos. Asegurar que toda la información sea pública, sin requerir proporcionar ninguna información personal para poder participar.
 
-## More resources
+## Más recursos
 
-- [Data is a toxic asset (*Bruce Schneier*)](https://www.schneier.com/blog/archives/2016/03/data_is_a_toxic.html)
+- [Los datos son un activo tóxico (*Bruce Schneier*)](https://www.schneier.com/blog/archives/2016/03/data_is_a_toxic.html)
 
-- [The importance of protecting the data of others (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/)
+- [La importancia de proteger los datos de los demás (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/)

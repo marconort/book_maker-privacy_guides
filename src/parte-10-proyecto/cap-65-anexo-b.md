@@ -229,7 +229,7 @@ El RGPD te proporciona los siguientes derechos respecto a la información person
 - el derecho de [supresión](#como-puedo-cambiar-o-eliminar-los-datos-sobre-mi) de tus datos personales
 - el derecho a la [portabilidad de los datos](#donde-puedo-acceder-a-los-datos-sobre-mi)
 - el derecho a restringir el procesamiento de tus datos personales
-- el derecho a oponerte a cierto procesamiento de tu información, incluida la [toma de decisiones automatizada](#privacy-guides-toma-decisiones-automatizadas-basadas-en-mis-datos) y el [marketing directo](#privacy-guides-usa-informacion-personal-con-fines-de-marketing)
+- el derecho a oponerte a cierto procesamiento de tu información, incluida la [toma de decisiones automatizada](#toma-privacy-guides-decisiones-automatizadas-basadas-en-mis-datos) y el [marketing directo](#usa-privacy-guides-informacion-personal-con-fines-de-marketing)
 - el derecho a presentar una reclamación ante una autoridad de control
 
 La información sobre cómo ejercer estos derechos se proporciona a lo largo de este aviso y enlazada más arriba. Intentamos que ejercer todos estos derechos sea fácil de hacer por tu cuenta a través de los ajustes de tu cuenta, pero para consultas más complicadas la mejor opción será [contactarnos](#como-puedo-contactar-con-privacy-guides-sobre-privacidad).

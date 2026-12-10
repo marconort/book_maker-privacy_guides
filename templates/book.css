@@ -1,0 +1,244 @@
+/* Privacy Handbook — hoja de estilos para HTML, PDF (WeasyPrint) y EPUB base */
+
+:root {
+  --ink: #1a1a2e;
+  --accent: #3b5bdb;
+  --muted: #5c677d;
+  --code-bg: #f1f3f5;
+}
+
+@page {
+  size: A4;
+  margin: 2.2cm 2cm 2.4cm 2cm;
+  @bottom-center {
+    content: counter(page);
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 9pt;
+    color: var(--muted);
+  }
+  @top-center {
+    content: string(chaptertitle);
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 8pt;
+    color: var(--muted);
+  }
+}
+
+@page prelim {
+  @bottom-center {
+    content: counter(page, lower-roman);
+  }
+  @top-center {
+    content: none;
+  }
+}
+
+@page portada {
+  margin: 0;
+  @bottom-center { content: none; }
+  @top-center { content: none; }
+}
+
+html {
+  font-family: "DejaVu Sans", "Noto Sans", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+body {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ---------- Portada ---------- */
+header#title-block-header {
+  page: portada;
+  page-break-after: always;
+  text-align: center;
+  padding-top: 34%;
+}
+header#title-block-header h1.title {
+  font-size: 30pt;
+  color: var(--accent);
+  margin-bottom: 0.4em;
+}
+header#title-block-header h2.subtitle {
+  font-size: 15pt;
+  font-weight: normal;
+  color: var(--muted);
+  margin-bottom: 2em;
+}
+header#title-block-header p.author,
+header#title-block-header p.date {
+  font-size: 11pt;
+  color: var(--ink);
+}
+
+/* ---------- Jerarquía de títulos ---------- */
+h1 {
+  font-size: 20pt;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.2em;
+  margin-top: 0;
+}
+h1[id^="parte-"] {
+  page: main;
+  page-break-before: always;
+  counter-reset: page 1;
+  string-set: chaptertitle "";
+  font-size: 26pt;
+  text-align: center;
+  border-bottom: none;
+  padding-top: 30%;
+}
+h1[id^="cap-"], h1[id^="back-"] {
+  page-break-before: always;
+  string-set: chaptertitle content();
+}
+h1[id^="front-"] {
+  page: prelim;
+  page-break-before: always;
+}
+h2 {
+  font-size: 14pt;
+  color: var(--ink);
+  margin-top: 1.4em;
+}
+h3 {
+  font-size: 12pt;
+  color: var(--accent);
+  margin-top: 1.2em;
+}
+h4 {
+  font-size: 11pt;
+  margin-top: 1em;
+}
+
+/* ---------- Admonitions semánticas ---------- */
+.admonition {
+  border-left: 5px solid var(--muted);
+  background: #f8f9fa;
+  padding: 0.6em 1em;
+  margin: 1em 0;
+  page-break-inside: avoid;
+  border-radius: 0 6px 6px 0;
+}
+.admonition p:first-child { margin-top: 0; }
+.admonition p:last-child { margin-bottom: 0; }
+.admonition.recommendation { border-color: #2f9e44; background: #ebfbee; }
+.admonition.warning        { border-color: #f08c00; background: #fff4e6; }
+.admonition.danger         { border-color: #e03131; background: #fff0f0; }
+.admonition.note           { border-color: #1971c2; background: #e7f5ff; }
+.admonition.info           { border-color: #1971c2; background: #e7f5ff; }
+.admonition.tip            { border-color: #0ca678; background: #e6fcf5; }
+.admonition.example        { border-color: #868e96; background: #f1f3f5; }
+.admonition.quote          { border-color: #adb5bd; background: #f8f9fa; font-style: italic; }
+
+.admonition img {
+  max-height: 2.2cm;
+  max-width: 30%;
+  float: right;
+  margin-left: 1em;
+}
+
+/* ---------- Details / descargas ---------- */
+.details {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 0.5em 1em;
+  margin: 0.8em 0;
+  page-break-inside: avoid;
+}
+.details > p:first-child { font-weight: bold; }
+
+/* ---------- Grid de tarjetas ---------- */
+.grid {
+  display: block;
+  margin: 1em 0;
+}
+.grid > * {
+  page-break-inside: avoid;
+}
+
+/* ---------- Código ---------- */
+pre, code {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 8.5pt;
+}
+code {
+  background: var(--code-bg);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 0.8em 1em;
+  overflow-x: auto;
+  page-break-inside: avoid;
+}
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* ---------- Tablas ---------- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 8.5pt;
+  margin: 1em 0;
+  page-break-inside: auto;
+}
+th, td {
+  border: 1px solid #ced4da;
+  padding: 0.35em 0.5em;
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  background: var(--code-bg);
+  font-weight: bold;
+}
+tr { page-break-inside: avoid; }
+
+/* ---------- Imágenes ---------- */
+img {
+  max-width: 100%;
+  max-height: 6cm;
+}
+p img { display: block; margin: 0.8em auto; }
+
+/* ---------- Enlaces ---------- */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+/* ---------- Listas y citas ---------- */
+blockquote {
+  border-left: 4px solid #ced4da;
+  margin-left: 0;
+  padding-left: 1em;
+  color: var(--muted);
+}
+hr {
+  border: none;
+  border-top: 1px solid #dee2e6;
+  margin: 2em 0;
+}
+.small { font-size: 8.5pt; color: var(--muted); }
+
+/* ---------- Índice (TOC) ---------- */
+nav#TOC, #TOC {
+  page: prelim;
+  page-break-after: always;
+}
+nav#TOC ul { list-style: none; padding-left: 1em; }
+nav#TOC > ul { padding-left: 0; }
+nav#TOC a { color: var(--ink); }

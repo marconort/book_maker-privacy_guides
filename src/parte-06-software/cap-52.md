@@ -56,7 +56,7 @@ El sitio web de [Old Reddit](https://old.reddit.com) no requiere tanto JavaScrip
 <div class="admonition tip" markdown>
 <p class="admonition-title">Consejo</p>
 
-Redlib es útil si quieres desactivar JavaScript en tu navegador, como [Tor Browser](cap-26.md#tor-browser) en el nivel de seguridad Más seguro.
+Redlib es útil si quieres desactivar JavaScript en tu navegador, como [Tor Browser](cap-26.md#navegador-tor) en el nivel de seguridad Más seguro.
 
 </div>
 
@@ -95,7 +95,7 @@ Invidious no proxy los flujos de vídeo de forma predeterminada. Los vídeos vis
 <div class="admonition tip" markdown>
 <p class="admonition-title">Consejo</p>
 
-Invidious es útil si quieres desactivar JavaScript en tu navegador, como [Tor Browser](cap-26.md#tor-browser) en el nivel de seguridad Más seguro. No proporciona privacidad por sí mismo, y no recomendamos iniciar sesión en ninguna cuenta.
+Invidious es útil si quieres desactivar JavaScript en tu navegador, como [Tor Browser](cap-26.md#navegador-tor) en el nivel de seguridad Más seguro. No proporciona privacidad por sí mismo, y no recomendamos iniciar sesión en ninguna cuenta.
 
 </div>
 

@@ -28,7 +28,7 @@ DNS ha existido desde los [primeros días](https://es.wikipedia.org/wiki/Sistema
 
 Las solicitudes DNS no cifradas pueden ser fácilmente **vigiladas** y **modificadas** en tránsito. En algunas partes del mundo, se ordena a los ISP hacer [filtrado DNS](https://es.wikipedia.org/wiki/Bloqueo_DNS) primitivo. Cuando solicitas la dirección IP de un dominio que está bloqueado, el servidor puede no responder o puede responder con una dirección IP diferente. Como el protocolo DNS no está cifrado, el ISP (o cualquier operador de red) puede usar [DPI](https://es.wikipedia.org/wiki/Inspecci%C3%B3n_profunda_de_paquetes) para monitorizar las solicitudes. Los ISP también pueden bloquear solicitudes basándose en características comunes, independientemente de qué servidor DNS se use.
 
-A continuación, discutimos y proporcionamos un tutorial para probar lo que un observador externo puede ver usando DNS regular no cifrado y [DNS cifrado](#que-es-dns-cifrado).
+A continuación, discutimos y proporcionamos un tutorial para probar lo que un observador externo puede ver usando DNS regular no cifrado y [DNS cifrado](#que-es-el-dns-cifrado).
 
 ### DNS no cifrado
 

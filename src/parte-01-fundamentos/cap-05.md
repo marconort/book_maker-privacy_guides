@@ -23,7 +23,7 @@ A menudo la gente se registra en servicios sin pensarlo. Quizás sea un servicio
 
 Existen riesgos asociados con cada nuevo servicio que utilizas. Filtraciones de datos; divulgación de información de clientes a terceros; empleados deshonestos accediendo a datos; todas son posibilidades que deben tenerse en cuenta cuando facilitas tu información. Necesitas tener la confianza de que puedes confiar en el servicio, y por eso no recomendamos almacenar datos valiosos en nada que no sean los productos más maduros y probados en batalla. Eso suele significar servicios que proporcionan cifrado de extremo a extremo y han sido sometidos a una auditoría criptográfica. Una auditoría aumenta la garantía de que el producto fue diseñado sin fallos de seguridad evidentes causados por un desarrollador inexperto.
 
-También puede resultar difícil eliminar las cuentas en algunos servicios. A veces puede ser posible [sobrescribir los datos](cap-06.md#sobrescribir-informacion-de-la-cuenta) asociados a una cuenta, pero en otros casos el servicio mantendrá un historial completo de los cambios realizados en la cuenta.
+También puede resultar difícil eliminar las cuentas en algunos servicios. A veces puede ser posible [sobrescribir los datos](cap-06.md#sobrescribir-la-informacion-de-la-cuenta) asociados a una cuenta, pero en otros casos el servicio mantendrá un historial completo de los cambios realizados en la cuenta.
 
 ## Condiciones del servicio y política de privacidad
 

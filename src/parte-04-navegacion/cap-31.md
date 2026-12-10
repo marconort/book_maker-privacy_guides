@@ -125,7 +125,7 @@ NextDNS también ofrece un servicio DoH público en `https://dns.nextdns.io` y D
 
 ## Proxies DNS cifrados
 
-El software de proxy DNS cifrado proporciona un proxy local para que el [resolutor DNS no cifrado](cap-31-anexo.md#dns-no-cifrado) reenvíe a él. Típicamente, se usa en plataformas que no admiten [DNS cifrado](cap-31-anexo.md#que-es-dns-cifrado) de forma nativa.
+El software de proxy DNS cifrado proporciona un proxy local para que el [resolutor DNS no cifrado](cap-31-anexo.md#dns-no-cifrado) reenvíe a él. Típicamente, se usa en plataformas que no admiten [DNS cifrado](cap-31-anexo.md#que-es-el-dns-cifrado) de forma nativa.
 
 ### RethinkDNS
 
@@ -191,7 +191,7 @@ La función de DNS anonimizado [no](cap-31-anexo.md#deberia-usar-dns-cifrado) an
 Todos los productos DNS...
 
 - Deben admitir [DNSSEC](cap-31-anexo.md#que-es-dnssec).
-- Deben admitir [QNAME Minimization](cap-31-anexo.md#que-es-qname-minimization).
+- Deben admitir [QNAME Minimization](cap-31-anexo.md#que-es-la-minimizacion-qname).
 - Deben anonimizar [ECS](cap-31-anexo.md#que-es-edns-client-subnet-ecs) o deshabilitarlo por defecto.
 
 Además, todos los proveedores públicos...

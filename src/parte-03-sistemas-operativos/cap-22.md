@@ -149,7 +149,7 @@ Si tienes una cuenta de Google, sugerimos inscribirte en el [Programa de Protecc
 
 El Programa de Protección Avanzada proporciona monitorización de amenazas mejorada y habilita:
 
-- Autenticación de dos factores más estricta; por ejemplo, que [FIDO](cap-09.md#fido-fast-identity-online) **debe** usarse y no permite el uso de [SMS OTP](cap-09.md#sms-o-correo-electronico-mfa), [TOTP](cap-09.md#contrasena-de-un-solo-uso-basada-en-el-tiempo-totp) y [OAuth](cap-05.md#iniciar-sesion-con-oauth)
+- Autenticación de dos factores más estricta; por ejemplo, que [FIDO](cap-09.md#fido-fast-identity-online) **debe** usarse y no permite el uso de [SMS OTP](cap-09.md#mfa-por-sms-o-correo-electronico), [TOTP](cap-09.md#contrasena-de-un-solo-uso-basada-en-el-tiempo-totp) y [OAuth](cap-05.md#iniciar-sesion-con-oauth)
 - Solo Google y aplicaciones de terceros verificadas pueden acceder a los datos de la cuenta
 - Escaneo de correos entrantes en cuentas de Gmail en busca de intentos de [phishing](https://es.wikipedia.org/wiki/Phishing#Phishing_por_correo_electr%C3%B3nico)
 - [Navegación segura](https://google.com/chrome/privacy/whitepaper.html#malware) más estricta con Google Chrome

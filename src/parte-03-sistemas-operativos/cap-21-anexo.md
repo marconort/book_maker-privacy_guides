@@ -94,7 +94,7 @@ Una gran parte de [los paquetes de Arch Linux](https://reproducible.archlinux.or
 
 ## Distribuciones atómicas
 
-Las **distribuciones atómicas** (a veces también denominadas **distribuciones inmutables**) son sistemas operativos que gestionan la instalación y actualización de paquetes superponiendo cambios sobre tu imagen de sistema central, en lugar de modificar directamente el sistema. Las ventajas de las distribuciones atómicas incluyen una mayor estabilidad y la capacidad de revertir fácilmente las actualizaciones. Consulta [*Tradicional frente a actualizaciones atómicas*](cap-21.md#tradicionales-frente-a-actualizaciones-atomicas) para más información.
+Las **distribuciones atómicas** (a veces también denominadas **distribuciones inmutables**) son sistemas operativos que gestionan la instalación y actualización de paquetes superponiendo cambios sobre tu imagen de sistema central, en lugar de modificar directamente el sistema. Las ventajas de las distribuciones atómicas incluyen una mayor estabilidad y la capacidad de revertir fácilmente las actualizaciones. Consulta [*Tradicional frente a actualizaciones atómicas*](cap-21.md#actualizaciones-tradicionales-frente-a-atomicas) para más información.
 
 ### Fedora Atomic Desktops
 

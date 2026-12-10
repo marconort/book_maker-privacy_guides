@@ -46,7 +46,7 @@ Esta página también es un recurso para ayudar a las organizaciones de derechos
 
 [:fontawesome-solid-star:{ .toolbox-button-icon } Mantén la<br>integridad](#manten-la-integridad){ .toolbox-button .toolbox-bg-integrity }
 
-[:fontawesome-solid-heart:{ .toolbox-button-icon } Mantente<br>persistente](#mantenente-persistente){ .toolbox-button .toolbox-bg-persistence }
+[:fontawesome-solid-heart:{ .toolbox-button-icon } Mantente<br>persistente](#mantente-persistente){ .toolbox-button .toolbox-bg-persistence }
 
 [:fontawesome-solid-hand-fist:{ .toolbox-button-icon } ¡Toma<br>acción!](#toma-accion){ .toolbox-button .toolbox-bg-action }
 

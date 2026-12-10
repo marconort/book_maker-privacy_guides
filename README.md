@@ -8,10 +8,13 @@ Traducción y adaptación al español de España de [Privacy Guides](https://pri
 
 - ✅ Fase 1: Auditoría completada (`AUDITORIA.md`)
 - ✅ Fase 2: Diseño editorial completado (`PROJECT_SPEC.md`)
-- 🚧 Fase 3: Arquitectura técnica (estructura y scripts base creados)
-- ⏳ Fase 4: Recopilación de contenido
-- ⏳ Fase 5: Traducción al castellano
-- ⏳ Fase 6-8: Maquetación, validación y publicación
+- ✅ Fase 3: Arquitectura técnica (estructura y scripts)
+- ✅ Fase 4: Recopilación de contenido (109 archivos desde upstream `b8fe881`)
+- ✅ Fase 5: Traducción al castellano (109/109 archivos, es-ES)
+- ✅ Fase 6: Maquetación (PDF 603 págs. + EPUB + HTML + Markdown en `output/`)
+- ✅ Fase 7: Validación (13 OK / 0 errores — `validation/validation-report.md`)
+- ✅ Fase 8: Publicación local de formatos
+- ⏳ Fase 9: Automatización de actualización desde upstream (CI semanal)
 
 ## Estructura
 

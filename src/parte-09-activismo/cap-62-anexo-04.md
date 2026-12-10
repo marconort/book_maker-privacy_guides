@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-consider-everyones-unique-situation.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Consider Everyone's Unique Situation
-description: To give actionable privacy advice, it's essential to consider everyone's situation. Learn more on how you can evaluate each person's unique threat model.
+title: Ten en cuenta la situación única de cada persona
+description: Para dar consejos de privacidad accionables, es esencial considerar la situación de cada uno. Aprende más sobre cómo puedes evaluar el modelo de amenazas único de cada persona.
 icon: fontawesome/solid/users-between-lines
 cover: activism/banner-toolbox-tip-everyone.webp
 ---
@@ -18,72 +19,72 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Everyone has different needs, and everyone faces different dangers when their personal data gets exposed.
+Cada persona tiene necesidades diferentes, y cada una se enfrenta a peligros diferentes cuando sus datos personales quedan expuestos.
 
-To give actionable privacy advices and recommendations, it's essential to **keep in mind everyone's situation**. There isn't a one-size-fits-all approach when it comes to data privacy.
+Para dar consejos y recomendaciones de privacidad accionables, es esencial **tener en cuenta la situación de cada uno**. No existe un enfoque único para todos cuando se trata de la privacidad de los datos.
 
-Here's how you can get better at evaluating each person's unique [*threat model*](../../basics/threat-modeling.md):
+Así es como puedes mejorar a la hora de evaluar el [*modelo de amenazas*](cap-02.md) único de cada persona:
 
-## What is a threat model?
+## ¿Qué es un modelo de amenazas?
 
-We regularly use the term "threat model" in cybersecurity and data privacy. This might sound obscure at first if you haven't seen it before, but it's quite simple: A threat model is an evaluation of what is dangerous for a certain person (or entity) in a given situation, and what protective measures should be prioritized.
+Utilizamos regularmente el término «modelo de amenazas» en ciberseguridad y privacidad de datos. Puede sonar oscuro al principio si no lo has visto antes, pero es bastante sencillo: un modelo de amenazas es una evaluación de lo que es peligroso para una persona (o entidad) concreta en una situación dada, y qué medidas de protección deberían priorizarse.
 
-For example, if you leave near the equator, polar bears might not be an important threat to your safety. However, if you live in Nunavut, it may be important to get information on how to prevent a polar bear attack.
+Por ejemplo, si vives cerca del ecuador, los osos polares pueden no ser una amenaza importante para tu seguridad. Sin embargo, si vives en Nunavut, puede ser importante obtener información sobre cómo prevenir un ataque de oso polar.
 
-Similarly, when you choose privacy protections for yourself or for others, you should first ask a few questions to understand better what information you are trying to protect, from whom, and in which context.
+Del mismo modo, cuando eliges protecciones de privacidad para ti o para otros, primero deberías hacerte algunas preguntas para entender mejor qué información estás intentando proteger, de quién y en qué contexto.
 
-## What questions to ask?
+## ¿Qué preguntas hacer?
 
-To establish a threat model, ask the following questions:
+Para establecer un modelo de amenazas, haz las siguientes preguntas:
 
-1. What information leak could endanger this person or organization the most?
-2. Who this information should be protected from?
-3. How likely is it that this person or entity could access this information?
-4. What could happen if this person or entity had access to this information?
-5. What are the protections available to protect this information specifically from this person or entity?
-6. What would be the downside of using these protections?
-7. How long do these protections need to remain in place?
+1. ¿Qué filtración de información podría poner en peligro más a esta persona u organización?
+2. ¿De quién debería protegerse esta información?
+3. ¿Qué probabilidad hay de que esta persona o entidad pueda acceder a esta información?
+4. ¿Qué podría pasar si esta persona o entidad tuviera acceso a esta información?
+5. ¿Qué protecciones hay disponibles para proteger esta información específicamente de esta persona o entidad?
+6. ¿Cuál sería el inconveniente de usar estas protecciones?
+7. ¿Durante cuánto tiempo deben permanecer estas protecciones?
 
-Ask, rinse, and repeat for each type of information. The answers to these questions will be unique for each person or organization. This is their unique threat model.
+Pregunta, aclara y repite para cada tipo de información. Las respuestas a estas preguntas serán únicas para cada persona u organización. Ese es su modelo de amenazas único.
 
 <details class="danger" markdown>
-<summary>Example scenario: Threat of stalking</summary>
+<summary>Escenario de ejemplo: Amenaza de acoso (stalking)</summary>
 
-**Needs:** Alice is a young celebrity sharing a lot of information about herself on social media. As part of her work, she has to be able to share photos of herself, her legal name, some of her travel information, and details about her personal life.
+**Necesidades:** Alice es una joven celebridad que comparte mucha información sobre sí misma en las redes sociales. Como parte de su trabajo, tiene que poder compartir fotos de sí misma, su nombre legal, parte de su información de viajes y detalles sobre su vida personal.
 
-**Threat:** However, to protect herself from an aggressive stalker, she must protect information about her *home address* at all cost.
+**Amenaza:** Sin embargo, para protegerse de un acosador agresivo, debe proteger la información sobre su *dirección de casa* a toda costa.
 
-**Level of danger:** She already received threats online, and the danger to her safety is imminent if her home address were to be known to this aggressive stalker.
+**Nivel de peligro:** Ya ha recibido amenazas en línea, y el peligro para su seguridad es inminente si su dirección de casa fuera conocida por este acosador agresivo.
 
-**Information to protect and solutions:** Everywhere that Alice is required to share her home address must be protected. She should use a PO box every time her personal address isn't absolutely necessary. She should make sure to only share her address with trusted people that are informed about this danger. And she should inspect all of her photos and metadata carefully, to make sure her location is never precisely [revealed](https://www.privacyguides.org/articles/2025/03/25/privacy-means-safety/#victims-of-stalkers).
+**Información a proteger y soluciones:** Todos los lugares donde Alice está obligada a compartir su dirección de casa deben protegerse. Debería usar un apartado de correos cada vez que su dirección personal no sea absolutamente necesaria. Debería asegurarse de compartir su dirección solo con personas de confianza que estén informadas sobre este peligro. Y debería inspeccionar todas sus fotos y metadatos cuidadosamente, para asegurarse de que su ubicación nunca se [revele](https://www.privacyguides.org/articles/2025/03/25/privacy-means-safety/#victims-of-stalkers) con precisión.
 
 </details>
 
 <details class="danger" markdown>
-<summary>Example scenario: Surveillance Capitalism</summary>
+<summary>Escenario de ejemplo: Capitalismo de vigilancia</summary>
 
-**Needs:** Bob feels uncomfortable with companies using his information without his consent. He doesn't trust what they might do with this information later, or whom they might sell it to. He is especially worried about how companies and governments might use facial recognition with him.
+**Necesidades:** Bob se siente incómodo con que las empresas usen su información sin su consentimiento. No confía en lo que podrían hacer con esta información más adelante, ni en a quién podrían vendérsela. Le preocupa especialmente cómo las empresas y los gobiernos podrían usar el reconocimiento facial con él.
 
-**Threat:** To limit facial recognition, Bob doesn't want any companies to have access to a *photo of his face*.
+**Amenaza:** Para limitar el reconocimiento facial, Bob no quiere que ninguna empresa tenga acceso a una *foto de su cara*.
 
-**Level of danger:** If Bob or someone close to Bob posted a photo of his face online, the numerous bots constantly scanning the open web and social media platforms would have a copy of it in no time.
+**Nivel de peligro:** Si Bob o alguien cercano a Bob publicara una foto de su cara en línea, los numerosos bots que escanean constantemente la web abierta y las plataformas de redes sociales tendrían una copia de ella en poco tiempo.
 
-**Information to protect and solutions:** To prevent this, Bob should not post any photos of his face online. He should make sure to only choose profile pictures that don't show his face for social media, and inspect any other photos posted to make sure his face doesn't show up on reflective surfaces. He should also inform his friends and family that he doesn't want photos of himself to be posted online, and he should protect his phone camera roll and cloud storage from getting [scanned](https://www.forbes.com/sites/zakdoffman/2026/01/15/google-upgrade-starts-scanning-all-your-photos-be-very-careful/) by remotely controlled AI. Bob should also opt out of any online platforms demanding a facial scan or photo ID in order to [verify his age](https://www.privacyguides.org/videos/2025/08/15/age-verification-is-a-privacy-nightmare/) or identity.
+**Información a proteger y soluciones:** Para evitarlo, Bob no debería publicar ninguna foto de su cara en línea. Debería asegurarse de elegir solo fotos de perfil que no muestren su cara para las redes sociales, e inspeccionar cualquier otra foto publicada para asegurarse de que su cara no aparezca en superficies reflectantes. También debería informar a sus amigos y familiares de que no quiere que si publiques fotos suyas en línea, y debería proteger su carrete de fotos del teléfono y su almacenamiento en la nube para que no sean [escaneados](https://www.forbes.com/sites/zakdoffman/2026/01/15/google-upgrade-starts-scanning-all-your-photos-be-very-careful/) por una IA controlada remotamente. Bob también debería darse de baja de cualquier plataforma en línea que exija un escaneo facial o una foto del DNI para [verificar su edad](https://www.privacyguides.org/videos/2025/08/15/age-verification-is-a-privacy-nightmare/) o identidad.
 
 </details>
 
-## Respect people's choices when it comes to their own privacy, even if they are different from yours
+## Respeta las decisiones de las personas respecto a su propia privacidad, aunque sean diferentes de las tuyas
 
-When advising others on data privacy, it's easy to get carried away and forget that other people might have different threat models from our own.
+Al asesorar a otros sobre privacidad de datos, es fácil entusiasmarse y olvidar que otras personas pueden tener modelos de amenazas diferentes a los nuestros.
 
-Once we have provided the information to somebody who might need it, it's important to take a step back and respect their choices. If someone understands the risks, and decides that sharing this information *about themselves* is an acceptable level of risk to them, we cannot (and shouldn't try) to force them in using the same level of protection we have adopted ourselves, if they don't want to.
+Una vez que hemos proporcionado la información a alguien que pueda necesitarla, es importante dar un paso atrás y respetar sus decisiones. Si alguien entiende los riesgos, y decide que compartir esta información *sobre sí mismo* es un nivel de riesgo aceptable para él, no podemos (y no deberíamos intentar) obligarle a usar el mismo nivel de protección que hemos adoptado nosotros mismos, si no quiere.
 
-Of course, this might be a different story if their decision also affects the data of others. But if it only concerns their own data, the choice is theirs.
+Por supuesto, esto podría ser diferente si su decisión también afecta a los datos de otras personas. Pero si solo concierne a sus propios datos, la decisión es suya.
 
-To be a good privacy advocate is to provide information and support when needed. But ultimately, privacy is about deciding what one is comfortable sharing about themselves or not. We can only choose this for ourselves, not for others.
+Ser un buen defensor de la privacidad es proporcionar información y apoyo cuando se necesita. Pero, en última instancia, la privacidad consiste en decidir con qué uno se siente cómodo compartiendo sobre sí mismo o no. Solo podemos elegir esto por nosotros mismos, no por los demás.
 
-## More resources
+## Más recursos
 
-- [More detailed information on threat modeling (*Privacy Guides*)](../../basics/threat-modeling.md)
+- [Información más detallada sobre el modelado de amenazas (*Privacy Guides*)](cap-02.md)
 
-- [Examples of common threats (*Privacy Guides*)](../../basics/common-threats.md)
+- [Ejemplos de amenazas comunes (*Privacy Guides*)](cap-03.md)

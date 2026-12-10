@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-lift-your-allies-up.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Lift Your Allies Up
-description: The battle for privacy rights is difficult, and its defenders are scattered. This is why it's essential to support and uplift each other, every time we can.
+title: Eleva a tus aliados
+description: La batalla por los derechos de privacidad es difícil, y sus defensores están dispersos. Por eso es esencial apoyarnos y elevarnos mutuamente siempre que podamos.
 icon: fontawesome/solid/hand-holding-hand
 cover: activism/banner-toolbox-tip-lift.webp
 ---
@@ -18,33 +19,33 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-At times, it might feel like the privacy community is niche and isolated.
+A veces, puede parecer que la comunidad de la privacidad es de nicho y está aislada.
 
-The battle for privacy rights is difficult, and its defenders are scattered and spread out all around the world. This is why it's essential that we **support and uplift each other**, every time we can.
+La batalla por los derechos de privacidad es difícil, y sus defensores están dispersos y repartidos por todo el mundo. Por eso es esencial que nos **apoyemos y nos elevemos mutuamente**, siempre que podamos.
 
-Here's how you can lift your allies up, and help to grow the movement:
+Así es como puedes elevar a tus aliados y ayudar a hacer crecer el movimiento:
 
-## Your allies share your goals
+## Tus aliados comparten tus objetivos
 
-It's easy to get lost in our own niche advocacy, and lose track of what others in our community are working on.
+Es fácil perderse en nuestra propia defensa de nicho y perder el rastro de en qué están trabajando otros en nuestra comunidad.
 
-Nevertheless, if we want to [**build a movement**](tip-start-alliances-not-wars.md) (and to succeed, we must) we need all the help we can get, from every person and organization sharing our values.
+Sin embargo, si queremos [**construir un movimiento**](cap-62-anexo-20.md) (y para tener éxito, debemos) necesitamos toda la ayuda que podamos conseguir, de cada persona y organización que comparta nuestros valores.
 
-- [x] Whenever you see an organization with a campaign compatible with your mission, lift them up!
+- [x] Siempre que veas una organización con una campaña compatible con tu misión, ¡poténciala!
 
-- [x] Even if you are an organization yourself, lift others up too!
+- [x] Incluso si tú eres una organización, ¡potencia también a otras!
 
-- [x] Even if you are also working on a similar project, lift them up with you!
+- [x] Incluso si también estás trabajando en un proyecto similar, ¡poténcialas contigo!
 
-It doesn't matter if you are working on something comparable yourself, or if perhaps you would word their work slightly differently. As long as the message is aligned with your mission and values, spread the words of your allies loud and far!
+No importa si estás trabajando en algo comparable tú mismo, o si quizás formularías su trabajo de forma ligeramente diferente. Mientras el mensaje esté alineado con tu misión y tus valores, ¡difunde las palabras de tus aliados alto y claro!
 
-By lifting each other up, we will broaden the reach of the message we share, and ultimately this serves our goals and our community too.
+Al elevarnos mutuamente, ampliaremos el alcance del mensaje que compartimos, y en última instancia esto también sirve a nuestros objetivos y a nuestra comunidad.
 
-In privacy advocacy, we truly need to adopt the mindset: ==The more, the merrier.==
+En la defensa de la privacidad, realmente necesitamos adoptar la mentalidad: ==Cuantos más, mejor.==
 
-## Concrete ways to support and lift your allies up
+## Formas concretas de apoyar y elevar a tus aliados
 
-There are infinite ways to lift your allies up. Here are some ideas to get you started, whether you are an independent advocate, a digital rights organization, or a privacy-focused business:
+Hay infinitas formas de elevar a tus aliados. Aquí tienes algunas ideas para empezar, ya seas un defensor independiente, una organización de derechos digitales o una empresa centrada en la privacidad:
 
 <style>
 .emoji-list-a ul {
@@ -54,26 +55,27 @@ There are infinite ways to lift your allies up. Here are some ideas to get you s
   system: fixed;
   symbols: "👍" "✍️" "💛" "🤝" "🙌" "✊";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- When an organization or business sharing you values starts a campaign, repost them on social media. Additionally, you can quote them or write about it yourself, while linking to their profile and campaign. Boost them up!
+- Cuando una organización o empresa que comparte tus valores inicie una campaña, republicala en las redes sociales. Además, puedes citarla o escribir sobre ello tú mismo, enlazando a su perfil y campaña. ¡Poténciala!
 
-- If you are a writer, regularly link to material created by other trustworthy organizations and people sharing your values, while giving them credit.
+- Si eres escritor, enlaza regularmente a material creado por otras organizaciones y personas de confianza que compartan tus valores, dándoles crédito.
 
-- When an individual creates material favorable to your organization or project, take the time to repost them and thank them. This is bringing more people to your cause, without any work on your side!
+- Cuando una persona cree material favorable a tu organización o proyecto, dedica tiempo a republicarla y agradecerle. ¡Esto trae más gente a tu causa, sin ningún trabajo por tu parte!
 
-- Change your mindset from competition to collaboration. See your peers as people fighting by your side. Whenever they win, you win too. Congratulate them on their successes, and support them in times of need.
+- Cambia tu mentalidad de competencia a colaboración. Ve a tus iguales como personas que luchan a tu lado. Siempre que ganen, tú también ganas. Felicítales por sus éxitos, y apóyalos en momentos de necesidad.
 
-- When you see that your allies need help with an expertise you have, try to offer your time and resources if you can afford it.
+- Cuando veas que tus aliados necesitan ayuda con una experiencia que tú tienes, intenta ofrecer tu tiempo y recursos si puedes permitírtelo.
 
-- When reaching out to your community, talk about your allies' work as well, and help people discover new resources. Everyone has different ways to absorb new information. Perhaps you can help others find resources that are more compatible with their needs, even if it's not your material. You are not losing a member when you refer people externally, you are winning, because you are contributing to grow the movement.
+- Cuando te dirijas a tu comunidad, habla también del trabajo de tus aliados, y ayuda a la gente a descubrir nuevos recursos. Cada persona tiene formas diferentes de asimilar la información nueva. Quizás puedas ayudar a otros a encontrar recursos más compatibles con sus necesidades, aunque no sean tu material. No estás perdiendo un miembro cuando remitís a la gente a recursos externos, estás ganando, porque estás contribuyendo a hacer crecer el movimiento.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Bits of Freedom & Privacy Guides partnership announcement (*Privacy Guides*)](https://www.privacyguides.org/posts/2025/10/08/privacy-guides-bits-of-freedom-partnering-to-enhance-fixjeprivacy-nl/)
+- [Anuncio de la asociación Bits of Freedom & Privacy Guides (*Privacy Guides*)](https://www.privacyguides.org/posts/2025/10/08/privacy-guides-bits-of-freedom-partnering-to-enhance-fixjeprivacy-nl/)
 
-- [The Tor Project's allies uplifting Tor together (*Tor Project* short video)](https://www.youtube.com/shorts/-hFNMlsePsc)
+- [Los aliados del Proyecto Tor elevando Tor juntos (*Tor Project*, vídeo corto)](https://www.youtube.com/shorts/-hFNMlsePsc)

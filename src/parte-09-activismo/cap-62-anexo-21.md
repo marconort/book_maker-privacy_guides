@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-stay-true-to-your-principles.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Stay True to Your Principles
-description: If you manage a digital rights group, it's important to make sure you aren't subjecting your contributors to the privacy-invasive tech you're fighting against.
+title: Mantente fiel a tus principios
+description: Si gestionas un grupo de derechos digitales, es importante asegurarte de no someter a tus contribuidores a la tecnología invasiva para la privacidad contra la que luchas.
 icon: fontawesome/solid/star
 cover: activism/banner-toolbox-tip-principles.webp
 ---
@@ -18,66 +19,66 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-If you manage a digital rights group, meetup, chat room, event, or organization even, make sure you aren't subjecting your members and contributors to the very privacy-invasive tech you're fighting against. Sadly, it's not rare to see organizations and communities that aren't following their own privacy advice for internal practices.
+Si gestionas un grupo, quedada, sala de chat, evento u organización de derechos digitales, asegúrate de no someter a tus miembros y contribuidores a la misma tecnología invasiva para la privacidad contra la que luchas. Lamentablemente, no es raro ver organizaciones y comunidades que no siguen sus propios consejos de privacidad en sus prácticas internas.
 
-Here's why it's important to **stay true to your principles** and lead by example:
+Por eso es importante **mantenerse fiel a tus principios** y dar ejemplo:
 
-## Be the groups and organizations you want to see in the world
+## Sé los grupos y organizaciones que quieres ver en el mundo
 
-As a leader in your digital rights community, it's critical to set an example and apply your privacy advice internally as well.
+Como líder en tu comunidad de derechos digitales, es fundamental dar ejemplo y aplicar tus consejos de privacidad internamente también.
 
-Sometimes, it's easy to just use the most popular tool and forget privacy best practices when we're in a rush. But the importance of maintaining integrity by applying *internally* the principles we promote externally shouldn't be downplayed.
+A veces, es fácil usar simplemente la herramienta más popular y olvidar las mejores prácticas de privacidad cuando tenemos prisa. Pero no se debe menospreciar la importancia de mantener la integridad aplicando *internamente* los principios que promovemos externamente.
 
-Staying true to your privacy values internally has many benefits:
+Mantenerse fiel a tus valores de privacidad internamente tiene muchos beneficios:
 
-- [x] It significantly increases your credibility while telling others what tools and practices they should adopt when you are following the same advice yourself.
+- [x] Aumenta significativamente tu credibilidad cuando dices a otros qué herramientas y prácticas deberían adoptar cuando tú sigues los mismos consejos.
 
-- [x] It supports the privacy-enhancing tools and projects you would like to see prosper.
+- [x] Apoya las herramientas y proyectos de mejora de la privacidad que te gustaría ver prosperar.
 
-- [x] It demonstrates that it is possible to manage a group or organization using privacy-focused services, practices, and partners. It makes you set a positive example.
+- [x] Demuestra que es posible gestionar un grupo u organización utilizando servicios, prácticas y socios centrados en la privacidad. Das un ejemplo positivo.
 
-- [x] It builds your reputation as someone who knows what they are talking about.
+- [x] Construye tu reputación como alguien que sabe de lo que habla.
 
-- [x] It gives you valuable insight to understand better your own recommendations, and their potential downsides. You will be better equipped to answer questions about how to deal with the disadvantages of some privacy-preserving tools and practices if you have adopted them yourself internally.
+- [x] Te da una valiosa perspectiva para entender mejor tus propias recomendaciones y sus posibles inconvenientes. Estarás mejor preparado para responder preguntas sobre cómo abordar las desventajas de algunas herramientas y prácticas de préservation de la privacidad si tú mismo las has adoptado internamente.
 
-- [x] It makes your group or organization more attractive to recruit new qualified members or employees. Most privacy experts and advocates are in this field because they deeply care about privacy rights. By adopting good practices internally, you will show them that you are trustworthy, know what you're talking about, and will respect their own data if they work with you.
+- [x] Hace que tu grupo u organización resulte más atractivo para reclutar nuevos miembros o empleados cualificados. La mayoría de los expertos y defensores de la privacidad están en este campo porque se preocupan profundamente por los derechos de privacidad. Al adoptar buenas prácticas internamente, les demostrarás que eres de fiar, que sabes de lo que hablas, y que respetarás sus propios datos si trabajan contigo.
 
-- [x] It normalizes the use of privacy-preserving technologies and privacy-respectful practices with your members, contributors, and employees, as well as with any external observers.
+- [x] Normaliza el uso de tecnologías de preservación de la privacidad y prácticas respetuosas con la privacidad entre tus miembros, contribuidores y empleados, así como entre cualquier observador externo.
 
-## How to stay true to your principles
+## Cómo mantenerse fiel a tus principios
 
-There are many things you can do to stay true to your principles, both in your own personal life and in your privacy advocacy work.
+Hay muchas cosas que puedes hacer para mantenerte fiel a tus principios, tanto en tu propia vida personal como en tu trabajo de defensa de la privacidad.
 
-Here are a few examples of practices and good habits you might want to adopt:
+Aquí tienes algunos ejemplos de prácticas y buenos hábitos que podrías adoptar:
 
-- [x] Make sure to [inform yourself about the privacy laws](tip-know-your-privacy-laws.md) you have to comply with in your work, and go above and beyond to respect them carefully.
+- [x] Asegúrate de [informarte sobre las leyes de privacidad](cap-62-anexo-11.md) que debes cumplir en tu trabajo, y esfuérzate por respetarlas cuidadosamente más allá de lo exigido.
 
-- [x] Create a [Code of Ethics](https://www.wikihow.com/Develop-a-Code-of-Ethics) for your group or organization, and ensure it includes a special emphasis on enforcing your privacy values.
+- [x] Crea un [Código de Ética](https://www.wikihow.com/Develop-a-Code-of-Ethics) para tu grupo u organización, y asegúrate de que incluya un énfasis especial en hacer cumplir tus valores de privacidad.
 
-- [x] Build protocols to minimize data *collection* and maximize data *protection* when collecting data internally (e.g. from employees), and externally (e.g. from subscribers). Verify that your protocols are thoroughly followed by everyone in your group or organization.
+- [x] Establece protocolos para minimizar la *recopilación* de datos y maximizar la *protección* de datos al recopilar datos internamente (p. ej., de empleados), y externamente (p. ej., de suscriptores). Verifica que tus protocolos se sigan rigurosamente por todos en tu grupo u organización.
 
-- [x] Educate the members and contributors of your group or team. Make sure that everyone understands well your values, your Code of Ethics, and applies your established protocols.
+- [x] Educa a los miembros y contribuidores de tu grupo o equipo. Asegúrate de que todos entiendan bien tus valores, tu Código de Ética, y apliquen tus protocolos establecidos.
 
-- [x] Pick your vendors carefully. [Research](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/) each third-party software you use, to select the most privacy-preserving option available.
+- [x] Elige tus proveedores cuidadosamente. [Investiga](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/) cada software de terceros que uses, para seleccionar la opción más respetuosa con la privacidad disponible.
 
-- [x] Whenever relevant, request [Service-Level Agreements](https://en.wikipedia.org/wiki/Service-level_agreement) (SLA) from your service providers, to ensure you have a legally binding contract they have to comply with to respect your own terms of service.
+- [x] Cuando sea relevante, solicita [Acuerdos de Nivel de Servicio](https://en.wikipedia.org/wiki/Service-level_agreement) (SLA) a tus proveedores de servicios, para garantizar que tengan un contrato legalmente vinculante que deben cumplir para respetar tus propios términos de servicio.
 
-- [x] Reject any offers for partnership or sponsorship from third-parties that have not been properly vetted for being trustworthy and sharing your privacy values, or who might only have profit and advertising in mind.
+- [x] Rechaza cualquier oferta de asociación o patrocinio de terceros que no hayan sido evaluados adecuadamente por ser de fiar y compartir tus valores de privacidad, o que puedan tener solo el lucro y la publicidad en mente.
 
-- [x] Keep your promises. As a privacy advocate, group, or organization, your reputation is the most valuable thing you have. ==If people cannot trust your integrity, they will not trust any of your advice either.== If you promise to never accept sponsorship from certain Big Tech companies, then make sure you are ready to hold this promise. If you promise to never accept venture-capital money for your privacy-preserving app, then keep your word and be ready to reject even attractive offers.
+- [x] Cumple tus promesas. Como defensor, grupo u organización de la privacidad, tu reputación es lo más valioso que tienes. ==Si la gente no puede confiar en tu integridad, tampoco confiará en ninguno de tus consejos.== Si prometes no aceptar nunca patrocinio de ciertas empresas de grandes tecnológicas, asegúrate de estar preparado para cumplir esta promesa. Si prometes no aceptar nunca dinero de capital riesgo para tu aplicación de preservación de la privacidad, mantén tu palabra y prepárate para rechazar incluso ofertas atractivas.
 
-## Integrity is essential to build our movement
+## La integridad es esencial para construir nuestro movimiento
 
-Staying true to our principles can be challenging at time. Nonetheless, when we are talking about privacy rights, we are also talking a lot about *trust*. Without integrity, there cannot be any trust.
+Mantenerse fiel a nuestros principios puede ser un desafío a veces. No obstante, cuando hablamos de derechos de privacidad, también hablamos mucho de *confianza*. Sin integridad, no puede haber confianza.
 
-Maintaining integrity with leading by example and keeping our promises is therefore essential to our fight for privacy rights. It's also fundamental to build our community, and to grow our movement with alliances.
+Mantener la integridad dando ejemplo y cumpliendo nuestras promesas es, por tanto, esencial para nuestra lucha por los derechos de privacidad. También es fundamental para construir nuestra comunidad y hacer crecer nuestro movimiento con alianzas.
 
-Become a respected privacy-ally others in the community are eager to work with, by staying true to your principles, always.
+Conviértete en un aliado de la privacidad respetado con el que otros en la comunidad deseen trabajar, manteniéndote fiel a tus principios, siempre.
 
-## More resources
+## Más recursos
 
-- [The complete guide to writing a Code of Ethics (*WikiHow*)](https://www.wikihow.com/Develop-a-Code-of-Ethics)
+- [La guía completa para escribir un Código de Ética (*WikiHow*)](https://www.wikihow.com/Develop-a-Code-of-Ethics)
 
-- [Privacy washing is a dirty business (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/08/20/privacy-washing-is-a-dirty-business/)
+- [El privacy washing es un negocio sucio (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/08/20/privacy-washing-is-a-dirty-business/)
 
-- [Policy and procedure templates for non-profit organizations (*The Commons Social Change Library*)](https://commonslibrary.org/policy-bank-policy-and-procedure-templates-for-not-for-profit-organisations/)
+- [Plantillas de políticas y procedimientos para organizaciones sin ánimo de lucro (*The Commons Social Change Library*)](https://commonslibrary.org/policy-bank-policy-and-procedure-templates-for-not-for-profit-organisations/)

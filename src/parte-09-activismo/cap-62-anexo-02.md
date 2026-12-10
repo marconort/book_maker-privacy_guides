@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-be-mindful-of-accessibility.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Be Mindful of Accessibility
-description: Accessibility should always be a priority in our work. To make our privacy communities welcoming to all, we must integrate it in our practice from the start.
+title: Sé consciente de la accesibilidad
+description: La accesibilidad debería ser siempre una prioridad en nuestro trabajo. Para que nuestras comunidades de privacidad sean acogedoras para todos, debemos integrarla en nuestra práctica desde el principio.
 icon: fontawesome/solid/heart-circle-check
 cover: activism/banner-toolbox-tip-accessibility.webp
 ---
@@ -18,162 +19,162 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-**Accessibility** is indispensable to [inclusivity](tip-keep-your-posts-and-community-inclusive.md), and should always be a priority in our work. To make our privacy communities welcoming to all, accessibility cannot be an afterthought. We must integrate it in our practice from the start. This means making sure the languages, visuals, tools, and venues we use are accessible to as many people as possible.
+La **accesibilidad** es indispensable para la [inclusividad](cap-62-anexo-10.md), y debería ser siempre una prioridad en nuestro trabajo. Para que nuestras comunidades de privacidad sean acogedoras para todos, la accesibilidad no puede ser una idea tardía. Debemos integrarla en nuestra práctica desde el principio. Esto significa asegurarnos de que los idiomas, los elementos visuales, las herramientas y los lugares que usamos sean accesibles para el mayor número de personas posible.
 
-Here's what you can do to improve accessibility for your privacy-related content and communities:
+Esto es lo que puedes hacer para mejorar la accesibilidad de tu contenido y tus comunidades relacionados con la privacidad:
 
-## Accessibility for all, in all the ways
+## Accesibilidad para todos, en todos los sentidos
 
-For many people who don't need any specific accommodations, accessibility is often only thought about in terms of solutions to *mobility* impairments, such as for people requiring the use of a wheelchair.
+Para muchas personas que no necesitan ninguna adaptación específica, la accesibilidad a menudo solo se piensa en términos de soluciones para discapacidades de *movilidad*, como para personas que requieren el uso de una silla de ruedas.
 
-While this is indeed and important factor to consider, there are many other types of disabilities and accommodations we should be mindful of in our privacy work.
+Si bien este es de hecho un factor importante a considerar, hay muchos otros tipos de discapacidades y adaptaciones de las que debemos ser conscientes en nuestro trabajo por la privacidad.
 
-Considering how each part of our work could be accessed more easily by everyone is essential to grow our movement, and to diversify our privacy communities.
+Considerar cómo cada parte de nuestro trabajo podría ser accedida más fácilmente por todos es esencial para hacer crecer nuestro movimiento y diversificar nuestras comunidades de privacidad.
 
-Ethically, it's also just the right thing to do, and should be the norm everywhere.
+Éticamente, también es simplemente lo correcto, y debería ser la norma en todas partes.
 
-### Visual, auditory, and other sensorial accessibility
+### Accesibilidad visual, auditiva y otras sensoriales
 
-Anytime you are using images, audio, or any other sensorial elements in your advocacy work, you should always make sure to follow best practices to ensure your content will be accessible to people with visual, auditory, or other sensorial impairments.
+Siempre que uses imágenes, audio o cualquier otro elemento sensorial en tu trabajo de defensa, asegúrate de seguir las mejores prácticas para garantizar que tu contenido sea accesible para personas con discapacidades visuales, auditivas u otras discapacidades sensoriales.
 
-- [x] If you use images in your websites or social media posts, make sure to always add proper [alt text](https://abilitynet.org.uk/resources/digital-accessibility/five-golden-rules-compliant-alt-text) to describe the information the image represents. Keep in mind visitors that might be using a [screen reader](https://en.wikipedia.org/wiki/Screen_reader).
+- [x] Si usas imágenes en tus sitios web o publicaciones en redes sociales, asegúrate de añadir siempre un [texto alternativo](https://abilitynet.org.uk/resources/digital-accessibility/five-golden-rules-compliant-alt-text) adecuado para describir la información que representa la imagen. Ten en cuenta a los visitantes que puedan estar usando un [lector de pantalla](https://en.wikipedia.org/wiki/Screen_reader).
 
-- [x] When designing websites, posters, flyers, or zines, keep in mind [visual accessibility](https://webdesign.tutsplus.com/accessibility-basics-designing-for-visual-impairment--cms-27634a) for people with blindness, low vision, color blindness, and other visual impairments.
+- [x] Al diseñar sitios web, carteles, folletos o fanzines, ten en cuenta la [accesibilidad visual](https://webdesign.tutsplus.com/accessibility-basics-designing-for-visual-impairment--cms-27634a) para personas con ceguera, baja visión, daltonismo y otras discapacidades visuales.
 
-- [x] Be careful to refrain from using designs and videos with [flashing lights](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders), or display proper warning if you do. Flashing or flickering light effects, and even certain high-contrast static images, can trigger seizures in people with photosensitive epilepsy.
+- [x] Ten cuidado de no usar diseños y vídeos con [luces intermitentes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders), o muestra la advertencia adecuada si lo haces. Los efectos de luz intermitente o parpadeante, e incluso ciertas imágenes estáticas de alto contraste, pueden desencadenar convulsiones en personas con epilepsia fotosensible.
 
-- [x] If you use [audio material](https://www.w3.org/WAI/people-use-web/abilities-barriers/auditory/) in your advocacy, try to include captions or transcripts in your content for people with auditory impairments. If you organize a larger event with speakers, try to see if you could hire a sign language interpreter.
+- [x] Si usas [material de audio](https://www.w3.org/WAI/people-use-web/abilities-barriers/auditory/) en tu defensa, intenta incluir subtítulos o transcripciones en tu contenido para personas con discapacidades auditivas. Si organizas un evento más grande con ponentes, intenta ver si podrías contratar a un intérprete de lengua de signos.
 
-- [x] Whenever you develop content or organize events, always be mindful of people with sensory impairments or [sensory sensitivities](https://accessforallllc.com/sensory-and-cognitive-accessibility/).
+- [x] Siempre que desarrolles contenido u organices eventos, sé consciente de las personas con discapacidades sensoriales o [sensibilidades sensoriales](https://accessforallllc.com/sensory-and-cognitive-accessibility/).
 
-### Website accessibility
+### Accesibilidad web
 
-If you develop a website in your privacy work, make sure to follow the international standards for web accessibility.
+Si desarrollas un sitio web en tu trabajo por la privacidad, asegúrate de seguir los estándares internacionales de accesibilidad web.
 
-This is very important to ensure readers using assistive devices will be able to access your content, and that people with visual impairments will not struggle to access your content.
+Esto es muy importante para garantizar que los lectores que usan dispositivos de asistencia puedan acceder a tu contenido, y que las personas con discapacidades visuales no tengan dificultades para acceder a tu contenido.
 
-- [x] Get familiar with the World Wide Web Consortium (W3C) [international Web standards](https://www.w3.org/WAI/standards-guidelines/). These standards have been reviewed for accessibility support by the Accessible Platform Architectures ([APA](https://www.w3.org/WAI/about/groups/apawg/)) Working Group.
+- [x] Familiarízate con los [estándares web internacionales](https://www.w3.org/WAI/standards-guidelines/) del World Wide Web Consortium (W3C). Estos estándares han sido revisados para el soporte de accesibilidad por el grupo de trabajo de Arquitecturas de Plataformas Accesibles ([APA](https://www.w3.org/WAI/about/groups/apawg/)).
 
-- [x] Use a [web accessibility evaluation tool](https://www.w3.org/WAI/test-evaluate/tools/list/) to verify that your web content meets accessibility guidelines, or otherwise make sure to follow the [Web Content Accessibility Guidelines](https://www.pivotalaccessibility.com/2024/11/how-to-perform-a-web-accessibility-audit-step-by-step-guide/) (WCAG).
+- [x] Usa una [herramienta de evaluación de accesibilidad web](https://www.w3.org/WAI/test-evaluate/tools/list/) para verificar que tu contenido web cumple las directrices de accesibilidad, o asegúrate de seguir las [Pautas de Accesibilidad al Contenido Web](https://www.pivotalaccessibility.com/2024/11/how-to-perform-a-web-accessibility-audit-step-by-step-guide/) (WCAG).
 
-- [x] If your organization can afford it, hire a [web accessibility consultant](https://accessibilityinnovations.com/blogs/web-accessibility-consultant/).
+- [x] Si tu organización puede permitírselo, contrata a un [consultor de accesibilidad web](https://accessibilityinnovations.com/blogs/web-accessibility-consultant/).
 
-### Global accessibility
+### Accesibilidad global
 
-Whether you write a post, an article, or a whole website in English, keep in mind that your audience is likely global.
+Ya sea que escribas una publicación, un artículo o un sitio web completo en inglés, ten en cuenta que tu audiencia es probablemente global.
 
-People from all around the world will be able to read or watch your English content, many who don't speak English as their first language. Don't assume that your audience is only coming from your own country or region. This is a good thing, by the way! ==The battle for privacy rights must be global now.==
+Personas de todo el mundo podrán leer o ver tu contenido en inglés, muchas de las cuales no tienen el inglés como lengua materna. No asumas que tu audiencia viene solo de tu propio país o región. ¡Esto es bueno, por cierto! ==La batalla por los derechos de privacidad debe ser global ahora.==
 
-- [x] Be careful not to use too many references that are unique to your own country or region. If you do, make sure to explain what it is for people from other regions.
+- [x] Ten cuidado de no usar demasiadas referencias que sean únicas de tu propio país o región. Si lo haces, asegúrate de explicar qué son para las personas de otras regiones.
 
-- [x] When talking about issues related to politics, make sure to specify what governmental entities are, and explain any special rights your country has (don't just name them). That way, outsiders will be able to understand and support your cause as well, even if perhaps they aren't directly impacted by this issue at the moment.
+- [x] Al hablar de cuestiones relacionadas con la política, asegúrate de especificar qué entidades gubernamentales son, y explica los derechos especiales que tiene tu país (no solo los nombremos). Así, las personas de fuera también podrán entender y apoyar tu causa, incluso si tal vez no se ven directamente afectadas por este problema en este momento.
 
-- [x] Don't assume everyone knows all the popular internet acronyms such as DIY (Do It Yourself) or IIRC (If I Recall Correctly). These acronyms are very challenging for non-native English speakers. When using acronyms in your content, always explain the full expression in parentheses at least once, or better yet, simply use whole words instead.
+- [x] No asumas que todo el mundo conoce todos los acrónimos populares de internet como DIY (Hazlo Tú Mismo) o IIRC (Si No Recuerdo Mal). Estos acrónimos son muy difíciles para los hablantes no nativos de inglés. Al usar acrónimos en tu contenido, explica siempre la expresión completa entre paréntesis al menos una vez, o mejor aún, simplemente usa palabras completas en su lugar.
 
-- [x] When inviting people to an event, consider that people from other time zones might be reading your invitation. If your event is online, always specify the [time zone](https://www.timeanddate.com/time/map/) for the announced time. If your event is in person, always specify the whole location with the country and region ([do *not* just name the city](https://www.roughmaps.com/destinations/20-places-around-the-world-that-share-the-same-name/22)).
+- [x] Cuando invites a la gente a un evento, considera que personas de otros husos horarios pueden estar leyendo tu invitación. Si tu evento es en línea, especifica siempre el [huso horario](https://www.timeanddate.com/time/map/) de la hora anunciada. Si tu evento es presencial, especifica siempre la ubicación completa con el país y la región ([*no* te limites a nombrar la ciudad](https://www.roughmaps.com/destinations/20-places-around-the-world-that-share-the-same-name/22)).
 
-### Physical accessibility
+### Accesibilidad física
 
-When organizing events and meetups in person, it's essential to keep in mind physical accessibility for people with mobility challenges of all kind. This includes accessibility around the venue, but also on the journey to the venue.
+Al organizar eventos y quedadas presenciales, es esencial tener en cuenta la accesibilidad física para personas con dificultades de movilidad de todo tipo. Esto incluye la accesibilidad alrededor del lugar, pero también en el trayecto hasta el lugar.
 
-- [x] Ensure the venue you select is [accessible for people using wheelchairs](https://sites.augsburg.edu/events/policies/accessible-events/accessible-event-planning-guide/). Check that there is access to an elevator if it's on an upper floor, that there are access ramps and automatic doors if required, and that doorways and hallways are wide enough to accommodate a wheelchair.
+- [x] Asegúrate de que el lugar que selecciones sea [accesible para personas que usan silla de ruedas](https://sites.augsburg.edu/events/policies/accessible-events/accessible-event-planning-guide/). Comprueba que haya acceso a un ascensor si está en un piso superior, que haya rampas de acceso y puertas automáticas si son necesarias, y que las puertas y pasillos sean lo suficientemente anchos para acomodar una silla de ruedas.
 
-- [x] Make certain that there will be enough comfortable seating for your guests, and that seating and eating areas will be accessible to guests using wheelchairs or other mobility aids.
+- [x] Asegúrate de que habrá suficientes asientos cómodos para tus invitados, y que las zonas de asientos y de comida sean accesibles para los invitados que usan silla de ruedas u otras ayudas a la movilidad.
 
-- [x] Check that there are wheelchair-accessible bathrooms nearby.
+- [x] Comprueba que haya baños accesibles para sillas de ruedas cerca.
 
-- [x] Evaluate the accessibility of the transit options available to reach the venue you select, including specialized transits for people who are using wheelchairs, or other types of mobility aids. Publish a map of the transit accesses around your venue.
+- [x] Evalúa la accesibilidad de las opciones de transporte disponibles para llegar al lugar que selecciones, incluidos los transportes especiales para personas que usan silla de ruedas u otras ayudas a la movilidad. Publica un mapa de los accesos de transporte alrededor de tu lugar.
 
-- [x] Research if your venue has access to parking and accessible parking spots. Publish this information with your invitation.
+- [x] Investiga si tu lugar tiene acceso a aparcamiento y plazas de aparcamiento accesibles. Publica esta información con tu invitación.
 
-- [x] Verify the venue you select is accessible to people with visual or auditory impairments. For example, check if elevators are marked with Braille or raised letters, and make sure that hosts are informed on how to communicate with guests who are deaf or hard of hearing.
+- [x] Verifica que el lugar que selecciones sea accesible para personas con discapacidades visuales o auditivas. Por ejemplo, comprueba si los ascensores están marcados con Braille o letras en relieve, y asegúrate de que los anfitriones estén informados sobre cómo comunicarse con los invitados sordos o con hipoacusia.
 
-### Health accessibility
+### Accesibilidad sanitaria
 
-In-person accessibility isn't just about mobility. Accessibility is also important to consider for a variety of health conditions, including people who are vulnerable to infectious diseases, or require other accommodations related to their health.
+La accesibilidad presencial no trata solo de la movilidad. La accesibilidad también es importante tenerla en cuenta para una variedad de condiciones de salud, incluidas las personas vulnerables a enfermedades infecciosas, o que requieren otras adaptaciones relacionadas con su salud.
 
-- [x] Designate a trained person responsible for accessibility, and share their contact information in advance. That way, people will be able to contact this person if they have any questions before or during the event.
+- [x] Designa a una persona formada como responsable de accesibilidad, y comparte su información de contacto con antelación. Así, la gente podrá contactar con esta persona si tiene alguna pregunta antes o durante el evento.
 
-- [x] Encourage your participants to wear a mask, and try to select a venue with adequate ventilation to minimize the risks for people who are [vulnerable to respiratory infections](https://health.clevelandclinic.org/superspreader-events). If food is served, try to select a venue with an area allowing to consume food outside.
+- [x] Anima a tus participantes a llevar mascarilla, e intenta seleccionar un lugar con ventilación adecuada para minimizar los riesgos para las personas [vulnerables a infecciones respiratorias](https://health.clevelandclinic.org/superspreader-events). Si se sirve comida, intenta seleccionar un lugar con una zona que permita consumir la comida en el exterior.
 
-- [x] Make sure to bring a few boxes of [protective face masks](https://health.clevelandclinic.org/do-masks-work) to your event that guests can use for free. That way, people who might be at risk in dense crowd can decide to wear a mask once they arrived, or if they forgot to bring their own.
+- [x] Asegúrate de traer a tu evento unas cuantas cajas de [mascarillas protectoras](https://health.clevelandclinic.org/do-masks-work) que los invitados puedan usar gratis. Así, las personas que puedan estar en riesgo en una multitud densa pueden decidir llevar mascarilla una vez que lleguen, o si se les olvidó traer la suya.
 
-- [x] Try to prepare an area in your venue, or near your venue, where people can rest comfortably in a [quiet space](https://eventwell.org/ensuring-inclusive-events-the-importance-of-supervising-quiet-spaces-for-neurodivergent-attendees-and-vulnerable-adults/), if they feel tired or overstimulated during the event.
+- [x] Intenta preparar una zona en tu lugar, o cerca de él, donde la gente pueda descansar cómodamente en un [espacio tranquilo](https://eventwell.org/ensuring-inclusive-events-the-importance-of-supervising-quiet-spaces-for-neurodivergent-attendees-and-vulnerable-adults/), si se sienten cansadas o sobreestimuladas durante el evento.
 
-- [x] Promote a [scent-free](https://www.chrc-ccdp.gc.ca/resources/publications/environmental-sensitivities-and-scent-free-policies) environment to make your event welcoming to people who have scent allergies, environmental sensibilities, or other health conditions that can be affected by scents.
+- [x] Promueve un entorno [sin fragancias](https://www.chrc-ccdp.gc.ca/resources/publications/environmental-sensitivities-and-scent-free-policies) para que tu evento sea acogedor para las personas que tienen alergias a los olores, sensibilidades ambientales u otras condiciones de salud que pueden verse afectadas por los olores.
 
-- [x] Provide training for hosts and event volunteers to make sure they are aware of available accommodations, and can give helpful information upon request.
+- [x] Proporciona formación a los anfitriones y voluntarios del evento para asegurarte de que conocen las adaptaciones disponibles y pueden dar información útil cuando se les solicite.
 
-### Dietary accessibility
+### Accesibilidad alimentaria
 
-If your event provides meals, snacks, or drinks, make sure to prepare well in-advance to consider the potential dietary restrictions of your guests.
+Si tu evento proporciona comidas, tentempiés o bebidas, asegúrate de prepararlo con suficiente antelación para tener en cuenta las posibles restricciones dietéticas de tus invitados.
 
-- [x] List clearly what types of food and drinks with be served (or available) at the event.
+- [x] Enumera claramente qué tipos de comida y bebidas se servirán (o estarán disponibles) en el evento.
 
-- [x] Provide contact information for people to reach out in advance if they have special dietary requirements or requests that have not already been addressed.
+- [x] Proporciona información de contacto para que la gente pueda ponerse en contacto con antelación si tiene requisitos o peticiones dietéticas especiales que aún no se hayan abordado.
 
-- [x] Try to provide food and beverages that will cover a variety of dietary needs, such as vegan, nut-free, gluten-free, lactose-free, alcohol-free, or low-sugar options.
+- [x] Intenta proporcionar alimentos y bebidas que cubran una variedad de necesidades dietéticas, como opciones veganas, sin frutos secos, sin gluten, sin lactosa, sin alcohol o bajas en azúcar.
 
-- [x] If you host a large event, consider keeping a few [epinephrine autoinjectors](https://greatergood.com/blogs/news/epinephrine-public-areas) available on site in your emergency kit, in case anyone experiences a dangerous allergic reaction.
+- [x] Si organizas un evento grande, considera tener disponibles en el lugar unas cuantas [autoinyectores de epinefrina](https://greatergood.com/blogs/news/epinephrine-public-areas) en tu botiquín de emergencia, por si alguien sufre una reacción alérgica peligrosa.
 
-- [x] Make sure guests will have access to free and clean water, especially if your event is scheduled during a heat wave.
+- [x] Asegúrate de que los invitados tendrán acceso a agua limpia y gratuita, especialmente si tu evento está programado durante una ola de calor.
 
-- [x] Ensure there is a quiet and private room available for anyone who might be breastfeeding.
+- [x] Asegúrate de que haya disponible una habitación tranquila y privada para cualquier persona que pueda estar dando el pecho.
 
-- [x] Provide all this information in advance with your invitation, so that guests can evaluate properly if the event is accessible to them.
+- [x] Proporciona toda esta información con antelación junto con tu invitación, para que los invitados puedan evaluar adecuadamente si el evento es accesible para ellos.
 
-### Safety accessibility
+### Accesibilidad de la seguridad
 
-Safety is also an important aspect of accessibility. Everyone has a unique threat model, and, for a variety of reasons, some people might be at an elevated risk to their physical safety when going to and participating in an event in person.
+La seguridad también es un aspecto importante de la accesibilidad. Cada persona tiene un modelo de amenazas único y, por diversas razones, algunas personas pueden tener un riesgo elevado para su seguridad física al ir y participar en un evento presencial.
 
-- [x] Implement a [Code of Conduct](https://oshwa.org/resources/how-to-write-a-code-of-conduct/) for your event or community. Ensure there are clear channels to report bad behaviors, and that your Code of Conduct is enforced properly.
+- [x] Implementa un [Código de Conducta](https://oshwa.org/resources/how-to-write-a-code-of-conduct/) para tu evento o comunidad. Asegúrate de que haya canales claros para denunciar malos comportamientos, y de que tu Código de Conducta se aplique adecuadamente.
 
-- [x] Verify that access to the bathrooms is safe and well lit at your venue.
+- [x] Verifica que el acceso a los baños sea seguro y esté bien iluminado en tu lugar.
 
-- [x] Make sure the venue you select is safe to access by transits or cars, and that the nearest parking lot or bus stop is well lit if the event ends late at night.
+- [x] Asegúrate de que el lugar que selecciones sea seguro para acceder en transporte o en coche, y que el aparcamiento más cercano o la parada de autobús estén bien iluminados si el evento termina tarde por la noche.
 
-- [x] If your venue is located in an area that might be more dangerous at night, consider setting up an [accompaniment service](https://www.concordia.ca/campus-life/security/services/safe-walk.html) with a set of volunteers offering to walk guests safely back to their bus stop, for example. Make this information known in advance.
+- [x] Si tu lugar está en una zona que puede ser más peligrosa por la noche, considera organizar un [servicio de acompañamiento](https://www.concordia.ca/campus-life/security/services/safe-walk.html) con un grupo de voluntarios que ofrezcan acompañar a los invitados de forma segura de vuelta a su parada de autobús, por ejemplo. Haz que esta información se conozca con antelación.
 
-- [x] Implement a clear [Photo Policy](https://events.ccc.de/congress/2025/infos/privacy.html#photo-policy) for your event, and forbid all nonconsensual photos. You can also provide "No Photos" or "Photos OK" stickers, buttons, or lanyards for guests upon arrival. That way, guests can explicitly opt out of being photographed at your event if they prefer not to. If your event hired an official photographer, make sure they are careful to never take photos that include people wearing these badges. Ideally, limit event photos to a minimum, and only take photos of people after asking for their explicit consent first.
+- [x] Implementa una [Política de Fotos](https://events.ccc.de/congress/2025/infos/privacy.html#photo-policy) clara para tu evento, y prohíbe todas las fotos no consentidas. También puedes proporcionar pegatinas, pins o acreditaciones de «Sin fotos» o «Fotos vale» a los invitados a su llegada. Así, los invitados pueden optar explícitamente por no ser fotografiados en tu evento si lo prefieren. Si tu evento contrató a un fotógrafo oficial, asegúrate de que tenga cuidado de no hacer nunca fotos que incluyan a personas que lleven estas insignias. Idealmente, limita las fotos del evento al mínimo, y haz fotos solo de personas después de pedir su consentimiento explícito primero.
 
-### Financial accessibility
+### Accesibilidad financiera
 
-Another aspect of accessibility that is often overlooked is financial accessibility. Sadly, many people are unable to access certain events due to financial limitations, even if it would be very helpful to them to network and meet privacy advocacy peers. When you organize an event, be mindful of providing options to increase financial accessibility.
+Otro aspecto de la accesibilidad que a menudo se pasa por alto es la accesibilidad financiera. Lamentablemente, muchas personas no pueden acceder a ciertos eventos debido a limitaciones financieras, aunque les resultaría muy útil hacer contactos con compañeros de la defensa de la privacidad. Cuando organices un evento, ten en cuenta proporcionar opciones para aumentar la accesibilidad financiera.
 
-- [x] Try to keep your events free or partly free whenever possible, while remaining vigilant about accepting money from [financial sponsors](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#donations-event-sponsorships-and-other-revenues) that could be in contradiction with your privacy values.
+- [x] Intenta mantener tus eventos gratuitos o parcialmente gratuitos siempre que sea posible, mientras mantienes la vigilancia sobre aceptar dinero de [patrocinadores financieros](https://www.privacyguides.org/articles/2025/09/03/red-and-green-privacy-flags/#donations-event-sponsorships-and-other-revenues) que pudieran estar en contradicción con tus valores de privacidad.
 
-- [x] Reserve a quantity of free tickets for people with more severe limitations.
+- [x] Reserva una cantidad de entradas gratuitas para personas con limitaciones más graves.
 
-- [x] Offer discounts for students or unemployed peers.
+- [x] Ofrece descuentos para estudiantes o compañeros desempleados.
 
-- [x] Create opportunities for part-time volunteering, where people can offer to help a little, then participate in the rest of the event for free.
+- [x] Crea oportunidades para el voluntariado a tiempo parcial, donde la gente pueda ofrecerse a ayudar un poco y luego participar en el resto del evento de forma gratuita.
 
-- [x] Provide contact information for people who would like to request free or cheaper access, or discuss their unique situation with you.
+- [x] Proporciona información de contacto para las personas que deseen solicitar acceso gratuito o más barato, o comentar contigo su situación única.
 
-### Beginners accessibility
+### Accesibilidad para principiantes
 
-[Welcoming beginners](tip-welcome-beginners.md) is crucial in all the work we do. To keep your content and events accessible to beginners, it's important to be mindful of the language you use, the ways you present content, and the places where you promote your events.
+[Dar la bienvenida a los principiantes](cap-62-anexo-25.md) es crucial en todo el trabajo que hacemos. Para que tu contenido y tus eventos sean accesibles para los principiantes, es importante ser consciente del lenguaje que usas, de las formas en que presentas el contenido y de los lugares donde promocionas tus eventos.
 
-- [x] Always explain acronyms with whole words before only using the letters only.
+- [x] Explica siempre los acrónimos con palabras completas antes de usar solo las letras.
 
-- [x] Be careful when using jargon, try to be explicit and use simple words and analogies.
+- [x] Ten cuidado al usar jerga, intenta ser explícito y usar palabras sencillas y analogías.
 
-- [x] Beware of gatekeeping. Try to stay aware of newcomers that might be quiet or isolated from the group. [Be inclusive](tip-keep-your-posts-and-community-inclusive.md) and invite them to participate.
+- [x] Cuidado con el gatekeeping. Intenta ser consciente de los recién llegados que puedan estar callados o aislados del grupo. [Sé inclusivo](cap-62-anexo-10.md) e invítalos a participar.
 
-- [x] Specify that your event welcomes beginners.
+- [x] Especifica que tu evento da la bienvenida a los principiantes.
 
-- [x] Be mindful of advertising your event in places where potential newcomers might see it. Be careful about not inviting people only from places reaching out to people who are already part of the privacy community.
+- [x] Sé consciente de publicitar tu evento en lugares donde los posibles recién llegados puedan verlo. Ten cuidado de no invitar a la gente solo desde lugares que llegan a personas que ya forman parte de la comunidad de la privacidad.
 
-## More resources
+## Más recursos
 
-- [How to make your social justice event accessible (*The Commons Social Change Library*)](https://commonslibrary.org/how-to-make-your-social-justice-event-accessible/)
+- [Cómo hacer que tu evento de justicia social sea accesible (*The Commons Social Change Library*)](https://commonslibrary.org/how-to-make-your-social-justice-event-accessible/)
 
-- [Make your event accessible and inclusive (*Park People*)](https://parkpeople.ca/make-your-event-accessible-and-inclusive/)
+- [Haz que tu evento sea accesible e inclusivo (*Park People*)](https://parkpeople.ca/make-your-event-accessible-and-inclusive/)
 
-- [How to host a COVID-safe party: Tips and tricks (*Party Pro*)](https://party.pro/covid/)
+- [Cómo organizar una fiesta segura frente a la COVID: consejos y trucos (*Party Pro*)](https://party.pro/covid/)
 
-- [Dos and don'ts on designing for accessibility (UK Government)](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
+- [Qué hacer y qué no hacer al diseñar para la accesibilidad (Gobierno del Reino Unido)](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 
-- [Five golden rules for compliant alt text (*AbilityNet*)](https://abilitynet.org.uk/resources/digital-accessibility/five-golden-rules-compliant-alt-text)
+- [Cinco reglas de oro para un texto alternativo conforme (*AbilityNet*)](https://abilitynet.org.uk/resources/digital-accessibility/five-golden-rules-compliant-alt-text)
 
-- [Accessibility developer guide (*Access for all*)](https://www.accessibility-developer-guide.com/)
+- [Guía del desarrollador de accesibilidad (*Access for all*)](https://www.accessibility-developer-guide.com/)

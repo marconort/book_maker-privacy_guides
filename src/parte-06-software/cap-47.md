@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/notebooks.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Notebooks"
+title: "Cuadernos de notas"
 icon: material/notebook-edit-outline
-description: These encrypted note-taking apps let you keep track of your notes without giving them to a third party.
+description: Estas aplicaciones de toma de notas cifradas te permiten llevar un seguimiento de tus notas sin dárselas a un tercero.
 cover: notebooks.webp
 ---
 
@@ -18,15 +19,15 @@ SPDX-FileCopyrightText: 2016-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-Keep track of your notes and journals without giving them to a third party.
+Lleva un seguimiento de tus notas y diarios sin dárselos a un tercero.
 
-If you are currently using an application like Evernote, Google Keep, or Microsoft OneNote, we suggest you pick an alternative here that supports end-to-end encryption.
+Si actualmente utilizas una aplicación como Evernote, Google Keep o Microsoft OneNote, te sugerimos que elijas una alternativa aquí que admita cifrado de extremo a extremo.
 
-## Cloud-based
+## Basados en la nube
 
 ### Standard Notes
 
@@ -34,18 +35,18 @@ If you are currently using an application like Evernote, Google Keep, or Microso
 
 ![Standard Notes logo](assets/images/notebooks/standard-notes.svg){ align=right }
 
-**Standard Notes** is a simple and private notes app that features cross-platform sync for seamless use. It features E2EE on every platform, and a powerful desktop experience with themes and custom editors.
+**Standard Notes** es una aplicación de notas sencilla y privada que ofrece sincronización multiplataforma para un uso sin interrupciones. Ofrece cifrado de extremo a extremo en todas las plataformas y una potente experiencia de escritorio con temas y editores personalizados.
 
-Standard Notes has also undergone multiple [independent audits](https://standardnotes.com/help/2/has-standard-notes-completed-a-third-party-security-audit).
+Standard Notes también se ha sometido a múltiples [auditorías independientes](https://standardnotes.com/help/2/has-standard-notes-completed-a-third-party-security-audit).
 
-[:octicons-home-16: Homepage](https://standardnotes.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://standardnotes.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://standardnotes.com/help){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/standardnotes){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://standardnotes.com/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://standardnotes.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://standardnotes.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://standardnotes.com/help){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/standardnotes){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://standardnotes.com/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.standardnotes)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1285392450)
@@ -59,7 +60,7 @@ Standard Notes has also undergone multiple [independent audits](https://standard
 
 </div>
 
-Standard Notes has [joined Proton AG](https://standardnotes.com/blog/joining-forces-with-proton) as of April 10, 2024.
+Standard Notes [se unió a Proton AG](https://standardnotes.com/blog/joining-forces-with-proton) el 10 de abril de 2024.
 
 ### Notesnook
 
@@ -67,18 +68,18 @@ Standard Notes has [joined Proton AG](https://standardnotes.com/blog/joining-for
 
 ![Notesnook logo](assets/images/notebooks/notesnook.svg){ align=right }
 
-**Notesnook** is a free (as in speech), open-source, and easy-to-use E2EE note-taking app focused on user privacy.
+**Notesnook** es una aplicación de toma de notas con cifrado de extremo a extremo gratuita (en el sentido de libertad), de código abierto y fácil de usar, centrada en la privacidad del usuario.
 
-It features sync functionality that allows you to access your notes on multiple platforms. You can easily [import](https://notesnook.com/help/importing-notes) your notes from Evernote, OneNote, and other apps.
+Ofrece funciones de sincronización que te permiten acceder a tus notas en múltiples plataformas. Puedes [importar](https://notesnook.com/help/importing-notes) fácilmente tus notas desde Evernote, OneNote y otras aplicaciones.
 
-[:octicons-home-16: Homepage](https://notesnook.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://notesnook.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://help.notesnook.com){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/streetwriters/notesnook){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://opencollective.com/notesnook){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://notesnook.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://notesnook.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://help.notesnook.com){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/streetwriters/notesnook){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://opencollective.com/notesnook){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.streetwriters.notesnook)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1544027013)
@@ -101,18 +102,18 @@ It features sync functionality that allows you to access your notes on multiple 
 
 ![Joplin logo](assets/images/notebooks/joplin.svg){ align=right }
 
-**Joplin** is a free, open-source, and fully-featured E2EE note-taking and to-do application which can handle numerous Markdown notes organized into notebooks and tags.
+**Joplin** es una aplicación gratuita, de código abierto y con todas las funciones de toma de notas y listas de tareas con cifrado de extremo a extremo, que puede manejar numerosas notas en Markdown organizadas en cuadernos y etiquetas.
 
-It can sync through Nextcloud, Dropbox, and more. It also offers easy import from Evernote and plain-text notes.
+Puede sincronizarse a través de Nextcloud, Dropbox y más. También ofrece una importación sencilla desde Evernote y notas en texto plano.
 
-[:octicons-home-16: Homepage](https://joplinapp.org){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://joplinapp.org/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://joplinapp.org/help){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/laurent22/joplin){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://joplinapp.org/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://joplinapp.org){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://joplinapp.org/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://joplinapp.org/help){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/laurent22/joplin){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://joplinapp.org/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=net.cozic.joplin)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1315599797)
@@ -127,7 +128,7 @@ It can sync through Nextcloud, Dropbox, and more. It also offers easy import fro
 
 </div>
 
-Joplin [does not support](https://github.com/laurent22/joplin/issues/289) password/PIN protection for the application itself or individual notes and notebooks. However, your data is still encrypted in transit and at the sync location using your master key. Since January 2023, Joplin [supports biometrics app lock](https://github.com/laurent22/joplin/commit/f10d9f75b055d84416053fab7e35438f598753e9) for Android and iOS.
+Joplin [no admite](https://github.com/laurent22/joplin/issues/289) la protección con contraseña/PIN de la propia aplicación o de notas y cuadernos individuales. Sin embargo, tus datos siguen estando cifrados en tránsito y en la ubicación de sincronización mediante tu clave maestra. Desde enero de 2023, Joplin [admite el bloqueo de la aplicación con biométricos](https://github.com/laurent22/joplin/commit/f10d9f75b055d84416053fab7e35438f598753e9) en Android e iOS.
 
 ### Cryptee
 
@@ -136,17 +137,17 @@ Joplin [does not support](https://github.com/laurent22/joplin/issues/289) passwo
 ![Cryptee logo](assets/images/notebooks/cryptee.svg#only-light){ align=right }
 ![Cryptee logo](assets/images/notebooks/cryptee-dark.svg#only-dark){ align=right }
 
-**Cryptee** is an open-source, web-based E2EE document editor and photo storage application.
+**Cryptee** es un editor de documentos y almacenamiento de fotos basado en web, de código abierto y con cifrado de extremo a extremo.
 
-Cryptee offers 100 MB of storage for free, with paid options if you need more. Sign-up doesn't require an e-mail or other personally identifiable information.
+Cryptee ofrece 100 MB de almacenamiento gratuito, con opciones de pago si necesitas más. El registro no requiere un correo electrónico ni ninguna otra información personal identificable.
 
-[:octicons-home-16: Homepage](https://crypt.ee){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://crypt.ee/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://crypt.ee/help){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/cryptee){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://crypt.ee){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://crypt.ee/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://crypt.ee/help){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/cryptee){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:octicons-browser-16: Web](https://crypt.ee/download)
 
@@ -154,9 +155,9 @@ Cryptee offers 100 MB of storage for free, with paid options if you need more. 
 
 </div>
 
-Cryptee is a PWA, which means that it works seamlessly across all modern devices without requiring native apps for each respective platform.
+Cryptee es una PWA, lo que significa que funciona sin problemas en todos los dispositivos modernos sin necesidad de aplicaciones nativas para cada plataforma.
 
-## Local notebooks
+## Cuadernos locales
 
 ### Org-mode
 
@@ -164,28 +165,28 @@ Cryptee is a PWA, which means that it works seamlessly across all modern devices
 
 ![Org-mode logo](assets/images/notebooks/org-mode.svg){ align=right }
 
-**Org-mode** is a [major mode](https://gnu.org/software/emacs/manual/html_node/elisp/Major-Modes.html) for GNU Emacs. Org-mode is for keeping notes, maintaining to-do lists, planning projects, and authoring documents with a fast and effective plain-text system. File synchronization is possible with tools like [Syncthing](file-sharing.md#syncthing-p2p).
+**Org-mode** es un [modo mayor](https://gnu.org/software/emacs/manual/html_node/elisp/Major-Modes.html) de GNU Emacs. Org-mode sirve para tomar notas, mantener listas de tareas, planificar proyectos y redactar documentos con un sistema de texto plano rápido y eficaz. La sincronización de archivos es posible con herramientas como [Syncthing](cap-50.md#syncthing-p2p).
 
-[:octicons-home-16: Homepage](https://orgmode.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://orgmode.org/manuals.html){ .card-link title="Documentation" }
-[:octicons-code-16:](https://git.savannah.gnu.org/cgit/emacs/org-mode.git){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://liberapay.com/bzg){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://orgmode.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://orgmode.org/manuals.html){ .card-link title="Documentación" }
+[:octicons-code-16:](https://git.savannah.gnu.org/cgit/emacs/org-mode.git){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://liberapay.com/bzg){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-### Minimum Requirements
+### Requisitos mínimos
 
-- Clients must be open source.
-- Any cloud sync functionality must be E2EE.
-- Must support exporting documents into a standard format.
+- Los clientes deben ser de código abierto.
+- Cualquier funcionalidad de sincronización en la nube debe ser de extremo a extremo.
+- Debe admitir la exportación de documentos a un formato estándar.
 
-### Best Case
+### Caso óptimo
 
-- Local backup/sync functionality should support encryption.
-- Cloud-based platforms should support document sharing.
+- La funcionalidad de copia de seguridad/sincronización local debería admitir cifrado.
+- Las plataformas basadas en la nube deberían admitir la compartición de documentos.

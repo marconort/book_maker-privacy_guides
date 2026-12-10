@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/calendar.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Calendar Sync
+title: Sincronización de calendarios
 icon: material/calendar
-description: Calendars contain some of your most sensitive data; use products that implement encryption at rest.
+description: Los calendarios contienen algunos de tus datos más sensibles; usa productos que implementen cifrado en reposo.
 cover: calendar.webp
 ---
 
@@ -18,12 +19,12 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-**Calendars** contain some of your most sensitive data; use products that implement end-to-end encryption at rest to prevent a provider from reading them.
+Los **calendarios** contienen algunos de tus datos más sensibles; usa productos que implementen cifrado de extremo a extremo en reposo para evitar que un proveedor pueda leerlos.
 
 ## Tuta
 
@@ -32,18 +33,18 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 ![Tuta logo](assets/images/email/tuta.svg#only-light){ align=right }
 ![Tuta logo](assets/images/email/tuta-dark.svg#only-dark){ align=right }
 
-**Tuta** offers a free and encrypted calendar across their supported platforms. Features include automatic E2EE of all data, sharing features, import/export functionality, multifactor authentication, and [more](https://tuta.com/calendar-app-comparison).
+**Tuta** ofrece un calendario gratuito y cifrado en todas sus plataformas compatibles. Las funciones incluyen el cifrado de extremo a extremo automático de todos los datos, funciones de compartición, funcionalidad de importación/exportación, autenticación multifactor y [más](https://tuta.com/calendar-app-comparison).
 
-Multiple calendars and extended sharing functionality are limited to paid subscribers.
+Varios calendarios y la funcionalidad de compartición ampliada están limitados a los suscriptores de pago.
 
-[:octicons-home-16: Homepage](https://tuta.com/calendar){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://tuta.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://tuta.com/support){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/tutao/tutanota){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://tuta.com/community#donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://tuta.com/calendar){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://tuta.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://tuta.com/support){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/tutao/tutanota){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://tuta.com/community#donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=de.tutao.calendar)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id6657977811)
@@ -64,17 +65,17 @@ Multiple calendars and extended sharing functionality are limited to paid subscr
 
 ![Proton](assets/images/calendar/proton-calendar.svg){ align=right }
 
-**Proton Calendar** is an encrypted calendar service available to Proton members via its web or mobile clients. Features include automatic E2EE of all data, sharing features, import/export functionality, and [more](https://proton.me/support/proton-calendar-guide).
+**Proton Calendar** es un servicio de calendario cifrado disponible para los miembros de Proton a través de sus clientes web o móviles. Las funciones incluyen el cifrado de extremo a extremo automático de todos los datos, funciones de compartición, funcionalidad de importación/exportación y [más](https://proton.me/support/proton-calendar-guide).
 
-Those on the free tier have access to 3 calendars, whereas paid subscribers can create up to 25 calendars. Extended sharing functionality is also limited to paid subscribers.
+Los usuarios del nivel gratuito tienen acceso a 3 calendarios, mientras que los suscriptores de pago pueden crear hasta 25 calendarios. La funcionalidad de compartición ampliada también está limitada a los suscriptores de pago.
 
-[:octicons-home-16: Homepage](https://proton.me/calendar){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://proton.me/calendar/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://proton.me/support/calendar){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/orgs/ProtonMail/repositories?q=calendar){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://proton.me/calendar){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://proton.me/calendar/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://proton.me/support/calendar){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/orgs/ProtonMail/repositories?q=calendar){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=me.proton.android.calendar)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1514709943)
@@ -84,18 +85,18 @@ Those on the free tier have access to 3 calendars, whereas paid subscribers can 
 
 </div>
 
-In 2021, Securitum [audited](https://proton.me/community/open-source#:~:text=Proton%20Calendar) Proton Calendar's web client and provided a [letter of attestation](https://res.cloudinary.com/dbulfrlrz/images/v1714639870/wp-pme/letter-of-attestation-proton-calendar-20211109_3138998f9b/letter-of-attestation-proton-calendar-20211109_3138998f9b.pdf) for the Android app.
+En 2021, Securitum [auditorizó](https://proton.me/community/open-source#:~:text=Proton%20Calendar) el cliente web de Proton Calendar y proporcionó una [carta de atestación](https://res.cloudinary.com/dbulfrlrz/images/v1714639870/wp-pme/letter-of-attestation-proton-calendar-20211109_3138998f9b/letter-of-attestation-proton-calendar-20211109_3138998f9b.pdf) para la aplicación de Android.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-### Minimum Qualifications
+### Requisitos mínimos
 
-- Must sync and store information with E2EE to ensure data is not visible to the service provider.
+- Debe sincronizar y almacenar la información con cifrado de extremo a extremo para garantizar que los datos no sean visibles para el proveedor de servicios.
 
-### Best-Case
+### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto de esta categoría. Nuestras recomendaciones pueden no incluir todas o alguna de estas funcionalidades, pero las que sí las incluyen pueden clasificarse mejor que otras en esta página.
 
-- Should integrate with native OS calendar and contact management apps if applicable.
+- Debería integrarse con las aplicaciones nativas de gestión de calendarios y contactos del sistema operativo, si procede.

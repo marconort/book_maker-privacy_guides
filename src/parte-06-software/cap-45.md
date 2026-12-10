@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/ai-chat.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Recommended AI Chat: Private ChatGPT Alternatives - Privacy Guides"
-title: "AI Chat"
+meta_title: "Chat de IA recomendado: alternativas privadas a ChatGPT - Privacy Guides"
+title: "Chat de IA"
 icon: material/assistant
-description: Unlike OpenAI's ChatGPT and its Big Tech competitors, these AI tools run locally so your data never leaves your desktop device.
+description: A diferencia de ChatGPT de OpenAI y sus competidores de grandes tecnológicas, estas herramientas de IA se ejecutan localmente para que tus datos nunca salgan de tu dispositivo de escritorio.
 cover: ai-chatbots.webp
 ---
 
@@ -19,56 +20,56 @@ SPDX-FileCopyrightText: 2024-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
-- [:material-close-outline: Censorship](basics/common-threats.md#avoiding-censorship){ .pg-blue-gray }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
+- [:material-close-outline: Censura](cap-03.md#evitar-la-censura){ .pg-blue-gray }
 
-The use of **AI chat**, also known as Large Language Models (LLMs), has become increasingly common since the release of ChatGPT in 2022. LLMs can help us write better, understand unfamiliar subjects, or answer a wide range of questions. They work by statistically predicting the next word in their responses based on a vast amount of data scraped from the web.
+El uso del **chat de IA**, también conocido como Modelos de Lenguaje de Gran Tamaño (LLM, por sus siglas en inglés), se ha vuelto cada vez más común desde el lanzamiento de ChatGPT en 2022. Los LLM pueden ayudarnos a escribir mejor, comprender temas desconocidos o responder una amplia gama de preguntas. Funcionan prediciendo estadísticamente la siguiente palabra de sus respuestas a partir de una vasta cantidad de datos extraídos de la web.
 
-## Privacy Concerns About LLMs
+## Preocupaciones de privacidad sobre los LLM
 
-Data used to train AI models, however, includes a massive amount of publicly available data scraped from the web, which can include sensitive information like names and addresses. Cloud-based AI software often [collects your inputs](https://openai.com/policies/row-privacy-policy), meaning your chats are not private from them. This practice also introduces a risk of data breaches. Furthermore, there is a real possibility that an LLM will leak your private chat information in future conversations with other users.
+Sin embargo, los datos utilizados para entrenar modelos de IA incluyen una enorme cantidad de datos públicos extraídos de la web, que pueden incluir información sensible como nombres y direcciones. El software de IA basado en la nube a menudo [recopila tus entradas](https://openai.com/policies/row-privacy-policy), lo que significa que tus conversaciones no son privadas para ellos. Esta práctica también introduce un riesgo de filtraciones de datos. Además, existe una posibilidad real de que un LLM filtre tu información de chat privada en futuras conversaciones con otros usuarios.
 
-If you are concerned about these practices, you can either refuse to use AI, or use [truly open-source models](https://proton.me/blog/how-to-build-privacy-first-ai) which publicly release and allow you to inspect their training datasets. One such model is [OLMoE](https://allenai.org/blog/olmoe-an-open-small-and-state-of-the-art-mixture-of-experts-model-c258432d0514) made by [Ai2](https://allenai.org/open-data).
+Si te preocupan estas prácticas, puedes negarte a usar IA o utilizar [modelos realmente de código abierto](https://proton.me/blog/how-to-build-privacy-first-ai) que publican y permiten inspeccionar sus conjuntos de datos de entrenamiento. Un ejemplo de este tipo de modelo es [OLMoE](https://allenai.org/blog/olmoe-an-open-small-and-state-of-the-art-mixture-of-experts-model-c258432d0514), creado por [Ai2](https://allenai.org/open-data).
 
-Alternatively, you can run AI models locally so that your data never leaves your device and is therefore never shared with third parties. As such, local models are a more private and secure alternative to cloud-based solutions and allow you to share sensitive information to the AI model without worry.
+Como alternativa, puedes ejecutar modelos de IA localmente para que tus datos nunca salgan de tu dispositivo y, por tanto, nunca se compartan con terceros. Como tal, los modelos locales son una alternativa más privada y segura a las soluciones basadas en la nube y te permiten compartir información sensible con el modelo de IA sin preocupaciones.
 
-## AI Models
+## Modelos de IA
 
-### Hardware for Local AI Models
+### Hardware para modelos de IA locales
 
-Local models are also fairly accessible. It's possible to run smaller models at lower speeds on as little as 8 GB of RAM. Using more powerful hardware such as a dedicated GPU with sufficient VRAM or a modern system with fast LPDDR5X memory offers the best experience.
+Los modelos locales también son bastante accesibles. Es posible ejecutar modelos más pequeños a menor velocidad con tan solo 8 GB de RAM. El uso de hardware más potente, como una GPU dedicada con suficiente VRAM o un sistema moderno con memoria LPDDR5X rápida, ofrece la mejor experiencia.
 
-LLMs can usually be differentiated by the number of parameters, which can vary between 1.3B to 405B for open-source models available for end users. For example, models below 6.7B parameters are only good for basic tasks like text summaries, while models between 7B and 13B are a great compromise between quality and speed. Models with advanced reasoning capabilities are generally around 70B.
+Los LLM se pueden diferenciar generalmente por el número de parámetros, que puede variar entre 1.300 millones y 405.000 millones en los modelos de código abierto disponibles para usuarios finales. Por ejemplo, los modelos de menos de 6.700 millones de parámetros solo son útiles para tareas básicas como resúmenes de texto, mientras que los modelos de entre 7.000 y 13.000 millones son un gran compromiso entre calidad y velocidad. Los modelos con capacidades de razonamiento avanzado suelen estar en torno a los 70.000 millones.
 
-For consumer-grade hardware, it is generally recommended to use [quantized models](https://huggingface.co/docs/optimum/en/concept_guides/quantization) for the best balance between model quality and performance. Check out the table below for more precise information about the typical requirements for different sizes of quantized models.
+Para hardware de consumo, generalmente si recomienda usar [modelos cuantizados](https://huggingface.co/docs/optimum/en/concept_guides/quantization) para obtener el mejor equilibrio entre calidad del modelo y rendimiento. Consulta la tabla siguiente para obtener información más precisa sobre los requisitos típicos de los diferentes tamaños de modelos cuantizados.
 
-| Model Size (in Parameters) | Minimum RAM | Minimum Processor |
+| Tamaño del modelo (en parámetros) | RAM mínima | Procesador mínimo |
 |---|---|---|
-| 7B | 8 GB | Modern CPU (AVX2 support) |
-| 13B | 16 GB | Modern CPU (AVX2 support) |
-| 70B | 72 GB | GPU with VRAM |
+| 7.000 millones | 8 GB | CPU moderna (compatible con AVX2) |
+| 13.000 millones | 16 GB | CPU moderna (compatible con AVX2) |
+| 70.000 millones | 72 GB | GPU con VRAM |
 
-To run AI locally, you need both an AI model and an AI client.
+Para ejecutar IA localmente, necesitas tanto un modelo de IA como un cliente de IA.
 
-### Choosing a Model
+### Elegir un modelo
 
-There are many permissively licensed models available to download. [Hugging Face](https://huggingface.co/models) is a platform that lets you browse, research, and download models in common formats like [GGUF](https://huggingface.co/docs/hub/en/gguf). Companies that provide good open-weights models include big names like Mistral, Meta, Microsoft, and Google. However, there are also many community models and [fine-tuned](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)) models available. As mentioned above, quantized models offer the best balance between model quality and performance for those using consumer-grade hardware.
+Hay muchos modelos con licencias permisivas disponibles para descargar. [Hugging Face](https://huggingface.co/models) es una plataforma que te permite explorar, investigar y descargar modelos en formatos comunes como [GGUF](https://huggingface.co/docs/hub/en/gguf). Las empresas que proporcionan buenos modelos de pesos abiertos incluyen grandes nombres como Mistral, Meta, Microsoft y Google. Sin embargo, también hay muchos modelos de la comunidad y modelos [ajustados](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)) disponibles. Como se mencionó anteriormente, los modelos cuantizados ofrecen el mejor equilibrio entre calidad del modelo y rendimiento para quienes utilizan hardware de consumo.
 
-To help you choose a model that fits your needs, you can look at leaderboards and benchmarks. The most widely-used leaderboard is the community-driven [LM Arena](https://lmarena.ai). Additionally, the [OpenLLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) focuses on the performance of open-weights models on common benchmarks like [MMLU-Pro](https://arxiv.org/abs/2406.01574). There are also specialized benchmarks which measure factors like [emotional intelligence](https://eqbench.com), ["uncensored general intelligence"](https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard), and [many others](https://nebuly.com/blog/llm-leaderboards).
+Para ayudarte a elegir un modelo que se ajuste a tus necesidades, puedes consultar marcadores de referencia (leaderboards) y pruebas comparativas (benchmarks). El marcador de referencia más utilizado es [LM Arena](https://lmarena.ai), dirigido por la comunidad. Además, el [OpenLLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) se centra en el rendimiento de los modelos de pesos abiertos en pruebas comunes como [MMLU-Pro](https://arxiv.org/abs/2406.01574). También existen pruebas especializadas que miden factores como la [inteligencia emocional](https://eqbench.com), la ["inteligencia general sin censura"](https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard) y [muchos otros](https://nebuly.com/blog/llm-leaderboards).
 
-## AI Chat Clients
+## Clientes de chat de IA
 
-| Feature | [Kobold.cpp](#koboldcpp) | [Ollama](#ollama-cli) | [Llamafile](#llamafile) |
+| Característica | [Kobold.cpp](#koboldcpp) | [Ollama](#ollama-cli) | [Llamafile](#llamafile) |
 |---|---|---|---|
-| GPU Support | :material-check:{ .pg-green } | :material-check:{ .pg-green } | :material-check:{ .pg-green } |
-| Image Generation | :material-check:{ .pg-green } | :material-close:{ .pg-red } | :material-close:{ .pg-red } |
-| Speech Recognition | :material-check:{ .pg-green } | :material-close:{ .pg-red } | :material-close:{ .pg-red } |
-| Auto-download Models | :material-close:{ .pg-red } | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } Few models available |
-| Custom Parameters | :material-check:{ .pg-green } | :material-close:{ .pg-red } | :material-check:{ .pg-green } |
-| Multi-platform | :material-check:{ .pg-green } | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } Size limitations on Windows |
+| Soporte de GPU | :material-check:{ .pg-green } | :material-check:{ .pg-green } | :material-check:{ .pg-green } |
+| Generación de imágenes | :material-check:{ .pg-green } | :material-close:{ .pg-red } | :material-close:{ .pg-red } |
+| Reconocimiento de voz | :material-check:{ .pg-green } | :material-close:{ .pg-red } | :material-close:{ .pg-red } |
+| Descarga automática de modelos | :material-close:{ .pg-red } | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } Pocos modelos disponibles |
+| Parámetros personalizados | :material-check:{ .pg-green } | :material-close:{ .pg-red } | :material-check:{ .pg-green } |
+| Multiplataforma | :material-check:{ .pg-green } | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } Limitaciones de tamaño en Windows |
 
 ### Kobold.cpp
 
@@ -76,17 +77,17 @@ To help you choose a model that fits your needs, you can look at leaderboards an
 
 ![Kobold.cpp Logo](assets/images/ai-chat/kobold.png){align=right}
 
-**Kobold.cpp** is an AI client that runs locally on your Windows, Mac, or Linux computer. It's an excellent choice if you are looking for heavy customization and tweaking, such as for role-playing purposes.
+**Kobold.cpp** es un cliente de IA que se ejecuta localmente en tu ordenador Windows, Mac o Linux. Es una excelente opción si buscas una personalización y ajustes avanzados, por ejemplo para fines de rol.
 
-In addition to supporting a large range of text models, Kobold.cpp also supports image generators such as [Stable Diffusion](https://stability.ai/stable-image) and automatic speech recognition tools such as [Whisper](https://github.com/ggerganov/whisper.cpp).
+Además de admitir una amplia gama de modelos de texto, Kobold.cpp también admite generadores de imágenes como [Stable Diffusion](https://stability.ai/stable-image) y herramientas de reconocimiento automático de voz como [Whisper](https://github.com/ggerganov/whisper.cpp).
 
-[:octicons-repo-16: Repository](https://github.com/LostRuins/koboldcpp#readme){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/LostRuins/koboldcpp/wiki){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/LostRuins/koboldcpp){ .card-link title="Source Code" }
-[:octicons-lock-16:](https://github.com/LostRuins/koboldcpp/blob/2f3597c29abea8b6da28f21e714b6b24a5aca79b/SECURITY.md){ .card-link title="Security Policy" }
+[:octicons-repo-16: Repositorio](https://github.com/LostRuins/koboldcpp#readme){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/LostRuins/koboldcpp/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/LostRuins/koboldcpp){ .card-link title="Código fuente" }
+[:octicons-lock-16:](https://github.com/LostRuins/koboldcpp/blob/2f3597c29abea8b6da28f21e714b6b24a5aca79b/SECURITY.md){ .card-link title="Política de seguridad" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://github.com/LostRuins/koboldcpp/releases)
 - [:simple-apple: macOS](https://github.com/LostRuins/koboldcpp/releases)
@@ -97,13 +98,13 @@ In addition to supporting a large range of text models, Kobold.cpp also supports
 </div>
 
 <div class="admonition info" markdown>
-<p class="admonition-title">Compatibility Issues</p>
+<p class="admonition-title">Problemas de compatibilidad</p>
 
-Kobold.cpp might not run on computers without AVX/AVX2 support.
+Kobold.cpp puede no funcionar en ordenadores sin soporte AVX/AVX2.
 
 </div>
 
-Kobold.cpp allows you to modify parameters such as the AI model temperature and the AI chat's system prompt. It also supports creating a network tunnel to access AI models from other devices such as your phone.
+Kobold.cpp te permite modificar parámetros como la temperatura del modelo de IA y el prompt del sistema del chat de IA. También admite la creación de un túnel de red para acceder a modelos de IA desde otros dispositivos, como tu teléfono.
 
 ### Ollama (CLI)
 
@@ -111,17 +112,17 @@ Kobold.cpp allows you to modify parameters such as the AI model temperature and 
 
 ![Ollama Logo](assets/images/ai-chat/ollama.png){align=right}
 
-**Ollama** is a command-line AI assistant that is available on macOS, Linux, and Windows. Ollama is a great choice if you're looking for an AI client that's easy-to-use, widely compatible, and fast due to its use of inference and other techniques. It also doesn't involve any manual setup.
+**Ollama** es un asistente de IA de línea de comandos disponible en macOS, Linux y Windows. Ollama es una gran opción si buscas un cliente de IA fácil de usar, ampliamente compatible y rápido gracias a su uso de inferencia y otras técnicas. Tampoco requiere ninguna configuración manual.
 
-In addition to supporting a wide range of text models, Ollama supports vision models such as [LLaVA](https://github.com/haotian-liu/LLaVA) and Meta's [Llama 3.2 Vision](https://ollama.com/library/llama3.2-vision), which can process images alongside text.
+Además de admitir una amplia gama de modelos de texto, Ollama admite modelos de visión como [LLaVA](https://github.com/haotian-liu/LLaVA) y [Llama 3.2 Vision](https://ollama.com/library/llama3.2-vision) de Meta, que pueden procesar imágenes junto con texto.
 
-[:octicons-home-16: Homepage](https://ollama.com){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/ollama/ollama#readme){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/ollama/ollama){ .card-link title="Source Code" }
-[:octicons-lock-16:](https://github.com/ollama/ollama/blob/a14f76491d694b2f5a0dec6473514b7f93beeea0/SECURITY.md){ .card-link title="Security Policy" }
+[:octicons-home-16: Página principal](https://ollama.com){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/ollama/ollama#readme){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/ollama/ollama){ .card-link title="Código fuente" }
+[:octicons-lock-16:](https://github.com/ollama/ollama/blob/a14f76491d694b2f5a0dec6473514b7f93beeea0/SECURITY.md){ .card-link title="Política de seguridad" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://ollama.com/download/windows)
 - [:simple-apple: macOS](https://ollama.com/download/mac)
@@ -131,7 +132,7 @@ In addition to supporting a wide range of text models, Ollama supports vision mo
 
 </div>
 
-Ollama simplifies the process of setting up a local AI chat by downloading the AI model you want to use automatically. For example, running `ollama run llama3.2` will automatically download and run the Llama 3.2 model. Furthermore, Ollama maintains their own [model library](https://ollama.com/library) where they host the files of various AI models. This ensures that models are vetted for both performance and security, eliminating the need to manually verify model authenticity.
+Ollama simplifica el proceso de configurar un chat de IA local descargando automáticamente el modelo de IA que quieres usar. Por ejemplo, ejecutar `ollama run llama3.2` descargará y ejecutará automáticamente el modelo Llama 3.2. Además, Ollama mantiene su propia [biblioteca de modelos](https://ollama.com/library) donde aloja los archivos de varios modelos de IA. Esto garantiza que los modelos se verifiquen tanto en rendimiento como en seguridad, eliminando la necesidad de verificar manualmente la autenticidad del modelo.
 
 ### Llamafile
 
@@ -139,17 +140,17 @@ Ollama simplifies the process of setting up a local AI chat by downloading the A
 
 ![Llamafile Logo](assets/images/ai-chat/llamafile.webp){align=right}
 
-**Llamafile** is a lightweight, single-file executable that allows users to run LLMs locally on their own computers without any setup involved. It is [backed by Mozilla](https://hacks.mozilla.org/2023/11/introducing-llamafile) and available on Linux, macOS, and Windows.
+**Llamafile** es un ejecutable ligero de un solo archivo que permite a los usuarios ejecutar LLM localmente en sus propios ordenadores sin ninguna configuración. Está [respaldado por Mozilla](https://hacks.mozilla.org/2023/11/introducing-llamafile) y está disponible en Linux, macOS y Windows.
 
-Llamafile also supports LLaVA. However, it doesn't support speech recognition or image generation.
+Llamafile también admite LLaVA. Sin embargo, no admite reconocimiento de voz ni generación de imágenes.
 
-[:octicons-repo-16: Repository](https://github.com/Mozilla-Ocho/llamafile#readme){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/Mozilla-Ocho/llamafile#quickstart){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/Mozilla-Ocho/llamafile){ .card-link title="Source Code" }
-[:octicons-lock-16:](https://github.com/Mozilla-Ocho/llamafile#security){ .card-link title="Security Policy" }
+[:octicons-repo-16: Repositorio](https://github.com/Mozilla-Ocho/llamafile#readme){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/Mozilla-Ocho/llamafile#quickstart){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/Mozilla-Ocho/llamafile){ .card-link title="Código fuente" }
+[:octicons-lock-16:](https://github.com/Mozilla-Ocho/llamafile#security){ .card-link title="Política de seguridad" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://github.com/Mozilla-Ocho/llamafile#quickstart)
 - [:simple-apple: macOS](https://github.com/Mozilla-Ocho/llamafile#quickstart)
@@ -159,53 +160,53 @@ Llamafile also supports LLaVA. However, it doesn't support speech recognition or
 
 </div>
 
-Mozilla has made llamafiles available for only some Llama and Mistral models, while there are few third-party llamafiles available. Moreover, Windows limits `.exe` files to 4 GB, and most models are larger than that.
+Mozilla ha puesto llamafiles a disposición solo para algunos modelos de Llama y Mistral, mientras que hay pocos llamafiles de terceros disponibles. Además, Windows limita los archivos `.exe` a 4 GB, y la mayoría de los modelos son más grandes que eso.
 
-To circumvent these issues, you can [load external weights](https://github.com/Mozilla-Ocho/llamafile#using-llamafile-with-external-weights).
+Para sortear estos problemas, puedes [cargar pesos externos](https://github.com/Mozilla-Ocho/llamafile#using-llamafile-with-external-weights).
 
-## Securely Downloading Models
+## Descargar modelos de forma segura
 
-If you use an AI client that maintains their own library of model files (such as [Ollama](#ollama-cli) and [Llamafile](#llamafile)), you should download it from there. However, if you want to download models not present in their library, or use an AI client that doesn't maintain its library (such as [Kobold.cpp](#koboldcpp)), you will need to take extra steps to ensure that the AI model you download is safe and legitimate.
+Si utilizas un cliente de IA que mantiene su propia biblioteca de archivos de modelos (como [Ollama](#ollama-cli) y [Llamafile](#llamafile)), deberías descargarlos desde allí. Sin embargo, si quieres descargar modelos que no están presentes en su biblioteca, o usar un cliente de IA que no mantiene su propia biblioteca (como [Kobold.cpp](#koboldcpp)), tendrás que tomar medidas adicionales para garantizar que el modelo de IA que descargas sea seguro y legítimo.
 
-We recommend downloading model files from Hugging Face since it provides several features to verify that your download is genuine and safe to use.
+Recomendamos descargar archivos de modelos desde Hugging Face, ya que proporciona varias funciones para verificar que tu descarga sea genuina y segura de usar.
 
-To check the authenticity and safety of the model, look for:
+Para comprobar la autenticidad y seguridad del modelo, busca:
 
-- Model cards with clear documentation
-- A verified organization badge
-- Community reviews and usage statistics
-- A "Safe" badge next to the model file (Hugging Face only)
-- Matching checksums[^1]
-    - On Hugging Face, you can find the hash by clicking on a model file and looking for the **Copy SHA256** button below it. You should compare this checksum with the one from the model file you downloaded.
+- Tarjetas de modelo con documentación clara
+- Una insignia de organización verificada
+- Reseñas de la comunidad y estadísticas de uso
+- Una insignia «Safe» junto al archivo del modelo (solo en Hugging Face)
+- Sumas de verificación coincidentes[^1]
+    - En Hugging Face, puedes encontrar el hash haciendo clic en un archivo de modelo y buscando el botón **Copy SHA256** debajo. Deberías comparar esta suma de verificación con la del archivo del modelo que has descargado.
 
-A downloaded model is generally safe if it satisfies all the above checks.
+Un modelo descargado generalmente es seguro si cumple todas las comprobaciones anteriores.
 
-## Criteria
+## Criterios
 
-Please note we are not affiliated with any of the projects we recommend. In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project and conduct your own research to ensure it's the right choice for you.
+Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos. Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos que nos permiten proporcionar recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-### Minimum Requirements
+### Requisitos mínimos
 
-- Must be open source.
-- Must not transmit personal data, including chat data.
-- Must be multi-platform.
-- Must not require a GPU.
-- Must support GPU-powered, fast inference.
-- Must not require an internet connection.
+- Debe ser de código abierto.
+- No debe transmitir datos personales, incluidos los datos del chat.
+- Debe ser multiplataforma.
+- No debe requerir una GPU.
+- Debe admitir inferencia rápida acelerada por GPU.
+- No debe requerir conexión a internet.
 
-### Best-Case
+### Caso óptimo
 
-Our best-case criteria represent what we *would* like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que *nos* gustaría ver en el proyecto perfecto de esta categoría. Nuestras recomendaciones pueden no incluir todas o alguna de estas funcionalidades, pero las que sí las incluyen pueden clasificarse mejor que otras en esta página.
 
-- Should be easy to download and set up, e.g. with a one-click installation process.
-- Should have a built-in model downloader option.
-- The user should be able to modify the LLM parameters, such as its system prompt or temperature.
+- Debería ser fácil de descargar e instalar, por ejemplo, con un proceso de instalación en un solo clic.
+- Debería tener una opción de descarga de modelos integrada.
+- El usuario debería poder modificar los parámetros del LLM, como su prompt del sistema o la temperatura.
 
-*[LLaVA]: Large Language and Vision Assistant (multimodal AI model)
-*[LLM]: Large Language Model (AI model such as ChatGPT)
-*[LLMs]: Large Language Models (AI models such as ChatGPT)
-*[open-weights models]: AI models that anyone can download and use, but the underlying training data and/or algorithms for them are proprietary.
-*[system prompt]: The general instructions given by a human to guide how an AI chat should operate.
-*[temperature]: A parameter used in AI models to control the level of randomness and creativity in the generated text.
+*[LLaVA]: Large Language and Vision Assistant (modelo de IA multimodal)
+*[LLM]: Large Language Model (modelo de IA como ChatGPT)
+*[LLMs]: Large Language Models (modelos de IA como ChatGPT)
+*[open-weights models]: modelos de IA que cualquiera puede descargar y usar, pero cuyos datos de entrenamiento o algoritmos subyacentes son propietarios.
+*[system prompt]: las instrucciones generales que un humano da para guiar cómo debe operar un chat de IA.
+*[temperature]: parámetro utilizado en modelos de IA para controlar el nivel de aleatoriedad y creatividad en el texto generado.
 
-[^1]: A file checksum is a type of anti-tampering fingerprint. A developer usually provides a checksum in a text file that can be downloaded separately, or on the download page itself. Verifying that the checksum of the file you downloaded matches the one provided by the developer helps ensure that the file is genuine and wasn't tampered with in transit. You can use commands like `sha256sum` on Linux and macOS, or `certutil -hashfile file SHA256` on Windows to generate the downloaded file's checksum.
+[^1]: Una suma de verificación de archivo es un tipo de huella digital contra manipulaciones. Un desarrollador suele proporcionar una suma de verificación en un archivo de texto que se puede descargar por separado o en la propia página de descarga. Verificar que la suma de verificación del archivo que has descargado coincide con la proporcionada por el desarrollador ayuda a garantizar que el archivo es genuino y no ha sido manipulado durante la transmisión. Puedes usar comandos como `sha256sum` en Linux y macOS, o `certutil -hashfile archivo SHA256` en Windows para generar la suma de verificación del archivo descargado.

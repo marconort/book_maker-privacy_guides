@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/office-suites.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Office Suites"
+title: "Paquetes ofimáticos"
 icon: material/file-edit-outline
-description: These office suites offer their full functionality without an account and can be used offline.
+description: Estas suites ofimáticas ofrecen toda su funcionalidad sin necesidad de una cuenta y pueden utilizarse sin conexión.
 cover: office-suites.webp
 ---
 
@@ -17,11 +18,11 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-Choose an **office suite** that does not require logging in to an account to access its full functionality. The tools listed here can be used offline and could reasonably act as a replacement for Microsoft Office for most needs.
+Elige una **suite ofimática** que no requiera iniciar sesión en una cuenta para acceder a todas sus funciones. Las herramientas listadas aquí pueden usarse sin conexión y podrían sustituir razonablemente a Microsoft Office para la mayoría de las necesidades.
 
 ## LibreOffice
 
@@ -29,16 +30,16 @@ Choose an **office suite** that does not require logging in to an account to acc
 
 ![LibreOffice logo](assets/images/office-suites/libreoffice.svg){ align=right }
 
-**LibreOffice** is a free and open-source office suite with extensive functionality.
+**LibreOffice** es una suite ofimática gratuita y de código abierto con amplia funcionalidad.
 
-[:octicons-home-16: Homepage](https://libreoffice.org){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://libreoffice.org/about-us/privacy/privacy-policy-en){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://documentation.libreoffice.org/en/english-documentation){ .card-link title=Documentation}
-[:octicons-code-16:](https://git.libreoffice.org){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://libreoffice.org/donate){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://libreoffice.org){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://libreoffice.org/about-us/privacy/privacy-policy-en){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://documentation.libreoffice.org/en/english-documentation){ .card-link title=Documentación}
+[:octicons-code-16:](https://git.libreoffice.org){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://libreoffice.org/donate){ .card-link title=Contribuir }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=org.documentfoundation.libreoffice)
 - [:simple-appstore: App Store](https://apps.apple.com/us/app/libreoffice/id1630474372)
@@ -57,15 +58,15 @@ Choose an **office suite** that does not require logging in to an account to acc
 
 ![OnlyOffice logo](assets/images/office-suites/onlyoffice.svg){ align=right }
 
-**OnlyOffice** is a cloud-based free and open-source office suite with extensive functionality, including integration with Nextcloud.
+**OnlyOffice** es una suite ofimática gratuita y de código abierto basada en la nube, con amplia funcionalidad, incluida la integración con Nextcloud.
 
-[:octicons-home-16: Homepage](https://onlyoffice.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://help.onlyoffice.com/products/files/doceditor.aspx?fileid=5048502&doc=SXhWMEVzSEYxNlVVaXJJeUVtS0kyYk14YWdXTEFUQmRWL250NllHNUFGbz0_IjUwNDg1MDIi0){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://helpcenter.onlyoffice.com/docs/getting-started){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/ONLYOFFICE){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://onlyoffice.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://help.onlyoffice.com/products/files/doceditor.aspx?fileid=5048502&doc=SXhWMEVzSEYxNlVVaXJJeUVtS0kyYk14YWdXTEFUQmRWL250NllHNUFGbz0_IjUwNDg1MDIi0){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://helpcenter.onlyoffice.com/docs/getting-started){ .card-link title=Documentación}
+[:octicons-code-16:](https://github.com/ONLYOFFICE){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.onlyoffice.documents)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id944896972)
@@ -78,12 +79,12 @@ Choose an **office suite** that does not require logging in to an account to acc
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para poder ofrecer recomendaciones objetivas. Te sugerimos familiarizarte con esta lista antes de elegir usar un proyecto, y realizar tu propia investigación para asegurarte de que es la elección adecuada para ti.
 
-- Must be cross-platform.
-- Must be open-source software.
-- Must function offline.
-- Must support editing documents, spreadsheets, and slideshows.
-- Must export files to standard document formats.
+- Debe ser multiplataforma.
+- Debe ser software de código abierto.
+- Debe funcionar sin conexión.
+- Debe admitir la edición de documentos, hojas de cálculo y presentaciones.
+- Debe exportar archivos a formatos de documento estándar.

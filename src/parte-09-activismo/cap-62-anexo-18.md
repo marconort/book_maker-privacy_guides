@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-report-privacy-violations.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Report Privacy Violations
-description: Submitting an official complaint for violation of your privacy rights is often simple, and can have a significant positive impact for your community.
+title: Denuncia las violaciones de la privacidad
+description: Presentar una reclamación oficial por la violación de tus derechos de privacidad suele ser sencillo, y puede tener un impacto positivo significativo para tu comunidad.
 icon: fontawesome/solid/gavel
 cover: activism/banner-toolbox-tip-report.webp
 ---
@@ -18,41 +19,41 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Once you are [informed on your local privacy laws](tip-know-your-privacy-laws.md), it's important to get familiar with the process to **report violations of the law**. Submitting an official complaint is often simple, and can have a significant impact both for yourself and for your community.
+Una vez que estés [informado sobre tus leyes de privacidad locales](cap-62-anexo-11.md), es importante que te familiarices con el proceso para **denunciar violaciones de la ley**. Presentar una reclamación oficial suele ser sencillo, y puede tener un impacto significativo tanto para ti como para tu comunidad.
 
-Here's why and how you should report violations of your local privacy laws:
+Por qué y cómo deberías denunciar las violaciones de tus leyes locales de privacidad:
 
 <div class="admonition note" markdown>
-<p class="admonition-title">International variations</p>
+<p class="admonition-title">Variaciones internacionales</p>
 
-There are hundreds of privacy regulations currently in effect in the world. Moreover, each country might have multiple privacy laws protecting different regions/states/provinces, and different types of data (health data, children's data, employees' data, etc.).
+Actualmente hay cientos de regulaciones de privacidad en vigor en el mundo. Además, cada país puede tener múltiples leyes de privacidad que protegen diferentes regiones/estados/provincias, y diferentes tipos de datos (datos de salud, datos de menores, datos de empleados, etc.).
 
-This tip cannot cover each regulation individually. There will be variations for each privacy law applicable. Read this tip as a general advice and a starting point to guide you through your own regional research.
+Este consejo no puede cubrir cada regulación individualmente. Habrá variaciones para cada ley de privacidad aplicable. Lee este consejo como una orientación general y un punto de partida para guiarte en tu propia investigación regional.
 
 </div>
 
-## Why reporting violations matters
+## Por qué importa denunciar las violaciones
 
-For many (if not most) privacy regulations, there isn't a mechanism to systematically audit every single organization collecting data from people located in its jurisdiction.
+Para muchas (si no la mayoría de) las regulaciones de privacidad, no existe un mecanismo para auditar sistemáticamente a cada una de las organizaciones que recopilan datos de personas ubicadas en su jurisdicción.
 
-Unless the enforcing authority decides to investigate an especially important abuse, the process often relies on individual complaints reporting violations of [**data subject**](tip-know-your-privacy-laws.md#where-is-the-data-subject) rights in order to trigger an investigation.
+A menos que la autoridad encargada de hacer cumplir la ley decida investigar un abuso especialmente importante, el proceso a menudo depende de reclamaciones individuales que denuncien violaciones de los derechos del [**titular de los datos**](cap-62-anexo-11.md#donde-esta-el-titular-de-los-datos) para desencadenar una investigación.
 
-If you believe that your privacy rights have been violated by an organization, infringing your local privacy regulations, you can likely report this violation to the entity responsible for enforcing the law, the **Data Protection Authority** (DPA).
+Si crees que tus derechos de privacidad han sido violados por una organización, infringiendo tus regulaciones locales de privacidad, probablemente puedas denunciar esta violación a la entidad responsable de hacer cumplir la ley, la **Autoridad de Protección de Datos** (DPA, por sus siglas en inglés).
 
 <div class="admonition info inline end" markdown>
-<p class="admonition-title">What is a Data Protection Authority?</p>
+<p class="admonition-title">¿Qué es una Autoridad de Protección de Datos?</p>
 
-Again, different laws might use different terms for this, depending on the region. For example, in Canada the enforcing authority for a privacy law is often called a *Privacy Commissioner*. In Europe, the term used is a *Data Protection Authority*. In the state of California in the United States, the entity responsible for enforcing the California Consumer Privacy Act (CCPA) is the *California Privacy Protection Agency*.
+De nuevo, diferentes leyes pueden usar términos diferentes para esto, dependiendo de la región. Por ejemplo, en Canadá la autoridad encargada de hacer cumplir una ley de privacidad a menudo se denomina *Comisionado de Privacidad*. En Europa, el término utilizado es *Autoridad de Protección de Datos*. En el estado de California, en Estados Unidos, la entidad responsable de hacer cumplir la Ley de Privacidad del Consumidor de California (CCPA) es la *Agencia de Protección de la Privacidad de California*.
 
-This text will use **Data Protection Authority** or **DPA** as an umbrella term to refer to any authorities mandated to enforce a privacy regulation.
+Este texto utilizará **Autoridad de Protección de Datos** o **DPA** como término paraguas para referirse a cualquier autoridad encargada de hacer cumplir una regulación de privacidad.
 
 </div>
 
-Reporting even small violations can help improve privacy rights not only for yourself but for everyone else as well.
+Denunciar incluso violaciones pequeñas puede ayudar a mejorar los derechos de privacidad no solo para ti, sino también para todos los demás.
 
-Often, reporting is simple and can make a big difference down the line, especially in number.
+A menudo, denunciar es sencillo y puede marcar una gran diferencia a largo plazo, especialmente en número.
 
-Once an organization is ordered to bring corrective changes or is sanctioned for malpractice by a DPA, this can have many beneficial effects at the individual and collective level:
+Una vez que una organización recibe la orden de realizar cambios correctivos o es sancionada por mala praxis por una DPA, esto puede tener muchos efectos beneficiosos a nivel individual y colectivo:
 
 <style>
 .emoji-list-a ul {
@@ -62,76 +63,77 @@ Once an organization is ordered to bring corrective changes or is sanctioned for
   system: fixed;
   symbols: "🧑‍⚖️" "🚮" "🚫" "⏭️" "🚨" "ℹ️" "🔍";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- A delinquent organization might be mandated by law to correct the problem. For example, a company without a clear privacy policy might be ordered to publish one.
+- Una organización infractora puede estar obligada por ley a corregir el problema. Por ejemplo, una empresa sin una política de privacidad clara puede recibir la orden de publicarla.
 
-- You might be able to get personal data that you were unable to delete before finally deleted with the help of your DPA (and similarly for access requests).
+- Podrías conseguir que se eliminen datos personales que no pudiste eliminar antes, con la ayuda de tu DPA (y de forma similar para las solicitudes de acceso).
 
-- An abusive organization might be banned from operating in your country entirely.
+- Una organización abusiva puede ser prohibida de operar en tu país por completo.
 
-- Individual complaints can create a legal precedent that could speed up enforcement for similar violations in the future.
+- Las reclamaciones individuales pueden crear un precedente legal que podría acelerar la aplicación de la ley para violaciones similares en el futuro.
 
-- Strong sanctions that are made public can send a powerful warning to other organizations to avoid making the same mistakes, and adopt corrective privacy-protective measures preventively.
+- Las sanciones fuertes que se hacen públicas pueden enviar una advertencia poderosa a otras organizaciones para que eviten cometer los mismos errores, y adopten medidas correctoras de protección de la privacidad de forma preventiva.
 
-- Cases and sanctions that are publicized can notify the public about potential problems, and potential solutions.
+- Los casos y sanciones que se publicitan pueden notificar al público sobre posibles problemas, y posibles soluciones.
 
-- If a DPA receives multiple complaints targeting a single organization, they might decide to launch a larger investigation and order the organization to improve its privacy practices more broadly.
+- Si una DPA recibe múltiples reclamaciones dirigidas a una única organización, puede decidir iniciar una investigación más amplia y ordenar a la organización que mejore sus prácticas de privacidad de forma más amplia.
 
 </div>
 
-## When you can report a violation
+## Cuándo puedes denunciar una violación
 
-You can **submit a complaint** any time your local privacy rights have been violated by an organization required to comply with the law, and you weren't able to resolve the issue on your own.
+Puedes **presentar una reclamación** en cualquier momento en que tus derechos locales de privacidad hayan sido violados por una organización obligada a cumplir la ley, y no hayas podido resolver el problema por tu cuenta.
 
-To report a privacy law violation, first ask yourself these questions:
+Para denunciar una violación de una ley de privacidad, primero hazte estas preguntas:
 
-- [x] Following the criteria described in your local privacy regulation, is the organization obligated to comply with this law?
+- [x] Siguiendo los criterios descritos en tu regulación local de privacidad, ¿está la organización obligada a cumplir esta ley?
 
-- [x] Is your affected information considered *personal information* under the law?
+- [x] ¿Se considera tu información afectada *información personal* según la ley?
 
-- [x] Which article(s) of the law has the organization breached?
+- [x] ¿Qué artículo(s) de la ley ha infringido la organización?
 
-When in doubt, never hesitate to send any questions you have to your local DPA.
+En caso de duda, no dudes nunca en enviar cualquier pregunta que tengas a tu DPA local.
 
-The people working at your local DPA are the best specialists to contact to get the most accurate information specific to your local privacy protections.
+Las personas que trabajan en tu DPA local son las mejores especialistas con las que contactar para obtener la información más precisa específica de tus protecciones de privacidad locales.
 
-## How to report a violation
+## Cómo denunciar una violación
 
-Most regulations will have a clear process to submit an official complaint.
+La mayoría de las regulaciones tendrán un proceso claro para presentar una reclamación oficial.
 
-Once you've found the official documentation for your local privacy law(s), read through it to find who is responsible for enforcing the law (who is your DPA), and what the complaint process is.
+Una vez que hayas encontrado la documentación oficial de tu(s) ley(es) de privacidad local(es), léela para encontrar quién es responsable de hacer cumplir la ley (quién es tu DPA), y cuál es el proceso de reclamación.
 
 <div class="admonition success" markdown>
-<p class="admonition-title">Finding your local privacy law and enforcement authority</p>
+<p class="admonition-title">Encontrar tu ley de privacidad local y la autoridad encargada de aplicarla</p>
 
-To help you find the official documentation for your local privacy law, the authority mandated to enforce it, and the contact links to ask questions or place a complaint, Privacy Guides has put together this handy [DPA Directory](../legal/dpa-directory.md).
+Para ayudarte a encontrar la documentación oficial de tu ley de privacidad local, la autoridad encargada de aplicarla, y los enlaces de contacto para hacer preguntas o presentar una reclamación, Privacy Guides ha elaborado este práctico [Directorio de DPA](cap-63.md).
 
 </div>
 
-Before submitting a complaint, you may want to:
+Antes de presentar una reclamación, puede que quieras:
 
-### 1. Document everything you can
+### 1. Documentar todo lo que puedas
 
-Try to collect as much information as possible to support your case.
+Intenta recopilar tanta información como sea posible para respaldar tu caso.
 
-Save copies of your email communication with the organization, take screenshots of the organization's chatbot replies to you, print to PDF the organization's privacy policy, etc.
+Guarda copias de tu comunicación por correo electrónico con la organización, haz capturas de pantalla de las respuestas del chatbot de la organización, imprime en PDF la política de privacidad de la organización, etc.
 
-### 2. Try contacting the organization directly
+### 2. Intenta contactar directamente con la organización
 
-Depending on the context and violation, some legislations will require that you first contact the organization to attempt to resolve the problem directly.
+Dependiendo del contexto y la violación, algunas legislaciones exigirán que primero contactes con la organización para intentar resolver el problema directamente.
 
-For example, let's say you want to delete your account's data but cannot find a way to do this within the application. You could then contact the organization's *privacy officer* to request data deletion. If you don't receive any replies after a certain number of days (usually around 30 or 45 days, depending on regulations), you can then submit a complaint to your DPA to help you resolve this issue, if your local laws include a [Right to Erasure/Delete](https://gdpr-info.eu/art-17-gdpr/) or equivalent.
+Por ejemplo, digamos que quieres eliminar los datos de tu cuenta pero no encuentras una forma de hacerlo dentro de la aplicación. Entonces podrías contactar con el *responsable de privacidad* de la organización para solicitar la eliminación de datos. Si no recibes ninguna respuesta después de un cierto número de días (generalmente alrededor de 30 o 45 días, dependiendo de las regulaciones), puedes entonces presentar una reclamación a tu DPA para que te ayude a resolver este problema, si tus leyes locales incluyen un [Derecho de Supresión/Borrado](https://gdpr-info.eu/art-17-gdpr/) o equivalente.
 
-This is applicable for any other data subject rights.
+Esto es aplicable a cualquier otro derecho del titular de los datos.
 
-### 3. File an official complaint with your Data Protection Authority
+### 3. Presenta una reclamación oficial ante tu Autoridad de Protección de Datos
 
-On the website of your local DPA, you should be able to find either a form to submit a complaint or an email address you can contact with the details.
+En el sitio web de tu DPA local, deberías poder encontrar o bien un formulario para presentar una reclamación o bien una dirección de correo electrónico a la que contactar con los detalles.
 
-When sending an official complaint, make sure to:
+Al enviar una reclamación oficial, asegúrate de:
 
 <style>
 .emoji-list-b ul {
@@ -141,27 +143,28 @@ When sending an official complaint, make sure to:
   system: fixed;
   symbols: "📚" "🏢" "💬" "🔒" "📑";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-b" markdown>
 
-- Follow the complaint process as described in the law or on the DPA's website.
+- Seguir el proceso de reclamación descrito en la ley o en el sitio web de la DPA.
 
-- Have the name and contact information of the organization you want to report.
+- Tener el nombre y la información de contacto de la organización que quieres denunciar.
 
-- Have a precise summary of the privacy violation and the steps you have taken so far to try resolving the issue.
+- Tener un resumen preciso de la violación de la privacidad y los pasos que has dado hasta ahora para intentar resolver el problema.
 
-- Be mindful of the information you share in your complaint.
+- Ser consciente de la información que compartes en tu reclamación.
 
-    This information could get shared with the organization you are complaining against, or even partially published later on. Read the DPA's privacy policy about complaint information, and do not hesitate to ask your DPA questions from an anonymous email address beforehand if needed.
+    Esta información podría compartirse con la organización contra la que te quejas, o incluso publicarse parcialmente más adelante. Lee la política de privacidad de la DPA sobre la información de las reclamaciones, y no dudes en hacer preguntas a tu DPA desde una dirección de correo electrónico anónima de antemano si lo necesitas.
 
-- Be ready to share additional evidences if your DPA requests it.
+- Estar preparado para compartir evidencias adicionales si tu DPA las solicita.
 
-    This might include screenshots of the infraction, email communication with the delinquent organization, link to the organization's privacy policy, or any other evidences related to your case.
+    Esto puede incluir capturas de pantalla de la infracción, comunicación por correo electrónico con la organización infractora, enlace a la política de privacidad de la organización, o cualquier otra evidencia relacionada con tu caso.
 
 </div>
 
-## More resources
+## Más recursos
 
 <style>
 .emoji-list-c ul {
@@ -171,17 +174,18 @@ When sending an official complaint, make sure to:
   system: cyclic;
   symbols: "📗" "🗺️";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-c" markdown>
 
-- [Privacy Laws and Data Protection Authority Directory (*Privacy Guides*)](../legal/dpa-directory.md)
+- [Directorio de leyes de privacidad y Autoridades de Protección de Datos (*Privacy Guides*)](cap-63.md)
 
-- [European Union Member States Data Protection Authorities - List and Map (*EDPB*)](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en)
+- [Autoridades de Protección de Datos de los Estados miembro de la UE - Lista y mapa (*EDPB*)](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en)
 
 </div>
 
-### Complaint form and process examples (region/law/DPA)
+### Ejemplos de formularios y procesos de reclamación (región/ley/DPA)
 
 <style>
 .emoji-list-d ul {
@@ -191,26 +195,27 @@ When sending an official complaint, make sure to:
   system: fixed;
   symbols: "🇦🇺" "🇨🇦" "🇨🇦" "🇫🇷" "🇮🇪" "🇳🇬" "🇬🇧" "🇺🇸" "🇺🇸";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-d" markdown>
 
-- [Australia (Privacy Act): Office of the Australian Information Commissioner](https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us)
+- [Australia (Privacy Act): Oficina del Comisionado de Información Australiano](https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us)
 
-- [Canada (PIPEDA): Office of the Privacy Commissioner of Canada](https://www.priv.gc.ca/en/report-a-concern/file-a-formal-privacy-complaint/)
+- [Canadá (PIPEDA): Oficina del Comisionado de Privacidad de Canadá](https://www.priv.gc.ca/en/report-a-concern/file-a-formal-privacy-complaint/)
 
-- [Canada-Quebec (Law 25): Commission d’accès à l’information du Québec](https://formulaire.cai.gouv.qc.ca/)
+- [Canadá-Quebec (Ley 25): Commission d’Accés à l’information du Québec](https://formulaire.cai.gouv.qc.ca/)
 
-- [France (GDPR): Commission Nationale de l’Informatique et des Libertés](https://www.cnil.fr/fr/plaintes)
+- [Francia (GDPR): Commission Nationale de l’Informatique et des Libertés](https://www.cnil.fr/fr/plaintes)
 
-- [Ireland (GDPR): Data Protection Commission](https://www.dataprotection.ie/en/individuals/exercising-your-rights/raising-concern-commission)
+- [Irlanda (GDPR): Data Protection Commission](https://www.dataprotection.ie/en/individuals/exercising-your-rights/raising-concern-commission)
 
 - [Nigeria (NDPA): Nigeria Data Protection Commission](https://services.ndpc.gov.ng/breach/)
 
-- [United Kingdom (UK GDPR): Information Commissioner's Office](https://ico.org.uk/make-a-complaint/data-protection-complaints/)
+- [Reino Unido (UK GDPR): Information Commissioner's Office](https://ico.org.uk/make-a-complaint/data-protection-complaints/)
 
-- [United States-California (CCPA): California Privacy Protection Agency](https://www.cppa.ca.gov/webapplications/complaint)
+- [Estados Unidos-California (CCPA): California Privacy Protection Agency](https://www.cppa.ca.gov/webapplications/complaint)
 
-- [United States-Texas (TDPSA): Office of the Attorney General](https://consumerprotection.texasattorneygeneral.gov/consumercomplaintportal/s/)
+- [Estados Unidos-Texas (TDPSA): Oficina del Fiscal General](https://consumerprotection.texasattorneygeneral.gov/consumercomplaintportal/s/)
 
 </div>

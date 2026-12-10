@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-take-time-to-rest.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Take Time to Rest, But Come Back to Fight With Us
-description: The battle for privacy will be a long one. This isn't a sprint, it's a marathon. If you want to be a good advocate, you must learn to rest when you need it.
+title: Tómate tiempo para descansar, pero vuelve a luchar con nosotros
+description: La batalla por la privacidad será larga. Esto no es una carrera de velocidad, es una maratón. Si quieres ser un buen defensor, debes aprender a descansar cuando lo necesites.
 icon: fontawesome/solid/battery-quarter
 cover: activism/banner-toolbox-tip-rest.webp
 ---
@@ -18,46 +19,46 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-The battle for privacy rights will be a long one. This isn't a sprint, it's a marathon.
+La batalla por los derechos de privacidad será larga. Esto no es una carrera de velocidad, es una maratón.
 
-If you want to be a good advocate, who will be able to fight with us for a long time, you *must* take the time to **rest when needed**.
+Si quieres ser un buen defensor, que pueda luchar con nosotros durante mucho tiempo, *debes* tomarte el tiempo de **descansar cuando lo necesites**.
 
-Burning out isn't an option, we cannot afford to lose your precious contribution! And to prevent burning out, you must learn how to rest.
+El agotamiento no es una opción, ¡no podemos permitirnos perder tu valiosa contribución! Y para prevenir el agotamiento, debes aprender a descansar.
 
-When you are starting to feel the activist and dystopia-fighter fatigue, it's important to take the time off you need until you feel rested. Then, come back to the battlefield to fight with us again!
+Cuando empieces a sentir la fatiga del activista y del luchador contra la distopía, es importante que te tomes el tiempo libre que necesites hasta que te sientas descansado. ¡Entonces, vuelve al campo de batalla para luchar con nosotros de nuevo!
 
-Here's why it's fundamental to learn how to rest when you need it:
+Por qué es fundamental aprender a descansar cuando lo necesitas:
 
-## Knowing when to rest is a strength, not a weakness
+## Saber cuándo descansar es una fortaleza, no una debilidad
 
-We have some bad news for you: **You are a human.**
+Tenemos malas noticias para ti: **eres un ser humano.**
 
-This has many annoying side effects, such as having limited energy and a flesh-and-bone body you need to take care of. Trying to ignore this undeniable fact will only slow you down even more.
+Esto tiene muchos efectos secundarios molestos, como tener energía limitada y un cuerpo de carne y hueso que necesitas cuidar. Intentar ignorar este hecho innegable solo te ralentizará aún más.
 
-In our society's hustle culture, it's counterproductive that we often value overwork more than strategic rest.
+En la cultura del ajetreo de nuestra sociedad, es contraproducente que a menudo valoremos más el exceso de trabajo que el descanso estratégico.
 
-The thing is, overwork isn't a sustainable strategy for the long battle ahead of us. ==What we need to succeed is privacy activists who will fight by our side for a very long time.== We need endurance and persistence. And for this to happen, we need ourselves and our [privacy comrades](tip-support-your-privacy-comrades.md) to be well-rested, by taking pauses and adopting the strategies we all need to recharge.
+El caso es que el exceso de trabajo no es una estrategia sostenible para la larga batalla que tenemos por delante. ==Lo que necesitamos para tener éxito son activistas de la privacidad que luchen a nuestro lado durante mucho tiempo.== Necesitamos resistencia y persistencia. Y para que esto ocurra, necesitamos que nosotros mismos y nuestros [compañeros de privacidad](cap-62-anexo-22.md) estemos bien descansados, tomando pausas y adoptando las estrategias que todos necesitamos para recargar energías.
 
-We need our movement to stay away from the often toxic hustle culture we have all observed from Big Tech companies, and instead embrace a culture of mutual support that encourages self-care.
+Necesitamos que nuestro movimiento se mantenga alejado de la a menudo tóxica cultura del ajetreo que todos hemos observado en las empresas de grandes tecnológicas, y que adopte en su lugar una cultura de apoyo mutuo que fomente el autocuidado.
 
-We shouldn't try to imitate our opponents by "[moving fast and breaking things](https://www.privacyguides.org/articles/2022/04/04/move-fast-and-break-things/)."
+No deberíamos intentar imitar a nuestros oponentes "[moviendo rápido y rompiendo cosas](https://www.privacyguides.org/articles/2022/04/04/move-fast-and-break-things/)."
 
-We need to move at a *sustainable* pace, and build a powerful privacy rights movement that will last.
+Necesitamos avanzar a un ritmo *sostenible*, y construir un poderoso movimiento de derechos de privacidad que dure.
 
-The important part isn't to fight for privacy rights 24/7. What matters most is that once you are well-rested after taking some time off, you come back to the battlefield to fight with us again.
+La parte importante no es luchar por los derechos de privacidad 24/7. Lo que más importa es que, una vez que estés bien descansado después de haberte tomado un tiempo libre, vuelvas al campo de batalla para luchar con nosotros de nuevo.
 
 <div class="admonition quote toolbox-quote" markdown>
-<p class="admonition-title toolbox-quote">Successful social change activists learn to be the tortoise rather than the hare. Looking after yourself and your family is important.</p>
+<p class="admonition-title toolbox-quote">Los activistas de cambio social exitosos aprenden a ser la tortuga en lugar de la liebre. Cuidar de ti mismo y de tu familia es importante.</p>
 
-<p class="toolbox-quote-source" markdown>Source: [*The Activists' Handbook* by Aidan Ricketts](https://aidanricketts.com/the-activists-handbook/)</p>
+<p class="toolbox-quote-source" markdown>Fuente: [*The Activists' Handbook* de Aidan Ricketts](https://aidanricketts.com/the-activists-handbook/)</p>
 
 </div>
 
-## Tips to help prevent privacy activism burnout
+## Consejos para ayudar a prevenir el agotamiento del activismo de la privacidad
 
-Unfortunately, activism burnout is quite common. And, in the privacy field, this is amplified by the well-documented effect of [privacy fatigue](https://www.sciencedirect.com/science/article/abs/pii/S0747563217306817).
+Lamentablemente, el agotamiento del activista es bastante común. Y, en el campo de la privacidad, esto se amplifica por el bien documentado efecto de la [fatiga de privacidad](https://www.sciencedirect.com/science/article/abs/pii/S0747563217306817).
 
-Additionally, the fact that we have to incessantly push against a tidal wave of new privacy-invasive legislations and technologies is understandingly exhausting. But we can adopt many strategies to prevent activism burnout, minimize privacy fatigue, and learn how to rest and valorize self-care as an essential part of our work:
+Además, el hecho de que tengamos que empujar incesantemente contra una ola de nuevas legislaciones y tecnologías invasivas para la privacidad es comprensiblemente agotador. Pero podemos adoptar muchas estrategias para prevenir el agotamiento del activismo, minimizar la fatiga de privacidad, y aprender a descansar y valorar el autocuidado como una parte esencial de nuestro trabajo:
 
 <style>
 .emoji-list-a ul {
@@ -67,50 +68,51 @@ Additionally, the fact that we have to incessantly push against a tidal wave of 
   system: fixed;
   symbols: "⛵️" "🧠" "⌛️" "📵" "📲" "🏡" "🙌" "🎉" "🧳" "🔋" "✊" "☎️" "💛";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- **Take breaks:** When you start feeling completely discouraged about the state of privacy rights in the world, it's time for a break. Take a few days off if you can, and try to enjoy activities that have nothing to do with your privacy advocacy.
+- **Tómate descansos:** Cuando empieces a sentirte completamente desanimado por el estado de los derechos de privacidad en el mundo, es hora de tomarte un descanso. Tómate unos días libres si puedes, e intenta disfrutar de actividades que no tengan nada que ver con tu defensa de la privacidad.
 
-- **Take care of your body:** Make sure not to neglect your bodily needs, this should always be a priority. Your body and your brain are the most essential tools you have for your privacy advocacy work. Take care of them first and foremost.
+- **Cuida tu cuerpo:** Asegúrate de no descuidar tus necesidades corporales, esto debería ser siempre una prioridad. Tu cuerpo y tu cerebro son las herramientas más esenciales que tienes para tu trabajo de defensa de la privacidad. Cuídalos ante todo.
 
-- **Sleep well:** Prioritize quality sleep and adopt a rigorous [sleep routine](https://sleepresearchfoundation.com/2024/03/03/top-10-tips-to-create-an-ideal-sleep-routine/) with a strict schedule.
+- **Duerme bien:** Prioriza un sueño de calidad y adopta una [rutina de sueño](https://sleepresearchfoundation.com/2024/03/03/top-10-tips-to-create-an-ideal-sleep-routine/) rigurosa con un horario estricto.
 
-- **Keep bedtime calm:** Try to avoid reading about stressful privacy news or exciting privacy technologies close to bedtime. This can all wait for you tomorrow.
+- **Mantén la hora de acostarte tranquila:** Intenta evitar leer sobre noticias de privacidad estresantes o tecnologías de privacidad emocionantes cerca de la hora de dormir. Todo eso puede esperar a mañana.
 
-- **Separate devices:** If you can afford it, use separate devices for your personal usage and your privacy activism work. This can help keep a mental barrier between personal and professional, and limit the "always-on" privacy-advocate mode.
+- **Separa los dispositivos:** Si puedes permitírtelo, usa dispositivos separados para tu uso personal y para tu trabajo de activismo de la privacidad. Esto puede ayudar a mantener una barrera mental entre lo personal y lo profesional, y a limitar el modo «siempre activo» del defensor de la privacidad.
 
-- **Find friends:** Find a [community of peers](https://discuss.privacyguides.net/) you can talk to. Exchange resources and seek support from your community. Remember that you aren't alone in this battle.
+- **Busca amistades:** Encuentra una [comunidad de iguales](https://discuss.privacyguides.net/) con la que puedas hablar. Intercambia recursos y busca apoyo en tu comunidad. Recuerda que no estás solo en esta batalla.
 
-- **Split the work:** Delegate tasks to privacy comrades. Seek allies and [alliances](tip-start-alliances-not-wars.md). Reach out for help, and don't take all the responsibilities of your projects on your own shoulders. Build a team, and learn to trust others with the work.
+- **Reparte el trabajo:** Delega tareas en compañeros de privacidad. Busca aliados y [alianzas](cap-62-anexo-20.md). Pide ayuda, y no te eches todos las responsabilidades de tus proyectos sobre tus propios hombros. Construye un equipo, y aprende a confiar en otros con el trabajo.
 
-- **Celebrate!** Take the time to celebrate each victory, no matter how small. Celebrate with your peers too, and never miss an opportunity to [congratulate](tip-give-credit-where-credit-is-due.md) everyone's hard work.
+- **¡Celebra!** Tómate tiempo para celebrar cada victoria, por pequeña que sea. Celebra también con tus iguales, y no dejes nunca pasar la oportunidad de [felicitar](cap-62-anexo-07.md) el duro trabajo de todos.
 
-- **Take vacations:** Plan longer breaks through the year with activities that will have nothing to do with your privacy advocacy work. Make sure they are long enough that you have time to even miss the privacy battlefield, and come back eagerly once you are fully rested.
+- **Tómate vacaciones:** Planifica descansos más largos a lo largo del año con actividades que no tengan nada que ver con tu trabajo de defensa de la privacidad. Asegúrate de que sean lo suficientemente largos para que incluso eches de menos el campo de batalla de la privacidad, y vuelvas con ganas una vez que estés completamente descansado.
 
-- **Plan your (temporary) replacement:** If you are in a leadership position, make sure there is a system in place to take over your responsibilities fully when you need time off. You shouldn't be indispensable for your projects to keep going in the short term, and you should have the same access to time off as the rest of your team. As a leader, it's important to valorize rest for your team, leading by example. Rest is essential for you too.
+- **Planifica tu (temporal) reemplazo:** Si estás en una posición de liderazgo, asegúrate de que haya un sistema para que se hagan cargo completamente de tus responsabilidades cuando necesites tiempo libre. No deberías ser indispensable para que tus proyectos sigan funcionando a corto plazo, y deberías tener el mismo acceso al tiempo libre que el resto de tu equipo. Como líder, es importante valorar el descanso para tu equipo, dando ejemplo. El descanso también es esencial para ti.
 
-- **Keep hope with long-term objectives:** If you feel discouraged by the current state of privacy rights, try to keep in mind the bigger picture. We will lose many fights on the journey to improvement. This is to be expected. But all the work we do matters, including the fights we lose. Try to focus on the movement as a whole, and on advancing privacy rights even just a little in our lifetime. See defeats as opportunities to learn from for the next stronger and better-organized battle.
+- **Mantén la esperanza con objetivos a largo plazo:** Si te sientes desanimado por el estado actual de los derechos de privacidad, intenta tener en cuenta el panorama general. Perderemos muchas batallas en el camino hacia la mejora. Esto es de esperar. Pero todo el trabajo que hacemos importa, incluidas las batallas que perdemos. Intenta centrarte en el movimiento en su conjunto, y en hacer avanzar los derechos de privacidad aunque sea solo un poco en nuestra vida. Ve las derrotas como oportunidades para aprender de cara a la próxima batalla mejor organizada y más fuerte.
 
-- **Call for help:** If you feel like you are at the end of your rope and might be experiencing symptoms of [burnout](https://www.webmd.com/mental-health/burnout-symptoms-signs), seek professional help to support you.
+- **Pide ayuda:** Si sientes que estás al final de tus fuerzas y puede que estés experimentando síntomas de [agotamiento](https://www.webmd.com/mental-health/burnout-symptoms-signs), busca ayuda profesional para que te apoye.
 
-- **Support others:** Don't forget to [support your privacy comrades](tip-support-your-privacy-comrades.md) when you feel well-enough yourself, to prevent exhaustion as a community.
+- **Apoya a otros:** No olvides [apoyar a tus compañeros de privacidad](cap-62-anexo-22.md) cuando tú te sientas bien, para prevenir el agotamiento como comunidad.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Find a community of privacy comrades (*Privacy Guides* forum)](https://discuss.privacyguides.net/)
+- [Encuentra una comunidad de compañeros de privacidad (foro de *Privacy Guides*)](https://discuss.privacyguides.net/)
 
-- [Privacy is like broccoli, take it one step at the time (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/07/24/privacy-is-like-broccoli/)
+- [La privacidad es como el brócoli, tómatela paso a paso (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/07/24/privacy-is-like-broccoli/)
 
-- [Personal sustainability for activists (*The Commons Social Change Library*)](https://commonslibrary.org/personal-sustainability-for-activists/)
+- [Sostenibilidad personal para activistas (*The Commons Social Change Library*)](https://commonslibrary.org/personal-sustainability-for-activists/)
 
-- [The role of privacy fatigue in online privacy behavior (*ScienceDirect*)](https://www.sciencedirect.com/science/article/abs/pii/S0747563217306817)
+- [El papel de la fatiga de privacidad en el comportamiento de privacidad en línea (*ScienceDirect*)](https://www.sciencedirect.com/science/article/abs/pii/S0747563217306817)
 
-- [What can be done about activist burnout? (*Sharon Nepstad* YouTube video)](https://www.youtube.com/watch?v=BNm2ar3dEug)
+- [¿Qué se puede hacer contra el agotamiento del activista? (vídeo de YouTube de *Sharon Nepstad*)](https://www.youtube.com/watch?v=BNm2ar3dEug)
 
-- [How to avoid activist burnout (*Change Atelier*)](https://www.changeatelier.org/blog/how-to-avoid-activist-burnout)
+- [Cómo evitar el agotamiento del activista (*Change Atelier*)](https://www.changeatelier.org/blog/how-to-avoid-activist-burnout)
 
-- [Strategies to prevent activist burnout (*The Art of Living*)](https://www.newsletter.samuel-warde.com/p/strategies-to-prevent-activist-burnout)
+- [Estrategias para prevenir el agotamiento del activista (*The Art of Living*)](https://www.newsletter.samuel-warde.com/p/strategies-to-prevent-activist-burnout)

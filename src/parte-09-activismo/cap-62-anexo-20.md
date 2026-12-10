@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-start-alliances-not-wars.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Start Alliances, Not Wars
-description: People in the privacy community can have different views that can create conflicts at times. For our community to thrive, we must start alliances, not wars.
+title: Inicia alianzas, no guerras
+description: Las personas de la comunidad de la privacidad pueden tener diferentes puntos de vista que a veces pueden crear conflictos. Para que nuestra comunidad prospere, debemos iniciar alianzas, no guerras.
 icon: fontawesome/solid/handshake-angle
 cover: activism/banner-toolbox-tip-alliances.webp
 ---
@@ -18,77 +19,77 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-The privacy community consists of a patchwork of individuals, activists, organizations, and businesses that sometimes hold quite different views. These divergences can create conflict and friction at times.
+La comunidad de la privacidad consiste en un mosaico de personas, activistas, organizaciones y empresas que a veces sostienen puntos de vista bastante diferentes. Estas divergencias pueden crear conflicto y fricción a veces.
 
-While reporting falseness and abuse is important, when other differences lead to infighting, gossiping, competitive dunking, and organizations attacking others, we need to pause and ask how these internal wars are negatively impacting the community as a whole, both internally and from an outsider's perspective.
+Aunque denunciar falsedades y abusos es importante, cuando otras diferencias conducen a peleas internas, chismes, críticas competitivas y organizaciones atacando a otras, necesitamos detenernos y preguntarnos cómo estas guerras internas están impactando negativamente a la comunidad en su conjunto, tanto internamente como desde la perspectiva de un observador externo.
 
-For our community to thrive and slowly build a movement, **we need more alliances, not wars**.
+Para que nuestra comunidad prospere y construya lentamente un movimiento, **necesitamos más alianzas, no guerras**.
 
-Here's how you can nurture alliances, instead of fueling conflicts:
+Así es como puedes fomentar las alianzas, en lugar de alimentar los conflictos:
 
-## Acknowledge that you cannot win this battle alone, neither as a person nor as a single organization
+## Reconoce que no puedes ganar esta batalla solo, ni como persona ni como organización individual
 
-To fight for privacy rights in this hostile environment, **we need to create a movement**. Effective movements grow from collaboration, not from competition. ==You cannot do it alone.==
+Para luchar por los derechos de privacidad en este entorno hostil, **necesitamos crear un movimiento**. Los movimientos eficaces crecen de la colaboración, no de la competencia. ==No puedes hacerlo solo.==
 
-Attacks on digital rights have increased exponentially in the past few years. Not one organization, and certainly not one person, can solve these complex issues on their own. Not even the most prominent ones.
+Los ataques a los derechos digitales han aumentado exponencialmente en los últimos años. Ni una organización, y desde luego ni una persona, puede resolver estos complejos problemas por sí sola. Ni siquiera las más destacadas.
 
-Despite our differences and diverse points of view, we are all in this together. If we want to have a chance to succeed in making privacy a valued and respected human right, we must learn to support and uplift each other as a community. We must split up the tasks and learn to work together, even if it's only for sporadic actions.
+A pesar de nuestras diferencias y diversos puntos de vista, todos estamos juntos en esto. Si queremos tener alguna oportunidad de conseguir que la privacidad sea un derecho humano valorado y respetado, debemos aprender a apoyarnos y elevarnos mutuamente como comunidad. Debemos repartir las tareas y aprender a trabajar juntos, aunque sea solo para acciones esporádicas.
 
-When people and organizations sharing the same values come together, this builds a movement. And a movement is what is needed to push back against the countless attacks against privacy rights.
+Cuando personas y organizaciones que comparten los mismos valores se unen, esto construye un movimiento. Y un movimiento es lo que se necesita para hacer frente a los innumerables ataques contra los derechos de privacidad.
 
-## Reject competition, embrace collaboration
+## Rechaza la competencia, abraza la colaboración
 
-Sadly, it's quite common in the privacy community to see privacy-focused businesses and organizations publicly dunking on each other instead of collaborating.
+Lamentablemente, es bastante común en la comunidad de la privacidad ver a empresas y organizaciones centradas en la privacidad desacreditándose públicamente entre sí en lugar de colaborar.
 
-Perhaps some businesses and organizations think they are competing for the same scarce privacy-minded customers or donors. But this is a narrow vision that doesn't represent the bigger picture.
+Quizás algunas empresas y organizaciones piensan que están compitiendo por los mismos clientes o donantes con conciencia de la privacidad, que son escasos. Pero esta es una visión estrecha que no representa el panorama general.
 
-The digital privacy rights movement is in its infancy.
+El movimiento de derechos de privacidad digital está en su infancia.
 
-There are in fact many more potential customers and potential donors, more than enough for every current organizations and privacy-oriented businesses on the planet. The part that is scarce is people who understand why protecting their right to privacy is important, and how to do it.
+De hecho, hay muchos más clientes potenciales y donantes potenciales, más que suficientes para todas las organizaciones actuales y empresas orientadas a la privacidad del planeta. La parte que es escasa es la gente que entiende por qué es importante proteger su derecho a la privacidad, y cómo hacerlo.
 
-By promoting privacy rights *together*, we all participate in growing a movement where more and more people become aware of these issues, and will be interested in taking part in the solutions.
+Al promover los derechos de privacidad *juntos*, todos participamos en hacer crecer un movimiento donde cada vez más personas se conciencian de estos problemas, y estarán interesadas en participar en las soluciones.
 
-Competition, and especially when this competition leads to businesses and organizations badmouthing each other, ends up damaging the whole movement, therefore impacting negatively all of our goals.
+La competencia, y especialmente cuando esta competencia lleva a que empresas y organizaciones se menosprecien mutuamente, acaba dañando a todo el movimiento, impactando por tanto negativamente en todos nuestros objetivos.
 
-Additionally, tearing down perceived competitors sharing your values isn't a good look for you. It's draining for people already in the community, and often repulsive to potential new people on the outside. ==This behavior often results in pushing away newcomers== that were initially interested in joining our movement. This is bad for your competitors, sure, but it's *also* bad for *you*.
+Además, derribar a los competidores percibidos que comparten tus valores no queda bien. Es agotador para las personas que ya están en la comunidad, y a menudo repulsivo para las personas potencialmente nuevas de fuera. ==Este comportamiento a menudo acaba ahuyentando a los recién llegados== que inicialmente estaban interesados en unirse a nuestro movimiento. Esto es malo para tus competidores, claro, pero también es *malo para ti*.
 
-Newcomers get confused when they receive competing new information. Confusion leads to *inertia*, and inertia in the current Big Tech ecosystem means staying with Gmail instead of moving to Tuta or Proton mail, or any other privacy-focused email services. This is a bad outcome for *all* of us.
+Los recién llegados se confunden cuando reciben información nueva contradictoria. La confusión conduce a la *inercia*, y la inercia en el ecosistema actual de las grandes tecnológicas significa quedarse con Gmail en lugar de pasarse a Tuta o Proton Mail, o cualquier otro servicio de correo centrado en la privacidad. Este es un mal resultado para *todos* nosotros.
 
-*None* of us win if people stop listening and stay with Big Tech, because we are too busy fighting each other. Instead of damaging the movement with infighting, combat inertia and build alliances with each other.
+*Ninguno* de nosotros gana si la gente deja de escuchar y se queda con las grandes tecnológicas, porque estamos demasiado ocupados peleándonos entre nosotros. En lugar de dañar el movimiento con peleas internas, combate la inercia y construye alianzas entre nosotros.
 
-## How to start alliances
+## Cómo iniciar alianzas
 
-Here are a few ideas to start building alliances within the privacy community:
+Aquí tienes algunas ideas para empezar a construir alianzas dentro de la comunidad de la privacidad:
 
-- **Keep a list** of organizations and other privacy activists sharing your values. Mastodon's [list feature](https://fedi.tips/how-to-use-the-lists-feature-on-mastodon/) can be very helpful to build a social network feed for this. Using an [RSS feed reader](../../news-aggregators.md) is another great way to do this.
+- **Mantén una lista** de organizaciones y otros activistas de la privacidad que compartan tus valores. La [función de listas](https://fedi.tips/how-to-use-the-lists-feature-on-mastodon/) de Mastodon puede ser muy útil para crear un feed de red social para esto. Usar un [lector de feeds RSS](cap-42.md) es otra forma estupenda de hacerlo.
 
-- **Get familiar** with what your allies are working on. Think about ways their mission might be compatible with yours.
+- **Familiarízate** con en qué están trabajando tus aliados. Piensa en formas en que su misión podría ser compatible con la tuya.
 
-- **Reach out** to your allies and [amplify their voices](tip-lift-your-allies-up.md) whenever you can. Boost them up! 📣
+- **Contacta** con tus aliados y [amplifica sus voces](cap-62-anexo-13.md) siempre que puedas. ¡Poténciales! 📣
 
-- **Participate** in local events where you might be able to meet allies in-person, if this is something you can afford and do safely.
+- **Participa** en eventos locales donde puedas conocer a aliados en persona, si es algo que puedes permitirte y hacer de forma segura.
 
-- **Organize** a campaign and invite value-compatible organizations and people to join your action. Try asking for support that doesn't require too many resources on their part at first. As you build a trust relationship with your allies, you might want to increase your level of collaboration.
+- **Organiza** una campaña e invita a unirse a tu acción a organizaciones y personas compatibles en valores. Intenta pedir primero un apoyo que no requiera demasiados recursos por su parte. A medida que vayas construyendo una relación de confianza con tus aliados, puede que quieras aumentar tu nivel de colaboración.
 
-- When a new privacy rights issue arises in the news, **reach out** to your allies and see how you could coordinate an action together, to make it more powerful. [Joint statements](https://museumofprotest.org/methods/signed-public-statements/) signed by multiple organizations and specialists can be an effective way to sway public opinion, bring an issue to the attention of the media, and get governments to listen.
+- Cuando surja un nuevo problema de derechos de privacidad en las noticias, **contacta** con tus aliados y mira cómo podríais coordinar una acción juntos, para hacerla más poderosa. Las [declaraciones conjuntas](https://museumofprotest.org/methods/signed-public-statements/) firmadas por múltiples organizaciones y especialistas pueden ser una forma eficaz de influir en la opinión pública, llamar la atención de los medios sobre un problema, y conseguir que los gobiernos escuchen.
 
-- Ask your trusted allies about ways you could **collaborate** together. Think about how you could exchange or share resources to make both of your work stronger with partnerships.
+- Pregunta a tus aliados de confianza sobre formas en que podríais **colaborar** juntos. Piensa en cómo podríais intercambiar o compartir recursos para hacer más fuerte el trabajo de ambos con asociaciones.
 
-## How to stop wars
+## Cómo detener las guerras
 
-Here are a few ways that might help to reduce the impact of infighting within the privacy community:
+Aquí tienes algunas formas que pueden ayudar a reducir el impacto de las peleas internas dentro de la comunidad de la privacidad:
 
-- **Do not badmouth** your competitors. This is a bad look for you, and has a negative impact on the whole community as well.
+- **No menosprecies** a tus competidores. Queda mal para ti, y tiene un impacto negativo en toda la comunidad también.
 
-- **Do not engage** when people or organizations are dunking on each other on social platforms. Disengage and do not feed the fire.
+- **No te involucres** cuando personas u organizaciones se están criticando mutuamente en plataformas sociales. Desconecta y no alimentes el fuego.
 
-- When trying to advertise your products or organizations, **focus on what you have** to offer that is beneficial and unique, instead of using comparison with your perceived competitors. Make sure to describe what you have to offer in simple terms, so that it's accessible to newcomers.
+- Al intentar publicitar tus productos u organizaciones, **céntrate en lo que tienes** que ofrecer que es beneficioso y único, en lugar de usar comparaciones con tus competidores percibidos. Asegúrate de describir lo que tienes que ofrecer en términos sencillos, para que sea accesible para los recién llegados.
 
-- **Be a part** of the privacy rights movement. Participate in promoting privacy rights for everyone, even if that means some people might buy another company's services, or donate to another organization.
+- **Sé parte** del movimiento de derechos de privacidad. Participa en la promoción de los derechos de privacidad para todos, incluso si eso significa que algunas personas podrían comprar los servicios de otra empresa, o donar a otra organización.
 
-- **Position yourself** as a mature leader in the movement who is above petty infighting. Instead, focus your energy on generously sharing resources for the cause, and promoting our shared values. Become a valued member of the privacy rights community.
+- **Posiciónate** como un líder maduro en el movimiento que está por encima de las peleas mezquinas. En su lugar, centra tu energía en compartir generosamente recursos para la causa, y en promover nuestros valores compartidos. Conviértete en un miembro valorado de la comunidad de derechos de privacidad.
 
-## Examples of digital rights alliances and coalitions
+## Ejemplos de alianzas y coaliciones de derechos digitales
 
 <style>
 .emoji-list-a ul {
@@ -98,47 +99,48 @@ Here are a few ways that might help to reduce the impact of infighting within th
   system: fixed;
   symbols: "🧑‍⚖️" "👁️‍🗨️" "🪪" "✊";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- **Campaign:** [**Bad Internet Bills (2025)**](https://www.badinternetbills.com/)
+- **Campaña:** [**Bad Internet Bills (2025)**](https://www.badinternetbills.com/)
 
-    **Host:** [Fight for The Future](https://www.fightforthefuture.org/)<br>
-    **Participants:** ACLU, Defending Rights & Dissent, EFF, National Coalition Against Censorship, and more.
+    **Organiza:** [Fight for The Future](https://www.fightforthefuture.org/)<br>
+    **Participantes:** ACLU, Defending Rights & Dissent, EFF, National Coalition Against Censorship, y más.
     <hr>
 
-- **Campaign:** [**Stop Scanning Me (2022)**](https://stopscanningme.eu)
+- **Campaña:** [**Stop Scanning Me (2022)**](https://stopscanningme.eu)
 
-    **Host:** [EDRi](https://edri.org/)<br>
-    **Participants:** ApTI, Bits of Freedom, Chaos Computer Club, Digital Courage, EFF, Epicenter Works, Internet Society, La Quadrature du Net, and more.
+    **Organiza:** [EDRi](https://edri.org/)<br>
+    **Participantes:** ApTI, Bits of Freedom, Chaos Computer Club, Digital Courage, EFF, Epicenter Works, Internet Society, La Quadrature du Net, y más.
 
     <section class="admonition success" markdown>
-    <p class="admonition-title">Coalition donation page example</p>
+    <p class="admonition-title">Ejemplo de página de donaciones de coalición</p>
 
-    EDRi's *Stop Scanning Me* coalition provides a great example of collaboration with a [donation page](https://stopscanningme.eu/en/donate.html) listing all the coalition members with their countries of origin, and linking to external donation pages. EDRi humbly listed their own donation link at the bottom. We need more strong coalitions like this.
+    La coalición *Stop Scanning Me* de EDRi proporciona un gran ejemplo de colaboración con una [página de donaciones](https://stopscanningme.eu/en/donate.html) que enumera todos los miembros de la coalición con sus países de origen, y enlaza a páginas de donación externas. EDRi puso humildemente su propio enlace de donación al final. Necesitamos más coaliciones fuertes como esta.
 
     </section><hr>
 
-- **Campaign:** [**The Nameless Coalition (2015)**](https://act.eff.org/action/dear-facebook-authentic-names-are-authentically-dangerous-for-your-users)
+- **Campaña:** [**The Nameless Coalition (2015)**](https://act.eff.org/action/dear-facebook-authentic-names-are-authentically-dangerous-for-your-users)
 
-    **Host:** [EFF](https://www.eff.org/)<br>
-    **Participants:** Access, ACLU, Article 19, Center for Democracy and Technology, Human Rights Watch, OpenMedia, Transgender Law Center, and more.
+    **Organiza:** [EFF](https://www.eff.org/)<br>
+    **Participantes:** Access, ACLU, Article 19, Center for Democracy and Technology, Human Rights Watch, OpenMedia, Transgender Law Center, y más.
     <hr>
 
-- **Campaign:** [**Protect Our Privacy Coalition (2013)**](https://openmedia.org/press/item/more-30-organizations-unite-safeguard-canadians-privacy-rights-amid-spy-agency-scandal)
+- **Campaña:** [**Protect Our Privacy Coalition (2013)**](https://openmedia.org/press/item/more-30-organizations-unite-safeguard-canadians-privacy-rights-amid-spy-agency-scandal)
 
-    **Host:** [OpenMedia](https://openmedia.org/)<br>
-    **Participants:** Amnesty International, BC CLA, Canadian Civil Liberties Association, EFF, FIPA, GreenPeace, Lead Now, and more.
+    **Organiza:** [OpenMedia](https://openmedia.org/)<br>
+    **Participantes:** Amnistía Internacional, BC CLA, Canadian Civil Liberties Association, EFF, FIPA, GreenPeace, Lead Now, y más.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Coalition building: Start here (*The Commons Social Change Library*)](https://commonslibrary.org/coalition-building-start-here/)
+- [Construcción de coaliciones: empieza aquí (*The Commons Social Change Library*)](https://commonslibrary.org/coalition-building-start-here/)
 
-- [How to build a new coalition (*Activist Handbook*)](https://activisthandbook.org/organising/coalition-building/starting)
+- [Cómo construir una nueva coalición (*Activist Handbook*)](https://activisthandbook.org/organising/coalition-building/starting)
 
-- [How to develop nonprofit relationships to expand and scale (*Nonprofit Learning Lab*)](https://www.nonprofitlearninglab.org/post/how-to-develop-nonprofit-relationships)
+- [Cómo desarrollar relaciones sin ánimo de lucro para expandir y escalar (*Nonprofit Learning Lab*)](https://www.nonprofitlearninglab.org/post/how-to-develop-nonprofit-relationships)
 
-- [Templates, worksheets, and checklists for changemakers (*The Commons Social Change Library*)](https://commonslibrary.org/templates-worksheets-checklists-for-changemakers/)
+- [Plantillas, hojas de trabajo y listas de verificación para agentes de cambio (*The Commons Social Change Library*)](https://commonslibrary.org/templates-worksheets-checklists-for-changemakers/)

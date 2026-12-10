@@ -1,0 +1,22 @@
+# Contenido upstream (copia local, no versionar)
+upstream/
+
+# Salida generada
+output/
+
+# Validación generada
+validation/validation-report.md
+
+# Changelog generado automáticamente
+changelog/last-diff.md
+changelog/upstream-version.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+
+# Sistema
+.DS_Store

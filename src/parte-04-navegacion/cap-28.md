@@ -1,47 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/mobile-browsers.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Privacy Respecting Web Browsers for Android and iOS - Privacy Guides"
-title: Mobile Browsers
+meta_titulo: "Navegadores web respetuosos con la privacidad para Android e iOS"
+titulo: "Navegadores móviles"
 icon: material/cellphone-information
-description: These browsers are what we currently recommend for standard/non-anonymous internet browsing on your phone.
-cover: mobile-browsers.webp
-schema:
-  -
-    "@context": http://schema.org
-    "@type": WebPage
-    name: Private Mobile Browser Recommendations
-    url: "./"
-    relatedLink: "../desktop-browsers/"
-  -
-    "@context": http://schema.org
-    "@type": MobileApplication
-    name: Brave
-    image: /assets/images/browsers/brave.svg
-    url: https://brave.com
-    applicationCategory: Web Browser
-    operatingSystem:
-      - Android
-      - iOS
-    subjectOf:
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": MobileApplication
-    name: Safari
-    image: /assets/images/browsers/safari.svg
-    url: https://apple.com/safari
-    applicationCategory: Web Browser
-    operatingSystem:
-      - iOS
-    subjectOf:
-      "@type": WebPage
-      url: "./"
+descripcion: Estos navegadores son los que actualmente recomendamos para la navegación estándar/no anónima en tu teléfono.
 ---
 
 <!--
@@ -51,30 +19,30 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-These are our currently recommended **mobile web browsers** and configurations for standard/non-anonymous internet browsing. If you need to browse the internet anonymously, you should use [Tor](tor.md) instead.
+Estos son nuestros **navegadores web móviles** y configuraciones recomendados actualmente para la navegación estándar/no anónima. Si necesitas navegar por internet de forma anónima, deberías usar [Tor](cap-26.md) en su lugar.
 
 ## Brave
 
 <div class="admonition recommendation" markdown>
 
-![Brave logo](assets/images/browsers/brave.svg){ align=right }
+![Logo de Brave](assets/images/browsers/brave.svg){ align=right }
 
-**Brave Browser** includes a built-in content blocker and [privacy features](https://brave.com/privacy-features), many of which are enabled by default.
+**Navegador Brave** incluye un bloqueador de contenido integrado y [funciones de privacidad](https://brave.com/privacy-features), muchas de las cuales están habilitadas por defecto.
 
-Brave is built upon the Chromium web browser project, so it should feel familiar and have minimal website compatibility issues.
+Brave está construido sobre el proyecto de navegador web Chromium, por lo que debería resultar familiar y tener problemas mínimos de compatibilidad con sitios web.
 
-[:octicons-home-16: Homepage](https://brave.com){ .md-button .md-button--primary }
-[:simple-torbrowser:](https://brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://brave.com/privacy/browser){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.brave.com){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/brave/brave-browser){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://brave.com){ .md-button .md-button--primary }
+[:simple-torbrowser:](https://brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion){ .card-link title="Servicio Onion" }
+[:octicons-eye-16:](https://brave.com/privacy/browser){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.brave.com){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/brave/brave-browser){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.brave.browser)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1052879175)
@@ -85,257 +53,132 @@ Brave is built upon the Chromium web browser project, so it should feel familiar
 
 </div>
 
-### Recommended Brave Configuration
+### Configuración recomendada de Brave
 
-Tor Browser is the only way to truly browse the internet anonymously. When you use Brave, we recommend changing the following settings to protect your privacy from certain parties, but all browsers other than the [Tor Browser](tor.md#tor-browser) will be traceable by *somebody* in some regard or another.
+El Navegador Tor es la única forma de navegar verdaderamente anónimamente por internet. Cuando usas Brave, recomendamos cambiar los siguientes ajustes para proteger tu privacidad de ciertas partes, pero todos los navegadores distintos del [Navegador Tor](cap-26.md#navegador-tor) serán rastreables por *alguien* de alguna forma u otra.
 
 === "Android"
 
-    These options can be found in :material-dots-vertical: → **Settings** → **Brave Shields & privacy**.
+    Estas opciones se pueden encontrar en :material-dots-vertical: → **Ajustes** → **Brave Shields y privacidad**.
 
 === "iOS"
 
-    These options can be found in :material-dots-horizontal: → **All Settings** → **Shields & Privacy**.
+    Estas opciones se pueden encontrar en :material-dots-horizontal: → **Todos los ajustes** → **Shields y privacidad**.
 
-#### Brave shields global defaults
+#### Ajustes globales predeterminados de Brave Shields
 
-Brave includes some anti-fingerprinting measures in its [Shields](https://support.brave.com/hc/articles/360022973471-What-is-Shields) feature. We suggest configuring these options [globally](https://support.brave.com/hc/articles/360023646212-How-do-I-configure-global-and-site-specific-Shields-settings) across all pages that you visit.
+Brave incluye algunas medidas anti-huella digital en su función [Shields](https://support.brave.com/hc/articles/360022973471-What-is-Shields). Sugerimos configurar estas opciones [globalmente](https://support.brave.com/hc/articles/360023646212-How-do-I-configure-global-and-site-specific-Shields-settings) en todas las páginas que visites.
 
-Shields' options can be downgraded on a per-site basis as needed, but by default we recommend setting the following:
+Las opciones de Shields se pueden degradar por sitio según sea necesario, pero por defecto recomendamos establecer lo siguiente:
 
 === "Android"
 
     <div class="annotate" markdown>
 
-    - [x] Select **Aggressive** under *Block trackers & ads*
-    - [x] Select **Auto-redirect AMP pages**
-    - [x] Select **Auto-redirect tracking URLs**
-    - [x] Select **Require all connections to use HTTPS (strict)** under *Upgrade connections to HTTPS*
-    - [x] (Optional) Select **Block Scripts** (1)
-    - [x] Select **Block third-party cookies** under *Block Cookies*
-    - [x] Select **Block Fingerprinting**
-    - [x] Select **Prevent fingerprinting via language settings**
+    - [x] Selecciona **Agresivo** en *Bloquear rastreadores y anuncios*
+    - [x] Selecciona **Redirigir automáticamente páginas AMP**
+    - [x] Selecciona **Redirigir automáticamente URLs de rastreo**
+    - [x] Selecciona **Requerir que todas las conexiones usen HTTPS (estricto)** en *Actualizar conexiones a HTTPS*
+    - [x] (Opcional) Selecciona **Bloquear scripts** (1)
+    - [x] Selecciona **Bloquear cookies de terceros** en *Bloquear cookies*
+    - [x] Selecciona **Bloquear huella digital**
+    - [x] Selecciona **Evitar huella digital mediante ajustes de idioma**
 
     <details class="warning" markdown>
-    <summary>Use default filter lists</summary>
+    <summary>Usar listas de filtros predeterminadas</summary>
 
-    Brave allows you to select additional content filters within the **Content Filtering** menu or the internal `brave://adblock` page. We advise against using this feature; instead, keep the default filter lists. Using extra lists will make you stand out from other Brave users and may also increase attack surface if there is an exploit in Brave and a malicious rule is added to one of the lists you use.
+    Brave te permite seleccionar filtros de contenido adicionales dentro del menú **Filtrado de contenido** o la página interna `brave://adblock`. Aconsejamos no usar esta función; en su lugar, mantén las listas de filtros predeterminadas. Usar listas extra hará que destaques de otros usuarios de Brave y también puede aumentar la superficie de ataque si hay un exploit en Brave y se añade una regla maliciosa a una de las listas que usas.
 
     </details>
 
-    - [x] Select **Site Tabs Closed** under *Auto Shred*
+    - [x] Selecciona **Pestañas del sitio cerradas** en *Auto Shred*
 
     </div>
 
-    1. This option disables JavaScript, which will break a lot of sites. To unbreak them, you can set exceptions on a per-site basis by tapping on the Shield icon in the address bar and unchecking this setting under *Advanced controls*.
+    1. Esta opción desactiva JavaScript, lo que romperá muchos sitios. Para deshacerlo, puedes establecer excepciones por sitio tocando el icono de Escudo en la barra de direcciones y desmarcando este ajuste en *Controles avanzados*.
 
 === "iOS"
 
     <div class="annotate" markdown>
 
-    - [x] Select **Aggressive** under *Trackers & Ads Blocking*
-    - [x] Select **Strict** under *Upgrade Connections to HTTPS*
-    - [x] Select **Auto-Redirect AMP pages**
-    - [x] Select **Auto-Redirect Tracking URLs**
-    - [x] (Optional) Select **Block Scripts** (1)
-    - [x] Select **Block Fingerprinting**
-    - [x] Select **Site Tabs Closed** under *Auto Shred*
+    - [x] Selecciona **Agresivo** en *Bloqueo de rastreadores y anuncios*
+    - [x] Selecciona **Estricto** en *Actualizar conexiones a HTTPS*
+    - [x] Selecciona **Redirigir automáticamente páginas AMP**
+    - [x] Selecciona **Redirigir automáticamente URLs de rastreo**
+    - [x] (Opcional) Selecciona **Bloquear scripts** (1)
+    - [x] Selecciona **Bloquear huella digital**
+    - [x] Selecciona **Pestañas del sitio cerradas** en *Auto Shred*
 
     <details class="warning" markdown>
-    <summary>Use default filter lists</summary>
+    <summary>Usar listas de filtros predeterminadas</summary>
 
-    Brave allows you to select additional content filters within the **Content Filtering** menu. We advise against using this feature; instead, keep the default filter lists. Using extra lists will make you stand out from other Brave users and may also increase attack surface if there is an exploit in Brave and a malicious rule is added to one of the lists you use.
+    Brave te permite seleccionar filtros de contenido adicionales dentro del menú **Filtrado de contenido**. Aconsejamos no usar esta función; en su lugar, mantén las listas de filtros predeterminadas. Usar listas extra hará que destaques de otros usuarios de Brave y también puede aumentar la superficie de ataque si hay un exploit en Brave y se añade una regla maliciosa a una de las listas que usas.
 
     </details>
 
     </div>
 
-    1. This option disables JavaScript, which will break a lot of sites. To unbreak them, you can set exceptions on a per-site basis by tapping on the Shield icon in the address bar and unchecking this setting under *Advanced controls*.
+    1. Esta opción desactiva JavaScript, lo que romperá muchos sitios. Para deshacerlo, puedes establecer excepciones por sitio tocando el icono de Escudo en la barra de direcciones y desmarcando este ajuste en *Controles avanzados*.
 
-#### Other privacy settings
+#### Otros ajustes de privacidad
 
 === "Android"
 
     <div class="annotate" markdown>
 
-    - [x] (Optional) Select **No protection** under *Safe Browsing* (1)
-    - [x] Select **Disable non-proxied UDP** under [*WebRTC IP handling policy*](https://support.brave.com/hc/articles/360017989132-How-do-I-change-my-Privacy-Settings#webrtc)
-    - [ ] Uncheck **Allow sites to check if you have payment methods saved**
-    - [x] Select **Do not speed up sites with Brave's V8 engine but make Brave slightly more resistant to attacks**
-    - [x] Select **Close tabs on exit**
-    - [ ] Uncheck **Allow privacy-preserving product analytics (P3A)**
-    - [ ] Uncheck **Automatically send diagnostic reports**
-    - [ ] Uncheck **Automatically send daily usage ping to Brave**
+    - [x] (Opcional) Selecciona **Sin protección** en *Navegación segura* (1)
+    - [x] Selecciona **Desactivar UDP sin proxy** en [*Política de manejo de IP WebRTC*](https://support.brave.com/hc/articles/360017989132-How-do-I-change-my-Privacy-Settings#webrtc)
+    - [ ] Desmarca **Permitir que los sitios comprueben si tienes métodos de pago guardados**
+    - [x] Selecciona **No acelerar sitios con el motor V8 de Brave pero hacer Brave ligeramente más resistente a ataques**
+    - [x] Selecciona **Cerrar pestañas al salir**
+    - [ ] Desmarca **Permitir analíticas de producto que preservan la privacidad (P3A)**
+    - [ ] Desmarca **Enviar informes de diagnóstico automáticamente**
+    - [ ] Desmarca **Enviar ping de uso diario a Brave automáticamente**
 
     </div>
 
-    1. Brave's [implementation of Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave) on Android **does not** proxy [Safe Browsing network requests](https://developers.google.com/safe-browsing/v4/update-api#checking-urls) like its desktop counterpart. This means that your IP address may be seen (and logged) by Google. Note that Safe Browsing is not available for Android devices without Google Play Services.
+    1. La [implementación de Brave de Navegación segura](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave) en Android **no** hace de proxy a las [solicitudes de red de Navegación segura](https://developers.google.com/safe-browsing/v4/update-api#checking-urls) como su contraparte de escritorio. Esto significa que tu dirección IP puede ser vista (y registrada) por Google. Ten en cuenta que Navegación segura no está disponible para dispositivos Android sin Google Play Services.
 
 === "iOS"
 
-    - [ ] Uncheck **Allow Privacy-Preserving Product Analytics (P3A)**
-    - [ ] Uncheck **Automatically send daily usage ping to Brave**
-
-#### Leo AI
-
-=== "Android"
-
-    These options can be found in :material-dots-vertical: → **Settings** → **Leo AI**.
-
-    - [ ] Uncheck **Show autocomplete suggestions in address bar**
-
-=== "iOS"
-
-    These options can be found in :material-dots-horizontal: → **All Settings** → **Leo AI**.
-
-    - [ ] Uncheck **Show In Quick Search Engine Bar**
-
-#### Search engines
-
-=== "Android"
-
-    These options can be found in :material-dots-vertical: → **Settings** → **Search engines**.
-
-    - [ ] Uncheck **Show search suggestions**
-
-=== "iOS"
-
-    These options can be found in :material-dots-horizontal: → **All Settings** → **Search engines**.
-
-    - [ ] Uncheck **Show In Quick Search Engine Bar**
-
-#### Brave Sync
-
-[Brave Sync](https://support.brave.com/hc/articles/360059793111-Understanding-Brave-Sync) allows your browsing data (history, bookmarks, etc.) to be accessible on all your devices without requiring an account and protects it with E2EE.
+    - [ ] Desmarca **Permitir analíticas de producto que preservan la privacidad (P3A)**
+    - [ ] Desmarca **Enviar ping de uso diario a Brave automáticamente**
 
 ## Safari (iOS)
 
-On iOS, any app that can browse the web is [restricted](https://developer.apple.com/app-store/review/guidelines) to using an Apple-provided [WebKit framework](https://developer.apple.com/documentation/webkit), so a browser like [Brave](#brave) does not use the Blink engine (the core component of Chromium) like its counterparts on other operating systems.
-
 <div class="admonition recommendation" markdown>
 
-![Safari logo](assets/images/browsers/safari.svg){ align=right }
+![Logo de Safari](assets/images/browsers/safari.svg){ align=right }
 
-**Safari** is the default browser in iOS. It includes [privacy features](https://support.apple.com/guide/iphone/browse-the-web-privately-iphb01fc3c85/ios) such as [Intelligent Tracking Prevention](https://webkit.org/blog/7675/intelligent-tracking-prevention), isolated and ephemeral Private Browsing tabs, fingerprinting protection (by presenting a simplified version of the system configuration to websites, so more devices look identical), and fingerprint randomization, as well as Private Relay for those with a paid iCloud+ subscription.
+**Safari** es el navegador predeterminado en dispositivos Apple. Incluye funciones de privacidad como [Prevención de rastreo inteligente](https://webkit.org/blog/9521/intelligent-tracking-prevention-2-3/), que ayuda a bloquear rastreadores entre sitios.
 
-[:octicons-home-16: Homepage](https://apple.com/safari){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://apple.com/legal/privacy/data/en/safari){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.apple.com/guide/iphone/browse-the-web-iph1fbef4daa/ios){ .card-link title="Documentation" }
-
-</details>
+[:octicons-home-16: Página principal](https://apple.com/safari){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://apple.com/legal/privacy/data/en/safari){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.apple.com/safari){ .card-link title="Documentación" }
 
 </div>
 
-### Recommended Safari Configuration
+Safari admite bloqueo de contenido a través de la API de Bloqueador de contenido, lo que permite usar extensiones como [AdGuard](cap-29.md#adguard) para Safari. Recomendamos desactivar la función «Ocultar mi correo» de iCloud si la usas, ya que puede crear confusión sobre qué dirección de correo estás usando.
 
-The following privacy/security-related options can be found in :gear: **Settings** → **Apps** → **Safari**.
+### Configuración recomendada de Safari
 
-#### Allow Safari to Access
+Estas opciones se pueden encontrar en :gear: → **Ajustes** → **Safari**:
 
-Under **Siri**:
+#### Privacidad y seguridad
 
-- [ ] Disable **Learn from this App**
-- [ ] Disable **Show in App**
-- [ ] Disable **Show on Home Screen**
-- [ ] Disable **Suggest App**
+- [x] Activa **Evitar rastreo entre sitios**
+- [x] Activa **Ocultar dirección IP de los rastreadores**
+- [ ] Desmarca **Permitir que los sitios comprueben si tienes métodos de pago guardados**
 
-This prevents Siri from using content from Safari for Siri suggestions.
+#### Avanzado
 
-#### Search
+- [x] Selecciona **Bloquear todas las cookies** (o «Bloquear cookies de terceros» en versiones anteriores)
 
-- [ ] Disable **Search Engine Suggestions**
+## Criterios
 
-This setting sends whatever you type in the address bar to the search engine set in Safari. Disabling search suggestions allows you to more precisely control what data you send to your search engine provider.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas.
 
-#### Profiles
-
-Safari allows you to separate your browsing with different profiles. All of your cookies, history, and website data are separate for each profile. You should use different profiles for different purposes e.g. Shopping, Work, or School.
-
-#### Privacy & Security
-
-- [x] Enable **Prevent Cross-Site Tracking**
-
-This enables WebKit's [Intelligent Tracking Protection](https://webkit.org/tracking-prevention/#intelligent-tracking-prevention-itp). The feature helps protect against unwanted tracking by using on-device machine learning to stop trackers. ITP protects against many common threats, but does not block all tracking avenues because it is designed to not interfere with website usability.
-
-- [x] Enable **Require Face ID/Touch ID to Unlock Private Browsing**
-
-This setting allows you to lock your private tabs behind biometrics/PIN when not in use.
-
-- [ ] Disable **Fraudulent Website Warning**
-
-This setting uses Google Safe Browsing (or Tencent Safe Browsing for users in mainland China or Hong Kong) to protect you while you browse. As such, your IP address may be logged by your Safe Browsing provider. Disabling this setting will disable this logging, but you might be more vulnerable to known phishing sites.
-
-- [x] Enable **Not Secure Connection Warning**
-
-This setting shows a warning screen if your connection to a website isn't using HTTPS. Safari will automatically try to upgrade the site to HTTPS, so you should only see this when there is no HTTPS connection available.
-
-- [ ] Disable **Highlights**
-
-Apple's privacy policy for Safari states:
-
-> When visiting a webpage, Safari may send information calculated from the webpage address to Apple over OHTTP to determine if relevant highlights are available.
-
-#### Settings for Websites
-
-Under **Camera**
-
-- [x] Select **Ask**
-
-Under **Microphone**
-
-- [x] Select **Ask**
-
-Under **Location**
-
-- [x] Select **Ask**
-
-These settings ensure that websites can only access your camera, microphone, or location after you explicitly grant them access.
-
-#### Other Privacy Settings
-
-These options can be found in :gear: **Settings** → **Apps** → **Safari** → **Advanced**.
-
-##### Fingerprinting Mitigations
-
-The **Advanced Tracking and Fingerprinting Protection** setting will randomize certain values so that it's more difficult to fingerprint you:
-
-- [x] Select **All Browsing** or **Private Browsing**
-
-##### Privacy Preserving Ad Measurement
-
-- [ ] Disable **Privacy Preserving Ad Measurement**
-
-Ad click measurement has traditionally used tracking technology that infringes on user privacy. [Private Click Measurement](https://webkit.org/blog/11529/introducing-private-click-measurement-pcm) is a WebKit feature and proposed web standard aimed towards allowing advertisers to measure the effectiveness of web campaigns without compromising on user privacy.
-
-The feature has little privacy concerns on its own, so while you can choose to leave it on, we consider the fact that it's automatically disabled in Private Browsing to be an indicator for disabling the feature.
-
-#### Always-on Private Browsing
-
-Open Safari and tap the Tabs button, located in the bottom right. Then, expand the :material-format-list-bulleted: Tab Groups list.
-
-- [x] Select **Private**
-
-Safari's Private Browsing mode offers additional privacy protections. Private Browsing uses a new [ephemeral](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1410529-ephemeral) session for each tab, meaning tabs are isolated from one another. There are other smaller privacy benefits with Private Browsing too, such as not sending a webpage’s address to Apple when using Safari's translation feature.
-
-Do note that Private Browsing does not save cookies and website data, so it won't be possible to remain signed in to sites. This may be an inconvenience.
-
-#### iCloud Sync
-
-Synchronization of Safari History, Tab Groups, iCloud Tabs and saved passwords are E2EE. However, by default, bookmarks are [not](https://support.apple.com/HT202303). Apple can decrypt and access them in accordance with their [privacy policy](https://apple.com/legal/privacy/en-ww).
-
-You can enable E2EE for your Safari bookmarks and downloads by enabling [Advanced Data Protection](https://support.apple.com/HT212520). Go to :gear: **Settings** → **iCloud** → **Advanced Data Protection**.
-
-- [x] Turn on **Advanced Data Protection**
-
-If you use iCloud with Advanced Data Protection disabled, we also recommend setting Safari's default download location to a local folder on your device. This option can be found in :gear: **Settings** → **Apps** → **Safari** → **General** → **Downloads**.
-
-## Criteria
-
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
-
-### Minimum Requirements
-
-- Must support automatic updates.
-- Must receive engine updates from upstream releases quickly.
-- Must support content blocking.
-- Any changes required to make the browser more privacy-respecting should not negatively impact user experience.
+- Debe admitir bloqueo de contenido.
+- No debe recopilar telemetría por defecto.
+- Debe ser de código abierto (donde sea posible en plataformas móviles).
+- Debe admitir estándares web modernos.

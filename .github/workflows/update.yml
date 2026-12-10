@@ -1,0 +1,32 @@
+name: Actualización desde upstream
+
+on:
+  schedule:
+    # Cada lunes a las 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch: # Ejecución manual
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descargar upstream
+        run: python scripts/fetch_upstream.py
+
+      - name: Detectar cambios
+        run: python scripts/diff_content.py
+
+      - name: Commit del informe de cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add changelog/
+          git diff --staged --quiet || git commit -m "chore: actualizar informe de cambios upstream"
+          git push

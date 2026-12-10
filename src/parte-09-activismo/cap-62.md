@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/index.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Privacy Activist Toolbox"
-description: The Privacy Activist Toolbox is a unique resource with tips for anyone interested in becoming a better privacy rights activist, or anyone who wants to start.
+title: "Caja de Herramientas del Activista de la Privacidad"
+description: La Caja de Herramientas del Activista de la Privacidad es un recurso único con consejos para cualquier persona interesada en convertirse en un mejor activista de los derechos de privacidad, o para quien quiera empezar.
 hide:
   - feedback
 cover: activism/banner-activism-toolbox.webp
@@ -19,455 +20,455 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-The **Privacy Activist Toolbox** is a resource for anyone interested in becoming a better privacy rights activist, or anyone who wants to start advocating for privacy rights.
+La **Caja de Herramientas del Activista de la Privacidad** es un recurso para cualquier persona interesada en convertirse en un mejor activista de los derechos de privacidad, o para quien quiera empezar a abogar por los derechos de privacidad.
 
-This page is also a resource to help digital rights organizations that would like to expand their work focusing on privacy.
+Esta página también es un recurso para ayudar a las organizaciones de derechos digitales que deseen ampliar su trabajo centrándose en la privacidad.
 
-:material-cursor-default-click: By clicking on any of the tips listed on this page, you can access more information on each topic, as well as additional resources to support your advocacy.
+:material-cursor-default-click: Al hacer clic en cualquiera de los consejos listados en esta página, puedes acceder a más información sobre cada tema, así como a recursos adicionales para apoyar tu defensa.
 
 ---
 
-## Toolbox Compartments
+## Compartimentos de la caja de herramientas
 
 <div class="toolbox-button-grid" markdown>
 
-[:fontawesome-solid-scale-balanced:{ .toolbox-button-icon } Check<br>Your Laws](#check-your-laws){ .toolbox-button .toolbox-bg-legal }
+[:fontawesome-solid-scale-balanced:{ .toolbox-button-icon } Comprueba<br>tus leyes](#comprueba-tus-leyes){ .toolbox-button .toolbox-bg-legal }
 
-[:fontawesome-solid-toolbox:{ .toolbox-button-icon } Choose<br>Your Tools](#choose-your-tools){ .toolbox-button .toolbox-bg-tools }
+[:fontawesome-solid-toolbox:{ .toolbox-button-icon } Elige<br>tus herramientas](#elige-tus-herramientas){ .toolbox-button .toolbox-bg-tools }
 
-[:fontawesome-solid-users-rays:{ .toolbox-button-icon } Expand Your<br>Perspective](#expand-your-perspective){ .toolbox-button .toolbox-bg-perspective }
+[:fontawesome-solid-users-rays:{ .toolbox-button-icon } Amplía tu<br>perspectiva](#amplia-tu-perspectiva){ .toolbox-button .toolbox-bg-perspective }
 
-[:fontawesome-solid-hands-holding-circle:{ .toolbox-button-icon } Support The<br>Community](#support-the-community){ .toolbox-button .toolbox-bg-community }
+[:fontawesome-solid-hands-holding-circle:{ .toolbox-button-icon } Apoya a la<br>comunidad](#apoya-a-la-comunidad){ .toolbox-button .toolbox-bg-community }
 
-[:fontawesome-solid-handshake-angle:{ .toolbox-button-icon } Build<br>Alliances](#build-alliances){ .toolbox-button .toolbox-bg-alliances }
+[:fontawesome-solid-handshake-angle:{ .toolbox-button-icon } Construye<br>alianzas](#construye-alianzas){ .toolbox-button .toolbox-bg-alliances }
 
-[:fontawesome-solid-heart-circle-check:{ .toolbox-button-icon } Make It<br>Accessible](#make-it-accessible){ .toolbox-button .toolbox-bg-accessibility }
+[:fontawesome-solid-heart-circle-check:{ .toolbox-button-icon } Hazlo<br>accesible](#hazlo-accesible){ .toolbox-button .toolbox-bg-accessibility }
 
-[:fontawesome-solid-star:{ .toolbox-button-icon } Uphold<br>Integrity](#uphold-integrity){ .toolbox-button .toolbox-bg-integrity }
+[:fontawesome-solid-star:{ .toolbox-button-icon } Mantén la<br>integridad](#manten-la-integridad){ .toolbox-button .toolbox-bg-integrity }
 
-[:fontawesome-solid-heart:{ .toolbox-button-icon } Stay<br>Persistent](#stay-persistent){ .toolbox-button .toolbox-bg-persistence }
+[:fontawesome-solid-heart:{ .toolbox-button-icon } Mantente<br>persistente](#mantenente-persistente){ .toolbox-button .toolbox-bg-persistence }
 
-[:fontawesome-solid-hand-fist:{ .toolbox-button-icon } Take<br>Action!](#take-action){ .toolbox-button .toolbox-bg-action }
+[:fontawesome-solid-hand-fist:{ .toolbox-button-icon } ¡Toma<br>acción!](#toma-accion){ .toolbox-button .toolbox-bg-action }
 
 </div>
 
 ---
 
-## Check Your Laws
+## Comprueba tus leyes
 
-<a href="tip-know-your-privacy-laws/">
+<a href="cap-62-anexo-11.md">
 <div class="toolbox-tip-card toolbox-border-legal" markdown>
 
-### 1. Know your privacy laws
+### 1. Conoce tus leyes de privacidad
 
 ![Scale icon](../../assets/images/activism/icons/icon-tips/icon-tips-laws.webp){class="toolbox-tip-icon"}
 
-Being well-informed about the data protection regulations in your own jurisdiction can be a significant asset for your personal and collective battles to improve privacy, for yourself and for others. Learn more about what to look for when researching your local privacy laws.
+Estar bien informado sobre las regulaciones de protección de datos de tu propia jurisdicción puede ser un activo significativo para tus batallas personales y colectivas por mejorar la privacidad, para ti y para los demás. Aprende más sobre qué buscar cuando investigues tus leyes de privacidad locales.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-report-privacy-violations">
+<a href="cap-62-anexo-18.md">
 <div class="toolbox-tip-card toolbox-border-legal" markdown>
 
-### 2. Report privacy violations
+### 2. Denuncia las violaciones de la privacidad
 
 ![Gavel icon](../../assets/images/activism/icons/icon-tips/icon-tips-report.webp){class="toolbox-tip-icon"}
 
-Once you become informed on your local privacy laws, get familiar with the process to report violations. Submitting an official complaint is often simple, and can have a significant impact for yourself and your community. Learn more about why and how you should report violations of your local privacy laws.
+Una vez que te hayas informado sobre tus leyes de privacidad locales, familiarízate con el proceso para denunciar violaciones. Presentar una reclamación oficial suele ser sencillo, y puede tener un impacto significativo para ti y tu comunidad. Aprende más sobre por qué y cómo deberías denunciar las violaciones de tus leyes locales de privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Choose Your Tools
+## Elige tus herramientas
 
-<a href="tip-beware-of-privacy-snake-oil">
+<a href="cap-62-anexo-03.md">
 <div class="toolbox-tip-card toolbox-border-tools" markdown>
 
-### 1. Beware of privacy snake oil
+### 1. Cuidado con el «snake oil» de la privacidad
 
 ![Poison symbol icon](../../assets/images/activism/icons/icon-tips/icon-tips-snakeoil.webp){class="toolbox-tip-icon"}
 
-In your privacy advocacy, it's essential to use and recommend tools that reliably protect privacy. For this, you need to investigate and remain highly skeptical of any dangerous or unproven marketing claims. Learn more about how to evaluate privacy claims and recommend tools that are trustworthy.
+En tu defensa de la privacidad, es esencial usar y recomendar herramientas que protejan la privacidad de forma fiable. Para ello, necesitas investigar y mantener un escepticismo elevado ante cualquier afirmación de marketing peligrosa o no probada. Aprende más sobre cómo evaluar las afirmaciones sobre privacidad y recomendar herramientas de confianza.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-migrate-outside-the-surveillance-ecosystem">
+<a href="cap-62-anexo-15.md">
 <div class="toolbox-tip-card toolbox-border-tools" markdown>
 
-### 2. Migrate outside the surveillance ecosystem
+### 2. Migra fuera del ecosistema de vigilancia
 
 ![Arrow pointing out of a square icon](../../assets/images/activism/icons/icon-tips/icon-tips-migrate.webp){class="toolbox-tip-icon"}
 
-As privacy activists, it's important to not only support the tools and organizations with good privacy practices, but to also lead by example when it comes to moving away from the surveillance ecosystem. Learn more about why and how to move away from "Big Tech" and embrace alternatives.
+Como activistas de la privacidad, es importante no solo apoyar las herramientas y organizaciones con buenas prácticas de privacidad, sino también dar ejemplo cuando se trata de alejarnos del ecosistema de vigilancia. Aprende más sobre por qué y cómo alejarte de las «grandes tecnológicas» y adoptar alternativas.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-improve-your-social-media-and-build-resilient-communities">
+<a href="cap-62-anexo-08.md">
 <div class="toolbox-tip-card toolbox-border-tools" markdown>
 
-### 3. Improve your social media and build resilient communities
+### 3. Mejora tus redes sociales y construye comunidades resilientes
 
 ![Octagon icon](../../assets/images/activism/icons/icon-tips/icon-tips-plant.webp){class="toolbox-tip-icon"}
 
-Commercial social media platforms represent one of the biggest sources of data exploitation. By staying active on these platforms we continue to feed the beast, and indirectly support their invasion of our privacy rights. Learn more about how to minimize your presence there, and slowly build better social networks.
+Las plataformas comerciales de redes sociales representan una de las mayores fuentes de explotación de datos. Al seguir activos en estas plataformas seguimos alimentando a la bestia, y apoyando indirectamente su invasión de nuestros derechos de privacidad. Aprende más sobre cómo minimizar tu presencia allí, y construir lentamente mejores redes sociales.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Expand Your Perspective
+## Amplía tu perspectiva
 
-<a href="tip-dont-stop-at-individual-solutions">
+<a href="cap-62-anexo-05.md">
 <div class="toolbox-tip-card toolbox-border-perspective" markdown>
 
-### 1. Don't stop at individual solutions, consider the collective impact
+### 1. No te detengas en las soluciones individuales, considera el impacto colectivo
 
 ![People with radiating lines icon](../../assets/images/activism/icons/icon-tips/icon-tips-expand.webp){class="toolbox-tip-icon"}
 
-When we think about our privacy, we often focus on the technical tools we can use. While this is indeed an important component, it's crucial not to lose sight of how regulations and invasive practices impact us collectively. Learn more about how to expand your perspective on data privacy.
+Cuando pensamos en nuestra privacidad, a menudo nos centramos en las herramientas técnicas que podemos usar. Si bien este es de hecho un componente importante, es crucial no perder de vista cómo las regulaciones y las prácticas invasivas nos afectan colectivamente. Aprende más sobre cómo ampliar tu perspectiva sobre la privacidad de los datos.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-keep-in-mind-the-whole-landscape">
+<a href="cap-62-anexo-09.md">
 <div class="toolbox-tip-card toolbox-border-perspective" markdown>
 
-### 2. Keep in mind the whole landscape
+### 2. Ten en cuenta todo el panorama
 
 ![Globe icon](../../assets/images/activism/icons/icon-tips/icon-tips-landscape.webp){class="toolbox-tip-icon"}
 
-Privacy isn't just about the tools, the laws, or the practices of any individual or organization. To move our society in a place where everyone benefits from privacy by default, we must consider technologies, laws, and culture holistically. Learn more about remembering to consider the whole landscape.
+La privacidad no trata solo de las herramientas, las leyes o las prácticas de ninguna persona u organización. Para mover nuestra sociedad hacia un lugar donde todos se beneficien de la privacidad por defecto, debemos considerar las tecnologías, las leyes y la cultura de forma holística. Aprende más sobre recordad tener en cuenta todo el panorama.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-consider-everyones-unique-situation">
+<a href="cap-62-anexo-04.md">
 <div class="toolbox-tip-card toolbox-border-perspective" markdown>
 
-### 3. Consider everyone's unique situation
+### 3. Ten en cuenta la situación única de cada persona
 
 ![People with line over and under icon](../../assets/images/activism/icons/icon-tips/icon-tips-everyone.webp){class="toolbox-tip-icon"}
 
-Everyone has different needs and faces different dangers when their personal data is exposed. To give actionable privacy advice and recommendations, it's essential to keep in mind everyone's unique situation. Learn more about better evaluating each person's threat model.
+Cada persona tiene necesidades diferentes y se enfrenta a peligros diferentes cuando sus datos personales quedan expuestos. Para dar consejos y recomendaciones de privacidad accionables, es esencial tener en cuenta la situación única de cada uno. Aprende más sobre cómo evaluar mejor el modelo de amenazas de cada persona.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Support The Community
+## Apoya a la comunidad
 
-<a href="tip-lift-your-allies-up">
+<a href="cap-62-anexo-13.md">
 <div class="toolbox-tip-card toolbox-border-community" markdown>
 
-### 1. Lift your allies up
+### 1. Eleva a tus aliados
 
 ![Two hands icon](../../assets/images/activism/icons/icon-tips/icon-tips-lift.webp){class="toolbox-tip-icon"}
 
-At times, it might feel like the privacy community is niche and isolated. The battle for privacy rights is difficult, and its defenders are often scattered. This is why it's essential that we support and uplift each other at every opportunity. Learn more about how to lift your allies up and grow the movement.
+A veces, puede parecer que la comunidad de la privacidad es de nicho y está aislada. La batalla por los derechos de privacidad es difícil, y sus defensores a menudo están dispersos. Por eso es esencial que nos apoyemos y nos elevemos mutuamente en cada oportunidad. Aprende más sobre cómo elevar a tus aliados y hacer crecer el movimiento.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-support-your-privacy-comrades">
+<a href="cap-62-anexo-22.md">
 <div class="toolbox-tip-card toolbox-border-community" markdown>
 
-### 2. Support your privacy comrades
+### 2. Apoya a tus compañeros de privacidad
 
 ![Hand holding a heart icon](../../assets/images/activism/icons/icon-tips/icon-tips-support.webp){class="toolbox-tip-icon"}
 
-Fighting for privacy rights is a collective endeavor. You cannot do it alone. Anyone around you contributing is fighting the same battle by your side. This battle can be difficult and isolating at time. This is why it's critical to care for each other. Learn more about how you can support your privacy comrades.
+Luchar por los derechos de privacidad es un empeño colectivo. No puedes hacerlo solo. Cualquier persona a tu alrededor que contribuya está luchando la misma batalla a tu lado. Esta batalla puede ser difícil y aislante a veces. Por eso es fundamental cuidarnos mutuamente. Aprende más sobre cómo puedes apoyar a tus compañeros de privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div></a>
 
-<a href="tip-be-kind-to-people-but-be-relentless-with-institutions">
+<a href="cap-62-anexo-01.md">
 <div class="toolbox-tip-card toolbox-border-community" markdown>
 
-### 3. Be kind to people, but be relentless with institutions
+### 3. Sé amable con las personas, pero sé implacable con las instituciones
 
 ![Two hands holding a sphere icon](../../assets/images/activism/icons/icon-tips/icon-tips-kind.webp){class="toolbox-tip-icon"}
 
-Kindness is essential for privacy advocates. To grow our movement, we must meet people from a place of camaraderie. People don't change their mind by being berated. However, this isn't true for institutions. Learn more about how to integrate kindness in your work, while being relentless with institutions.
+La amabilidad es esencial para los defensores de la privacidad. Para hacer crecer nuestro movimiento, debemos encontrarnos con las personas desde un lugar de camaradería. Las personas no cambian de opinión cuando se les regaña. Sin embargo, esto no es cierto en el caso de las instituciones. Aprende más sobre cómo integrar la amabilidad en tu trabajo, mientras eres implacable con las instituciones.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Build Alliances
+## Construye alianzas
 
-<a href="tip-start-alliances-not-wars">
+<a href="cap-62-anexo-20.md">
 <div class="toolbox-tip-card toolbox-border-alliances" markdown>
 
-### 1. Start alliances, not wars
+### 1. Inicia alianzas, no guerras
 
 ![handshake icon](../../assets/images/activism/icons/icon-tips/icon-tips-alliances.webp){class="toolbox-tip-icon"}
 
-The privacy community consists of a patchwork of individuals and organizations that sometimes hold quite different views. When these divergences lead to infighting, we need to ask how these internal wars are impacting our community negatively. Learn more about how to start alliances instead of wars.
+La comunidad de la privacidad consiste en un mosaico de personas y organizaciones que a veces sostienen puntos de vista bastante diferentes. Cuando estas divergencias conducen a peleas internas, necesitamos preguntarnos cómo estas guerras internas están impactando negativamente a nuestra comunidad. Aprende más sobre cómo iniciar alianzas en lugar de guerras.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-value-allies-with-complementary-expertise">
+<a href="cap-62-anexo-24.md">
 <div class="toolbox-tip-card toolbox-border-alliances" markdown>
 
-### 2. Value allies with expertise complementary to yours
+### 2. Valora a los aliados con experiencia complementaria a la tuya
 
 ![Sphere with half dark half light icon](../../assets/images/activism/icons/icon-tips/icon-tips-complement.webp){class="toolbox-tip-icon"}
 
-In privacy, like everywhere else, diversity is a strength. If you want your community to have a broad understanding of threat models, and be able to fight on multiple levels, you need to value a diversity of expertises. Learn more about recognizing, respecting, and retaining experts with skills different to yours.
+En la privacidad, como en cualquier otro lugar, la diversidad es una fortaleza. Si quieres que tu comunidad tenga un amplio conocimiento de los modelos de amenazas, y sea capaz de luchar en múltiples niveles, necesitas valorar una diversidad de experiencias. Aprende más sobre reconocer, respetar y retener a expertos con habilidades diferentes a las tuyas.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-give-credit-where-credit-is-due">
+<a href="cap-62-anexo-07.md">
 <div class="toolbox-tip-card toolbox-border-alliances" markdown>
 
-### 3. Give credit where credit is due
+### 3. Da crédito donde se debe
 
 ![Thumbs up icon](../../assets/images/activism/icons/icon-tips/icon-tips-credit.webp){class="toolbox-tip-icon"}
 
-To succeed, we must support each other. A good way to do this is to never forget to give credit where credit is due. When another advocate or organization says something you agree with, boost them up, spread their reach, and thank them publicly. Learn more about making your allies feel seen and valued.
+Para tener éxito, debemos apoyarnos mutuamente. Una buena forma de hacerlo es no olvidar nunca dar crédito donde se debe. Cuando otro defensor u organización diga algo con lo que estás de acuerdo, poténcialo, amplía su alcance y agradécele públicamente. Aprende más sobre hacer que tus aliados se sientan vistos y valorados.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Make It Accessible
+## Hazlo accesible
 
-<a href="tip-welcome-beginners">
+<a href="cap-62-anexo-25.md">
 <div class="toolbox-tip-card toolbox-border-accessibility" markdown>
 
-### 1. Welcome beginners
+### 1. Da la bienvenida a los principiantes
 
 ![Person with plus sign icon](../../assets/images/activism/icons/icon-tips/icon-tips-beginner.webp){class="toolbox-tip-icon"}
 
-For our privacy rights movement to grow, we must bring more people in. To accomplish this, it's fundamental to discuss privacy in ways that are accessible to newcomers who aren't familiar with basic concepts yet. Learn more about improving your advocacy work to make it more approachable to beginners.
+Para que nuestro movimiento de derechos de privacidad crezca, debemos atraer a más personas. Para lograrlo, es fundamental hablar de la privacidad de formas accesibles para los recién llegados que aún no están familiarizados con los conceptos básicos. Aprende más sobre cómo mejorar tu trabajo de defensa para que sea más abordable para los principiantes.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-keep-your-posts-and-community-inclusive">
+<a href="cap-62-anexo-10.md">
 <div class="toolbox-tip-card toolbox-border-accessibility" markdown>
 
-### 2. Keep your posts and community inclusive
+### 2. Mantén tus publicaciones y tu comunidad inclusivos
 
 ![Heart with plus sign icon](../../assets/images/activism/icons/icon-tips/icon-tips-inclusivity.webp){class="toolbox-tip-icon"}
 
-Inclusivity is not only the right thing to do, it's also essential to grow our movement. If we want privacy rights to succeed, it's imperative that we build communities where *everyone* feels safe and welcomed, regardless of who they are. Learn more about keeping your communications and communities inclusive.
+La inclusividad no es solo lo correcto, también es esencial para hacer crecer nuestro movimiento. Si queremos que los derechos de privacidad tengan éxito, es imperativo que construyamos comunidades donde *todos* se sientan seguros y bienvenidos, independientemente de quiénes sean. Aprende más sobre cómo mantener tus comunicaciones y tus comunidades inclusivas.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-be-mindful-of-accessibility">
+<a href="cap-62-anexo-02.md">
 <div class="toolbox-tip-card toolbox-border-accessibility" markdown>
 
-### 3. Be mindful of accessibility
+### 3. Sé consciente de la accesibilidad
 
 ![Heart with checkmark icon](../../assets/images/activism/icons/icon-tips/icon-tips-accessibility.webp){class="toolbox-tip-icon"}
 
-Accessibility is indispensable to inclusivity, and should always be a priority in our work. To make our privacy communities welcoming to all, accessibility cannot be an afterthought. We must integrate it in our practice from the start. Learn more about improving the accessibility of your privacy work.
+La accesibilidad es indispensable para la inclusividad, y debería ser siempre una prioridad en nuestro trabajo. Para que nuestras comunidades de privacidad sean acogedoras para todos, la accesibilidad no puede ser una idea tardía. Debemos integrarla en nuestra práctica desde el principio. Aprende más sobre cómo mejorar la accesibilidad de tu trabajo por la privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-make-it-cute">
+<a href="cap-62-anexo-14.md">
 <div class="toolbox-tip-card toolbox-border-accessibility" markdown>
 
-### 4. Make it cute
+### 4. Hazlo mono
 
 ![Cat icon](../../assets/images/activism/icons/icon-tips/icon-tips-cute.webp){class="toolbox-tip-icon"}
 
-If you are developing a privacy-focused application or website, do not neglect the design aspect of it. This is a common mistake that can have a significant negative impact on adoption by a general audience. Learn more about making your design appealing and accessible to all. Make it cute!
+Si estás desarrollando una aplicación o un sitio web centrado en la privacidad, no descuides el aspecto del diseño. Este es un error común que puede tener un impacto negativo significativo en la adopción por parte del público general. Aprende más sobre cómo hacer que tu diseño sea atractivo y accesible para todos. ¡Hazlo mono!
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Uphold Integrity
+## Mantén la integridad
 
-<a href="tip-refuse-to-participate">
+<a href="cap-62-anexo-17.md">
 <div class="toolbox-tip-card toolbox-border-integrity" markdown>
 
-### 1. Refuse to participate
+### 1. Niégate a participar
 
 ![Circle with x icon](../../assets/images/activism/icons/icon-tips/icon-tips-refuse.webp){class="toolbox-tip-icon"}
 
-As privacy advocates and activists, it's important to be a voice for resistance and take a stand against abusive practices. One substantial way to do this is to refuse to participate in privacy-intrusive requests, or use invasive software. Learn more about refusing to comply with privacy-abusive practices.
+Como defensores y activistas de la privacidad, es importante ser una voz de resistencia y plantar cara contra las prácticas abusivas. Una forma sustancial de hacerlo es negarse a participar en solicitudes intrusivas para la privacidad, o a usar software invasivo. Aprende más sobre cómo negarte a cumplir con prácticas abusivas para la privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-stay-true-to-your-principles">
+<a href="cap-62-anexo-21.md">
 <div class="toolbox-tip-card toolbox-border-integrity" markdown>
 
-### 2. Stay true to your principles
+### 2. Mantente fiel a tus principios
 
 ![Star icon](../../assets/images/activism/icons/icon-tips/icon-tips-principles.webp){class="toolbox-tip-icon"}
 
-If you manage a digital rights group or organization, make sure you aren't subjecting your contributors to the very privacy-invasive tech you're fighting against. Sadly, it's not rare to see communities that aren't following their own advice for internal practices. Learn more about the importance of maintaining integrity *internally* as well as externally.
+Si gestionas un grupo u organización de derechos digitales, asegúrate de no someter a tus contribuidores a la misma tecnología invasiva para la privacidad contra la que luchas. Lamentablemente, no es raro ver comunidades que no siguen sus propios consejos en sus prácticas internas. Aprende más sobre la importancia de mantener la integridad *internamente* además de externamente.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-protect-your-allies">
+<a href="cap-62-anexo-16.md">
 <div class="toolbox-tip-card toolbox-border-integrity" markdown>
 
-### 3. Protect your allies
+### 3. Protege a tus aliados
 
 ![Shield with heart icon](../../assets/images/activism/icons/icon-tips/icon-tips-protect.webp){class="toolbox-tip-icon"}
 
-Through your privacy work, be careful to never collect or share the data of others without their explicit consent. It's crucial to protect your allies' data in all that you do, whether that's individual action or organizational leadership. Learn more about safeguarding the data of your privacy comrades.
+A través de tu trabajo de privacidad, ten cuidado de no recopilar ni compartir nunca los datos de otros sin su consentimiento explícito. Es crucial proteger los datos de tus aliados en todo lo que hagas, ya sea acción individual o liderazgo organizacional. Aprende más sobre cómo salvaguardar los datos de tus compañeros de privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Stay Persistent
+## Mantente persistente
 
-<a href="tip-small-actions-matter">
+<a href="cap-62-anexo-19.md">
 <div class="toolbox-tip-card toolbox-border-persistence" markdown>
 
-### 1. Small actions matter
+### 1. Las pequeñas acciones importan
 
 ![Puzzle piece icon](../../assets/images/activism/icons/icon-tips/icon-tips-small.webp){class="toolbox-tip-icon"}
 
-There is so much to do in the movement for better privacy rights. So much, that it's sometimes easy to feel discouraged when facing the scale of what's left to accomplish. But everything helps, and even the smallest action counts. Learn more about why every action and every victory matters, no matter how small.
+Hay tanto que hacer en el movimiento por mejores derechos de privacidad. Tanto, que a veces es fácil desanimarse ante la escala de lo que queda por conseguir. Pero todo ayuda, y hasta la acción más pequeña cuenta. Aprende más sobre por qué cada acción y cada victoria importan, por pequeña que sea.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-take-time-to-rest">
+<a href="cap-62-anexo-23.md">
 <div class="toolbox-tip-card toolbox-border-persistence" markdown>
 
-### 2. Take time to rest, but come back to fight with us
+### 2. Tómate tiempo para descansar, pero vuelve a luchar con nosotros
 
 ![Low battery icon](../../assets/images/activism/icons/icon-tips/icon-tips-rest.webp){class="toolbox-tip-icon"}
 
-The battle for privacy rights will be a long one. This isn't a sprint, it's a marathon. If you want to be a good advocate, you *must* take the time to rest when needed. Burning out isn't an option, we cannot afford to lose your precious contribution! Learn more about why it's fundamental to learn to rest when you need it.
+La batalla por los derechos de privacidad será larga. Esto no es una carrera de velocidad, es una maratón. Si quieres ser un buen defensor, *debes* tomarte el tiempo de descansar cuando lo necesites. El agotamiento no es una opción, ¡no podemos permitirnos perder tu valiosa contribución! Aprende más sobre por qué es fundamental aprender a descansar cuando lo necesitas.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>
 
-## Take Action!
+## ¡Toma acción!
 
-<a href="tip-engage-boosts-and-contribute">
+<a href="cap-62-anexo-06.md">
 <div class="toolbox-tip-card toolbox-border-action" markdown>
 
-### 1. Engage, boost, and contribute
+### 1. Participa, impulsa y contribuye
 
 ![Megaphone icon](../../assets/images/activism/icons/icon-tips/icon-tips-engage.webp){class="toolbox-tip-icon"}
 
-Once you have the knowledge, motivation, and energy, it's time to act! Perhaps you've read all of these tips, or read through our Knowledge Base already! But you don't need to know that much about privacy to start contributing. Learn more about how to start being a privacy activist.
+Una vez que tienes el conocimiento, la motivación y la energía, ¡es hora de actuar! Quizás ya hayas leído todos estos consejos, o hayas leído nuestra Base de conocimientos completa. Pero no necesitas saber tanto sobre privacidad para empezar a contribuir. Aprende más sobre cómo empezar a ser un activista de la privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<a href="tip-level-up-assemble-and-organize">
+<a href="cap-62-anexo-12.md">
 <div class="toolbox-tip-card toolbox-border-action" markdown>
 
-### 2. Level up! Assemble and organize
+### 2. ¡Sube de nivel! Reúne y organiza
 
 ![Raised fist icon](../../assets/images/activism/icons/icon-tips/icon-tips-organize.webp){class="toolbox-tip-icon"}
 
-If you've been a privacy advocate for a while, maybe it's time to level up and grow as a leader in your community. Becoming a leader can mean starting a local group, or initiating bigger projects online. Learn more about how to become a *good* leader in the privacy rights movement.
+Si llevas un tiempo siendo defensor de la privacidad, quizás sea hora de subir de nivel y crecer como líder en tu comunidad. Convertirse en líder puede significar iniciar un grupo local, o iniciar proyectos más grandes en línea. Aprende más sobre cómo convertirte en un *buen* líder en el movimiento de derechos de privacidad.
 
-Learn More :material-arrow-right-drop-circle:
+Sigue leyendo :material-arrow-right-drop-circle:
 {align=right}
 
 </div>
 </a>
 
-<button class="toolbox-button-top">[Back to top :material-toolbox:](#toolbox-compartments)</button>
+<button class="toolbox-button-top">[Volver arriba :material-toolbox:](#compartimentos-de-la-caja-de-herramientas)</button>
 <br>

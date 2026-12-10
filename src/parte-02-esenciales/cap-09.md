@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/multi-factor-authentication.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Multifactor Authentication
+titulo: "Autenticación multifactor"
 icon: material/two-factor-authentication
-description: MFA is a critical security mechanism for securing your online accounts, but some methods are stronger than others.
+descripcion: La MFA es un mecanismo de seguridad crítico para asegurar tus cuentas en línea, pero algunos métodos son más robustos que otros.
 ---
 
 <!--
@@ -17,159 +18,159 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-**Multifactor Authentication** (**MFA**) is a security mechanism that requires additional steps beyond entering your username (or email) and password. The most common method is time limited codes you might receive from SMS or an app.
+La **Autenticación Multifactor** (**MFA**) es un mecanismo de seguridad que requiere pasos adicionales más allá de introducir tu nombre de usuario (o correo electrónico) y contraseña. El método más común son los códigos de tiempo limitado que podrías recibir por SMS o desde una aplicación.
 
-Normally, if a hacker (or adversary) is able to figure out your password then they’d gain access to the account that password belongs to. An account with MFA forces the hacker to have both the password (something you *know*) and a device that you own (something you *have*), like your phone.
+Normalmente, si un pirata informático (o adversario) es capaz de averiguar tu contraseña, entonces obtendría acceso a la cuenta a la que pertenece esa contraseña. Una cuenta con MFA obliga al pirata a tener tanto la contraseña (algo que *sabes*) como un dispositivo que posees (algo que *tienes*), como tu teléfono.
 
-MFA methods vary in security, but are based on the premise that the more difficult it is for an attacker to gain access to your MFA method, the better. Examples of MFA methods (from weakest to strongest) include SMS, Email codes, app push notifications, TOTP, Yubico OTP and FIDO.
+Los métodos de MFA varían en seguridad, pero se basan en la premisa de que cuanto más difícil sea para un atacante obtener acceso a tu método de MFA, mejor. Ejemplos de métodos de MFA (de más débil a más robusto) incluyen SMS, códigos por correo electrónico, notificaciones push de aplicaciones, TOTP, Yubico OTP y FIDO.
 
-## MFA Method Comparison
+## Comparación de métodos de MFA
 
-### SMS or Email MFA
+### MFA por SMS o correo electrónico
 
-Receiving OTP codes via SMS or email are one of the weaker ways to secure your accounts with MFA. Obtaining a code by email or SMS takes away from the "something you *have*" idea, because there are a variety of ways a hacker could [take over your phone number](https://en.wikipedia.org/wiki/SIM_swap_scam) or gain access to your email without having physical access to any of your devices at all. If an unauthorized person gained access to your email, they would be able to use that access to both reset your password and receive the authentication code, giving them full access to your account.
+Recibir códigos OTP vía SMS o correo electrónico es una de las formas más débiles de asegurar tus cuentas con MFA. Obtener un código por correo electrónico o SMS resta valor a la idea de «algo que *tienes*», porque hay varias formas en que un pirata informático podría [hacerse con tu número de teléfono](https://es.wikipedia.org/wiki/Fraude_de_intercambio_de_SIM) o acceder a tu correo electrónico sin tener acceso físico a ninguno de tus dispositivos. Si una persona no autorizada obtuviera acceso a tu correo electrónico, podría usar ese acceso tanto para restablecer tu contraseña como para recibir el código de autenticación, dándole acceso completo a tu cuenta.
 
-### Push Notifications
+### Notificaciones push
 
-Push notification MFA takes the form of a message being sent to an app on your phone asking you to confirm new account logins. This method is a lot better than SMS or email, since an attacker typically wouldn't be able to get these push notifications without having an already logged-in device, which means they would need to compromise one of your other devices first.
+La MFA por notificación push toma la forma de un mensaje enviado a una aplicación en tu teléfono pidiéndote que confirmes nuevos inicios de sesión en cuentas. Este método es mucho mejor que SMS o correo electrónico, ya que un atacante típicamente no podría obtener estas notificaciones push sin tener ya un dispositivo con sesión iniciada, lo que significaría que tendrían que comprometer primero uno de tus otros dispositivos.
 
-We all make mistakes, and there is the risk that you might accept the login attempt by accident. Push notification login authorizations are typically sent to *all* your devices at once, widening the availability of the MFA code if you have many devices.
+Todos cometemos errores, y existe el riesgo de que aceptes la solicitud de inicio de sesión por accidente. Las autorizaciones de inicio de sesión por notificación push típicamente Football se envían a *todos* tus dispositivos a la vez, ampliando la disponibilidad del código MFA si tienes muchos dispositivos.
 
-The security of push notification MFA is dependent on both the quality of the app, the server component and the trust of the developer who produces it. Installing an app may also require you to accept invasive privileges that grant access to other data on your device. An individual app also requires that you have a specific app for each service which may not require a password to open, unlike a good TOTP generator app.
+La seguridad de la MFA por notificación push depende tanto de la calidad de la aplicación, del componente del servidor y de la confianza en el desarrollador que la produce. Instalar una aplicación también puede requerirte aceptar permisos invasivos que otorgan acceso a otros datos en tu dispositivo. Una aplicación individual también requiere que tengas una aplicación específica para cada servicio, que puede no requerir contraseña para abrirse, a diferencia de una buena aplicación generadora de TOTP.
 
-### Time-based One-time Password (TOTP)
+### Contraseña de un solo uso basada en el tiempo (TOTP)
 
-TOTP is one of the most common forms of MFA available. When you set up TOTP, you are generally required to scan a [QR Code](https://en.wikipedia.org/wiki/QR_code) which establishes a "[shared secret](https://en.wikipedia.org/wiki/Shared_secret)" with the service that you intend to use. The shared secret is secured inside the authenticator app's data, and is sometimes protected by a password.
+TOTP es una de las formas más comunes de MFA disponibles. Cuando configuras TOTP, generalmente se te pide que escanees un [Código QR](https://es.wikipedia.org/wiki/C%C3%B3digo_QR) que establece un «[secreto compartido](https://es.wikipedia.org/wiki/Secreto_compartido)» con el servicio que pretendes usar. El secreto compartido se asegura dentro de los datos de la aplicación autenticadora, y a veces está protegido por una contraseña.
 
-The time-limited code is then derived from the shared secret and the current time. As the code is only valid for a short time, without access to the shared secret, an adversary cannot generate new codes.
+El código de tiempo limitado se deriva entonces del secreto compartido y de la hora actual. Como el código solo es válido durante un corto período de tiempo, sin acceso al secreto compartido, un adversario no puede generar nuevos códigos.
 
-If you have a hardware security key with TOTP support (such as a YubiKey with [Yubico Authenticator](https://yubico.com/products/yubico-authenticator)), we recommend that you store your "shared secrets" on the hardware. Hardware such as the YubiKey was developed with the intention of making the "shared secret" difficult to extract and copy. A YubiKey is also not connected to the Internet, unlike a phone with a TOTP app.
+Si tienes una clave de seguridad hardware con soporte TOTP (como una YubiKey con [Yubico Authenticator](https://yubico.com/products/yubico-authenticator)), recomendamos que almacenes tus «secretos compartidos» en el hardware. El hardware como la YubiKey fue desarrollado con la intención de hacer que el «secreto compartido» sea difícil de extraer y copiar. Una YubiKey tampoco está conectada a internet, a diferencia de un teléfono con una aplicación TOTP.
 
-Unlike [WebAuthn](#fido-fast-identity-online), TOTP offers no protection against [phishing](https://en.wikipedia.org/wiki/Phishing) or reuse attacks. If an adversary obtains a valid code from you, they may use it as many times as they like until it expires (generally 60 seconds).
+A diferencia de [WebAuthn](#fido-fast-identity-online), TOTP no ofrece protección contra ataques de [phishing](https://es.wikipedia.org/wiki/Phishing) o de reutilización. Si un adversario obtiene un código válido de ti, puede usarlo tantas veces como quiera hasta que expire (generalmente 60 segundos).
 
-An adversary could set up a website to imitate an official service in an attempt to trick you into giving out your username, password and current TOTP code. If the adversary then uses those recorded credentials they may be able to log into the real service and hijack the account.
+Un adversario podría configurar un sitio web para imitar un servicio oficial en un intento de engañarte para que proporciones tu nombre de usuario, contraseña y código TOTP actual. Si el adversario utiliza entonces esas credenciales registradas, podría iniciar sesión en el servicio real y secuestrar la cuenta.
 
-Although not perfect, TOTP is secure enough for most people, and when [hardware security keys](../security-keys.md) are not supported [authenticator apps](../multi-factor-authentication.md) are still a good option.
+Aunque no es perfecto, TOTP es lo suficientemente seguro para la mayoría de la gente, y cuando no se admiten las [claves de seguridad hardware](cap-10.md), las [aplicaciones autenticadoras](cap-09-anexo.md) siguen siendo una buena opción.
 
-### Hardware security keys
+### Claves de seguridad hardware
 
-The YubiKey stores data on a tamper-resistant solid-state chip which is [impossible to access](https://security.stackexchange.com/a/245772) non-destructively without an expensive process and a forensics laboratory.
+La YubiKey almacena datos en un chip de estado sólido resistente a manipulaciones que es [imposible de acceder](https://security.stackexchange.com/a/245772) de forma no destructiva sin un proceso costoso y un laboratorio forense.
 
-These keys are generally multi-function and provide a number of methods to authenticate. Below are the most common ones.
+Estas claves son generalmente multifunción y proporcionan una serie de métodos para autenticarse. A continuación se muestran los más comunes.
 
 #### Yubico OTP
 
-Yubico OTP is an authentication protocol typically implemented in hardware security keys. When you decide to use Yubico OTP, the key will generate a public ID, private ID, and a Secret Key which is then uploaded to the Yubico OTP server.
+Yubico OTP es un protocolo de autenticación típicamente implementado en claves de seguridad hardware. Cuando decides usar Yubico OTP, la clave generará un ID público, un ID privado y una Clave Secreta que luego se carga en el servidor Yubico OTP.
 
-When logging into a website, all you need to do is to physically touch the security key. The security key will emulate a keyboard and print out a one-time password into the password field.
+Al iniciar sesión en un sitio web, todo lo que necesitas hacer es tocar físicamente la clave de seguridad. La clave de seguridad emulará un teclado e imprimirá una contraseña de un solo uso en el campo de contraseña.
 
-The service will then forward the one-time password to the Yubico OTP server for validation. A counter is incremented both on the key and Yubico's validation server. The OTP can only be used once, and when a successful authentication occurs, the counter is increased which prevents reuse of the OTP. Yubico provides a [detailed document](https://developers.yubico.com/OTP/OTPs_Explained.html) about the process.
+El servicio reenviará entonces la contraseña de un solo uso al servidor Yubico OTP para su validación. Un contador se incrementa tanto en la clave como en el servidor de validación de Yubico. El OTP solo se puede usar una vez, y cuando ocurre una autenticación exitosa, el contador se incrementa, lo que impide la reutilización del OTP. Yubico proporciona un [documento detallado](https://developers.yubico.com/OTP/OTPs_Explained.html) sobre el proceso.
 
 <figure markdown>
   ![Yubico OTP](../assets/images-localized/multi-factor-authentication/yubico-otp.png)
 </figure>
 
-There are some benefits and disadvantages to using Yubico OTP when compared to TOTP.
+Hay algunas ventajas y desventajas al usar Yubico OTP en comparación con TOTP.
 
-The Yubico validation server is a cloud based service, and you're placing trust in Yubico that they are storing data securely and not profiling you. The public ID associated with Yubico OTP is reused on every website and could be another avenue for third-parties to profile you. Like TOTP, Yubico OTP does not provide phishing resistance.
+El servidor de validación de Yubico es un servicio basado en la nube, y estás depositando confianza en Yubico de que almacenan los datos de forma segura y no te perfilan. El ID público asociado con Yubico OTP se reutiliza en cada sitio web y podría ser otra vía para que terceros te perfilen. Al igual que TOTP, Yubico OTP no proporciona resistencia al phishing.
 
-If your threat model requires you to have different identities on different websites, **do not** use Yubico OTP with the same hardware security key across those websites as public ID is unique to each security key.
+Si tu modelo de amenazas requiere que tengas diferentes identidades en diferentes sitios web, **no** uses Yubico OTP con la misma clave de seguridad hardware en esos sitios web, ya que el ID público es único para cada clave de seguridad.
 
 #### FIDO (Fast IDentity Online)
 
-[FIDO](https://en.wikipedia.org/wiki/FIDO_Alliance) includes a number of standards, first there was [U2F](https://en.wikipedia.org/wiki/Universal_2nd_Factor) and then later [FIDO2](https://en.wikipedia.org/wiki/FIDO2_Project) which includes the web standard [WebAuthn](https://en.wikipedia.org/wiki/WebAuthn).
+[FIDO](https://es.wikipedia.org/wiki/FIDO_Alliance) incluye una serie de estándares; primero existió [U2F](https://es.wikipedia.org/wiki/Universal_2nd_Factor) y luego [FIDO2](https://es.wikipedia.org/wiki/Proyecto_FIDO2), que incluye el estándar web [WebAuthn](https://es.wikipedia.org/wiki/WebAuthn).
 
-U2F and FIDO2 refer to the [Client to Authenticator Protocol](https://en.wikipedia.org/wiki/Client_to_Authenticator_Protocol), which is the protocol between the security key and the computer, such as a laptop or phone. It complements WebAuthn which is the component used to authenticate with the website (the "Relying Party") you're trying to log in on.
+U2F y FIDO2 se refieren al [Protocolo Cliente a Autenticador](https://es.wikipedia.org/wiki/Protocolo_Cliente_a_Autenticador), que es el protocolo entre la clave de seguridad y el ordenador, como un portátil o un teléfono. Complementa a WebAuthn, que es el componente utilizado para autenticarse con el sitio web (la «Parte Confiable») en el que estás intentando iniciar sesión.
 
-WebAuthn is the most secure and private form of second factor authentication. While the authentication experience is similar to Yubico OTP, the key does not print out a one-time password and validate with a third-party server. Instead, it uses [public key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) for authentication.
+WebAuthn es la forma más segura y privada de autenticación de segundo factor. Aunque la experiencia de autenticación es similar a Yubico OTP, la clave no imprime una contraseña de un solo uso ni valida con un servidor de terceros. En su lugar, utiliza [criptografía de clave pública](https://es.wikipedia.org/wiki/Criptograf%C3%ADa_de_clave_p%C3%BAblica) para la autenticación.
 
 <figure markdown>
   ![FIDO](../assets/images-localized/multi-factor-authentication/fido.png)
 </figure>
 
-When you create an account, the public key is sent to the service, then when you log in, the service will require you to "sign" some data with your private key. The benefit of this is that no password data is ever stored by the service, so there is nothing for an adversary to steal.
+Cuando creas una cuenta, la clave pública se envía al servicio; entonces, cuando inicias sesión, el servicio te pedirá que «firmes» algunos datos con tu clave privada. El beneficio de esto es que el servicio nunca almacena datos de contraseña, por lo que no hay nada que un adversario pueda robar.
 
-This presentation discusses the history of password authentication, the pitfalls (such as password reuse), and the standards for FIDO2 and [WebAuthn](https://webauthn.guide):
+Esta presentación trata la historia de la autenticación por contraseña, los escollos (como la reutilización de contraseñas) y los estándares para FIDO2 y [WebAuthn](https://webauthn.guide):
 
-- [How FIDO2 and WebAuthn Stop Account Takeovers](https://youtu.be/aMo4ZlWznao) <small>(YouTube)</small>
+- [Cómo FIDO2 y WebAuthn detienen los robos de cuentas](https://youtu.be/aMo4ZlWznao) <small>(YouTube)</small>
 
-FIDO2 and WebAuthn have superior security and privacy properties when compared to any MFA methods.
+FIDO2 y WebAuthn tienen propiedades de seguridad y privacidad superiores en comparación con cualquier otro método de MFA.
 
-Typically, for web services it is used with WebAuthn which is a part of the [W3C recommendations](https://en.wikipedia.org/wiki/World_Wide_Web_Consortium#W3C_recommendation_(REC)). It uses public key authentication and is more secure than shared secrets used in Yubico OTP and TOTP methods, as it includes the origin name (usually, the domain name) during authentication. Attestation is provided to protect you from phishing attacks, as it helps you to determine that you are using the authentic service and not a fake copy.
+Típicamente, para servicios web se usa con WebAuthn, que es parte de las [recomendaciones del W3C](https://es.wikipedia.org/wiki/Consorcio_World_Wide_Web#Recomendaci%C3%B3n_del_W3C_(REC)). Utiliza autenticación de clave pública y es más seguro que los secretos compartidos usados en los métodos Yubico OTP y TOTP, ya que incluye el nombre de origen (normalmente, el nombre de dominio) durante la autenticación. Se proporciona atestación para protegerte de ataques de phishing, ya que te ayuda a determinar que estás usando el servicio auténtico y no una copia falsa.
 
-Unlike Yubico OTP, WebAuthn does not use any public ID, so the key is **not** identifiable across different websites. It also does not use any third-party cloud server for authentication. All communication is completed between the key and the website you are logging into. FIDO also uses a counter which is incremented upon use in order to prevent session reuse and cloned keys.
+A diferencia de Yubico OTP, WebAuthn no utiliza ningún ID público, por lo que la clave **no** es identificable en diferentes sitios web. Tampoco utiliza ningún servidor en la nube de terceros para la autenticación. Toda la comunicación se completa entre la clave y el sitio web en el que estás iniciando sesión. FIDO también utiliza un contador que se incrementa tras su uso para evitar la reutilización de sesiones y las claves clonadas.
 
-If a website or service supports WebAuthn for the authentication, it is highly recommended that you use it over any other form of MFA.
+Si un sitio web o servicio admite WebAuthn para la autenticación, se recomienda encarecidamente que lo uses frente a cualquier otra forma de MFA.
 
-## General Recommendations
+## Recomendaciones generales
 
-We have these general recommendations:
+Tenemos estas recomendaciones generales:
 
-### Which Method Should I Use?
+### ¿Qué método debería usar?
 
-When configuring your MFA method, keep in mind that it is only as secure as your weakest authentication method you use. This means it is important that you only use the best MFA method available. For instance, if you are already using TOTP, you should disable email and SMS MFA. If you are already using FIDO2/WebAuthn, you should not be using Yubico OTP or TOTP on your account.
+Al configurar tu método de MFA, ten en cuenta que solo es tan seguro como tu método de autenticación más débil que uses. Esto significa que es importante que solo uses el mejor método de MFA disponible. Por ejemplo, si ya estás usando TOTP, deberías desactivar la MFA por correo electrónico y SMS. Si ya estás usando FIDO2/WebAuthn, no deberías estar usando Yubico OTP o TOTP en tu cuenta.
 
-### Backups
+### Copias de seguridad
 
-You should always have backups for your MFA method. Hardware security keys can get lost, stolen or simply stop working over time. It is recommended that you have a pair of hardware security keys with the same access to your accounts instead of just one.
+Siempre deberías tener copias de seguridad para tu método de MFA. Las claves de seguridad hardware pueden perderse, ser robadas o simplemente dejar de funcionar con el tiempo. Se recomienda que tengas un par de claves de seguridad hardware con el mismo acceso a tus cuentas en lugar de solo una.
 
-When using TOTP with an authenticator app, be sure to back up your recovery keys or the app itself, or copy the "shared secrets" to another instance of the app on a different phone or to an encrypted container (e.g. [VeraCrypt](../encryption.md#veracrypt-disk)).
+Al usar TOTP con una aplicación autenticadora, asegúrate de hacer una copia de seguridad de tus claves de recuperación o de la propia aplicación, o de copiar los «secretos compartidos» a otra instancia de la aplicación en un teléfono diferente o a un contenedor cifrado (por ejemplo, [VeraCrypt](cap-44.md#veracrypt-disco)).
 
-### Initial Set Up
+### Configuración inicial
 
-When buying a security key, it is important that you change the default credentials, set up password protection for the key, and enable touch confirmation if your key supports it. Products such as the YubiKey have multiple interfaces with separate credentials for each one of them, so you should go over each interface and set up protection as well.
+Al comprar una clave de seguridad, es importante que cambies las credenciales predeterminadas, configures la protección por contraseña para la clave y habilites la confirmación táctil si tu clave la admite. Productos como la YubiKey tienen múltiples interfaces con credenciales separadas para cada una de ellas, por lo que deberías revisar cada interfaz y configurar la protección también.
 
-### Email and SMS
+### Correo electrónico y SMS
 
-If you have to use email for MFA, make sure that the email account itself is secured with a proper MFA method.
+Si tienes que usar correo electrónico para MFA, asegúrate de que la propia cuenta de correo electrónico esté asegurada con un método de MFA adecuado.
 
-If you use SMS MFA, use a carrier who will not switch your phone number to a new SIM card without account access, or use a dedicated VoIP number from a provider with similar security to avoid a [SIM swap attack](https://en.wikipedia.org/wiki/SIM_swap_scam).
+Si usas MFA por SMS, usa un operador que no cambiará tu número de teléfono a una nueva tarjeta SIM sin acceso a la cuenta, o usa un número VoIP dedicado de un proveedor con seguridad similar para evitar un [ataque de intercambio de SIM](https://es.wikipedia.org/wiki/Fraude_de_intercambio_de_SIM).
 
-[MFA tools we recommend](../multi-factor-authentication.md){ .md-button }
+[Herramientas de MFA que recomendamos](cap-09-anexo.md){ .md-button }
 
-## More Places to Set Up MFA
+## Más lugares donde configurar MFA
 
-Beyond just securing your website logins, multifactor authentication can be used to secure your local logins, SSH keys or even password databases as well.
+Más allá de asegurar tus inicios de sesión en sitios web, la autenticación multifactor se puede usar para asegurar tus inicios de sesión locales, claves SSH o incluso bases de datos de contraseñas.
 
 ### macOS
 
-macOS has [native support](https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web) for authentication with smart cards (PIV). If you have a smart card or a hardware security key that supports the PIV interface such as the YubiKey, we recommend that you follow your smart card or hardware security vendor's documentation and set up second factor authentication for your macOS computer.
+macOS tiene [soporte nativo](https://support.apple.com/guide/deployment/intro-to-smart-card-integration-depd0b888248/web) para la autenticación con tarjetas inteligentes (PIV). Si tienes una tarjeta inteligente o una clave de seguridad hardware que admita la interfaz PIV, como la YubiKey, te recomendamos que sigas la documentación de tu proveedor de tarjeta inteligente o clave de seguridad hardware y configures la autenticación de segundo factor para tu ordenador macOS.
 
-Yubico have a guide [Using Your YubiKey as a Smart Card in macOS](https://support.yubico.com/hc/articles/360016649059) which can help you set up your YubiKey on macOS.
+Yubico tiene una guía [Usar tu YubiKey como tarjeta inteligente en macOS](https://support.yubico.com/hc/articles/360016649059) que puede ayudarte a configurar tu YubiKey en macOS.
 
-After your smart card/security key is set up, we recommend running this command in the Terminal:
+Después de que tu tarjeta inteligente/clave de seguridad esté configurada, recomendamos ejecutar este comando en el Terminal:
 
 ```text
 sudo defaults write /Library/Preferences/com.apple.loginwindow DisableFDEAutoLogin -bool YES
 ```
 
-The command will prevent an adversary from bypassing MFA when the computer boots.
+El comando evitará que un adversario eluda la MFA cuando el ordenador arranque.
 
 ### Linux
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-If the hostname of your system changes (such as due to DHCP), you would be unable to login. It is vital that you set up a proper hostname for your computer before following this guide.
+Si el nombre de host de tu sistema cambia (como debido a DHCP), no podrías iniciar sesión. Es vital que configures un nombre de host adecuado para tu ordenador antes de seguir esta guía.
 
 </div>
 
-The `pam_u2f` module on Linux can provide two-factor authentication for logging in on most popular Linux distributions. If you have a hardware security key that supports U2F, you can set up MFA authentication for your login. Yubico has a guide [Ubuntu Linux Login Guide - U2F](https://support.yubico.com/s/article/Ubuntu-Linux-login-guide-U2F) which should work on any distribution. The package manager commands—such as `apt-get`—and package names may however differ. This guide does **not** apply to Qubes OS.
+El módulo `pam_u2f` en Linux puede proporcionar autenticación de dos factores para iniciar sesión en la mayoría de las distribuciones Linux populares. Si tienes una clave de seguridad hardware que admita U2F, puedes configurar la autenticación MFA para tu inicio de sesión. Yubico tiene una guía [Guía de inicio de sesión en Ubuntu Linux - U2F](https://support.yubico.com/s/article/Ubuntu-Linux-login-guide-U2F) que debería funcionar en cualquier distribución. Sin embargo, los comandos del gestor de paquetes —como `apt-get`— y los nombres de paquetes pueden diferir. Esta guía **no** se aplica a Qubes OS.
 
 ### Qubes OS
 
-Qubes OS has support for Challenge-Response authentication with YubiKeys. If you have a YubiKey with Challenge-Response authentication support, take a look at the Qubes OS [YubiKey documentation](https://qubes-os.org/doc/yubikey) if you want to set up MFA on Qubes OS.
+Qubes OS tiene soporte para autenticación de desafío-respuesta con YubiKeys. Si tienes una YubiKey con soporte de autenticación de desafío-respuesta, echa un vistazo a la [documentación de YubiKey de Qubes OS](https://qubes-os.org/doc/yubikey) si quieres configurar MFA en Qubes OS.
 
 ### SSH
 
-#### Hardware Security Keys
+#### Claves de seguridad hardware
 
-SSH MFA could be set up using multiple different authentication methods that are popular with hardware security keys. We recommend that you check out Yubico's [documentation](https://developers.yubico.com/SSH) on how to set this up.
+La MFA para SSH se puede configurar usando varios métodos de autenticación diferentes que son populares entre las claves de seguridad hardware. Recomendamos que consultes la [documentación](https://developers.yubico.com/SSH) de Yubico sobre cómo configurar esto.
 
 #### TOTP
 
-SSH MFA can also be set up using TOTP. DigitalOcean has provided a tutorial [How To Set Up Multi-Factor Authentication for SSH on Ubuntu 20.04](https://digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-ubuntu-20-04). Most things should be the same regardless of distribution, however the package manager commands—such as `apt-get`—and package names may differ.
+La MFA para SSH también se puede configurar usando TOTP. DigitalOcean ha proporcionado un tutorial [Cómo configurar la autenticación multifactor para SSH en Ubuntu 20.04](https://digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-ubuntu-20-04). La mayoría de las cosas deberían ser iguales independientemente de la distribución; sin embargo, los comandos del gestor de paquetes —como `apt-get`— y los nombres de paquetes pueden diferir.
 
-### KeePass (and KeePassXC)
+### KeePass (y KeePassXC)
 
-KeePass and KeePassXC databases can be secured using HOTP or Challenge-Response as a second-factor of authentication. Yubico has provided a document for KeePass [Using Your YubiKey with KeePass](https://support.yubico.com/hc/articles/360013779759-Using-Your-YubiKey-with-KeePass) and there is also one on the [KeePassXC](https://keepassxc.org/docs/#faq-yubikey-2fa) website.
+Las bases de datos de KeePass y KeePassXC se pueden asegurar usando HOTP o desafío-respuesta como segundo factor de autenticación. Yubico ha proporcionado un documento para KeePass [Usar tu YubiKey con KeePass](https://support.yubico.com/hc/articles/360013779759-Using-Your-YubiKey-with-KeePass) y también hay uno en el sitio web de [KeePassXC](https://keepassxc.org/docs/#faq-yubikey-2fa).

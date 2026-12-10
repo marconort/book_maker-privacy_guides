@@ -1,17 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/vpn.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Private VPN Service Recommendations and Comparison, No Sponsors or Ads - Privacy Guides"
-title: VPN Services
+meta_titulo: "Recomendaciones y comparativa de servicios VPN privados, sin patrocinadores ni anuncios"
+titulo: "Servicios VPN"
 icon: material/vpn
-description: The best VPN services for protecting your privacy and security online. Find a provider here that isn't out to spy on you.
-cover: vpn.webp
-global:
-  - [randomize-element, "table tbody"]
+descripcion: Los mejores servicios VPN para proteger tu privacidad y seguridad en línea. Encuentra aquí un proveedor que no vaya a espiarte.
 ---
 
 <!--
@@ -21,50 +19,50 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-If you're looking for additional *privacy* from your ISP or on a public Wi-Fi network, a **VPN** may be the solution for you.
+Si buscas *privacidad* adicional de tu ISP o en una red Wi-Fi pública, una **VPN** puede ser la solución para ti.
 
 <div class="admonition danger" markdown>
-<p class="admonition-title">VPNs do not provide anonymity</p>
+<p class="admonition-title">Las VPN no proporcionan anonimato</p>
 
-Using a VPN will **not** keep your browsing habits anonymous, nor will it add additional security to non-secure (HTTP) traffic.
+Usar una VPN **no** mantendrá anónimas tus hábitos de navegación, ni añadirá seguridad adicional al tráfico no seguro (HTTP).
 
-If you are looking for **anonymity**, you should use the Tor Browser. If you're looking for added **security**, you should always ensure you're connecting to websites using HTTPS. A VPN is not a replacement for good security practices.
+Si buscas **anonimato**, deberías usar el Navegador Tor. Si buscas **seguridad** adicional, siempre deberías asegurarte de que te estás conectando a sitios web usando HTTPS. Una VPN no es un sustituto de las buenas prácticas de seguridad.
 
-[Introduction to the Tor Browser](tor.md#tor-browser){ .md-button .md-button--primary } [Tor Myths & FAQ](advanced/tor-overview.md){ .md-button }
+[Introducción al Navegador Tor](cap-26.md#navegador-tor){ .md-button .md-button--primary } [Mitos y FAQ de Tor](cap-26-anexo.md){ .md-button }
 
 </div>
 
-[Detailed VPN Overview :material-arrow-right-drop-circle:](basics/vpn-overview.md){ .md-button }
+[Visión detallada de las VPN :material-arrow-right-drop-circle:](cap-17.md){ .md-button }
 
-## Recommended Providers
+## Proveedores recomendados
 
-Our recommended providers use encryption, support WireGuard & OpenVPN, and have a no logging policy. Read our [full list of criteria](#criteria) for more information.
+Nuestros proveedores recomendados usan cifrado, admiten WireGuard y OpenVPN, y tienen una política de no registro. Lee nuestra [lista completa de criterios](#criterios) para más información.
 
-| Provider | Countries | WireGuard | Port Forwarding | IPv6 | Anonymous Payments |
+| Proveedor | Países | WireGuard | Reenvío de puertos | IPv6 | Pagos anónimos |
 |---|---|---|---|---|---|
-| [Proton](#proton-vpn) | 127+ | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } Partial Support | :material-information-outline:{ .pg-blue } Limited Support | Cash |
-| [IVPN](#ivpn) | 41+ | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } | :material-information-outline:{ .pg-blue } Outgoing Only | Monero  Cash |
-| [Mullvad](#mullvad) | 49+ | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } | :material-check:{ .pg-green } | Monero  Cash |
+| [Proton](#proton-vpn) | 127+ | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } Soporte parcial | :material-information-outline:{ .pg-blue } Soporte limitado | Efectivo |
+| [IVPN](#ivpn) | 41+ | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } | :material-information-outline:{ .pg-blue } Solo saliente | Monero Efectivo |
+| [Mullvad](#mullvad) | 49+ | :material-check:{ .pg-green } | :material-alert-outline:{ .pg-orange } | :material-check:{ .pg-green } | Monero Efectivo |
 
 ### Proton VPN
 
 <div class="admonition recommendation" markdown>
 
-![Proton VPN logo](assets/images/vpn/protonvpn.svg){ align=right }
+![Logo de Proton VPN](assets/images/vpn/protonvpn.svg){ align=right }
 
-**Proton VPN** is a strong contender in the VPN space, and they have been in operation since 2016. Proton AG is based in Switzerland and offers a limited free tier, as well as a more featured premium option.
+**Proton VPN** es un competidor sólido en el espacio de las VPN, y han estado en operación desde 2016. Proton AG tiene su sede en Suiza y ofrece un nivel gratuito limitado, así como una opción premium más completa.
 
-[:octicons-home-16: Homepage](https://protonvpn.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://protonvpn.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://protonvpn.com/support){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/ProtonVPN){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://protonvpn.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://protonvpn.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://protonvpn.com/support){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/ProtonVPN){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=ch.protonvpn.android)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1437005085)
@@ -77,88 +75,88 @@ Our recommended providers use encryption, support WireGuard & OpenVPN, and have 
 
 </div>
 
-#### :material-check:{ .pg-green } 127 Countries
+#### :material-check:{ .pg-green } 127 países
 
-Proton VPN has [servers in 127 countries](https://protonvpn.com/vpn-servers)(1) or [10](https://protonvpn.com/support/how-to-create-free-vpn-account) if you use their [free plan](https://protonvpn.com/blog/product-roadmap-winter-2025-2026).(2) Picking a VPN provider with a server nearest to you will reduce latency of the network traffic you send. This is because of a shorter route (fewer hops) to the destination.
+Proton VPN tiene [servidores en 127 países](https://protonvpn.com/vpn-servers)(1) o [10](https://protonvpn.com/support/how-to-create-free-vpn-account) si usas su [plan gratuito](https://protonvpn.com/blog/product-roadmap-winter-2025-2026).(2) Elegir un proveedor de VPN con un servidor más cercano a ti reducirá la latencia del tráfico de red que envías. Esto se debe a una ruta más corta (menos saltos) hasta el destino.
 { .annotate }
 
-1. Of which at least 71 are virtual servers, meaning your IP will appear from the country but the server is in another. 12 more locations have both hardware and virtual servers. [Source](https://protonvpn.com/support/how-smart-routing-works)
-2. Last checked: 2025-10-28
+1. De los cuales al menos 71 son servidores virtuales, lo que significa que tu IP aparecerá desde el país pero el servidor está en otro. 12 ubicaciones más tienen tanto servidores físicos como virtuales. [Fuente](https://protonvpn.com/support/how-smart-routing-works)
+2. Última comprobación: 2025-10-28
 
-We also think it's better for the security of the VPN provider's private keys if they use [dedicated servers](https://en.wikipedia.org/wiki/Dedicated_hosting_service), instead of cheaper shared solutions (with other customers) such as [virtual private servers](https://en.wikipedia.org/wiki/Virtual_private_server).
+También creemos que es mejor para la seguridad de las claves privadas del proveedor de VPN si usan [servidores dedicados](https://es.wikipedia.org/wiki/Alojamiento_dedicado), en lugar de soluciones compartidas más baratas (con otros clientes) como [servidores privados virtuales](https://es.wikipedia.org/wiki/Servidor_privado_virtual).
 
-#### :material-check:{ .pg-green } Independently Audited
+#### :material-check:{ .pg-green } Auditoría independiente
 
-Independent security researcher Ruben Santamarta conducted audits for Proton VPN's [browser extensions](https://drive.proton.me/urls/RWDD2SHT98#v7ZrwNcafkG8) and [apps](https://drive.proton.me/urls/RVW8TXG484#uTXX5Fc9GADo) in September 2024 and January 2025, respectively. Proton VPN's infrastructure has undergone [annual audits](https://protonvpn.com/blog/no-logs-audit) by Securitum since 2022.
+El investigador de seguridad independiente Ruben Santamarta realizó auditorías para las [extensiones de navegador](https://drive.proton.me/urls/RWDD2SHT98#v7ZrwNcafkG8) y las [aplicaciones](https://drive.proton.me/urls/RVW8TXG484#uTXX5Fc9GADo) de Proton VPN en septiembre de 2024 y enero de 2025, respectivamente. La infraestructura de Proton VPN ha sido sometida a [auditorías anuales](https://protonvpn.com/blog/no-logs-audit) por Securitum desde 2022.
 
-Previously, Proton VPN underwent an independent audit by SEC Consult in January 2020. SEC Consult found some medium and low risk vulnerabilities in Proton VPN's Windows, Android, and iOS applications, all of which were "properly fixed" by Proton VPN before the reports were published. None of the issues identified would have provided an attacker remote access to your device or traffic. You can view individual reports for each platform in their dedicated [blog post](https://web.archive.org/web/20250307041036/https://protonvpn.com/blog/open-source) on the audit.
+Anteriormente, Proton VPN fue sometida a una auditoría independiente por SEC Consult en enero de 2020. SEC Consult encontró algunas vulnerabilidades de riesgo medio y bajo en las aplicaciones de Proton VPN para Windows, Android e iOS, todas las cuales fueron «adecuadamente corregidas» por Proton VPN antes de que se publicaran los informes. Ninguno de los problemas identificados habría proporcionado a un atacante acceso remoto a tu dispositivo o tráfico.
 
-#### :material-check:{ .pg-green } Open-Source Clients
+#### :material-check:{ .pg-green } Clientes de código abierto
 
-Proton VPN provides the source code for their desktop and mobile clients in their [GitHub organization](https://github.com/ProtonVPN).
+Proton VPN proporciona el código fuente de sus clientes de escritorio y móviles en su [organización de GitHub](https://github.com/ProtonVPN).
 
-#### :material-check:{ .pg-green } Accepts Cash
+#### :material-check:{ .pg-green } Acepta efectivo
 
-Proton VPN, in addition to accepting credit/debit cards, PayPal, and [Bitcoin](advanced/payments.md#other-coins-bitcoin-ethereum-etc), also accepts **cash/local currency** as an anonymous form of payment.
+Proton VPN, además de aceptar tarjetas de crédito/débito, PayPal y [Bitcoin](cap-43.md#otras-monedas-bitcoin-ethereum-etc), también acepta **efectivo/moneda local** como forma anónima de pago.
 
-#### :material-check:{ .pg-green } WireGuard Support
+#### :material-check:{ .pg-green } Soporte para WireGuard
 
-Proton VPN supports the WireGuard® protocol. [WireGuard](https://wireguard.com) is a newer protocol that uses state-of-the-art [cryptography](https://wireguard.com/protocol). Additionally, WireGuard aims to be simpler and more performant.
+Proton VPN admite el protocolo WireGuard®. [WireGuard](https://wireguard.com) es un protocolo más nuevo que usa [criptografía](https://wireguard.com/protocol) de vanguardia. Además, WireGuard aims a ser más simple y con mejor rendimiento.
 
-Proton VPN [recommends](https://protonvpn.com/blog/wireguard) the use of WireGuard with their service. Proton VPN also offers a WireGuard configuration generator for use with the official WireGuard [apps](https://wireguard.com/install).
+Proton VPN [recomienda](https://protonvpn.com/blog/wireguard) el uso de WireGuard con su servicio. Proton VPN también ofrece un generador de configuración WireGuard para usar con las [aplicaciones](https://wireguard.com/install) oficiales de WireGuard.
 
-#### :material-alert-outline:{ .pg-orange } Limited IPv6 Support
+#### :material-alert-outline:{ .pg-orange } Soporte limitado de IPv6
 
-Proton [now supports IPv6](https://protonvpn.com/support/prevent-ipv6-vpn-leaks) in their browser extension and Linux client, but only 80% of their servers are IPv6-compatible. On other platforms, the Proton VPN client will block all outgoing IPv6 traffic, so you don't have to worry about your IPv6 address being leaked, but you will not be able to connect to any IPv6-only sites, nor will you be able to connect to Proton VPN from an IPv6-only network.
+Proton [ahora admite IPv6](https://protonvpn.com/support/prevent-ipv6-vpn-leaks) en su extensión de navegador y cliente Linux, pero solo el 80% de sus servidores son compatibles con IPv6. En otras plataformas, el cliente de Proton VPN bloqueará todo el tráfico saliente IPv6, por lo que no tienes que preocuparte de que tu dirección IPv6 se filtre, pero no podrás conectarte a ningún sitio solo IPv6, ni podrás conectarte a Proton VPN desde una red solo IPv6.
 
-#### :material-information-outline:{ .pg-info } Remote Port Forwarding
+#### :material-information-outline:{ .pg-info } Reenvío remoto de puertos
 
-Proton VPN currently only supports ephemeral remote [port forwarding](https://protonvpn.com/support/port-forwarding) via NAT-PMP, with 60 second lease times. The official Windows and Linux apps provide an easy-to-access option for it, while on other operating systems you'll need to run your own [NAT-PMP client](https://protonvpn.com/support/port-forwarding-manual-setup). Torrent applications often support NAT-PMP natively.
+Proton VPN actualmente solo admite [reenvío de puertos](https://protonvpn.com/support/port-forwarding) remoto efímero vía NAT-PMP, con tiempos de arrendamiento de 60 segundos. Las aplicaciones oficiales de Windows y Linux proporcionan una opción de fácil acceso para ello, mientras que en otros sistemas operativos necesitarás ejecutar tu propio [cliente NAT-PMP](https://protonvpn.com/support/port-forwarding-manual-setup). Las aplicaciones de torrent a menudo admiten NAT-PMP de forma nativa.
 
-#### :material-information-outline:{ .pg-blue } Anti-Censorship
+#### :material-information-outline:{ .pg-blue } Anti-censura
 
-Proton VPN has their [Stealth](https://protonvpn.com/blog/stealth-vpn-protocol) protocol which *may* help in situations where VPN protocols like OpenVPN or WireGuard are blocked with various rudimentary techniques. Stealth encapsulates the VPN tunnel in TLS session in order to look like more generic internet traffic.
+Proton VPN tiene su protocolo [Stealth](https://protonvpn.com/blog/stealth-vpn-protocol) que *puede* ayudar en situaciones donde protocolos VPN como OpenVPN o WireGuard están bloqueados con diversas técnicas rudimentarias. Stealth encapsula el túnel VPN en una sesión TLS para parecer tráfico de internet más genérico.
 
-Unfortunately, it does not work very well in countries where sophisticated filters that analyze all outgoing traffic in an attempt to discover encrypted tunnels are deployed. Stealth is available on Android, iOS, Windows, and macOS, but it's not yet available on Linux.
+Desafortunadamente, no funciona muy bien en países donde se despliegan filtros sofisticados que analizan todo el tráfico saliente en un intento de descubrir túneles cifrados. Stealth está disponible en Android, iOS, Windows y macOS, pero aún no está disponible en Linux.
 
-#### :material-check:{ .pg-green } Mobile Clients
+#### :material-check:{ .pg-green } Clientes móviles
 
-Proton VPN has published [App Store](https://apps.apple.com/app/id1437005085) and [Google Play](https://play.google.com/store/apps/details?id=ch.protonvpn.android) clients, both supporting an easy-to-use interface as opposed to requiring you to manually configure your WireGuard connection. The Android client is also available on [GitHub](https://github.com/ProtonVPN/android-app/releases).
+Proton VPN ha publicado clientes para [App Store](https://apps.apple.com/app/id1437005085) y [Google Play](https://play.google.com/store/apps/details?id=ch.protonvpn.android), ambos admitiendo una interfaz fácil de usar en lugar de requerir que configures manualmente tu conexión WireGuard. El cliente de Android también está disponible en [GitHub](https://github.com/ProtonVPN/android-app/releases).
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">How to opt out of sharing telemetry</p>
+<p class="admonition-title">Cómo desactivar el compartir telemetría</p>
 
-On Android, Proton hides telemetry settings under the misleadingly labeled "**Help us fight censorship**" menu in the settings panel. On other platforms these settings can be found under the "**Usage statistics**" menu.
+En Android, Proton oculta la configuración de telemetría bajo el menú de ajustes «**Ayúdanos a luchar contra la censura**» engañosamente etiquetado en el panel de configuración. En otras plataformas esta configuración se puede encontrar bajo el menú «**Estadísticas de uso**».
 
-We are noting this because while we don't necessarily recommend against sharing anonymous usage statistics with developers, it is important that these settings are easily found and clearly labeled.
+Estamos señalando esto porque, aunque no necesariamente recomendamos en contra de compartir estadísticas de uso anónimas con los desarrolladores, es importante que esta configuración sea fácil de encontrar y esté claramente etiquetada.
 
 </div>
 
-#### :material-alert-outline:{ .pg-orange } Additional Notes
+#### :material-alert-outline:{ .pg-orange } Notas adicionales
 
-Proton VPN clients support two-factor authentication on all platforms. Proton VPN has their own servers and datacenters in Switzerland, Iceland and Sweden. They offer content blocking and known-malware blocking with their DNS service. Additionally, Proton VPN also offers "Tor" servers allowing you to easily connect to onion sites, but we still strongly recommend using [the official Tor Browser](tor.md#tor-browser) for this purpose.
+Los clientes de Proton VPN admiten autenticación de dos factores en todas las plataformas. Proton VPN tiene sus propios servidores y centros de datos en Suiza, Islandia y Suecia. Ofrecen bloqueo de contenido y bloqueo de malware conocido con su servicio DNS. Además, Proton VPN también ofrece servidores «Tor» que te permiten conectarte fácilmente a sitios onion, pero seguimos recomendando encarecidamente usar [el Navegador Tor oficial](cap-26.md#navegador-tor) para este propósito.
 
-##### Kill switch feature provides poor protections on macOS
+##### La función kill switch proporciona protecciones pobres en macOS
 
-Proton VPN's kill switch on macOS does not block any traffic when you intentionally disconnect from the VPN, *including when you disconnect by switching servers.* You should not make any sensitive connections while the VPN is turned off, nor when switching servers. It is only designed to prevent traffic leaks in the case of an unexpected VPN disconnection, which is still a useful feature to have, but it does not provide the same level of protection as a kill switch that blocks all traffic when the VPN is turned off.
+El kill switch de Proton VPN en macOS no bloquea ningún tráfico cuando te desconectas intencionadamente de la VPN, *incluido cuando te desconectas cambiando de servidor.* No deberías hacer ninguna conexión sensible mientras la VPN está apagada, ni al cambiar de servidor. Solo está diseñado para evitar fugas de tráfico en caso de una desconexión inesperada de la VPN, que sigue siendo una función útil, pero no proporciona el mismo nivel de protección que un kill switch que bloquea todo el tráfico cuando la VPN está apagada.
 
-Additionally, system crashes [may occur](https://protonvpn.com/support/macos-t2-chip-kill-switch) on Intel-based Macs when using the VPN kill switch. If you require this feature, and you are using a Mac with Intel chipset, you should consider using another VPN service.
+Además, pueden producirse [fallos del sistema](https://protonvpn.com/support/macos-t2-chip-kill-switch) en Macs basados en Intel al usar el kill switch de la VPN. Si requieres esta función y usas un Mac con chip Intel, deberías considerar usar otro servicio VPN.
 
 ### IVPN
 
 <div class="admonition recommendation" markdown>
 
-![IVPN logo](assets/images/vpn/ivpn.svg){ align=right }
+![Logo de IVPN](assets/images/vpn/ivpn.svg){ align=right }
 
-**IVPN** is another premium VPN provider, and they have been in operation since 2009. IVPN is based in Gibraltar and does not offer a free trial.
+**IVPN** es otro proveedor de VPN premium, y ha estado en operación desde 2009. IVPN tiene su sede en Gibraltar y no ofrece prueba gratuita.
 
-[:octicons-home-16: Homepage](https://ivpn.net){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://ivpn.net/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://ivpn.net/knowledgebase/general){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/ivpn){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://ivpn.net){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://ivpn.net/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://ivpn.net/knowledgebase/general){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/ivpn){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1193122683)
 - [:octicons-moon-16: Accrescent](https://accrescent.app/app/net.ivpn.client)
@@ -171,69 +169,67 @@ Additionally, system crashes [may occur](https://protonvpn.com/support/macos-t2-
 
 </div>
 
-#### :material-check:{ .pg-green } 41 Countries
+#### :material-check:{ .pg-green } 41 países
 
-IVPN has [servers in 41 countries](https://ivpn.net/status).(1) Picking a VPN provider with a server nearest to you will reduce latency of the network traffic you send. This is because of a shorter route (fewer hops) to the destination.
+IVPN tiene [servidores en 41 países](https://ivpn.net/status).(1) Elegir un proveedor de VPN con un servidor más cercano a ti reducirá la latencia del tráfico de red que envías. Esto se debe a una ruta más corta (menos saltos) hasta el destino.
 { .annotate }
 
-1. Last checked: 2025-10-28
+1. Última comprobación: 2025-10-28
 
-We also think it's better for the security of the VPN provider's private keys if they use [dedicated servers](https://en.wikipedia.org/wiki/Dedicated_hosting_service), instead of cheaper shared solutions (with other customers) such as [virtual private servers](https://en.wikipedia.org/wiki/Virtual_private_server).
+#### :material-check:{ .pg-green } Auditoría independiente
 
-#### :material-check:{ .pg-green } Independently Audited
+IVPN ha tenido múltiples [auditorías independientes](https://ivpn.net/en/blog/tags/audit) desde 2019 y ha anunciado públicamente su compromiso con las [auditorías de seguridad anuales](https://ivpn.net/blog/ivpn-apps-security-audit-concluded).
 
-IVPN has had multiple [independent audits](https://ivpn.net/en/blog/tags/audit) since 2019 and has publicly announced their commitment to [annual security audits](https://ivpn.net/blog/ivpn-apps-security-audit-concluded).
+#### :material-check:{ .pg-green } Clientes de código abierto
 
-#### :material-check:{ .pg-green } Open-Source Clients
+Desde febrero de 2020 [las aplicaciones de IVPN son ahora de código abierto](https://ivpn.net/blog/ivpn-applications-are-now-open-source). El código fuente se puede obtener de su [organización de GitHub](https://github.com/ivpn).
 
-As of February 2020 [IVPN applications are now open source](https://ivpn.net/blog/ivpn-applications-are-now-open-source). Source code can be obtained from their [GitHub organization](https://github.com/ivpn).
+#### :material-check:{ .pg-green } Acepta efectivo y Monero
 
-#### :material-check:{ .pg-green } Accepts Cash and Monero
+Además de aceptar tarjetas de crédito/débito y PayPal, IVPN acepta Bitcoin, **Monero** y **efectivo/moneda local** (en planes anuales) como formas anónimas de pago. También puedes comprar [tarjetas prepago](https://ivpn.net/knowledgebase/billing/voucher-cards-faq) con códigos de canje.
 
-In addition to accepting credit/debit cards and PayPal, IVPN accepts Bitcoin, **Monero** and **cash/local currency** (on annual plans) as anonymous forms of payment. You can also purchase [prepaid cards](https://ivpn.net/knowledgebase/billing/voucher-cards-faq) with redeem codes.
+#### :material-check:{ .pg-green } Soporte para WireGuard
 
-#### :material-check:{ .pg-green } WireGuard Support
+IVPN admite el protocolo WireGuard®. [WireGuard](https://wireguard.com) es un protocolo más nuevo que usa [criptografía](https://wireguard.com/protocol) de vanguardia. Además, WireGuard aims a ser más simple y con mejor rendimiento.
 
-IVPN supports the WireGuard® protocol. [WireGuard](https://wireguard.com) is a newer protocol that uses state-of-the-art [cryptography](https://wireguard.com/protocol). Additionally, WireGuard aims to be simpler and more performant.
+IVPN [recomienda](https://ivpn.net/wireguard) el uso de WireGuard con su servicio y, como tal, el protocolo es el predeterminado en todas las aplicaciones de IVPN. IVPN también ofrece un generador de configuración WireGuard para usar con las [aplicaciones](https://wireguard.com/install) oficiales de WireGuard.
 
-IVPN [recommends](https://ivpn.net/wireguard) the use of WireGuard with their service and, as such, the protocol is the default on all of IVPN's apps. IVPN also offers a WireGuard configuration generator for use with the official WireGuard [apps](https://wireguard.com/install).
+#### :material-information-outline:{ .pg-blue } Soporte IPv6
 
-#### :material-information-outline:{ .pg-blue } IPv6 Support
+IVPN te permite [conectarte a servicios usando IPv6](https://ivpn.net/knowledgebase/general/do-you-support-ipv6) pero no permite conectarte desde un dispositivo usando una dirección IPv6.
 
-IVPN allows you to [connect to services using IPv6](https://ivpn.net/knowledgebase/general/do-you-support-ipv6) but doesn't allow you to connect from a device using an IPv6 address.
+#### :material-alert-outline:{ .pg-orange } Reenvío remoto de puertos
 
-#### :material-alert-outline:{ .pg-orange } Remote Port Forwarding
+IVPN anteriormente admitía reenvío de puertos, pero eliminó la opción en [junio de 2023](https://ivpn.net/blog/gradual-removal-of-port-forwarding). La falta de esta función podría impactar negativamente ciertas aplicaciones, especialmente aplicaciones peer-to-peer como clientes de torrent.
 
-IVPN previously supported port forwarding, but removed the option in [June 2023](https://ivpn.net/blog/gradual-removal-of-port-forwarding). Missing this feature could negatively impact certain applications, especially peer-to-peer applications like torrent clients.
+#### :material-check:{ .pg-green } Anti-censura
 
-#### :material-check:{ .pg-green } Anti-Censorship
+IVPN tiene modos de ofuscación usando [V2Ray](https://v2ray.com/en/index) que ayuda en situaciones donde protocolos VPN como OpenVPN o WireGuard están bloqueados. Tiene dos modos donde puede usar [VMess](https://guide.v2fly.org/en_US/basics/vmess) sobre conexiones QUIC o TCP. QUIC es un protocolo moderno con mejor control de congestión y, por tanto, puede ser más rápido con latencia reducida. El modo TCP hace que tus datos parezcan tráfico HTTP regular.
 
-IVPN has obfuscation modes using [V2Ray](https://v2ray.com/en/index) which helps in situations where VPN protocols like OpenVPN or WireGuard are blocked. It has two modes where it can use [VMess](https://guide.v2fly.org/en_US/basics/vmess) over QUIC or TCP connections. QUIC is a modern protocol with better congestion control and therefore may be faster with reduced latency. The TCP mode makes your data appear as regular HTTP traffic.
+#### :material-check:{ .pg-green } Clientes móviles
 
-#### :material-check:{ .pg-green } Mobile Clients
+IVPN ha publicado clientes para [App Store](https://apps.apple.com/app/id1193122683) y Android, ambos admitiendo una interfaz fácil de usar en lugar de requerir que configures manualmente tu conexión WireGuard. El cliente de Android también está disponible en [GitHub](https://github.com/ivpn/android-app/releases).
 
-IVPN has published [App Store](https://apps.apple.com/app/id1193122683) and Android clients, both supporting an easy-to-use interface as opposed to requiring you to manually configure your WireGuard connection. The Android client is also available on [GitHub](https://github.com/ivpn/android-app/releases).
+#### :material-information-outline:{ .pg-blue } Notas adicionales
 
-#### :material-information-outline:{ .pg-blue } Additional Notes
-
-IVPN clients support two-factor authentication. IVPN also provides "[AntiTracker](https://ivpn.net/antitracker)" functionality, which blocks advertising networks and trackers from the network level.
+Los clientes de IVPN admiten autenticación de dos factores. IVPN también proporciona funcionalidad «[AntiTracker](https://ivpn.net/antitracker)», que bloquea redes publicitarias y rastreadores a nivel de red.
 
 ### Mullvad
 
 <div class="admonition recommendation" markdown>
 
-![Mullvad logo](assets/images/vpn/mullvad.svg){ align=right }
+![Logo de Mullvad](assets/images/vpn/mullvad.svg){ align=right }
 
-**Mullvad** is a fast and inexpensive VPN with a serious focus on transparency and security. They have been in operation since 2009. Mullvad is based in Sweden and offers a 14-day money-back guarantee for [payment methods](https://mullvad.net/en/help/refunds) that allow it.
+**Mullvad** es una VPN rápida y económica con un serio enfoque en la transparencia y la seguridad. Han estado en operación desde 2009. Mullvad tiene su sede en Suecia y ofrece una garantía de devolución de dinero de 14 días para los [métodos de pago](https://mullvad.net/en/help/refunds) que lo permitan.
 
-[:octicons-home-16: Homepage](https://mullvad.net){ .md-button .md-button--primary }
-[:simple-torbrowser:](http://o54hon2e2vj6c7m3aqqu6uyece65by3vgoxxhlqlsvkmacw6a7m7kiad.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://mullvad.net/en/help/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://mullvad.net/en/help){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/mullvad){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://mullvad.net){ .md-button .md-button--primary }
+[:simple-torbrowser:](http://o54hon2e2vj6c7m3aqqu6uyece65by3vgoxxhlqlsvkmacw6a7m7kiad.onion){ .card-link title="Servicio Onion" }
+[:octicons-eye-16:](https://mullvad.net/en/help/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://mullvad.net/en/help){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/mullvad){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=net.mullvad.mullvadvpn)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1488466513)
@@ -246,161 +242,159 @@ IVPN clients support two-factor authentication. IVPN also provides "[AntiTracker
 
 </div>
 
-#### :material-check:{ .pg-green } 49 Countries
+#### :material-check:{ .pg-green } 49 países
 
-Mullvad has [servers in 49 countries](https://mullvad.net/servers).(1) Picking a VPN provider with a server nearest to you will reduce latency of the network traffic you send. This is because of a shorter route (fewer hops) to the destination.
+Mullvad tiene [servidores en 49 países](https://mullvad.net/servers).(1) Elegir un proveedor de VPN con un servidor más cercano a ti reducirá la latencia del tráfico de red que envías. Esto se debe a una ruta más corta (menos saltos) hasta el destino.
 { .annotate }
 
-1. Last checked: 2025-10-28
+1. Última comprobación: 2025-10-28
 
-We also think it's better for the security of the VPN provider's private keys if they use [dedicated servers](https://en.wikipedia.org/wiki/Dedicated_hosting_service), instead of cheaper shared solutions (with other customers) such as [virtual private servers](https://en.wikipedia.org/wiki/Virtual_private_server).
+#### :material-check:{ .pg-green } Auditoría independiente
 
-#### :material-check:{ .pg-green } Independently Audited
+Mullvad ha tenido múltiples [auditorías independientes](https://mullvad.net/en/blog/tag/audits) y ha anunciado públicamente sus esfuerzos por realizar [auditorías anuales](https://mullvad.net/en/blog/no-pii-or-privacy-leaks-found-cure53s-infrastructure-audit) de sus aplicaciones e infraestructura.
 
-Mullvad has had multiple [independent audits](https://mullvad.net/en/blog/tag/audits) and has publicly announced their endeavors to conduct [annual audits](https://mullvad.net/en/blog/no-pii-or-privacy-leaks-found-cure53s-infrastructure-audit) of their apps and infrastructure.
+#### :material-check:{ .pg-green } Clientes de código abierto
 
-#### :material-check:{ .pg-green } Open-Source Clients
+Mullvad proporciona el código fuente de sus clientes de escritorio y móviles en su [organización de GitHub](https://github.com/mullvad/mullvadvpn-app).
 
-Mullvad provides the source code for their desktop and mobile clients in their [GitHub organization](https://github.com/mullvad/mullvadvpn-app).
+#### :material-check:{ .pg-green } Acepta efectivo y Monero
 
-#### :material-check:{ .pg-green } Accepts Cash and Monero
+Mullvad, además de aceptar tarjetas de crédito/débito y PayPal, acepta Bitcoin, Bitcoin Cash, **Monero** y **efectivo/moneda local** como formas anónimas de pago. También puedes comprar [tarjetas prepago](https://mullvad.net/en/help/partnerships-and-resellers) con códigos de canje. Mullvad también acepta Swish y transferencias bancarias, así como algunos sistemas de pago europeos.
 
-Mullvad, in addition to accepting credit/debit cards and PayPal, accepts Bitcoin, Bitcoin Cash, **Monero** and **cash/local currency** as anonymous forms of payment. You can also purchase [prepaid cards](https://mullvad.net/en/help/partnerships-and-resellers) with redeem codes. Mullvad also accepts Swish and bank wire transfers, as well as a few European payment systems.
+#### :material-check:{ .pg-green } Soporte para WireGuard
 
-#### :material-check:{ .pg-green } WireGuard Support
+Mullvad admite el protocolo WireGuard®. [WireGuard](https://wireguard.com) es un protocolo más nuevo que usa [criptografía](https://wireguard.com/protocol) de vanguardia. Además, WireGuard aims a ser más simple y con mejor rendimiento.
 
-Mullvad supports the WireGuard® protocol. [WireGuard](https://wireguard.com) is a newer protocol that uses state-of-the-art [cryptography](https://wireguard.com/protocol). Additionally, WireGuard aims to be simpler and more performant.
+Mullvad [recomienda](https://mullvad.net/en/help/why-wireguard) el uso de WireGuard con su servicio. Es el único protocolo admitido en sus aplicaciones móviles, y sus aplicaciones de escritorio [perderán el soporte para OpenVPN](https://mullvad.net/en/blog/reminder-that-openvpn-is-being-removed) en 2025. Además, sus servidores dejarán de aceptar conexiones OpenVPN el 15 de enero de 2026.
+Mullvad también ofrece un generador de configuración WireGuard para usar con las [aplicaciones](https://wireguard.com/install) oficiales de WireGuard.
 
-Mullvad [recommends](https://mullvad.net/en/help/why-wireguard) the use of WireGuard with their service. It is the only protocol supported on their mobile apps, and their desktop apps will [lose OpenVPN support](https://mullvad.net/en/blog/reminder-that-openvpn-is-being-removed) in 2025. Additionally, their servers will stop accepting OpenVPN connections by January 15, 2026.
-Mullvad also offers a WireGuard configuration generator for use with the official WireGuard [apps](https://wireguard.com/install).
+#### :material-check:{ .pg-green } Soporte IPv6
 
-#### :material-check:{ .pg-green } IPv6 Support
+Mullvad te permite [acceder a servicios alojados en IPv6](https://mullvad.net/en/blog/2014/9/15/ipv6-support) y conectarte desde un dispositivo usando una dirección IPv6.
 
-Mullvad allows you to [access services hosted on IPv6](https://mullvad.net/en/blog/2014/9/15/ipv6-support) and connect from a device using an IPv6 address.
+#### :material-alert-outline:{ .pg-orange } Reenvío remoto de puertos
 
-#### :material-alert-outline:{ .pg-orange } Remote Port Forwarding
+Mullvad anteriormente admitía reenvío de puertos, pero eliminó la opción en [mayo de 2023](https://mullvad.net/en/blog/2023/5/29/removing-the-support-for-forwarded-ports). La falta de esta función podría impactar negativamente ciertas aplicaciones, especialmente aplicaciones peer-to-peer como clientes de torrent.
 
-Mullvad previously supported port forwarding, but removed the option in [May 2023](https://mullvad.net/en/blog/2023/5/29/removing-the-support-for-forwarded-ports). Missing this feature could negatively impact certain applications, especially peer-to-peer applications like torrent clients.
+#### :material-check:{ .pg-green } Anti-censura
 
-#### :material-check:{ .pg-green } Anti-Censorship
+Mullvad ofrece varias funciones para ayudar a eludir la censura y acceder a internet libremente:
 
-Mullvad offers several features to help bypass censorship and access the internet freely:
+- **Modos de ofuscación**: Mullvad tiene dos modos de ofuscación incorporados: «UDP-over-TCP» y ["WireGuard sobre Shadowsocks"](https://mullvad.net/en/blog/introducing-shadowsocks-obfuscation-for-wireguard). Estos modos disfrazan tu tráfico VPN como tráfico web regular, dificultando que los censores lo detecten y bloqueen.
+- **Ofuscación avanzada con Shadowsocks y v2ray**: Para usuarios más avanzados, Mullvad proporciona una guía sobre cómo usar el plugin [Shadowsocks con v2ray](https://mullvad.net/en/help/shadowsocks-with-v2ray) con los clientes de Mullvad.
+- **IPs de servidor personalizadas**: Para contrarrestar el bloqueo de IP, puedes solicitar IPs de servidor personalizadas al equipo de soporte de Mullvad.
+- **Puentes y proxies**: Mullvad también te permite usar puentes o proxies para llegar a su API (necesaria para la autenticación), lo que puede ayudar a eludir intentos de censura que bloquean el acceso a la propia API.
 
-- **Obfuscation modes**: Mullvad has two built-in obfuscation modes: "UDP-over-TCP" and ["WireGuard over Shadowsocks"](https://mullvad.net/en/blog/introducing-shadowsocks-obfuscation-for-wireguard). These modes disguise your VPN traffic as regular web traffic, making it harder for censors to detect and block. Supposedly, China has to use a [new method to disrupt Shadowsocks-routed traffic](https://gfw.report/publications/usenixsecurity23/en).
-- **Advanced obfuscation with Shadowsocks and v2ray**: For more advanced users, Mullvad provides a guide on how to use the [Shadowsocks with v2ray](https://mullvad.net/en/help/shadowsocks-with-v2ray) plugin with Mullvad clients. This setup provides an additional layer of obfuscation and encryption.
-- **Custom server IPs**: To counter IP-blocking, you can request custom server IPs from Mullvad's support team. Once you receive the custom IPs, you can input the text file in the "Server IP override" settings, which will override the chosen server IP addresses with ones that aren't known to the censor.
-- **Bridges and proxies**: Mullvad also allows you to use bridges or proxies to reach their API (needed for authentication), which can help bypass censorship attempts that block access to the API itself.
+#### :material-check:{ .pg-green } Clientes móviles
 
-#### :material-check:{ .pg-green } Mobile Clients
+Mullvad ha publicado clientes para [App Store](https://apps.apple.com/app/id1488466513) y [Google Play](https://play.google.com/store/apps/details?id=net.mullvad.mullvadvpn), ambos admitiendo una interfaz fácil de usar en lugar de requerir que configures manualmente tu conexión WireGuard. El cliente de Android también está disponible en [GitHub](https://github.com/mullvad/mullvadvpn-app/releases).
 
-Mullvad has published [App Store](https://apps.apple.com/app/id1488466513) and [Google Play](https://play.google.com/store/apps/details?id=net.mullvad.mullvadvpn) clients, both supporting an easy-to-use interface as opposed to requiring you to manually configure your WireGuard connection. The Android client is also available on [GitHub](https://github.com/mullvad/mullvadvpn-app/releases).
+#### :material-information-outline:{ .pg-blue } Notas adicionales
 
-#### :material-information-outline:{ .pg-blue } Additional Notes
+Mullvad es muy transparente sobre qué nodos [poseen o alquilan](https://mullvad.net/en/servers). También proporcionan la opción de habilitar la Defensa Contra Análisis de Tráfico Guiado por IA ([DAITA](https://mullvad.net/en/blog/daita-defense-against-ai-guided-traffic-analysis)) en sus aplicaciones. DAITA protege contra la amenaza del análisis de tráfico avanzado que se puede usar para conectar patrones en el tráfico VPN con sitios web específicos.
 
-Mullvad is very transparent about which nodes they [own or rent](https://mullvad.net/en/servers). They also provide the option to enable Defense Against AI-guided Traffic Analysis ([DAITA](https://mullvad.net/en/blog/daita-defense-against-ai-guided-traffic-analysis)) in their apps. DAITA protects against the threat of advanced traffic analysis which can be used to connect patterns in VPN traffic with specific websites.
-
-## Criteria
+## Criterios
 
 <div class="admonition danger" markdown>
-<p class="admonition-title">Danger</p>
+<p class="admonition-title">Peligro</p>
 
-It is important to note that using a VPN provider will not make you anonymous, but it will give you better privacy in certain situations. A VPN is not a tool for illegal activities. Don't rely on a "no log" policy.
+Es importante señalar que usar un proveedor de VPN no te hará anónimo, pero te dará mejor privacidad en ciertas situaciones. Una VPN no es una herramienta para actividades ilegales. No confíes en una política de «no registro».
 
 </div>
 
-**Please note we are not affiliated with any of the providers we recommend. This allows us to provide completely objective recommendations.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements for any VPN provider wishing to be recommended, including strong encryption, independent security audits, modern technology, and more. We suggest you familiarize yourself with this list before choosing a VPN provider, and conduct your own research to ensure the VPN provider you choose is as trustworthy as possible.
+**Ten en cuenta que no estamos afiliados a ninguno de los proveedores que recomendamos. Esto nos permite proporcionar recomendaciones completamente objetivas.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para cualquier proveedor de VPN que desee ser recomendado, incluyendo cifrado fuerte, auditorías de seguridad independientes, tecnología moderna y más. Te sugerimos que te familiarices con esta lista antes de elegir un proveedor de VPN, y que realices tu propia investigación para asegurarte de que el proveedor que elijas sea lo más confiable posible.
 
-### Technology
+### Tecnología
 
-We require our recommended providers to support modern technologies currently available to VPNs.
+Requerimos que nuestros proveedores recomendados admitan tecnologías modernas actualmente disponibles para las VPN.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Must provide standard configuration files which can be used in a generic, open-source client such as the WireGuard apps.
-- Support for strong protocols such as WireGuard.
-- Functional kill switch built in to service-provided clients on our recommended [desktop](desktop.md) and [mobile](android/distributions.md) platforms. This kill switch should be able to block all internet traffic when the VPN connection drops unexpectedly.
-- Multi-hop support. Multi-hopping is important to keep data private in case of a single node compromise.
-- If VPN clients are provided, they should be [open source](https://en.wikipedia.org/wiki/Open_source), like the VPN software they generally have built into them. We believe that [source code](https://en.wikipedia.org/wiki/Source_code) availability provides greater transparency about what the program is actually doing.
-- Censorship resistance features designed to bypass firewalls without DPI.
+- Debe proporcionar archivos de configuración estándar que se puedan usar en un cliente genérico de código abierto como las aplicaciones de WireGuard.
+- Soporte para protocolos robustos como WireGuard.
+- Kill switch funcional incorporado en los clientes proporcionados por el servicio en nuestras plataformas [de escritorio](cap-21.md) y [móvil](cap-23-anexo-a.md) recomendadas.
+- Soporte multi-salto. El multi-salto es importante para mantener los datos privados en caso de que un solo nodo se vea comprometido.
+- Si se proporcionan clientes VPN, deberían ser [de código abierto](https://es.wikipedia.org/wiki/C%C3%B3digo_abierto).
+- Características de resistencia a la censura diseñadas para eludir cortafuegos sin DPI.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Kill switch on all major platforms with highly configurable options (enable/disable on certain networks, on boot, etc.)
-- Easy-to-use VPN clients
-- [IPv6](https://en.wikipedia.org/wiki/IPv6) support. We expect that servers will allow incoming connections via IPv6 and allow you to access services hosted on IPv6 addresses.
-- Capability of [remote port forwarding](https://en.wikipedia.org/wiki/Port_forwarding#Remote_port_forwarding) assists in creating connections when using P2P ([Peer-to-Peer](https://en.wikipedia.org/wiki/Peer-to-peer)) file sharing software or hosting a server (e.g., Mumble).
-- Obfuscation technology which camouflages the true nature of internet traffic, designed to circumvent advanced internet censorship methods like DPI.
+- Kill switch en todas las principales plataformas con opciones altamente configurables.
+- Clientes VPN fáciles de usar.
+- Soporte [IPv6](https://es.wikipedia.org/wiki/IPv6).
+- Capacidad de [reenvío remoto de puertos](https://es.wikipedia.org/wiki/Redirecci%C3%B3n_de_puertos#Reenv%C3%ADo_remoto_de_puertos) ayuda a crear conexiones al usar software de compartición de archivos P2P ([Peer-to-Peer](https://es.wikipedia.org/wiki/Peer-to-peer)) o al alojar un servidor.
+- Tecnología de ofuscación que camufla la verdadera naturaleza del tráfico de internet, diseñada para eludir métodos avanzados de censura en internet como la DPI.
 
-### Privacy
+### Privacidad
 
-We prefer our recommended providers to collect as little data as possible. Not collecting personal information on registration, and accepting anonymous forms of payment are required.
+Preferimos que nuestros proveedores recomendados recopilen la menor cantidad de datos posible. No recopilar información personal en el registro, y aceptar formas anónimas de pago son requisitos.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- [Anonymous cryptocurrency](cryptocurrency.md) **or** cash payment option.
-- No personal information required to register: Only username, password, and email at most.
+- [Criptomoneda anónima](cap-39.md) **o** opción de pago en efectivo.
+- No se requiere información personal para registrarse: solo nombre de usuario, contraseña y correo como máximo.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Accepts multiple [anonymous payment options](advanced/payments.md).
-- No personal information accepted (auto-generated username, no email required, etc.).
+- Acepta múltiples [opciones de pago anónimas](cap-43.md).
+- No se acepta ninguna información personal (nombre de usuario autogenerado, no se requiere correo, etc.).
 
-### Security
+### Seguridad
 
-A VPN is pointless if it can't even provide adequate security. We require all our recommended providers to abide by current security standards. Ideally, they would use more future-proof encryption schemes by default. We also require an independent third-party to audit the provider's security, ideally in a very comprehensive manner and on a repeated (yearly) basis.
+Una VPN es inútil si ni siquiera puede proporcionar una seguridad adecuada. Requerimos que todos nuestros proveedores recomendados cumplan con los estándares de seguridad actuales. Idealmente, usarían esquemas de cifrado más a prueba de futuro por defecto. También requerimos que una tercera parte independiente audite la seguridad del proveedor, idealmente de manera muy exhaustiva y de forma repetida (anual).
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Strong Encryption Schemes: OpenVPN with SHA-256 authentication; RSA-2048 or better handshake; AES-256-GCM or AES-256-CBC data encryption.
-- Forward Secrecy.
-- Published security audits from a reputable third-party firm.
-- VPN servers that use full-disk encryption or are RAM-only.
+- Esquemas de cifrado robustos: OpenVPN con autenticación SHA-256; handshake RSA-2048 o mejor; cifrado de datos AES-256-GCM o AES-256-CBC.
+- Secreto hacia adelante.
+- Auditorías de seguridad publicadas de una firma第三 parte reputada.
+- Servidores VPN que usen cifrado de disco completo o sean solo RAM.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Strongest Encryption: RSA-4096.
-- Optional quantum-resistant encryption.
-- Comprehensive published security audits from a reputable third-party firm.
-- Bug-bounty programs and/or a coordinated vulnerability-disclosure process.
-- RAM-only VPN servers.
+- Cifrado más robusto: RSA-4096.
+- Cifrado opcional resistente a la computación cuántica.
+- Auditorías de seguridad exhaustivas publicadas de una firma tercera parte reputada.
+- Programas de recompensa por errores (bug-bounty) y/o un proceso coordinado de divulgación de vulnerabilidades.
+- Servidores VPN solo RAM.
 
-### Trust
+### Confianza
 
-You wouldn't trust your finances to someone with a fake identity, so why trust them with your internet data? We require our recommended providers to be public about their ownership or leadership. We also would like to see frequent transparency reports, especially in regard to how government requests are handled.
+No confiarías tus finanzas a alguien con una identidad falsa, así que ¿por qué confiarles tus datos de internet? Requerimos que nuestros proveedores recomendados sean públicos sobre su propiedad o liderazgo. También nos gustaría ver informes de transparencia frecuentes, especialmente en lo que respecta a cómo se gestionan las solicitudes gubernamentales.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Public-facing leadership or ownership.
-- Company based in a jurisdiction where it cannot be forced to do secret logging.
+- Liderazgo o propiedad público.
+- Empresa basada en una jurisdicción donde no se le pueda forzar a hacer registro secreto.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Public-facing leadership.
-- Frequent transparency reports.
+- Liderazgo público.
+- Informes de transparencia frecuentes.
 
 ### Marketing
 
-With the VPN providers we recommend we like to see responsible marketing.
+Con los proveedores de VPN que recomendamos nos gusta ver un marketing responsable.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Must self-host analytics (i.e., no Google Analytics).
+- Debe autoalojar analíticas (es decir, sin Google Analytics).
 
-Must not have any marketing which is irresponsible:
+No debe tener ningún marketing irresponsable:
 
-- Making guarantees of protecting anonymity 100%. When someone makes a claim that something is 100% it means there is no certainty for failure. We know people can quite easily deanonymize themselves in a number of ways, e.g.:
-    - Reusing personal information (e.g., email accounts, unique pseudonyms, etc.) that they accessed without anonymity software (Tor, VPN, etc.)
-    - [Browser fingerprinting](https://en.wikipedia.org/wiki/Device_fingerprint#Browser_fingerprint)
-- Claim that a single circuit VPN is "more anonymous" than Tor, which is a circuit of three or more hops that regularly changes.
-- Use responsible language: i.e., it is okay to say that a VPN is "disconnected" or "not connected", however claiming that someone is "exposed", "vulnerable" or "compromised" is needless use of alarming language that may be incorrect. For example, that person might simply be on another VPN provider's service or using Tor.
+- Hacer garantías de proteger el anonimato al 100%. Cuando alguien afirma que algo es 100% significa que no hay certeza de fallo. Sabemos que la gente puede desanonimizarse bastante fácilmente de varias maneras, por ejemplo:
+    - Reutilizar información personal (por ejemplo, cuentas de correo, seudónimos únicos, etc.) a las que accedieron sin software de anonimato (Tor, VPN, etc.)
+    - [Huella digital del navegador](https://es.wikipedia.org/wiki/Huella_digital#Huella_digital_del_navegador)
+- Afirmar que una VPN de circuito único es «más anónima» que Tor, que es un circuito de tres o más saltos que cambia regularmente.
+- Usar lenguaje responsable: es decir, está bien decir que una VPN está «desconectada» o «no conectada», sin embargo afirmar que alguien está «expuesto», «vulnerable» o «comprometido» es un uso innecesario de lenguaje alarmista que puede ser incorrecto.
 
-**Best Case:**
+**Caso óptimo:**
 
-Responsible marketing that is both educational and useful to the consumer could include:
+Marketing responsable que sea tanto educativo como útil para el consumidor podría incluir:
 
-- An accurate comparison to when [Tor](tor.md) should be used instead.
-- Availability of the VPN provider's website over a [.onion service](https://en.wikipedia.org/wiki/.onion)
+- Una comparación precisa de cuándo se debería usar [Tor](cap-26.md) en su lugar.
+- Disponibilidad del sitio web del proveedor de VPN a través de un [servicio .onion](https://es.wikipedia.org/wiki/.onion)
 
-### Additional Functionality
+### Funcionalidad adicional
 
-While not strictly requirements, there are some factors we looked into when determining which providers to recommend. These include content blocking functionality, warrant canaries, excellent customer support, the number of allowed simultaneous connections, etc.
+Aunque no son requisitos estrictos, hay algunos otros factores que tuvimos en cuenta al determinar qué proveedores recomendar. Estos incluyen la funcionalidad de bloqueo de contenido, los canarios de garantías (warrant canaries), el excelente soporte al cliente, el número de conexiones simultáneas permitidas, etc.

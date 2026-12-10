@@ -1,17 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/email.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Encrypted Private Email Recommendations - Privacy Guides"
-title: Email Services
+meta_titulo: "Recomendaciones de correo electrónico privado y cifrado"
+titulo: "Servicios de correo electrónico"
 icon: material/email
-description: These email providers offer a great place to store your emails securely, and many offer interoperable OpenPGP encryption with other providers.
-cover: email.webp
-global:
- - [randomize-element, "table tbody"]
+descripcion: Estos proveedores de correo ofrecen un buen lugar para almacenar tus correos de forma segura, y muchos ofrecen cifrado OpenPGP interoperable con otros proveedores.
 ---
 
 <!--
@@ -21,47 +19,47 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-Email is practically a necessity for using any online service, however we do not recommend it for person-to-person conversations. Rather than using email to contact other people, consider using an instant messaging medium that supports forward secrecy.
+El correo electrónico es prácticamente una necesidad para usar cualquier servicio en línea; sin embargo, no lo recomendamos para conversaciones persona a persona. En lugar de usar el correo electrónico para contactar con otras personas, considera usar un medio de mensajería instantánea que admita secreto hacia adelante.
 
-[Recommended Instant Messengers](real-time-communication.md){ .md-button }
+[Mensajería instantánea recomendada](cap-32.md){ .md-button }
 
-## Recommended Providers
+## Proveedores recomendados
 
-For everything else, we recommend a variety of email providers based on sustainable business models and built-in security and privacy features. Read our [full list of criteria](#criteria) for more information.
+Para todo lo demás, recomendamos una variedad de proveedores de correo electrónico basados en modelos de negocio sostenibles y en funciones de seguridad y privacidad integradas. Lee nuestra [lista completa de criterios](#criterios) para más información.
 
-| Provider | OpenPGP / WKD | IMAP / SMTP | Encrypted Storage | Anonymous Payment Methods |
+| Proveedor | OpenPGP / WKD | IMAP / SMTP | Almacenamiento cifrado | Métodos de pago anónimos |
 |---|---|---|---|---|
-| [Proton Mail](#proton-mail) | :material-check:{ .pg-green } | :material-information-outline:{ .pg-blue } Paid plans only | :material-check:{ .pg-green } | Cash <br>Monero via third party |
-| [Mailbox Mail](#mailbox-mail) | :material-check:{ .pg-green } | :material-check:{ .pg-green } | :material-information-outline:{ .pg-blue } Mail only | Cash |
-| [Tuta](#tuta) | :material-alert-outline:{ .pg-orange } | :material-alert-outline:{ .pg-orange } | :material-check:{ .pg-green } | Monero via third party <br>Cash via third party |
+| [Proton Mail](#proton-mail) | :material-check:{ .pg-green } | :material-information-outline:{ .pg-blue } Solo planes de pago | :material-check:{ .pg-green } | Efectivo <br>Monero vía tercero |
+| [Mailbox Mail](#mailbox-mail) | :material-check:{ .pg-green } | :material-check:{ .pg-green } | :material-information-outline:{ .pg-blue } Solo correo | Efectivo |
+| [Tuta](#tuta) | :material-alert-outline:{ .pg-orange } | :material-alert-outline:{ .pg-orange } | :material-check:{ .pg-green } | Monero vía tercero <br>Efectivo vía tercero |
 
-In addition to (or instead of) an email provider recommended here, you may wish to consider a dedicated [email aliasing service](email-aliasing.md#recommended-providers) to protect your privacy. Among other things, these services can help protect your real inbox from spam, prevent marketers from correlating your accounts, and encrypt all incoming messages with PGP.
+Además de (o en lugar de) un proveedor de correo recomendado aquí, puede que desees considerar un [servicio dedicado de alias de correo](cap-15.md#proveedores-recomendados) para proteger tu privacidad. Entre otras cosas, estos servicios pueden ayudar a proteger tu bandeja de entrada real del spam, evitar que los anunciantes correlacionen tus cuentas y cifrar todos los mensajes entrantes con PGP.
 
-- [More Information :material-arrow-right-drop-circle:](email-aliasing.md)
+- [Más información :material-arrow-right-drop-circle:](cap-15.md)
 
-## OpenPGP Compatible Services
+## Servicios compatibles con OpenPGP
 
-These providers natively support OpenPGP encryption/decryption and the [Web Key Directory (WKD) standard](basics/email-security.md#what-is-the-web-key-directory-standard), allowing for provider-agnostic end-to-end encrypted emails. For example, a Proton Mail user could send an E2EE message to a Mailbox Mail user, or you could receive OpenPGP-encrypted notifications from internet services which support it.
+Estos proveedores admiten de forma nativa el cifrado/descifrado OpenPGP y el estándar [Web Key Directory (WKD)](cap-13.md#que-es-el-estandar-web-key-directory), permitiendo correos cifrados de extremo a extremo agnósticos del proveedor. Por ejemplo, un usuario de Proton Mail podría enviar un mensaje E2EE a un usuario de Mailbox Mail, o podrías recibir notificaciones cifradas con OpenPGP de servicios de internet que lo admitan.
 
 <div class="grid cards" markdown>
 
-- ![Proton Mail logo](assets/images/email/protonmail.svg){ .twemoji } [Proton Mail](#proton-mail)
-- ![Mailbox Mail logo](assets/images/email/mailbox-mail.svg){ .twemoji } [Mailbox Mail](#mailbox-mail)
+- ![Logo de Proton Mail](assets/images/email/protonmail.svg){ .twemoji } [Proton Mail](#proton-mail)
+- ![Logo de Mailbox Mail](assets/images/email/mailbox-mail.svg){ .twemoji } [Mailbox Mail](#mailbox-mail)
 
 </div>
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-When using E2EE technology like OpenPGP your email will still have some metadata that is not encrypted in the header of the email, generally including the subject line! Read more about [email metadata](basics/email-security.md#email-metadata-overview).
+Al usar tecnología E2EE como OpenPGP, tu correo seguirá teniendo algunos metadatos que no están cifrados en la cabecera del correo, generalmente incluyendo la línea de asunto. Lee más sobre los [metadatos del correo](cap-13.md#vision-general-de-los-metadatos-del-correo-electronico).
 
-OpenPGP also does not support forward secrecy, which means if the private key of either you or the message recipient is ever stolen, all previous messages encrypted with it will be exposed.
+OpenPGP tampoco admite secreto hacia adelante, lo que significa que si la clave privada tuya o del destinatario del mensaje es robada alguna vez, todos los mensajes anteriores cifrados con ella quedarán expuestos.
 
-- [How do I protect my private keys?](basics/email-security.md#how-do-i-protect-my-private-keys)
+- [¿Cómo protejo mis claves privadas?](cap-13.md#como-protejo-mis-claves-privadas)
 
 </div>
 
@@ -69,20 +67,20 @@ OpenPGP also does not support forward secrecy, which means if the private key of
 
 <div class="admonition recommendation" markdown>
 
-![Proton Mail logo](assets/images/email/protonmail.svg){ align=right }
+![Logo de Proton Mail](assets/images/email/protonmail.svg){ align=right }
 
-**Proton Mail** is an email service with a focus on privacy, encryption, security, and ease of use. They have been in operation since 2013. Proton AG is based in Geneva, Switzerland.
+**Proton Mail** es un servicio de correo electrónico con un enfoque en la privacidad, el cifrado, la seguridad y la facilidad de uso. Han estado en operación desde 2013. Proton AG tiene su sede en Ginebra, Suiza.
 
-The Proton Free plan comes with 500 MB of Mail storage, which you can increase up to 1 GB for free.
+El plan gratuito de Proton viene con 500 MB de almacenamiento de correo, que puedes aumentar hasta 1 GB de forma gratuita.
 
-[:octicons-home-16: Homepage](https://proton.me/mail){ .md-button .md-button--primary }
-[:simple-torbrowser:](https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://proton.me/mail/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://proton.me/support/mail){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/ProtonMail){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://proton.me/mail){ .md-button .md-button--primary }
+[:simple-torbrowser:](https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion){ .card-link title="Servicio Onion" }
+[:octicons-eye-16:](https://proton.me/mail/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://proton.me/support/mail){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/ProtonMail){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=ch.protonmail.android)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id979659905)
@@ -96,74 +94,60 @@ The Proton Free plan comes with 500 MB of Mail storage, which you can increase u
 
 </div>
 
-Free accounts have some limitations, such as not being able to search body text and not having access to [Proton Mail Bridge](https://proton.me/mail/bridge), which is required to use a [recommended desktop email client](email-clients.md) such as Thunderbird. Paid accounts include features like Proton Mail Bridge, additional storage, and custom domain support. The Proton Unlimited plan or any multi-user Proton plan includes access to [SimpleLogin](email-aliasing.md#simplelogin) Premium.
+Las cuentas gratuitas tienen algunas limitaciones, como no poder buscar en el cuerpo del texto y no tener acceso a [Proton Mail Bridge](https://proton.me/mail/bridge), que es necesario para usar un [cliente de correo de escritorio recomendado](cap-16.md) como Thunderbird. Las cuentas de pago incluyen características como Proton Mail Bridge, almacenamiento adicional y soporte para dominios personalizados. El plan Proton Unlimited o cualquier plan Proton multiusuario incluye acceso a [SimpleLogin](cap-15.md#simplelogin) Premium.
 
-A [letter of attestation](https://res.cloudinary.com/dbulfrlrz/images/v1714639878/wp-pme/letter-of-attestation-proton-mail-20211109_3138714c61/letter-of-attestation-proton-mail-20211109_3138714c61.pdf) was provided for Proton Mail's apps in November 2021 by [Securitum](https://research.securitum.com).
+Se proporcionó una [carta de atestación](https://res.cloudinary.com/dbulfrlrz/images/v1714639878/wp-pme/letter-of-attestation-proton-mail-20211109_3138714c61/letter-of-attestation-proton-mail-20211109_3138714c61.pdf) para las aplicaciones de Proton Mail en noviembre de 2021 por [Securitum](https://research.securitum.com).
 
-Proton Mail has internal crash reports that are **not** shared with third parties and can be disabled.
+Proton Mail tiene informes de fallos internos que **no** se comparten con terceros y pueden desactivarse.
 
-=== "Web"
+#### :material-check:{ .pg-green } Dominios y alias personalizados
 
-    From your inbox, select :gear: → **All Settings** → **Account** → **Security and privacy** → **Privacy and data collection**.
+Los suscriptores de pago de Proton Mail pueden usar su propio dominio con el servicio o una dirección [catch-all](https://proton.me/support/catch-all). Proton Mail también admite [subdireccionamiento](https://proton.me/support/creating-aliases), que es útil para personas que no quieren comprar un dominio.
 
-    - [ ] Disable **Collect usage diagnostics**
-    - [ ] Disable **Send crash reports**
+#### :material-check:{ .pg-green } Métodos de pago privados
 
-=== "Mobile"
+Proton Mail [acepta](https://proton.me/support/payment-options) **efectivo** por correo además de tarjetas de crédito/débito estándar, pagos con [Bitcoin](cap-43.md#otras-monedas-bitcoin-ethereum-etc) y PayPal. Además, puedes usar [**Monero**](cap-39.md#monero) para comprar vales para Proton Mail Plus o Proton Unlimited a través de su revendedor [oficial](https://discuss.privacyguides.net/t/add-monero-as-an-anonymous-payment-method-for-proton-services/31058/15) [ProxyStore](https://dys2p.com/en/2025-09-09-proton.html).
 
-    From your inbox, select :material-menu: → :gear: **Settings** → select your username.
+#### :material-check:{ .pg-green } Seguridad de la cuenta
 
-    - [ ] Disable **Send crash reports**
-    - [ ] Disable **Collect usage diagnostics**
+Proton Mail admite TOTP [autenticación de dos factores](https://proton.me/support/two-factor-authentication-2fa) y [claves de seguridad hardware](https://proton.me/support/2fa-security-key) usando estándares FIDO2 o U2F. El uso de una clave de seguridad hardware requiere configurar primero la autenticación de dos factores TOTP.
 
-#### :material-check:{ .pg-green } Custom Domains and Aliases
+#### :material-check:{ .pg-green } Seguridad de los datos
 
-Paid Proton Mail subscribers can use their own domain with the service or a [catch-all](https://proton.me/support/catch-all) address. Proton Mail also supports [sub-addressing](https://proton.me/support/creating-aliases), which is useful for people who don't want to purchase a domain.
+Proton Mail almacena tus [correos](https://proton.me/blog/zero-access-encryption) y [calendarios](https://proton.me/news/protoncalendar-security-model) con cifrado basado en PGP en reposo, donde solo tú tienes las claves de descifrado necesarias para acceder a ellos más tarde.
 
-#### :material-check:{ .pg-green } Private Payment Methods
+Cierta información almacenada en [Proton Contacts](https://proton.me/support/proton-contacts), como nombres para mostrar y direcciones de correo, **no** están aseguradas con tus propias claves de cifrado, por lo que Proton puede leerlas. Los campos de contacto que están protegidos con tus propias claves de cifrado, como los números de teléfono, se indican con un icono de candado.
 
-Proton Mail [accepts](https://proton.me/support/payment-options) **cash** by mail in addition to standard credit/debit card, [Bitcoin](advanced/payments.md#other-coins-bitcoin-ethereum-etc), and PayPal payments. Additionally, you can use [**Monero**](cryptocurrency.md#monero) to purchase vouchers for Proton Mail Plus or Proton Unlimited via their [official](https://discuss.privacyguides.net/t/add-monero-as-an-anonymous-payment-method-for-proton-services/31058/15) reseller [ProxyStore](https://dys2p.com/en/2025-09-09-proton.html).
+#### :material-check:{ .pg-green } Cifrado del correo
 
-#### :material-check:{ .pg-green } Account Security
+Proton Mail tiene [cifrado OpenPGP integrado](https://proton.me/support/how-to-use-pgp) en su webmail. Los correos a otras cuentas de Proton Mail se cifran automáticamente, y el cifrado a direcciones que no son de Proton Mail con una clave OpenPGP se puede activar fácilmente en la configuración de tu cuenta. Proton también admite el descubrimiento automático de claves externas con WKD. Esto significa que los correos enviados a otros proveedores que usan WKD también se cifrarán automáticamente con OpenPGP, sin necesidad de intercambiar manualmente claves públicas PGP con tus contactos. También te permiten [cifrar mensajes a direcciones que no son de Proton Mail sin OpenPGP](https://proton.me/support/password-protected-emails), sin necesidad de que se registren en una cuenta de Proton Mail.
 
-Proton Mail supports TOTP [two-factor authentication](https://proton.me/support/two-factor-authentication-2fa) and [hardware security keys](https://proton.me/support/2fa-security-key) using FIDO2 or U2F standards. The use of a hardware security key requires setting up TOTP two-factor authentication first.
+Proton Mail también publica las claves públicas de las cuentas Proton vía HTTP desde su WKD. Esto permite que las personas que no usan Proton Mail encuentren fácilmente las claves OpenPGP de las cuentas de Proton Mail para E2EE entre proveedores. Esto solo se aplica a direcciones de correo que terminan en uno de los dominios propios de Proton, como `@proton.me`. Si usas un dominio personalizado, debes [configurar WKD](cap-13.md#que-es-el-estandar-web-key-directory) por separado.
 
-#### :material-check:{ .pg-green } Data Security
+#### :material-information-outline:{ .pg-blue } Terminación de la cuenta
 
-Proton Mail stores your [emails](https://proton.me/blog/zero-access-encryption) and [calendars](https://proton.me/news/protoncalendar-security-model) with PGP-based encryption at rest, where only you have the decryption keys needed to access them later.
+Si tienes una cuenta de pago y tu [factura no se paga](https://proton.me/support/delinquency) después de 14 días, no podrás acceder a tus datos. Después de 30 días, tu cuenta se volverá morosa y no recibirá correo entrante. Seguirás siendo facturado durante este período. Proton [eliminará las cuentas gratuitas inactivas](https://proton.me/support/inactive-accounts) después de un año. **No** puedes reutilizar la dirección de correo de una cuenta desactivada.
 
-Certain information stored in [Proton Contacts](https://proton.me/support/proton-contacts), such as display names and email addresses, are **not** secured with your own encryption keys, so Proton is able to read them. Contact fields which are protected with your own encryption keys, such as phone numbers, are indicated with a padlock icon.
+#### :material-information-outline:{ .pg-blue } Funcionalidad adicional
 
-#### :material-check:{ .pg-green } Email Encryption
-
-Proton Mail has [integrated OpenPGP encryption](https://proton.me/support/how-to-use-pgp) in their webmail. Emails to other Proton Mail accounts are encrypted automatically, and encryption to non-Proton Mail addresses with an OpenPGP key can be enabled easily in your account settings. Proton also supports automatic external key discovery with WKD. This means that emails sent to other providers which use WKD will be automatically encrypted with OpenPGP as well, without the need to manually exchange public PGP keys with your contacts. They also allow you to [encrypt messages to non-Proton Mail addresses without OpenPGP](https://proton.me/support/password-protected-emails), without the need for them to sign up for a Proton Mail account.
-
-Proton Mail also publishes the public keys of Proton accounts via HTTP from their WKD. This allows people who don't use Proton Mail to find the OpenPGP keys of Proton Mail accounts easily for cross-provider E2EE. This only applies to email addresses ending in one of Proton's own domains, like `@proton.me`. If you use a custom domain, you must [configure WKD](basics/email-security.md#what-is-the-web-key-directory-standard) separately.
-
-#### :material-information-outline:{ .pg-blue } Account Termination
-
-If you have a paid account and your [bill is unpaid](https://proton.me/support/delinquency) after 14 days, you won't be able to access your data. After 30 days, your account will become delinquent and won't receive incoming mail. You will continue to be billed during this period. Proton will [delete inactive free accounts](https://proton.me/support/inactive-accounts) after one year. You **cannot** reuse the email address of a deactivated account.
-
-#### :material-information-outline:{ .pg-blue } Additional Functionality
-
-Proton Mail's [Unlimited](https://proton.me/support/proton-plans#proton-unlimited) plan also enables access to other Proton services in addition to providing multiple custom domains, unlimited hide-my-email aliases, and 500 GB of storage.
+El plan [Unlimited](https://proton.me/support/proton-plans#proton-unlimited) de Proton Mail también permite el acceso a otros servicios de Proton además de proporcionar múltiples dominios personalizados, alias ilimitados de «ocultar mi correo» y 500 GB de almacenamiento.
 
 ### Mailbox Mail
 
 <div class="admonition recommendation" markdown>
 
-![Mailbox Mail logo](assets/images/email/mailbox-mail.svg){ align=right }
+![Logo de Mailbox Mail](assets/images/email/mailbox-mail.svg){ align=right }
 
-**Mailbox Mail** (formerly *Mailbox.org*) is an email service with a focus on being secure, ad-free, and powered by 100% eco-friendly energy. They have been in operation since 2014. Mailbox Mail is based in Berlin, Germany.
+**Mailbox Mail** (anteriormente *Mailbox.org*) es un servicio de correo con un enfoque en ser seguro, sin anuncios y alimentado por energía 100% ecológica. Han estado en operación desde 2014. Mailbox Mail tiene su sede en Berlín, Alemania.
 
-Accounts start with up to 2 GB storage, which can be upgraded as needed.
+Las cuentas comienzan con hasta 2 GB de almacenamiento, que se puede ampliar según sea necesario.
 
-[:octicons-home-16: Homepage](https://mailbox.org){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://mailbox.org/en/data-protection-privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://kb.mailbox.org/en/private){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://mailbox.org){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://mailbox.org/en/data-protection-privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://kb.mailbox.org/en/private){ .card-link title="Documentación" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:octicons-browser-16: Web](https://login.mailbox.org)
 
@@ -171,71 +155,65 @@ Accounts start with up to 2 GB storage, which can be upgraded as needed.
 
 </div>
 
-#### :material-check:{ .pg-green } Custom Domains and Aliases
+#### :material-check:{ .pg-green } Dominios y alias personalizados
 
-Mailbox Mail lets you use your own domain, and they support [catch-all](https://kb.mailbox.org/en/private/custom-domains/use-your-own-domain-with-catch-all/) addresses. Mailbox Mail also supports [sub-addressing](https://kb.mailbox.org/en/private/e-mail/what-is-an-alias-and-how-do-i-use-it/), which is useful if you don't want to purchase a domain.
+Mailbox Mail te permite usar tu propio dominio, y admiten direcciones [catch-all](https://kb.mailbox.org/en/private/custom-domains/use-your-own-domain-with-catch-all/). Mailbox Mail también admite [subdireccionamiento](https://kb.mailbox.org/en/private/e-mail/what-is-an-alias-and-how-do-i-use-it/), que es útil si no quieres comprar un dominio.
 
-#### :material-check:{ .pg-green } Private Payment Methods
+#### :material-check:{ .pg-green } Métodos de pago privados
 
-Mailbox Mail doesn't accept any cryptocurrencies as a result of their payment processor BitPay suspending operations in Germany. However, they do accept **cash** by mail, **cash** payment to bank account, bank transfer, credit card, PayPal, and a couple of German-specific processors: Paydirekt and Sofortüberweisung.
+Mailbox Mail no acepta ninguna criptomoneda como resultado de que su procesador de pagos BitPay suspendiera operaciones en Alemania. Sin embargo, sí aceptan **efectivo** por correo, **pago en efectivo** a cuenta bancaria, transferencia bancaria, tarjeta de crédito, PayPal y un par de procesadores específicos alemanes: Paydirekt y Sofortüberweisung.
 
-#### :material-check:{ .pg-green } Account Security
+#### :material-check:{ .pg-green } Seguridad de la cuenta
 
-Mailbox Mail supports [two-factor authentication](https://kb.mailbox.org/en/private/security-and-privacy/how-to-use-two-factor-authentication-2fa/) for their webmail only. You can use either TOTP or a [YubiKey](security-keys.md#yubikey) via the [YubiCloud](https://yubico.com/products/services-software/yubicloud). Web standards such as [WebAuthn](basics/multi-factor-authentication.md#fido-fast-identity-online) are not yet supported.
+Mailbox Mail admite [autenticación de dos factores](https://kb.mailbox.org/en/private/security-and-privacy/how-to-use-two-factor-authentication-2fa/) solo para su webmail. Puedes usar TOTP o una [YubiKey](cap-10.md#yubikey) vía [YubiCloud](https://yubico.com/products/services-software/yubicloud). Los estándares web como [WebAuthn](cap-09.md#fido-fast-identity-online) aún no son compatibles.
 
-#### :material-information-outline:{ .pg-blue } Data Security
+#### :material-information-outline:{ .pg-blue } Seguridad de los datos
 
-Mailbox Mail allows for encryption of incoming mail using their [encrypted mailbox](https://kb.mailbox.org/en/private/encryption/your-encrypted-mailbox/). New messages that you receive will then be immediately encrypted with your public key.
+Mailbox Mail permite el cifrado del correo entrante usando su [buzón cifrado](https://kb.mailbox.org/en/private/encryption/your-encrypted-mailbox/). Los nuevos mensajes que recibas se cifrarán entonces inmediatamente con tu clave pública.
 
-However, [Open-Xchange](https://en.wikipedia.org/wiki/Open-Xchange), the software platform used by Mailbox Mail, [does not support](https://kb.mailbox.org/en/business/security-privacy-article/encryption-of-calendar-and-address-book/) the encryption of your address book and calendar. A [standalone option](calendar.md) may be more appropriate for that data.
+Sin embargo, [Open-Xchange](https://es.wikipedia.org/wiki/Open-Xchange), la plataforma de software usada por Mailbox Mail, [no admite](https://kb.mailbox.org/en/business/security-privacy-article/encryption-of-calendar-and-address-book/) el cifrado de tu libreta de direcciones y calendario. Una [opción independiente](cap-46.md) puede ser más apropiada para esos datos.
 
-#### :material-check:{ .pg-green } Email Encryption
+#### :material-check:{ .pg-green } Cifrado del correo
 
-Mailbox Mail has [integrated encryption](https://kb.mailbox.org/en/private/encryption/how-can-e-mails-be-encrypted-with-pgp/) in their webmail, which simplifies sending messages to people with public OpenPGP keys. They also allow [remote recipients to decrypt an email](https://kb.mailbox.org/en/private/encryption/my-recipient-does-not-use-pgp/) on Mailbox Mail's servers. This feature is useful when the remote recipient does not have OpenPGP and cannot decrypt a copy of the email in their own mailbox.
+Mailbox Mail tiene [cifrado integrado](https://kb.mailbox.org/en/private/encryption/how-can-e-mails-be-encrypted-with-pgp/) en su webmail, que simplifica el envío de mensajes a personas con claves públicas OpenPGP. También permiten que [destinatarios remotos descifren un correo](https://kb.mailbox.org/en/private/encryption/my-recipient-does-not-use-pgp/) en los servidores de Mailbox Mail. Esta función es útil cuando el destinatario remoto no tiene OpenPGP y no puede descifrar una copia del correo en su propio buzón.
 
-Mailbox Mail also supports the discovery of public keys via HTTP from their WKD. This allows people outside of Mailbox Mail to find the OpenPGP keys of Mailbox Mail accounts easily for cross-provider E2EE. This only applies to email addresses ending in one of Mailbox Mail's own domains, like `@mailbox.org`. If you use a custom domain, you must [configure WKD](basics/email-security.md#what-is-the-web-key-directory-standard) separately.
+Mailbox Mail también admite el descubrimiento de claves públicas vía HTTP desde su WKD. Esto permite que personas fuera de Mailbox Mail encuentren fácilmente las claves OpenPGP de las cuentas de Mailbox Mail para E2EE entre proveedores. Esto solo se aplica a direcciones de correo que terminan en uno de los dominios propios de Mailbox Mail, como `@mailbox.org`. Si usas un dominio personalizado, debes [configurar WKD](cap-13.md#que-es-el-estandar-web-key-directory) por separado.
 
-#### :material-information-outline:{ .pg-blue } Account Termination
+#### :material-information-outline:{ .pg-blue } Terminación de la cuenta
 
-Your account will be set to a restricted user account when your contract ends. It will be irrevocably deleted after [30 days](https://kb.mailbox.org/en/private/account/reactivate-a-deleted-account).
+Tu cuenta se establecerá como una cuenta de usuario restringida cuando finalice tu contrato. Se eliminará irrevocablemente después de [30 días](https://kb.mailbox.org/en/private/account/reactivate-a-deleted-account).
 
-#### :material-information-outline:{ .pg-blue } Additional Functionality
+#### :material-information-outline:{ .pg-blue } Funcionalidad adicional
 
-You can access your Mailbox Mail account via IMAP/SMTP using their [.onion service](https://kb.mailbox.org/en/en/private/security-privacy/using-the-tor-exit-node-from-mailbox/). However, their webmail interface cannot be accessed via their .onion service, and you may experience TLS certificate errors.
+Puedes acceder a tu cuenta de Mailbox Mail vía IMAP/SMTP usando su [servicio .onion](https://kb.mailbox.org/en/en/private/security-privacy/using-the-tor-exit-node-from-mailbox/). Sin embargo, la interfaz de webmail no se puede acceder a través de su servicio .onion, y puede que experimentes errores de certificado TLS.
 
-All accounts come with limited cloud storage that [can be encrypted](https://kb.mailbox.org/en/private/drive/encrypt-files-on-your-drive/). Mailbox Mail also offers the alias [@secure.mailbox.org](https://kb.mailbox.org/en/business/e-mail-article/ensuring-e-mails-are-sent-securely/), which enforces the TLS encryption on the connection between mail servers, otherwise the message will not be sent at all. Mailbox Mail also supports [Exchange ActiveSync](https://en.wikipedia.org/wiki/Exchange_ActiveSync) in addition to standard access protocols like IMAP and POP3.
+Todas las cuentas vienen con almacenamiento en la nube limitado que [se puede cifrar](https://kb.mailbox.org/en/private/drive/encrypt-files-on-your-drive/). Mailbox Mail también ofrece el alias [@secure.mailbox.org](https://kb.mailbox.org/en/business/e-mail-article/ensuring-e-mails-are-sent-securely/), que impone el cifrado TLS en la conexión entre servidores de correo, de lo contrario el mensaje no se enviará en absoluto. Mailbox Mail también admite [Exchange ActiveSync](https://es.wikipedia.org/wiki/Exchange_ActiveSync) además de los protocolos de acceso estándar como IMAP y POP3.
 
-Mailbox Mail has a digital legacy feature for all plans. You can choose whether you want any of your data to be passed to heirs, providing that they apply and provide your testament. Alternatively, you can nominate a person by name and address.
+Mailbox Mail tiene una función de legado digital para todos los planes. Puedes elegir si deseas que cualquiera de tus datos se transmita a herederos, siempre que soliciten y proporcionen tu testamento. Alternativamente, puedes nominar a una persona por nombre y dirección.
 
-## More Providers
+## Más proveedores
 
-These providers encrypt your emails in a way that only you can read them later, making them great options for keeping your stored emails secure. However, they don't support interoperable encryption standards for E2EE communications between different providers.
-
-<div class="grid cards" markdown>
-
-- ![Tuta logo](assets/images/email/tuta.svg#only-light){ .twemoji loading=lazy }![Tuta logo](assets/images/email/tuta-dark.svg#only-dark){ .twemoji loading=lazy } [Tuta](#tuta)
-
-</div>
+Estos proveedores cifran tus correos de forma que solo tú puedas leerlos más tarde, lo que los convierte en grandes opciones para mantener tus correos almacenados seguros. Sin embargo, no admiten estándares de cifrado interoperables para comunicaciones E2EE entre diferentes proveedores.
 
 ### Tuta
 
 <div class="admonition recommendation" markdown>
 
-![Tuta logo](assets/images/email/tuta.svg#only-light){ align=right }
-![Tuta logo](assets/images/email/tuta-dark.svg#only-dark){ align=right }
+![Logo de Tuta](assets/images/email/tuta.svg#only-light){ align=right }
+![Logo de Tuta](assets/images/email/tuta-dark.svg#only-dark){ align=right }
 
-**Tuta** (formerly *Tutanota*) is an email service with a focus on security and privacy through the use of encryption. Tuta has been in operation since 2011 and is based in Hanover, Germany.
+**Tuta** (anteriormente *Tutanota*) es un servicio de correo con un enfoque en la seguridad y la privacidad mediante el uso del cifrado. Tuta ha estado en operación desde 2011 y tiene su sede en Hannover, Alemania.
 
-Free accounts start with 1 GB of storage.
+Las cuentas gratuitas comienzan con 1 GB de almacenamiento.
 
-[:octicons-home-16: Homepage](https://tuta.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://tuta.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://tuta.com/support){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/tutao/tutanota){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://tuta.com/community){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://tuta.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://tuta.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://tuta.com/support){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/tutao/tutanota){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://tuta.com/community){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=de.tutao.tutanota)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id922429609)
@@ -249,139 +227,139 @@ Free accounts start with 1 GB of storage.
 
 </div>
 
-Tuta doesn't support the [IMAP protocol](https://tuta.com/support#imap) or the use of third-party [email clients](email-clients.md), and you also won't be able to add [external email accounts](https://github.com/tutao/tutanota/issues/544#issuecomment-670473647) to the Tuta app. [Email import](https://github.com/tutao/tutanota/issues/630) is not currently supported either, though this is [due to be changed](https://tuta.com/blog/kickoff-import). Emails can be exported [individually or by bulk selection](https://tuta.com/support#generalMail) per folder, which may be inconvenient if you have many folders.
+Tuta no admite el [protocolo IMAP](https://tuta.com/support#imap) ni el uso de [clientes de correo de terceros](cap-16.md), y tampoco podrás añadir [cuentas de correo externas](https://github.com/tutao/tutanota/issues/544#issuecomment-670473647) a la aplicación de Tuta. La [importación de correos](https://github.com/tutao/tutanota/issues/630) tampoco está admitida actualmente, aunque esto [está previsto que cambie](https://tuta.com/blog/kickoff-import). Los correos se pueden exportar [individualmente o por selección masiva](https://tuta.com/support#generalMail) por carpeta, lo que puede ser inconveniente si tienes muchas carpetas.
 
-#### :material-check:{ .pg-green } Custom Domains and Aliases
+#### :material-check:{ .pg-green } Dominios y alias personalizados
 
-Paid Tuta accounts can use either 15 or 30 aliases depending on their plan and unlimited aliases on [custom domains](https://tuta.com/support#custom-domain). Tuta doesn't allow for [sub-addressing (plus addresses)](https://tuta.com/support#plus), but you can use a [catch-all](https://tuta.com/support#settings-global) with a custom domain.
+Las cuentas de pago de Tuta pueden usar 15 o 30 alias dependiendo de su plan y alias ilimitados en [dominios personalizados](https://tuta.com/support#custom-domain). Tuta no permite el [subdireccionamiento (direcciones plus)](https://tuta.com/support#plus), pero puedes usar un [catch-all](https://tuta.com/support#settings-global) con un dominio personalizado.
 
-#### :material-information-outline:{ .pg-blue } Private Payment Methods
+#### :material-information-outline:{ .pg-blue } Métodos de pago privados
 
-Tuta only directly accepts credit cards and PayPal, however you can use [**cryptocurrency**](cryptocurrency.md) to purchase gift cards via their [partnership](https://tuta.com/support/#cryptocurrency) with ProxyStore.
+Tuta solo acepta directamente tarjetas de crédito y PayPal; sin embargo, puedes usar [**criptomoneda**](cap-39.md) para comprar tarjetas de regalo a través de su [asociación](https://tuta.com/support/#cryptocurrency) con ProxyStore.
 
-#### :material-check:{ .pg-green } Account Security
+#### :material-check:{ .pg-green } Seguridad de la cuenta
 
-Tuta supports [two-factor authentication](https://tuta.com/support#2fa) with either TOTP or U2F.
+Tuta admite [autenticación de dos factores](https://tuta.com/support#2fa) con TOTP o U2F.
 
-#### :material-check:{ .pg-green } Data Security
+#### :material-check:{ .pg-green } Seguridad de los datos
 
-Tuta stores your [emails](https://tuta.com/support#what-encrypted), [address book contacts](https://tuta.com/support#encrypted-address-book), and [calendars](https://tuta.com/support#calendar) with strong encryption where only you have the decryption keys. This means the messages and other data stored in your account cannot be read by anyone other than you after they are stored.
+Tuta almacena tus [correos](https://tuta.com/support#what-encrypted), [contactos de la libreta de direcciones](https://tuta.com/support#encrypted-address-book) y [calendarios](https://tuta.com/support#calendar) con cifrado fuerte donde solo tú tienes las claves de descifrado. Esto significa que los mensajes y otros datos almacenados en tu cuenta no pueden ser leídos por nadie más que tú después de que se almacenen.
 
-#### :material-information-outline:{ .pg-blue } Email Encryption
+#### :material-information-outline:{ .pg-blue } Cifrado del correo
 
-Tuta [does not use OpenPGP](https://tuta.com/support/#pgp). Tuta accounts can only receive encrypted emails from non-Tuta email accounts when sent via a [temporary Tuta mailbox](https://tuta.com/support/#encrypted-email-external).
+Tuta [no usa OpenPGP](https://tuta.com/support/#pgp). Las cuentas de Tuta solo pueden recibir correos cifrados de cuentas de correo que no son de Tuta cuando se envían a través de un [buzón temporal de Tuta](https://tuta.com/support/#encrypted-email-external).
 
-#### :material-information-outline:{ .pg-blue } Account Termination
+#### :material-information-outline:{ .pg-blue } Terminación de la cuenta
 
-Tuta will [delete inactive free accounts](https://tuta.com/support#inactive-accounts) after six months. You can reuse a deactivated free account if you pay.
+Tuta [eliminará las cuentas gratuitas inactivas](https://tuta.com/support#inactive-accounts) después de seis meses. Puedes reutilizar una cuenta gratuita desactivada si pagas.
 
-#### :material-information-outline:{ .pg-blue } Additional Functionality
+#### :material-information-outline:{ .pg-blue } Funcionalidad adicional
 
-Tuta offers the business version of [Tuta to non-profit organizations](https://tuta.com/blog/secure-email-for-non-profit) for free or with a heavy discount.
+Tuta ofrece la versión empresarial de [Tuta a organizaciones sin ánimo de lucro](https://tuta.com/blog/secure-email-for-non-profit) de forma gratuita o con un descuento considerable.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the providers we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements for any email provider wishing to be recommended, including implementing industry best practices, modern technology and more. We suggest you familiarize yourself with this list before choosing an email provider, and conduct your own research to ensure the email provider you choose is the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proveedores que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para cualquier proveedor de correo que desee ser recomendado, incluyendo la implementación de las mejores prácticas de la industria, tecnología moderna y más. Te sugerimos que te familiarices con esta lista antes de elegir un proveedor de correo, y que realices tu propia investigación para asegurarte de que el proveedor que elijas es la elección correcta para ti.
 
-### Technology
+### Tecnología
 
-We regard these features as important in order to provide a safe and optimal service. You should consider whether the provider has the features you require.
+Consideramos estas características importantes para proporcionar un servicio seguro y óptimo. Deberías considerar si el proveedor tiene las características que requieres.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Must encrypt email account data at rest with asymmetric encryption, where only the user has the private keys needed to decrypt it.
-- Must be capable of exporting emails as [Mbox](https://en.wikipedia.org/wiki/Mbox) or individual .EML with [RFC5322](https://datatracker.ietf.org/doc/rfc5322) standard.
-- Must operate on owned infrastructure, i.e. not built upon third-party email service providers.
+- Debe cifrar los datos de la cuenta de correo en reposo con cifrado asimétrico, donde solo el usuario tiene las claves privadas necesarias para descifrarlos.
+- Debe ser capaz de exportar correos como [Mbox](https://es.wikipedia.org/wiki/Mbox) o .EML individuales con el estándar [RFC5322](https://datatracker.ietf.org/doc/rfc5322).
+- Debe operar en infraestructura propia, es decir, no construido sobre proveedores de servicios de correo de terceros.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Should encrypt all account data (contacts, calendars, etc.) at rest with asymmetric encryption, where only the user has the private keys needed to decrypt it.
-- Should provide integrated webmail E2EE/PGP encryption as a convenience.
-- Should support WKD to allow improved discovery of public OpenPGP keys via HTTP. GnuPG users can get a key with this command: `gpg --locate-key example_user@example.com`.
-- Support for a temporary mailbox for external users. This is useful when you want to send an encrypted email without sending an actual copy to your recipient. These emails usually have a limited lifespan and then are automatically deleted. They also don't require the recipient to configure any cryptography like OpenPGP.
-- Should support [sub-addressing](https://en.wikipedia.org/wiki/Email_address#Sub-addressing).
-- Should allow users to use their own [domain name](https://en.wikipedia.org/wiki/Domain_name). Custom domain names are important to users because it allows them to maintain their agency from the service, should it turn bad or be acquired by another company which doesn't prioritize privacy.
-- Catch-all or alias functionality for those who use their own domains.
-- Should use standard email access protocols such as IMAP, SMTP, or [JMAP](https://en.wikipedia.org/wiki/JSON_Meta_Application_Protocol). Standard access protocols ensure customers can easily download all of their email, should they want to switch to another provider.
-- Email provider's services should be available via an [onion service](https://en.wikipedia.org/wiki/.onion).
+- Debería cifrar todos los datos de la cuenta (contactos, calendarios, etc.) en reposo con cifrado asimétrico, donde solo el usuario tiene las claves privadas necesarias para descifrarlos.
+- Debería proporcionar cifrado E2EE/PGP integrado en el webmail como comodidad.
+- Debería admitir WKD para permitir un mejor descubrimiento de claves públicas OpenPGP vía HTTP. Los usuarios de GnuPG pueden obtener una clave con este comando: `gpg --locate-key usuario_ejemplo@ejemplo.com`.
+- Soporte para un buzón temporal para usuarios externos. Esto es útil cuando quieres enviar un correo cifrado sin enviar una copia real a tu destinatario. Estos correos suelen tener una vida útil limitada y luego se eliminan automáticamente. Tampoco requieren que el destinatario configure ninguna criptografía como OpenPGP.
+- Debería admitir [subdireccionamiento](https://es.wikipedia.org/wiki/Direcci%C3%B3n_de_correo_electr%C3%B3nico#Subdireccionamiento).
+- Debería permitir a los usuarios usar su propio [nombre de dominio](https://es.wikipedia.org/wiki/Nombre_de_dominio). Los nombres de dominio personalizados son importantes para los usuarios porque les permiten mantener su agencia respecto al servicio, en caso de que empeore o sea adquirido por otra empresa que no priorice la privacidad.
+- Funcionalidad de catch-all o alias para quienes usan sus propios dominios.
+- Debería usar protocolos de acceso de correo estándar como IMAP, SMTP o [JMAP](https://es.wikipedia.org/wiki/JSON_Meta_Application_Protocol). Los protocolos de acceso estándar aseguran que los clientes puedan descargar fácilmente todo su correo, si desean cambiar a otro proveedor.
+- Los servicios del proveedor de correo deberían estar disponibles vía un [servicio onion](https://es.wikipedia.org/wiki/.onion).
 
-### Privacy
+### Privacidad
 
-We prefer our recommended providers to collect as little data as possible.
+Preferimos que nuestros proveedores recomendados recopilen la menor cantidad de datos posible.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Must protect sender's IP address, which can involve filtering it from showing in the `Received` header field.
-- Must not require personally identifiable information (PII) besides a username and a password.
-- Privacy policy must meet the requirements defined by the GDPR.
+- Debe proteger la dirección IP del remitente, lo que puede implicar filtrarla para que no aparezca en el campo de cabecera `Received`.
+- No debe requerir información personal identificable (PII) además de un nombre de usuario y una contraseña.
+- La política de privacidad debe cumplir los requisitos definidos por el RGPD.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Should accept [anonymous payment options](advanced/payments.md) ([cryptocurrency](cryptocurrency.md), cash, gift cards, etc.)
-- Should be hosted in a jurisdiction with strong email privacy protection laws.
+- Debería aceptar [opciones de pago anónimas](cap-43.md) ([criptomoneda](cap-39.md), efectivo, tarjetas de regalo, etc.)
+- Debería estar alojado en una jurisdicción con leyes sólidas de protección de la privacidad del correo.
 
-### Security
+### Seguridad
 
-Email servers deal with a lot of very sensitive data. We expect that providers will adopt industry best practices in order to protect their customers.
+Los servidores de correo manejan muchos datos muy sensibles. Esperamos que los proveedores adopten las mejores prácticas de la industria para proteger a sus clientes.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Protection of webmail with 2FA, such as [TOTP](basics/multi-factor-authentication.md#time-based-one-time-password-totp).
-- Encryption at rest, using asymmetric encryption where the service provider does not have the decryption keys to the data they hold. This prevents a rogue employee leaking data they have access to, or a remote adversary from releasing data they have stolen by gaining unauthorized access to the server.
-- [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions) support.
-- No TLS errors or vulnerabilities when being profiled by tools such as [Hardenize](https://hardenize.com), [testssl.sh](https://testssl.sh), or [Qualys SSL Labs](https://ssllabs.com/ssltest); this includes certificate related errors and weak DH parameters, such as those that led to [Logjam](https://en.wikipedia.org/wiki/Logjam_(computer_security)).
-- A server suite preference (optional on TLS 1.3) for strong cipher suites which support forward secrecy and authenticated encryption.
-- A valid [MTA-STS](https://tools.ietf.org/html/rfc8461) and [TLS-RPT](https://tools.ietf.org/html/rfc8460) policy.
-- Valid [DANE](https://en.wikipedia.org/wiki/DNS-based_Authentication_of_Named_Entities) records.
-- Valid [SPF](https://en.wikipedia.org/wiki/Sender_Policy_Framework) and [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) records.
-- Must have a proper [DMARC](https://en.wikipedia.org/wiki/DMARC) record and policy or use [ARC](https://en.wikipedia.org/wiki/Authenticated_Received_Chain) for authentication. If DMARC authentication is being used, the policy must be set to `reject` or `quarantine`.
-- A server suite preference of TLS 1.2 or later and a plan for [RFC8996](https://datatracker.ietf.org/doc/rfc8996).
-- [SMTPS](https://en.wikipedia.org/wiki/SMTPS) submission, assuming SMTP is used.
-- Website security standards such as:
-    - [HTTP Strict Transport Security](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security)
-    - [Subresource Integrity](https://en.wikipedia.org/wiki/Subresource_Integrity) if loading things from external domains.
-- Must support viewing of [message headers](https://en.wikipedia.org/wiki/Email#Message_header), as it is a crucial forensic feature to determine if an email is a phishing attempt.
+- Protección del webmail con 2FA, como [TOTP](cap-09.md#contrasena-de-un-solo-uso-basada-en-el-tiempo-totp).
+- Cifrado en reposo, usando cifrado asimétrico donde el proveedor de servicios no tiene las claves de descifrado de los datos que almacena. Esto evita que un empleado deshonesto filtre datos a los que tiene acceso, o que un adversario remoto libere datos que ha robado obteniendo acceso no autorizado al servidor.
+- Soporte para [DNSSEC](https://es.wikipedia.org/wiki/Extensiones_de_seguridad_para_el_Sistema_de_Nombres_de_Dominio).
+- Sin errores ni vulnerabilidades TLS al ser perfilados por herramientas como [Hardenize](https://hardenize.com), [testssl.sh](https://testssl.sh) o [Qualys SSL Labs](https://ssllabs.com/ssltest); esto incluye errores relacionados con certificados y parámetros DH débiles, como los que llevaron a [Logjam](https://es.wikipedia.org/wiki/Logjam_(seguridad_inform%C3%A1tica)).
+- Una preferencia de suite de servidor (opcional en TLS 1.3) para suites de cifrado fuertes que admitan secreto hacia adelante y cifrado autenticado.
+- Una política válida de [MTA-STS](https://tools.ietf.org/html/rfc8461) y [TLS-RPT](https://tools.ietf.org/html/rfc8460).
+- Registros [DANE](https://es.wikipedia.org/wiki/DANE) válidos.
+- Registros [SPF](https://es.wikipedia.org/wiki/Sender_Policy_Framework) y [DKIM](https://es.wikipedia.org/wiki/DomainKeys_Identified_Mail) válidos.
+- Debe tener un registro y política [DMARC](https://es.wikipedia.org/wiki/DMARC) adecuados o usar [ARC](https://es.wikipedia.org/wiki/Authenticated_Received_Chain) para autenticación. Si se usa autenticación DMARC, la política debe establecerse en `reject` o `quarantine`.
+- Una preferencia de suite de servidor de TLS 1.2 o posterior y un plan para [RFC8996](https://datatracker.ietf.org/doc/rfc8996).
+- Envío [SMTPS](https://es.wikipedia.org/wiki/SMTPS), asumiendo que usa SMTP.
+- Estándares de seguridad web tales como:
+    - [HTTP Strict Transport Security](https://es.wikipedia.org/wiki/HTTP_Strict_Transport_Security)
+    - [Subresource Integrity](https://es.wikipedia.org/wiki/Subresource_Integrity) si se cargan cosas desde dominios externos.
+- Debe admitir la visualización de [cabeceras de mensaje](https://es.wikipedia.org/wiki/Correo_electr%C3%B3nico#Cabecera_del_mensaje), ya que es una característica forense crucial para determinar si un correo es un intento de phishing.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Should support hardware authentication, i.e. U2F and [WebAuthn](basics/multi-factor-authentication.md#fido-fast-identity-online).
-- [DNS Certification Authority Authorization (CAA) Resource Record](https://tools.ietf.org/html/rfc6844) in addition to DANE support.
-- Should implement [Authenticated Received Chain (ARC)](https://en.wikipedia.org/wiki/Authenticated_Received_Chain), which is useful for people who post to mailing lists [RFC8617](https://tools.ietf.org/html/rfc8617).
-- Published security audits from a reputable, third-party firm.
-- Bug-bounty programs and/or a coordinated vulnerability-disclosure process.
-- Website security standards such as:
-    - [Content Security Policy (CSP)](https://en.wikipedia.org/wiki/Content_Security_Policy)
+- Debería admitir autenticación hardware, es decir, U2F y [WebAuthn](cap-09.md#fido-fast-identity-online).
+- [Registro de recurso CAA de DNS](https://tools.ietf.org/html/rfc6844) además del soporte DANE.
+- Debería implementar [Authenticated Received Chain (ARC)](https://es.wikipedia.org/wiki/Authenticated_Received_Chain), que es útil para personas que publican en listas de correo [RFC8617](https://tools.ietf.org/html/rfc8617).
+- Auditorías de seguridad publicadas de una firma第三 parte reputada.
+- Programas de recompensa por errores (bug-bounty) y/o un proceso coordinado de divulgación de vulnerabilidades.
+- Estándares de seguridad web tales como:
+    - [Content Security Policy (CSP)](https://es.wikipedia.org/wiki/Content_Security_Policy)
     - [RFC9163 Expect-CT](https://datatracker.ietf.org/doc/rfc9163)
 
-### Trust
+### Confianza
 
-You wouldn't trust your finances to someone with a fake identity, so why trust them with your email? We require our recommended providers to be public about their ownership or leadership. We also would like to see frequent transparency reports, especially in regard to how government requests are handled.
+No confiarías tus finanzas a alguien con una identidad falsa, así que ¿por qué confiarles tu correo? Exigimos que nuestros proveedores recomendados sean públicos sobre su propiedad o liderazgo. También nos gustaría ver informes de transparencia frecuentes, especialmente en lo que respecta a cómo se gestionan las solicitudes gubernamentales.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Public-facing leadership or ownership.
+- Liderazgo o propiedad público.
 
-**Best Case:**
+**Caso óptimo:**
 
-- Frequent transparency reports.
+- Informes de transparencia frecuentes.
 
 ### Marketing
 
-With the email providers we recommend, we like to see responsible marketing.
+Con los proveedores de correo que recomendamos, nos gusta ver un marketing responsable.
 
-**Minimum to Qualify:**
+**Mínimo para calificar:**
 
-- Must self-host analytics (no Google Analytics, Adobe Analytics, etc.).
-- Must not have any irresponsible marketing, which can include the following:
-    - Claims of "unbreakable encryption." Encryption should be used with the intention that it may not be secret in the future when the technology exists to crack it.
-    - Guarantees of protecting anonymity 100%. When someone makes a claim that something is 100%, it means there is no certainty for failure. We know people can quite easily de-anonymize themselves in a number of ways, e.g.:
-        - Reusing personal information e.g. (email accounts, unique pseudonyms, etc.) that they accessed without anonymity software such as Tor
-        - [Browser fingerprinting](https://en.wikipedia.org/wiki/Device_fingerprint#Browser_fingerprint)
+- Debe autoalojar analíticas (sin Google Analytics, Adobe Analytics, etc.).
+- No debe tener ningún marketing irresponsable, que puede incluir lo siguiente:
+    - Afirmaciones de «cifrado irrompible». El cifrado debe usarse con la intención de que puede no ser secreto en el futuro cuando exista la tecnología para romperlo.
+    - Garantías de proteger el anonimato al 100%. Cuando alguien afirma que algo es 100%, significa que no hay certeza de fallo. Sabemos que la gente puede desanonimizarse bastante fácilmente de varias maneras, por ejemplo:
+        - Reutilizar información personal, por ejemplo, (cuentas de correo, seudónimos únicos, etc.) a las que accedieron sin software de anonimato como Tor
+        - [Huella digital del navegador](https://es.wikipedia.org/wiki/Huella_digital#Huella_digital_del_navegador)
 
-**Best Case:**
+**Caso óptimo:**
 
-- Clear and easy-to-read documentation for tasks like setting up 2FA, email clients, OpenPGP, etc.
+- Documentación clara y fácil de leer para tareas como configurar 2FA, clientes de correo, OpenPGP, etc.
 
-### Additional Functionality
+### Funcionalidad adicional
 
-While not strictly requirements, there are some other convenience or privacy factors we looked into when determining which providers to recommend.
+Aunque no son requisitos estrictos, hay algunos otros factores de conveniencia o privacidad que tuvimos en cuenta al determinar qué proveedores recomendar.

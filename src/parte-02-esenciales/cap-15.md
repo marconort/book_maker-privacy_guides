@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/email-aliasing.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Email Aliasing"
+titulo: "Alias de correo electrónico"
 icon: material/email-lock
-description: An email aliasing service allows you to easily generate a new email address for every website you register for.
-cover: email-aliasing.webp
+descripcion: Un servicio de alias de correo electrónico te permite generar fácilmente una nueva dirección de correo para cada sitio web en el que te registres.
 ---
 
 <!--
@@ -17,67 +17,67 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
-- [:material-account-search: Public Exposure](basics/common-threats.md#limiting-public-information){ .pg-green }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
+- [:material-account-search: Exposición pública](cap-03.md#limitar-la-informacion-publica){ .pg-green }
 
-An **email aliasing service** allows you to easily generate a new email address for every website you register for. The email aliases you generate are then forwarded to an email address of your choosing, hiding both your "main" email address and the identity of your [email provider](email.md).
+Un **servicio de alias de correo electrónico** te permite generar fácilmente una nueva dirección de correo para cada sitio web en el que te registres. Los alias de correo que generes se reenvían entonces a una dirección de correo de tu elección, ocultando tanto tu dirección de correo «principal» como la identidad de tu [proveedor de correo](cap-14.md).
 
-Email aliasing can also act as a safeguard in case your email provider ever ceases operation. In that scenario, you can easily re-route your aliases to a new email address. In turn, however, you are placing trust in the aliasing service to continue functioning.
+El alias de correo también puede actuar como safeguard en caso de que tu proveedor de correo deje de operar algún día. En ese escenario, puedes reenrutar fácilmente tus alias a una nueva dirección de correo. Sin embargo, a cambio, estás depositando confianza en el servicio de alias para que siga funcionando.
 
-## Benefits
+## Beneficios
 
-Using a service which allows you to individually manage email aliases has a number of benefits over conventional mailbox management/filtering methods:
+Usar un servicio que te permita gestionar individualmente los alias de correo tiene una serie de beneficios sobre los métodos convencionales de gestión de buzones/filtrado:
 
-### Over Plus Addressing
+### Frente al «plus addressing»
 
-True email aliasing is better than plus addressing commonly used and supported by many providers, which allows you to create aliases like `yourname+[anythinghere]@example.com`, because websites, advertisers, and tracking networks can trivially remove anything after the `+` sign. Organizations like the [IAB](https://en.wikipedia.org/wiki/Interactive_Advertising_Bureau) require that advertisers [normalize email addresses](https://shkspr.mobi/blog/2023/01/the-iab-loves-tracking-users-but-it-hates-users-tracking-them) so that they can be correlated and tracked, regardless of users' privacy wishes.
+El verdadero alias de correo es mejor que el «plus addressing» comúnmente usado y admitido por muchos proveedores, que te permite crear alias como `tunombre+[cualquiercosa]@ejemplo.com`, porque los sitios web, anunciantes y redes de rastreo pueden eliminar trivialmente cualquier cosa después del signo `+`. Organizaciones como el [IAB](https://es.wikipedia.org/wiki/Interactive_Advertising_Bureau) exigen que los anunciantes [normalicen las direcciones de correo electrónico](https://shkspr.mobi/blog/2023/01/the-iab-loves-tracking-users-but-it-hates-users-tracking-them) para que puedan correlacionarse y rastrearse, independientemente de los deseos de privacidad de los usuarios.
 
-### Over Catch-All Aliases
+### Frente a los alias «catch-all»
 
-Using a dedicated email aliasing service has a number of benefits over a catch-all alias on a custom domain:
+Usar un servicio dedicado de alias de correo tiene una serie de beneficios sobre un alias «catch-all» en un dominio personalizado:
 
-- Aliases can be turned on and off individually when you need them, preventing websites from emailing you randomly.
-- Replies are sent from the alias address, shielding your real email address.
+- Los alias se pueden activar y desactivar individualmente cuando los necesites, evitando que los sitios web te envíen correos aleatoriamente.
+- Las respuestas se envían desde la dirección del alias, protegiendo tu dirección de correo real.
 
-### Over Temporary Email Services
+### Frente a los servicios de correo temporal
 
-Email aliasing services also have a number of benefits over "temporary email" services:
+Los servicios de alias de correo también tienen una serie de beneficios sobre los servicios de «correo temporal»:
 
-- Aliases are permanent and can be turned on again if you need to receive something like a password reset.
-- Emails are sent to your trusted mailbox rather than stored by the alias provider.
-- Temporary email services typically have public mailboxes which can be accessed by anyone who knows the address, while aliases are private to you.
+- Los alias son permanentes y se pueden volver a activar si necesitas recibir algo como un restablecimiento de contraseña.
+- Los correos se envían a tu buzón de confianza en lugar de ser almacenados por el proveedor del alias.
+- Los servicios de correo temporal típicamente tienen buzones públicos a los que cualquiera que conozca la dirección puede acceder, mientras que los alias son privados para ti.
 
-## Recommended Providers
+## Proveedores recomendados
 
 <div class="grid cards" markdown>
 
-- ![Addy.io logo](assets/images/email-aliasing/addy.svg){ .twemoji } [Addy.io](email-aliasing.md#addyio)
-- ![SimpleLogin logo](assets/images/email-aliasing/simplelogin.svg){ .twemoji } [SimpleLogin](email-aliasing.md#simplelogin)
+- ![Logo de Addy.io](assets/images/email-aliasing/addy.svg){ .twemoji } [Addy.io](#addyio)
+- ![Logo de SimpleLogin](assets/images/email-aliasing/simplelogin.svg){ .twemoji } [SimpleLogin](#simplelogin)
 
 </div>
 
-Our email aliasing recommendations are providers that allow you to create aliases on domains they control, as well as on your own custom domain(s) for a modest yearly fee. They can also be self-hosted if you want maximum control. However, using a custom domain can have privacy-related drawbacks: If you are the only person using your custom domain, your actions can be easily tracked across websites simply by looking at the domain name in the email address and ignoring everything before the `@` symbol.
+Nuestras recomendaciones de alias de correo son proveedores que te permiten crear alias en dominios que ellos controlan, así como en tu(s) propio(s) dominio(s) personalizado(s) por una tarifa anual modesta. También se pueden autoalojar si quieres el máximo control. Sin embargo, usar un dominio personalizado puede tener inconvenientes relacionados con la privacidad: si eres la única persona que usa tu dominio personalizado, tus acciones pueden rastrearse fácilmente entre sitios web simplemente mirando el nombre de dominio en la dirección de correo e ignorando todo lo anterior al símbolo `@`.
 
-Using an aliasing service requires trusting both your email provider and your aliasing provider with your unencrypted messages. Some providers mitigate this slightly with automatic PGP encryption[^1], which reduces the number of parties you need to trust from two to one by encrypting incoming emails before they are delivered to your final mailbox provider.
+Usar un servicio de alias requiere confiar tanto en tu proveedor de correo como en tu proveedor de alias con tus mensajes no cifrados. Algunos proveedores mitigan esto ligeramente con cifrado PGP automático[^1], lo que reduce el número de partes en las que necesitas confiar de dos a una cifrando los correos entrantes antes de que se entreguen a tu proveedor de buzón final.
 
 ### Addy.io
 
 <div class="admonition recommendation" markdown>
 
-![Addy.io logo](assets/images/email-aliasing/addy.svg){ align=right }
+![Logo de Addy.io](assets/images/email-aliasing/addy.svg){ align=right }
 
-**Addy.io** lets you create 10 domain aliases on a shared domain for free, or unlimited ["standard" aliases](https://addy.io/faq/#what-is-a-standard-alias).
+**Addy.io** te permite crear 10 alias de dominio en un dominio compartido de forma gratuita, o alias «estándar» [ilimitados](https://addy.io/faq/#what-is-a-standard-alias).
 
-[:octicons-home-16: Homepage](https://addy.io){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://addy.io/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://addy.io/faq){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/anonaddy){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://addy.io/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://addy.io){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://addy.io/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://addy.io/faq){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/anonaddy){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://addy.io/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://addy.io/faq/#is-there-an-android-app)
 - [:simple-appstore: App Store](https://addy.io/faq/#is-there-an-ios-app)
@@ -88,37 +88,37 @@ Using an aliasing service requires trusting both your email provider and your al
 
 </div>
 
-The number of shared aliases (which end in a shared domain like `@addy.io`) that you can create depends on the [plan](https://addy.io/#pricing) you are subscribed to. You can pay for these plans using [cryptocurrency](https://addy.io/help/subscribing-with-cryptocurrency) or purchase a voucher code from [ProxyStore](https://addy.io/help/voucher-codes), Addy.io's official reseller.
+El número de alias compartidos (que terminan en un dominio compartido como `@addy.io`) que puedes crear depende del [plan](https://addy.io/#pricing) al que estés suscrito. Puedes pagar estos planes usando [criptomoneda](https://addy.io/help/subscribing-with-cryptocurrency) o comprar un código de vale en [ProxyStore](https://addy.io/help/voucher-codes), el revendedor oficial de Addy.io.
 
-You can create unlimited standard aliases which end in a domain like `@[username].addy.io` or a custom domain on paid plans. However, as previously mentioned, this can be detrimental to privacy because people can trivially tie your standard aliases together based on the domain name alone. They are useful where a shared domain might be blocked by a service.
+Puedes crear alias estándar ilimitados que terminen en un dominio como `@[nombredeusuario].addy.io` o un dominio personalizado en los planes de pago. Sin embargo, como se mencionó anteriormente, esto puede ser perjudicial para la privacidad porque la gente puede vincular trivialmente tus alias estándar entre sí basándose únicamente en el nombre de dominio. Son útiles donde un dominio compartido pueda ser bloqueado por un servicio.
 
-Securitum [audited](https://addy.io/blog/addy-io-passes-independent-security-audit) Addy.io in September 2023 and no significant vulnerabilities [were identified](https://addy.io/addy-io-security-audit.pdf).
+Securitum [auditorizó](https://addy.io/blog/addy-io-passes-independent-security-audit) Addy.io en septiembre de 2023 y no se identificaron vulnerabilidades significativas.
 
-Notable free features:
+Características gratuitas notables:
 
-- [x] 10 Shared Aliases
-- [x] Unlimited Standard Aliases
-- [ ] No Outgoing Replies
-- [x] 1 Recipient Mailbox
-- [x] Automatic PGP Encryption[^1]
+- [x] 10 alias compartidos
+- [x] Alias estándar ilimitados
+- [ ] Sin respuestas salientes
+- [x] 1 buzón de destinatario
+- [x] Cifrado PGP automático[^1]
 
-If you cancel your subscription, you will still enjoy the features of your paid plan until the billing cycle ends. After the end of your current billing cycle, most paid features (including any custom domains) will be [deactivated](https://addy.io/faq/#what-happens-if-i-have-a-subscription-but-then-cancel-it), paid account settings will be reverted to their defaults, and catch-all will be enabled if it was previously disabled.
+Si cancelas tu suscripción, seguirás disfrutando de las características de tu plan de pago hasta que finalice el ciclo de facturación. Después del final de tu ciclo de facturación actual, la mayoría de las características de pago (incluidos los dominios personalizados) se [desactivarán](https://addy.io/faq/#what-happens-if-i-have-a-subscription-but-then-cancel-it), la configuración de la cuenta de pago se revertirá a sus valores predeterminados, y el «catch-all» se habilitará si estaba previamente desactivado.
 
 ### SimpleLogin
 
 <div class="admonition recommendation" markdown>
 
-![SimpleLogin logo](assets/images/email-aliasing/simplelogin.svg){ align=right }
+![Logo de SimpleLogin](assets/images/email-aliasing/simplelogin.svg){ align=right }
 
-**SimpleLogin** is a free service which provides email aliases on a variety of shared domain names, and optionally provides paid features like unlimited aliases and custom domains.
+**SimpleLogin** es un servicio gratuito que proporciona alias de correo en una variedad de nombres de dominio compartidos, y opcionalmente proporciona características de pago como alias ilimitados y dominios personalizados.
 
-[:octicons-home-16: Homepage](https://simplelogin.io){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://simplelogin.io/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://simplelogin.io/docs){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/simple-login){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://simplelogin.io){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://simplelogin.io/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://simplelogin.io/docs){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/simple-login){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=io.simplelogin.android)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1494359858)
@@ -132,23 +132,23 @@ If you cancel your subscription, you will still enjoy the features of your paid 
 
 </div>
 
-SimpleLogin was [acquired by Proton AG](https://proton.me/news/proton-and-simplelogin-join-forces) on April 8, 2022, making it an excellent option for users of [Proton Mail](email.md#proton-mail) as their primary mailbox. With this acquisition, you only need to trust a single entity for your email services. SimpleLogin still allows forwarding to any email provider of your choice.
+SimpleLogin fue [adquirido por Proton AG](https://proton.me/news/proton-and-simplelogin-join-forces) el 8 de abril de 2022, convirtiéndolo en una excelente opción para los usuarios de [Proton Mail](cap-14.md#proton-mail) como su buzón principal. Con esta adquisición, solo necesitas confiar en una única entidad para tus servicios de correo. SimpleLogin sigue permitiendo el reenvío a cualquier proveedor de correo de tu elección.
 
-You can link your SimpleLogin account in the settings with your Proton account. If you have Proton Pass Plus, Proton Unlimited, or any multi-user Proton plan, you will have SimpleLogin Premium for free. Likewise both the [Free and Premium tiers](https://simplelogin.io/pricing/) of SimpleLogin now include Proton Pass subscriptions. You can also purchase a voucher code for SimpleLogin Premium anonymously via their official reseller [ProxyStore](https://simplelogin.io/faq).
+Puedes vincular tu cuenta de SimpleLogin en la configuración con tu cuenta de Proton. Si tienes Proton Pass Plus, Proton Unlimited o cualquier plan Proton multiusuario, tendrás SimpleLogin Premium de forma gratuita. Asimismo, tanto los [niveles gratuita y premium](https://simplelogin.io/pricing/) de SimpleLogin ahora incluyen suscripciones a Proton Pass. También puedes comprar un código de vale para SimpleLogin Premium de forma anónima a través de su revendedor oficial [ProxyStore](https://simplelogin.io/faq).
 
-Securitum [audited](https://simplelogin.io/blog/security-audit) SimpleLogin in early 2022 and all issues [were addressed](https://simplelogin.io/audit2022/web.pdf).
+Securitum [auditorizó](https://simplelogin.io/blog/security-audit) SimpleLogin a principios de 2022 y todos los problemas [fueron resueltos](https://simplelogin.io/audit2022/web.pdf).
 
-Notable free features:
+Características gratuitas notables:
 
-- [x] 10 Shared Aliases
-- [x] Unlimited Replies
-- [x] 1 Recipient Mailbox
-- [ ] Automatic PGP Encryption[^1] is only available on paid plans
+- [x] 10 alias compartidos
+- [x] Respuestas ilimitadas
+- [x] 1 buzón de destinatario
+- [ ] El cifrado PGP automático[^1] solo está disponible en planes de pago
 
-When your subscription ends, all aliases you created will still be able to receive and send emails. However, you cannot create any new aliases that would exceed the free plan limit, nor can you add a new domain, directory, or mailbox.
+Cuando tu suscripción finalice, todos los alias que hayas creado seguirán pudiendo recibir y enviar correos. Sin embargo, no podrás crear nuevos alias que excedan el límite del plan gratuito, ni podrás añadir un nuevo dominio, directorio o buzón.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the providers we recommend.** In addition to [our standard criteria](about/criteria.md), we evaluate email aliasing providers to the same standard as our regular [email provider criteria](email.md#criteria) where applicable. We suggest you familiarize yourself with this list before choosing an email aliasing service, and conduct your own research to ensure the provider you choose is the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proveedores que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), evaluamos a los proveedores de alias de correo con el mismo estándar que nuestros [criterios habituales de proveedores de correo](cap-14.md#criterios) cuando aplica. Te sugerimos que te familiarices con esta lista antes de elegir un servicio de alias de correo, y que realices tu propia investigación para asegurarte de que el proveedor que elijas es la elección correcta para ti.
 
-[^1]: Automatic PGP encryption allows you to encrypt non-encrypted incoming emails before they are forwarded to your mailbox, making sure your primary mailbox provider never sees unencrypted email content.
+[^1]: El cifrado PGP automático te permite cifrar los correos entrantes no cifrados antes de que se reenvíen a tu buzón, asegurando que tu proveedor de buzón principal nunca vea el contenido del correo sin cifrar.

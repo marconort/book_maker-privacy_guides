@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/security-keys.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Security Keys
+titulo: "Claves de seguridad"
 icon: material/key-chain
-description: These security keys provide a form of phishing-immune authentication for accounts that support it.
-cover: multi-factor-authentication.webp
+descripcion: Estas claves de seguridad proporcionan una forma de autenticación inmune al phishing para las cuentas que la admiten.
 ---
 
 <!--
@@ -18,45 +18,45 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
 
-A physical **security key** adds a very strong layer of protection to your online accounts. Compared to [authenticator apps](multi-factor-authentication.md), the [FIDO2](basics/multi-factor-authentication.md#fido-fast-identity-online) security key protocol is immune to phishing, and cannot be compromised without physical possession of the key itself. Many services support FIDO2/WebAuthn as a multifactor authentication option for securing your account, and some services allow you to use a security key as a strong single-factor authenticator with passwordless authentication.
+Una **clave de seguridad** física añade una capa de protección muy robusta a tus cuentas en línea. En comparación con las [aplicaciones autenticadoras](cap-09-anexo.md), el protocolo de clave de seguridad [FIDO2](cap-09.md#fido-fast-identity-online) es inmune al phishing, y no puede ser comprometida sin la posesión física de la propia clave. Muchos servicios admiten FIDO2/WebAuthn como opción de autenticación multifactor para asegurar tu cuenta, y algunos servicios te permiten usar una clave de seguridad como un autenticador único robusto con autenticación sin contraseña.
 
 ## Yubico Security Key
 
 <div class="admonition recommendation" markdown>
 
 <figure markdown="span">
-  ![Security Key Series by Yubico](assets/images/security-keys/yubico-security-key.webp){ width="315" }
+  ![Serie Security Key de Yubico](assets/images/security-keys/yubico-security-key.webp){ width="315" }
 </figure>
 
-The **Yubico Security Key** series is the most cost-effective hardware security key with FIDO Level 2 certification[^1]. It supports FIDO2/WebAuthn and FIDO Universal 2nd Factor (U2F), and works out of the box with most services that support a security key as a second factor, as well as many password managers.
+La serie **Yubico Security Key** es la clave de seguridad hardware con certificación FIDO Nivel 2 más rentable[^1]. Admite FIDO2/WebAuthn y FIDO Universal 2nd Factor (U2F), y funciona directamente con la mayoría de los servicios que admiten una clave de seguridad como segundo factor, así como con muchos gestores de contraseñas.
 
-[:octicons-home-16: Homepage](https://yubico.com/products/security-key){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://yubico.com/support/terms-conditions/privacy-notice){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://docs.yubico.com){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://yubico.com/products/security-key){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://yubico.com/support/terms-conditions/privacy-notice){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://docs.yubico.com){ .card-link title="Documentación" }
 
 </details>
 
 </div>
 
-These keys are available in both USB-C and USB-A variants, and both options support NFC for use with a mobile device as well.
+Estas claves están disponibles en variantes USB-C y USB-A, y ambas opciones admiten NFC para su uso con un dispositivo móvil.
 
-This key provides only basic FIDO2 functionality, but for most people that is all you will need. Some notable features the Security Key series does **not** have include:
+Esta clave proporciona solo funcionalidad FIDO2 básica, pero para la mayoría de la gente eso es todo lo que necesitarás. Algunas características notables que la serie Security Key **no** tiene incluyen:
 
 - [Yubico Authenticator](https://yubico.com/products/yubico-authenticator)
-- CCID Smart Card support (PIV-compatible)
+- Soporte de tarjeta inteligente CCID (compatible con PIV)
 - OpenPGP
 
-If you need any of those features, you should consider their higher-end [YubiKey](#yubikey) series instead.
+Si necesitas alguna de esas características, deberías considerar su serie [YubiKey](#yubikey) de gama superior en su lugar.
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-The firmware of Yubico's Security Keys is not updatable. If you want features in newer firmware versions, or if there is a vulnerability in the firmware version you are using, you would need to purchase a new key.
+El firmware de las Security Keys de Yubico no es actualizable. Si quieres características en versiones de firmware más recientes, o si hay una vulnerabilidad en la versión de firmware que estás usando, tendrías que comprar una clave nueva.
 
 </div>
 
@@ -68,26 +68,26 @@ The firmware of Yubico's Security Keys is not updatable. If you want features in
   ![YubiKeys](assets/images/security-keys/yubikey.png){ width="400" }
 </figure>
 
-The **YubiKey** series from Yubico are among the most popular security keys with FIDO Level 2 Certification[^1]. The **YubiKey 5 Series** has a wide range of features such as FIDO2/WebAuthn and FIDO U2F, [TOTP and HOTP](https://developers.yubico.com/OATH) authentication, [Personal Identity Verification (PIV)](https://developers.yubico.com/PIV), and [OpenPGP](https://developers.yubico.com/PGP).
+La serie **YubiKey** de Yubico está entre las claves de seguridad más populares con Certificación FIDO Nivel 2[^1]. La **Serie YubiKey 5** tiene una amplia gama de características como FIDO2/WebAuthn y FIDO U2F, autenticación [TOTP y HOTP](https://developers.yubico.com/OATH), [Personal Identity Verification (PIV)](https://developers.yubico.com/PIV) y [OpenPGP](https://developers.yubico.com/PGP).
 
-[:octicons-home-16: Homepage](https://yubico.com/products/yubikey-5-overview){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://yubico.com/support/terms-conditions/privacy-notice){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://docs.yubico.com){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://yubico.com/products/yubikey-5-overview){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://yubico.com/support/terms-conditions/privacy-notice){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://docs.yubico.com){ .card-link title="Documentación" }
 
 </details>
 
 </div>
 
-The [comparison table](https://yubico.com/store/compare) shows how the YubiKeys compare to each other and to Yubico's [Security Key](#yubico-security-key) series in terms of features and other specifications. One of the benefits of the YubiKey series is that one key can do almost everything you could expect from a hardware security key. We encourage you to take their [quiz](https://yubico.com/quiz) before purchasing in order to make sure you choose the right security key.
+La [tabla comparativa](https://yubico.com/store/compare) muestra cómo se comparan las YubiKeys entre sí y con la serie [Security Key](#yubico-security-key) de Yubico en términos de características y otras especificaciones. Una de las ventajas de la serie YubiKey es que una sola clave puede hacer casi todo lo que podrías esperar de una clave de seguridad hardware. Te animamos a hacer su [cuestionario](https://yubico.com/quiz) antes de comprar para asegurarte de que eliges la clave de seguridad adecuada.
 
-YubiKeys can be programmed using the [YubiKey Manager](https://yubico.com/support/download/yubikey-manager) or [YubiKey Personalization Tools](https://yubico.com/support/download/yubikey-personalization-tools). For managing TOTP codes, you can use the [Yubico Authenticator](https://yubico.com/products/yubico-authenticator). All of Yubico's clients are open source.
+Las YubiKeys se pueden programar usando el [YubiKey Manager](https://yubico.com/support/download/yubikey-manager) o las [YubiKey Personalization Tools](https://yubico.com/support/download/yubikey-personalization-tools). Para gestionar códigos TOTP, puedes usar el [Yubico Authenticator](https://yubico.com/products/yubico-authenticator). Todos los clientes de Yubico son de código abierto.
 
-For models which [support HOTP and TOTP](https://support.yubico.com/hc/articles/360013790319-How-many-accounts-can-I-register-my-YubiKey-with), the secrets are stored encrypted on the key and never exposed to the devices they are plugged into. Once a seed (shared secret) is given to the Yubico Authenticator, it will only give out the six-digit codes, but never the seed. This security model helps limit what an attacker can do if they compromise one of the devices running the Yubico Authenticator and make the YubiKey resistant to a physical attacker.
+Para los modelos que [admiten HOTP y TOTP](https://support.yubico.com/hc/articles/360013790319-How-many-accounts-can-I-register-my-YubiKey-with), los secretos se almacenan cifrados en la clave y nunca se exponen a los dispositivos a los que se conectan. Una vez que se proporciona una semilla (secreto compartido) al Yubico Authenticator, solo dará los códigos de seis dígitos, pero nunca la semilla. Este modelo de seguridad ayuda a limitar lo que un atacante puede hacer si compromete uno de los dispositivos que ejecutan el Yubico Authenticator y hace que la YubiKey sea resistente a un atacante físico.
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-The firmware of YubiKey is not updatable. If you want features in newer firmware versions, or if there is a vulnerability in the firmware version you are using, you would need to purchase a new key.
+El firmware de YubiKey no es actualizable. Si quieres características en versiones de firmware más recientes, o si hay una vulnerabilidad en la versión de firmware que estás usando, tendrías que comprar una clave nueva.
 
 </div>
 
@@ -99,45 +99,45 @@ The firmware of YubiKey is not updatable. If you want features in newer firmware
   ![Nitrokey](assets/images/security-keys/nitrokey.jpg){ width="300" }
 </figure>
 
-**Nitrokey** has a cost-effective security key capable of FIDO2/WebAuthn and FIDO U2F called the **Nitrokey Passkey**. For support for features such as PIV, OpenPGP, and TOTP and HOTP authentication, you need to purchase one of their other keys like the **Nitrokey 3**. Currently, only the **Nitrokey 3A Mini** has [FIDO Level 1 Certification](https://nitrokey.com/news/2024/nitrokey-3a-mini-receives-official-fido2-certification).
+**Nitrokey** tiene una clave de seguridad rentable capaz de FIDO2/WebAuthn y FIDO U2F llamada **Nitrokey Passkey**. Para soporte de características como PIV, OpenPGP y autenticación TOTP y HOTP, necesitas comprar una de sus otras claves como la **Nitrokey 3**. Actualmente, solo la **Nitrokey 3A Mini** tiene [Certificación FIDO Nivel 1](https://nitrokey.com/news/2024/nitrokey-3a-mini-receives-official-fido2-certification).
 
-[:octicons-home-16: Homepage](https://nitrokey.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://nitrokey.com/data-privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://docs.nitrokey.com){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://nitrokey.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://nitrokey.com/data-privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://docs.nitrokey.com){ .card-link title="Documentación" }
 
 </details>
 
 </div>
 
-The [comparison table](https://nitrokey.com/products/nitrokeys#:~:text=The%20Nitrokey%20Family) shows how the different Nitrokey models compare to each other in terms of features and other specifications. Refer to Nitrokey's [documentation](https://docs.nitrokey.com/nitrokeys/features) for more details about the features available on your Nitrokey.
+La [tabla comparativa](https://nitrokey.com/products/nitrokeys#:~:text=The%20Nitrokey%20Family) muestra cómo se comparan los diferentes modelos de Nitrokey entre sí en términos de características y otras especificaciones. Consulta la [documentación](https://docs.nitrokey.com/nitrokeys/features) de Nitrokey para más detalles sobre las características disponibles en tu Nitrokey.
 
-Nitrokey models can be configured using the [Nitrokey app](https://nitrokey.com/download).
+Los modelos de Nitrokey se pueden configurar usando la [Nitrokey app](https://nitrokey.com/download).
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-Starting with Nitrokey 3, HOTP and TOTP secrets are additionally encrypted at rest. Older Nitrokey devices like Nitrokey Pro 2 and Nitrokey Storage 2 did not encrypt OTP secrets at rest, which makes the OTP secrets on these devices potentially vulnerable to physical attacks.
+A partir de Nitrokey 3, los secretos HOTP y TOTP se cifran adicionalmente en reposo. Los dispositivos Nitrokey más antiguos como Nitrokey Pro 2 y Nitrokey Storage 2 no cifran los secretos OTP en reposo, lo que hace que los secretos OTP en estos dispositivos sean potencialmente vulnerables a ataques físicos.
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-### Minimum Requirements
+### Requisitos mínimos
 
-- Must use high-quality, tamper-resistant hardware security modules.
-- Must support the latest FIDO2 specification.
-- Must not allow private key extraction.
-- Devices which cost over $35 must support handling OpenPGP and S/MIME.
+- Debe usar módulos de seguridad hardware de alta calidad y resistentes a manipulaciones.
+- Debe admitir la especificación FIDO2 más reciente.
+- No debe permitir la extracción de claves privadas.
+- Los dispositivos que cuesten más de 35 $ deben admitir el manejo de OpenPGP y S/MIME.
 
-### Best-Case
+### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto en esta categoría. Nuestras recomendaciones pueden no incluir toda o parte de esta funcionalidad, pero las que sí la incluyen pueden clasificarse más arriba que otras en esta página.
 
-- Should be available in USB-C form factor.
-- Should be available with NFC.
-- Should support TOTP secret storage.
-- Should support secure firmware updates.
+- Debería estar disponible en formato USB-C.
+- Debería estar disponible con NFC.
+- Debería admitir el almacenamiento de secretos TOTP.
+- Debería admitir actualizaciones de firmware seguras.
 
-[^1]: Some governments or other organizations may require a key with Level 2 certification, but most people do not have to worry about this distinction.
+[^1]: Algunos gobiernos u otras organizaciones pueden requerir una clave con certificación de Nivel 2, pero la mayoría de la gente no tiene que preocuparse por esta distinción.

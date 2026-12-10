@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/vpn-overview.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "How Do VPNs Protect Your Privacy? Our VPN Overview - Privacy Guides"
-title: VPN Overview
+meta_titulo: "¿Cómo protegen tu privacidad las VPN? Nuestra visión general de las VPN"
+titulo: "Visión general de las VPN"
 icon: material/vpn
-description: Virtual Private Networks shift risk away from your ISP to a third-party you trust. You should keep these things in mind.
+descripcion: Las Redes Privadas Virtuales desplazan el riesgo de tu ISP a un tercero en el que confías. Debes tener en cuenta estas cosas.
 ---
 
 <!--
@@ -18,117 +19,117 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Virtual Private Networks are a way of extending the end of your network to exit somewhere else in the world.
+Las Redes Privadas Virtuales (VPN) son una forma de extender el final de tu red para que salga en algún otro lugar del mundo.
 
-[:material-movie-open-play-outline: Video: Do you need a VPN?](https://www.privacyguides.org/videos/2024/12/12/do-you-need-a-vpn){ .md-button }
+[:material-movie-open-play-outline: Vídeo: ¿Necesitas una VPN?](https://www.privacyguides.org/videos/2024/12/12/do-you-need-a-vpn){ .md-button }
 
-Normally, an ISP can see the flow of internet traffic entering and exiting your network termination device (i.e. modem). Encryption protocols such as HTTPS are commonly used on the internet, so they may not be able to see exactly what you're posting or reading, but they can get an idea of the [domains you request](../advanced/dns-overview.md#encrypted-dns-limitations).
+Normalmente, un ISP puede ver el flujo de tráfico de internet que entra y sale de tu dispositivo de terminación de red (es decir, el módem). Los protocolos de cifrado como HTTPS se usan comúnmente en internet, por lo que puede que no puedan ver exactamente qué estás publicando o leyendo, pero pueden hacerse una idea de los [dominios que solicitas](../advanced/dns-overview.md#limitaciones-del-dns-cifrado).
 
-Using a VPN hides even this information from your ISP, by shifting the trust you place in your network to a server somewhere else in the world. As a result, the ISP then only sees that you are connected to a VPN and nothing about the activity that you're passing through it.
+Usar una VPN oculta incluso esta información a tu ISP, desplazando la confianza que depositas en tu red a un servidor en algún otro lugar del mundo. Como resultado, el ISP entonces solo ve que estás conectado a una VPN y nada sobre la actividad que estás pasando a través de ella.
 
 <div class="admonition note" markdown>
-<p class="admonition-title">Note</p>
+<p class="admonition-title">Nota</p>
 
-When we refer to "Virtual Private Networks" on this website, we are usually referring to **commercial** [VPN providers](../vpn.md), who you pay a monthly fee to in exchange for routing your internet traffic securely through their public servers. There are many other forms of VPN, such as ones you host yourself or ones operated by workplaces which allow you to securely connect to internal/employee network resources, however, these VPNs are usually designed for accessing remote networks securely, rather than protecting the privacy of your internet connection.
+Cuando nos referimos a «Redes Privadas Virtuales» en este sitio web, normalmente nos referimos a **proveedores comerciales** de [VPN](../vpn.md), a los que pagas una cuota mensual a cambio de enrutar tu tráfico de internet de forma segura a través de sus servidores públicos. Hay muchas otras formas de VPN, como las que alojas tú mismo o las operadas por lugares de trabajo que te permiten conectarte de forma segura a recursos de red internos/de empleados; sin embargo, estas VPN suelen estar diseñadas para acceder de forma segura a redes remotas, más que para proteger la privacidad de tu conexión a internet.
 
 </div>
 
-## How does a VPN work?
+## ¿Cómo funciona una VPN?
 
-VPNs encrypt your traffic between your device and a server owned by your VPN provider. From the perspective of anyone between you and the VPN server, it looks like you're connecting to the VPN server. From the perspective of anyone between the VPN server and your destination site, all they can see is the VPN server connecting to the website.
+Las VPN cifran tu tráfico entre tu dispositivo y un servidor propiedad de tu proveedor de VPN. Desde la perspectiva de cualquiera entre tú y el servidor VPN, parece que te estás conectando al servidor VPN. Desde la perspectiva de cualquiera entre el servidor VPN y tu sitio de destino, todo lo que pueden ver es al servidor VPN conectándose al sitio web.
 
 ``` mermaid
 flowchart LR
- 763931["Your Device<div>(with VPN Client)</div>"] ===|"VPN Encryption"| 404512{"VPN Server"}
- 404512 -.-|"No VPN Encryption"| 593753(("The Internet<div>(Your Destination)</div>"))
- subgraph 763931["Your Device<div>(with VPN Client)</div>"]
+  763931["Tu dispositivo<div>(con cliente VPN)</div>"] ===|"Cifrado VPN"| 404512{"Servidor VPN"}
+ 404512 -.-|"Sin cifrado VPN"| 593753(("Internet<div>(Tu destino)</div>"))
+ subgraph 763931["Tu dispositivo<div>(con cliente VPN)</div>"]
  end
 ```
 
-Note that a VPN does not add any security or encryption to your traffic between the VPN server and your destination on the internet. To access a website securely you **must** still ensure HTTPS is in use regardless of whether you use a VPN.
+Ten en cuenta que una VPN no añade ninguna seguridad ni cifrado a tu tráfico entre el servidor VPN y tu destino en internet. Para acceder a un sitio web de forma segura, **debes** seguir asegurándote de que se utiliza HTTPS, independientemente de si usas una VPN.
 
-## Should I use a VPN?
+## ¿Debería usar una VPN?
 
-**Yes**, almost certainly. The advantages of a VPN include:
+**Sí**, casi con total seguridad. Las ventajas de una VPN incluyen:
 
-1. Hiding your traffic from **only** your Internet Service Provider.
-1. Hiding your IP from third-party websites and services, preventing IP based tracking.
-1. Allowing you to bypass geo-restrictions on certain content.
+1. Ocultar tu tráfico **únicamente** a tu Proveedor de Servicios de Internet.
+1. Ocultar tu IP a sitios web y servicios de terceros, evitando el rastreo basado en IP.
+1. Permitirte eludir las restricciones geográficas en ciertos contenidos.
 
-VPNs can provide *some* of the same benefits Tor provides, such as hiding your IP from the websites you visit and geographically shifting your network traffic, and good VPN providers will not cooperate with e.g. legal authorities from oppressive regimes, especially if you choose a VPN provider outside your own jurisdiction.
+Las VPN pueden proporcionar *algunos* de los mismos beneficios que proporciona Tor, como ocultar tu IP de los sitios web que visitas y desplazar geográficamente tu tráfico de red, y los buenos proveedores de VPN no cooperarán con, por ejemplo, autoridades legales de regímenes opresivos, especialmente si eliges un proveedor de VPN fuera de tu propia jurisdicción.
 
-VPNs cannot encrypt data outside the connection between your device and the VPN server. VPN providers can also see and modify your traffic the same way your ISP could, so there is still a level of trust you are placing in them. And there is no way to verify a VPN provider's "no logging" policies in any way.
+Las VPN no pueden cifrar los datos fuera de la conexión entre tu dispositivo y el servidor VPN. Los proveedores de VPN también pueden ver y modificar tu tráfico de la misma manera que podría hacerlo tu ISP, por lo que todavía hay un nivel de confianza que estás depositando en ellos. Y no hay forma de verificar las políticas de «no registro» de un proveedor de VPN de ninguna manera.
 
-## When isn't a VPN suitable?
+## ¿Cuándo no es adecuada una VPN?
 
-Using a VPN in cases where you're using your [real-life or well-known identity](common-misconceptions.md#complicated-is-better) online is unlikely to be useful. Doing so may trigger spam and fraud detection systems, such as if you were to log into your bank's website.
+Usar una VPN en casos en los que estás usando tu [identidad real o bien conocida](cap-04.md#complicado-es-mejor) en línea probablemente no sea útil. Hacerlo puede activar sistemas de detección de spam y fraude, como si fueras a iniciar sesión en el sitio web de tu banco.
 
-It's important to remember that a VPN will not provide you with absolute anonymity because the VPN provider itself will still have access to your real IP address, destination website information, and often a money trail that can be linked directly back to you. "No logging" policies are merely a promise; if you need complete safety from the network itself, consider using [Tor](../advanced/tor-overview.md) in addition to or instead of a VPN.
+Es importante recordar que una VPN no te proporcionará anonimato absoluto porque el propio proveedor de VPN seguirá teniendo acceso a tu dirección IP real, a la información del sitio web de destino y a menudo a un rastro de dinero que puede vincularse directamente contigo. Las políticas de «no registro» son meramente una promesa; si necesitas seguridad completa frente a la propia red, considera usar [Tor](../advanced/tor-overview.md) además de o en lugar de una VPN.
 
-You also should not trust a VPN to secure your connection to an unencrypted, HTTP destination. In order to keep what you actually do on the websites you visit private and secure, you must use HTTPS. This will keep your passwords, session tokens, and queries safe from the VPN provider and other potential adversaries in between the VPN server and your destination. You should enable HTTPS-only mode in your browser (if it's supported) to mitigate attacks which try to downgrade your connection from HTTPS to HTTP.
+Tampoco deberías confiar en una VPN para asegurar tu conexión a un destino HTTP no cifrado. Para mantener privado y seguro lo que realmente haces en los sitios web que visitas, debes usar HTTPS. Esto mantendrá tus contraseñas, tokens de sesión y consultas a salvo del proveedor de VPN y otros posibles adversarios entre el servidor VPN y tu destino. Deberías activar el modo solo HTTPS en tu navegador (si lo admite) para mitigar ataques que intentan degradar tu conexión de HTTPS a HTTP.
 
-## Should I use encrypted DNS with a VPN?
+## ¿Debería usar DNS cifrado con una VPN?
 
-Unless your VPN provider hosts the encrypted DNS servers themselves, **probably not**. Using DOH/DOT (or any other form of encrypted DNS) with third-party servers will simply add more entities to trust. Your VPN provider can still see which websites you visit based on the IP addresses and other methods. All this being said, there may be some advantages to enabling encrypted DNS in order to enable other security features in your browser, such as ECH. Browser technologies which are reliant on in-browser encrypted DNS are relatively new and not yet widespread, so whether they are relevant to you in particular is an exercise we will leave to you to research independently.
+A menos que tu proveedor de VPN aloje los propios servidores DNS cifrados, **probablemente no**. Usar DOH/DOT (o cualquier otra forma de DNS cifrado) con servidores de terceros simplemente añadirá más entidades en las que confiar. Tu proveedor de VPN todavía puede ver qué sitios web visitas basándose en las direcciones IP y otros métodos. Dicho todo esto, puede haber algunas ventajas al activar el DNS cifrado para habilitar otras funciones de seguridad en tu navegador, como ECH. Las tecnologías de navegador que dependen del DNS cifrado en el navegador son relativamente nuevas y aún no están muy extendidas, por lo que si te son relevantes en particular es un ejercicio que dejamos para que investigues de forma independiente.
 
-Another common reason encrypted DNS is recommended is that it prevents DNS manipulation attacks. However, your browser should already be checking for [TLS certificates](https://en.wikipedia.org/wiki/Transport_Layer_Security#Digital_certificates) with **HTTPS** and warn you about it. If you are not using **HTTPS**, then an adversary can still just modify anything other than your DNS queries and the end result will be little different.
+Otra razón común por la que se recomienda el DNS cifrado es que previene ataques de manipulación de DNS. Sin embargo, tu navegador ya debería estar comprobando los [certificados TLS](https://es.wikipedia.org/wiki/Transport_Layer_Security#Certificados_digitales) con **HTTPS** y advertirte sobre ello. Si no estás usando **HTTPS**, entonces un adversario puede seguir modificando cualquier cosa aparte de tus consultas DNS y el resultado final será poco diferente.
 
-## Should I use Tor *and* a VPN?
+## ¿Debería usar Tor *y* una VPN?
 
-Maybe, Tor is not necessarily suitable for everybody in the first place. Consider your [threat model](threat-modeling.md), because if your adversary is not capable of extracting information from your VPN provider, using a VPN alone may provide enough protection.
+Quizás. Tor no es necesariamente adecuado para todo el mundo en primer lugar. Considera tu [modelo de amenazas](cap-02.md), porque si tu adversario no es capaz de extraer información de tu proveedor de VPN, usar solo una VPN puede proporcionar suficiente protección.
 
-If you do use Tor then you are *probably* best off connecting to the Tor network via a commercial VPN provider. However, this is a complex subject which we've written more about on our [Tor overview](../advanced/tor-overview.md) page.
+Si usas Tor, entonces *probablemente* estés mejor conectándote a la red Tor a través de un proveedor comercial de VPN. Sin embargo, este es un tema complejo sobre el que hemos escrito más en nuestra página de [visión general de Tor](../advanced/tor-overview.md).
 
-## Should I access Tor through VPN providers that provide "Tor nodes"?
+## ¿Debería acceder a Tor a través de proveedores de VPN que ofrecen «nodos Tor»?
 
-You should not use that feature: The primary advantage of using Tor is that you do not trust your VPN provider, which is negated when you use Tor nodes hosted by your VPN instead of connecting directly to Tor from your computer.
+No deberías usar esa función: la ventaja principal de usar Tor es que no confías en tu proveedor de VPN, lo cual se niega cuando usas nodos Tor alojados por tu VPN en lugar de conectarte directamente a Tor desde tu ordenador.
 
-Currently, Tor only supports the TCP protocol. UDP (used by [WebRTC](https://en.wikipedia.org/wiki/WebRTC), [HTTP3/QUIC](https://en.wikipedia.org/wiki/HTTP/3), and other protocols), [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol), and other packets will be dropped. To compensate for this, VPN providers typically will route all non-TCP packets through their VPN server (your first hop). This is the case with [ProtonVPN](https://protonvpn.com/support/tor-vpn). Additionally, when using this Tor over VPN setup, you do not have control over other important Tor features such as [Isolated Destination Address](https://whonix.org/wiki/Stream_Isolation) (using a different Tor circuit for every domain you visit).
+Actualmente, Tor solo admite el protocolo TCP. UDP (usado por [WebRTC](https://es.wikipedia.org/wiki/WebRTC), [HTTP3/QUIC](https://es.wikipedia.org/wiki/HTTP/3) y otros protocolos), [ICMP](https://es.wikipedia.org/wiki/Protocolo_de_control_de_mensajes_de_Internet) y otros paquetes serán descartados. Para compensar esto, los proveedores de VPN típicamente enrutarán todos los paquetes no-TCP a través de su servidor VPN (tu primer salto). Este es el caso de [ProtonVPN](https://protonvpn.com/support/tor-vpn). Además, al usar esta configuración de Tor sobre VPN, no tienes control sobre otras funciones importantes de Tor como [Isolated Destination Address](https://whonix.org/wiki/Stream_Isolation) (usar un circuito Tor diferente para cada dominio que visitas).
 
-The feature should be viewed as a *convenient* way to access hidden services on Tor, not to stay anonymous. For proper anonymity, use the actual [Tor Browser](../tor.md).
+La función debería verse como una forma *cómoda* de acceder a servicios ocultos en Tor, no para mantener el anonimato. Para un anonimato adecuado, usa el [Navegador Tor](../tor.md) real.
 
-## Commercial VPN Ownership
+## Propiedad comercial de las VPN
 
-Most VPN services are owned by the same [few companies](https://vpnpro.com/blog/hidden-vpn-owners-unveiled-97-vpns-23-companies). These shady companies run lots of smaller VPN services to create the illusion that you have more choice than you actually do and to maximize profit. Typically, these providers that feed into their shell company have terrible privacy policies and shouldn't be trusted with your internet traffic. You should be very strict about which provider you decide to use.
+La mayoría de los servicios VPN son propiedad de las mismas [pocas empresas](https://vpnpro.com/blog/hidden-vpn-owners-unveiled-97-vpns-23-companies). Estas empresas dudosas gestionan muchos servicios VPN más pequeños para crear la ilusión de que tienes más opciones de las que realmente tienes y para maximizar beneficios. Típicamente, estos proveedores que alimentan a su empresa pantalla tienen políticas de privacidad terribles y no se les debería confiar tu tráfico de internet. Deberías ser muy estricto sobre qué proveedor decides usar.
 
-You should also be wary that many VPN review sites are merely advertising vehicles open to the highest bidder. ==Privacy Guides does not make money from recommending external products, and never uses affiliate programs.==
+También deberías desconfiar de que muchos sitios de reseñas de VPN son meramente vehículos publicitarios abiertos al mejor postor. ==Privacy Guides no gana dinero recomendando productos externos y nunca utiliza programas de afiliados.==
 
-[Our VPN Recommendations](../vpn.md){ .md-button }
+[Nuestras recomendaciones de VPN](cap-17-anexo.md){ .md-button }
 
-## Modern VPN Alternatives
+## Alternativas modernas a las VPN
 
-Recently, some attempts have been made by various organizations to address some issues which centralized VPNs have. These technologies are relatively new, but worth keeping an eye on as the field develops.
+Recientemente, algunas organizaciones han hecho intentos de abordar algunos problemas que tienen las VPN centralizadas. Estas tecnologías son relativamente nuevas, pero vale la pena seguirles la pista a medida que el campo se desarrolla.
 
-### Multi-Party Relays
+### Retransmisores multiparte
 
-Multi-Party Relays (MPRs) use multiple nodes owned by different parties, such that no individual party knows both who you are and what you're connecting to. This is the basic idea behind Tor, but now there are some paid services that try to emulate this model.
+Los Retransmisores Multiparte (MPR) usan múltiples nodos propiedad de diferentes partes, de modo que ninguna parte individual sabe tanto quién eres como a qué te estás conectando. Esta es la idea básica detrás de Tor, pero ahora hay algunos servicios de pago que intentan emular este modelo.
 
-MPRs seek to solve a problem inherent to VPNs: the fact that you must trust them completely. They accomplish this goal by segmenting the responsibilities between two or more different companies.
+Los MPR buscan resolver un problema inherente a las VPN: el hecho de que debes confiar en ellas completamente. Logran este objetivo segmentando las responsabilidades entre dos o más empresas diferentes.
 
-One example of a commercially available MPR is Apple's iCloud+ Private Relay, which routes your traffic through two servers:
+Un ejemplo de un MPR disponible comercialmente es iCloud+ Private Relay de Apple, que enruta tu tráfico a través de dos servidores:
 
-1. Firstly, a server operated by Apple.
+1. En primer lugar, un servidor operado por Apple.
 
-   This server is able to see your device's IP when you connect to it, and has knowledge of your payment information and Apple ID tied to your iCloud subscription. However, it is unable to see what website you are connecting to.
+   Este servidor puede ver la IP de tu dispositivo cuando te conectas a él, y tiene conocimiento de tu información de pago y tu Apple ID vinculada a tu suscripción de iCloud. Sin embargo, no puede ver a qué sitio web te estás conectando.
 
-2. Secondly, a server operated by a partner CDN, such as Cloudflare or Fastly.
+2. En segundo lugar, un servidor operado por una CDN asociada, como Cloudflare o Fastly.
 
-   This server actually makes the connection to your destination website, but has no knowledge of your device. The only IP address it knows about is Apple's server's.
+   Este servidor realmente realiza la conexión a tu sitio web de destino, pero no tiene conocimiento de tu dispositivo. La única dirección IP que conoce es la del servidor de Apple.
 
-Other MPRs run by different companies operate in a very similar manner. This protection by segmentation only exists if you trust the two companies to not collude with each other to deanonymize you.
+Otros MPR gestionados por diferentes empresas operan de manera muy similar. Esta protección por segmentación solo existe si confías en que las dos empresas no coludan entre sí para desanonimizarte.
 
-### Decentralized VPNs
+### VPN descentralizadas
 
-Another attempt at solving the issues with centralized VPN services are dVPNs. These are based on blockchain technology and claim to eliminate trust in a single party by distributing the nodes across lots of different people. However, many times a dVPN will default to a single node, meaning you need to trust that node completely, just like a traditional VPN. Unlike a traditional VPN, this one node that can see all your traffic is a random person instead of your VPN provider that can be audited and has legal responsibilities to uphold their privacy policy. Multi-hop is needed to solve this, but that comes with a stability and performance cost.
+Otro intento de resolver los problemas con los servicios VPN centralizados son las dVPN. Estas se basan en tecnología blockchain y afirman eliminar la confianza en una sola parte distribuyendo los nodos entre muchas personas diferentes. Sin embargo, muchas veces una dVPN utilizará por defecto un único nodo, lo que significa que necesitas confiar en ese nodo completamente, igual que en una VPN tradicional. A diferencia de una VPN tradicional, este nodo único que puede ver todo tu tráfico es una persona aleatoria en lugar de tu proveedor de VPN que puede ser auditado y tiene responsabilidades legales de cumplir su política de privacidad. Se necesita multi-salto para resolver esto, pero eso conlleva un coste de estabilidad y rendimiento.
 
-Another consideration is legal liability. The exit node will need to deal with legal problems from misuse of the network, an issue that the Tor network has contended with for its entire existence. This discourages regular people from running nodes and makes it more attractive for a malicious actor with lots of resources to host one. This is a big problem if the service is single-node, as the potentially malicious exit node can see who you are and what you're connecting to.
+Otra consideración es la responsabilidad legal. El nodo de salida tendrá que hacer frente a problemas legales derivados del mal uso de la red, un problema con el que la red Tor ha lidiado durante toda su existencia. Esto desanima a la gente normal de ejecutar nodos y hace que sea más atractivo para un actor malicioso con muchos recursos alojar uno. Este es un gran problema si el servicio es de un solo nodo, ya que el nodo de salida potencialmente malicioso puede ver quién eres y a qué te estás conectando.
 
-Many dVPNs are used to push a cryptocurrency rather than to make the best service. They also tend to be smaller networks with fewer nodes, making them more vulnerable to [Sybil attacks](https://en.wikipedia.org/wiki/Sybil_attack).
+Muchas dVPN se usan para impulsar una criptomoneda en lugar de para hacer el mejor servicio. También tienden a ser redes más pequeñas con menos nodos, haciéndolas más vulnerables a [ataques Sybil](https://es.wikipedia.org/wiki/Ataque_Sybil).
 
-## Related VPN Information
+## Información relacionada sobre VPN
 
-- [The Trouble with VPN and Privacy Review Sites](https://blog.privacyguides.org/2019/11/20/the-trouble-with-vpn-and-privacy-review-sites)
-- [Free VPN App Investigation](https://top10vpn.com/research/free-vpn-investigations/ownership)
-- [Hidden VPN owners unveiled: 101 VPN products run by just 23 companies](https://vpnpro.com/blog/hidden-vpn-owners-unveiled-97-vpns-23-companies)
-- [This Chinese company is secretly behind 24 popular apps seeking dangerous permissions](https://vpnpro.com/blog/chinese-company-secretly-behind-popular-apps-seeking-dangerous-permissions)
-- [VPN - a Very Precarious Narrative](https://overengineer.dev/blog/2019/04/08/very-precarious-narrative.html) by Dennis Schubert
+- [El problema de las VPN y los sitios de reseñas de privacidad](https://blog.privacyguides.org/2019/11/20/the-trouble-with-vpn-and-privacy-review-sites)
+- [Investigación sobre aplicaciones VPN gratuitas](https://top10vpn.com/research/free-vpn-investigations/ownership)
+- [Propietarios ocultos de VPN desvelados: 101 productos VPN gestionados por solo 23 empresas](https://vpnpro.com/blog/hidden-vpn-owners-unveiled-97-vpns-23-companies)
+- [Esta empresa china está secretamente detrás de 24 aplicaciones populares que solicitan permisos peligrosos](https://vpnpro.com/blog/chinese-company-secretly-behind-popular-apps-seeking-dangerous-permissions)
+- [VPN: una narrativa muy precaria](https://overengineer.dev/blog/2019/04/08/very-precarious-narrative.html) de Dennis Schubert

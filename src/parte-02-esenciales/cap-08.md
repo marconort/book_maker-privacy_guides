@@ -1,129 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/passwords.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "The Best Password Managers to Protect Your Privacy and Security - Privacy Guides"
-title: Password Managers
+meta_titulo: "Los mejores gestores de contraseñas para proteger tu privacidad y seguridad"
+titulo: "Gestores de contraseñas"
 icon: material/form-textbox-password
-description: Password managers allow you to securely store and manage passwords and other credentials.
-cover: passwords.webp
-schema:
-  -
-    "@context": http://schema.org
-    "@type": WebPage
-    name: Password Manager Recommendations
-    url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: Bitwarden
-    image: /assets/images/password-management/bitwarden.svg
-    url: https://bitwarden.com
-    sameAs: https://en.wikipedia.org/wiki/Bitwarden
-    applicationCategory: Password Manager
-    operatingSystem:
-      - Windows
-      - macOS
-      - Linux
-      - Android
-      - iOS
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: 1Password
-    image: /assets/images/password-management/1password.svg
-    url: https://1password.com
-    sameAs: https://en.wikipedia.org/wiki/1Password
-    applicationCategory: Password Manager
-    operatingSystem:
-      - Windows
-      - macOS
-      - Linux
-      - Android
-      - iOS
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: Proton Pass
-    image: /assets/images/password-management/protonpass.svg
-    url: https://proton.me/pass
-    applicationCategory: Password Manager
-    operatingSystem:
-      - Android
-      - iOS
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: Psono
-    image: /assets/images/password-management/psono.svg
-    url: https://psono.com
-    applicationCategory: Password Manager
-    operatingSystem:
-      - Android
-      - iOS
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: KeePassXC
-    image: /assets/images/password-management/keepassxc.svg
-    url: https://keepassxc.org
-    sameAs: https://en.wikipedia.org/wiki/KeePassXC
-    applicationCategory: Password Manager
-    operatingSystem:
-      - Windows
-      - macOS
-      - Linux
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: KeePassDX
-    image: /assets/images/password-management/keepassdx.svg
-    url: https://keepassdx.com
-    applicationCategory: Password Manager
-    operatingSystem: Android
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: Gopass
-    image: /assets/images/password-management/gopass.svg
-    url: https://gopass.pw
-    applicationCategory: Password Manager
-    operatingSystem:
-      - Windows
-      - macOS
-      - Linux
-      - FreeBSD
-    subjectOf:
-      "@context": http://schema.org
-      "@type": WebPage
-      url: "./"
+descripcion: Los gestores de contraseñas te permiten almacenar y gestionar de forma segura contraseñas y otras credenciales.
 ---
 
 <!--
@@ -133,44 +19,44 @@ SPDX-FileCopyrightText: 2019-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
 
-**Password managers** allow you to securely store and manage passwords and other credentials with the use of a master password.
+Los **gestores de contraseñas** te permiten almacenar y gestionar de forma segura contraseñas y otras credenciales mediante el uso de una contraseña maestra.
 
-[Introduction to Passwords :material-arrow-right-drop-circle:](basics/passwords-overview.md)
+[Introducción a las contraseñas :material-arrow-right-drop-circle:](cap-07.md)
 
 <div class="admonition info" markdown>
-<p class="admonition-title">Info</p>
+<p class="admonition-title">Información</p>
 
-Built-in password managers in software like browsers and operating systems are sometimes not as good as dedicated password manager software. The advantage of a built-in password manager is good integration with the software, but it can often be very simple and lack privacy and security features that standalone offerings have.
+Los gestores de contraseñas incorporados en software como navegadores y sistemas operativos a veces no son tan buenos como el software dedicado de gestión de contraseñas. La ventaja de un gestor de contraseñas incorporado es una buena integración con el software, pero a menudo puede ser muy simple y carecer de funciones de privacidad y seguridad que las ofertas independientes tienen.
 
-For example, the password manager in Microsoft Edge doesn't offer end-to-end encryption at all. Google's password manager has [optional](https://support.google.com/accounts/answer/11350823) E2EE, and [Apple's](https://support.apple.com/HT202303) offers E2EE by default.
+Por ejemplo, el gestor de contraseñas en Microsoft Edge no ofrece cifrado de extremo a extremo en absoluto. El gestor de contraseñas de Google tiene E2EE [opcional](https://support.google.com/accounts/answer/11350823), y el de [Apple](https://support.apple.com/HT202303) ofrece E2EE por defecto.
 
 </div>
 
-## Cloud-based
+## Basados en la nube
 
-These password managers sync your passwords to a cloud server for easy accessibility from all your devices and safety against device loss.
+Estos gestores de contraseñas sincronizan tus contraseñas a un servidor en la nube para facilitar su accesibilidad desde todos tus dispositivos y protegerlas contra la pérdida del dispositivo.
 
 ### Bitwarden
 
 <div class="admonition recommendation" markdown>
 
-![Bitwarden logo](assets/images/password-management/bitwarden.svg){ align=right }
+![Logo de Bitwarden](assets/images/password-management/bitwarden.svg){ align=right }
 
-**Bitwarden** is a free and open-source password and passkey manager. It aims to solve password management problems for individuals, teams, and business organizations. Bitwarden is among the best and safest solutions to store all of your logins and passwords while conveniently keeping them synced between all of your devices.
+**Bitwarden** es un gestor de contraseñas y claves de paso (passkeys) gratuito y de código abierto. Su objetivo es resolver los problemas de gestión de contraseñas para individuos, equipos y organizaciones empresariales. Bitwarden está entre las mejores y más seguras soluciones para almacenar todos tus inicios de sesión y contraseñas mientras los mantiene convenientemente sincronizados entre todos tus dispositivos.
 
-[:octicons-home-16: Homepage](https://bitwarden.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://bitwarden.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://bitwarden.com/help){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/bitwarden){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://bitwarden.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://bitwarden.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://bitwarden.com/help){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/bitwarden){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1137397744)
@@ -188,27 +74,27 @@ These password managers sync your passwords to a cloud server for easy accessibi
 
 </div>
 
-Bitwarden uses [PBKDF2](https://bitwarden.com/help/kdf-algorithms/#pbkdf2) as its key derivation function (KDF) algorithm by default. It also offers [Argon2](https://bitwarden.com/help/kdf-algorithms/#argon2id), which is more secure, as an alternative. You can change your account's KDF algorithm in the web vault:
+Bitwarden usa [PBKDF2](https://bitwarden.com/help/kdf-algorithms/#pbkdf2) como su algoritmo de función de derivación de claves (KDF) por defecto. También ofrece [Argon2](https://bitwarden.com/help/kdf-algorithms/#argon2id), que es más seguro, como alternativa. Puedes cambiar el algoritmo KDF de tu cuenta en la bóveda web:
 
-- [x] Select **Settings → Security → Keys → KDF algorithm → Argon2id**
+- [x] Selecciona **Configuración → Seguridad → Claves → Algoritmo KDF → Argon2id**
 
-Bitwarden's server-side code is [open source](https://github.com/bitwarden/server), so if you don't want to use the Bitwarden cloud, you can easily host your own Bitwarden sync server.
+El código del lado del servidor de Bitwarden es [de código abierto](https://github.com/bitwarden/server), por lo que si no quieres usar la nube de Bitwarden, puedes alojar fácilmente tu propio servidor de sincronización de Bitwarden.
 
 ### Proton Pass
 
 <div class="admonition recommendation" markdown>
 
-![Proton Pass logo](assets/images/password-management/protonpass.svg){ align=right }
+![Logo de Proton Pass](assets/images/password-management/protonpass.svg){ align=right }
 
-**Proton Pass** is an open-source, end-to-end encrypted password manager developed by Proton, the team behind [Proton Mail](email.md#proton-mail). It securely stores your login credentials, generates unique email aliases, and supports and stores passkeys.
+**Proton Pass** es un gestor de contraseñas de código abierto y cifrado de extremo a extremo desarrollado por Proton, el equipo detrás de [Proton Mail](cap-14.md#proton-mail). Almacena de forma segura tus credenciales de inicio de sesión, genera alias de correo electrónico únicos, y admite y almacena claves de paso (passkeys).
 
-[:octicons-home-16: Homepage](https://proton.me/pass){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://proton.me/pass/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://proton.me/support/pass){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/protonpass){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://proton.me/pass){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://proton.me/pass/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://proton.me/support/pass){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/protonpass){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=proton.android.pass)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id6443490629)
@@ -222,30 +108,30 @@ Bitwarden's server-side code is [open source](https://github.com/bitwarden/serve
 
 </div>
 
-With the acquisition of SimpleLogin in April 2022, Proton has offered a "hide-my-email" feature that lets you create 10 aliases (free plan) or unlimited aliases (paid plans).
+Con la adquisición de SimpleLogin en abril de 2022, Proton ha ofrecido una función de «ocultar mi correo» que te permite crear 10 alias (plan gratuito) o alias ilimitados (planes de pago).
 
-The Proton Pass mobile apps and browser extension underwent an audit performed by Cure53 throughout May and June 2023. The security analysis company concluded:
+Las aplicaciones móviles y la extensión de navegador de Proton Pass fueron sometidas a una auditoría realizada por Cure53 durante mayo y junio de 2023. La empresa de análisis de seguridad concluyó:
 
-> Proton Pass apps and components leave a rather positive impression in terms of security.
+> Las aplicaciones y componentes de Proton Pass dejan una impresión bastante positiva en términos de seguridad.
 
-All issues were addressed and fixed shortly after the [report](https://res.cloudinary.com/dbulfrlrz/images/v1707561557/wp-pme/Cure53-proton-pass-20230717/Cure53-proton-pass-20230717.pdf).
+Todos los problemas fueron abordados y corregidos poco después del [informe](https://res.cloudinary.com/dbulfrlrz/images/v1707561557/wp-pme/Cure53-proton-pass-20230717/Cure53-proton-pass-20230717.pdf).
 
 ### 1Password
 
 <div class="admonition recommendation" markdown>
 
-![1Password logo](assets/images/password-management/1password.svg){ align=right }
+![Logo de 1Password](assets/images/password-management/1password.svg){ align=right }
 
-**1Password** is a password manager with a strong focus on security and ease-of-use that allows you to store passwords, passkeys, credit cards, software licenses, and any other sensitive information in a secure digital vault. Your vault is hosted on 1Password's servers for a [monthly fee](https://1password.com/sign-up).
+**1Password** es un gestor de contraseñas con un fuerte enfoque en la seguridad y la facilidad de uso que te permite almacenar contraseñas, claves de paso, tarjetas de crédito, licencias de software y cualquier otra información sensible en una bóveda digital segura. Tu bóveda está alojada en los servidores de 1Password por una [cuota mensual](https://1password.com/sign-up).
 
-1Password is [audited](https://support.1password.com/security-assessments) on a regular basis and provides exceptional customer support. 1Password is closed source; however, the security of the product is thoroughly documented in their [security white paper](https://1passwordstatic.com/files/security/1password-white-paper.pdf).
+1Password es [auditado](https://support.1password.com/security-assessments) de forma regular y proporciona un soporte al cliente excepcional. 1Password es de código cerrado; sin embargo, la seguridad del producto está documentada exhaustivamente en su [documento técnico de seguridad](https://1passwordstatic.com/files/security/1password-white-paper.pdf).
 
-[:octicons-home-16: Homepage](https://1password.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://1password.com/legal/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.1password.com){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://1password.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://1password.com/legal/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.1password.com){ .card-link title="Documentación" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.onepassword.android)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1511601750)
@@ -262,25 +148,25 @@ All issues were addressed and fixed shortly after the [report](https://res.cloud
 
 </div>
 
-Traditionally, 1Password has offered the best password manager user experience for people using macOS and iOS; however, it has now achieved feature parity across all platforms. 1Password's clients boast many features geared towards families and less technical people, such as an intuitive UI for ease-of-use and navigation, as well as advanced functionality. Notably, nearly every feature of 1Password is available within its native mobile or desktop clients.
+Tradicionalmente, 1Password ha ofrecido la mejor experiencia de usuario de gestor de contraseñas para personas que usan macOS e iOS; sin embargo, ahora ha alcanzado paridad de funciones en todas las plataformas. Los clientes de 1Password cuentan con muchas características orientadas a familias y personas menos técnicas, como una interfaz intuitiva para facilitar el uso y la navegación, así como funcionalidad avanzada. Cabe destacar que casi todas las funciones de 1Password están disponibles dentro de sus clientes nativos móviles o de escritorio.
 
-Your 1Password vault is secured with both your master password and a randomized 34-character security key to encrypt your data on their servers. This security key adds a layer of protection to your data because your data is secured with high entropy regardless of your master password. Many other password manager solutions are entirely reliant on the strength of your master password to secure your data.
+Tu bóveda de 1Password está asegurada tanto con tu contraseña maestra como con una clave de seguridad aleatoria de 34 caracteres para cifrar tus datos en sus servidores. Esta clave de seguridad añade una capa de protección a tus datos porque tus datos están asegurados con alta entropía independientemente de tu contraseña maestra. Muchas otras soluciones de gestores de contraseñas dependen entièrement de la fortaleza de tu contraseña maestra para asegurar tus datos.
 
 ### Psono
 
 <div class="admonition recommendation" markdown>
 
-![Psono logo](assets/images/password-management/psono.svg){ align=right }
+![Logo de Psono](assets/images/password-management/psono.svg){ align=right }
 
-**Psono** is a free and open-source password manager from Germany, with a focus on password management for teams. Psono supports secure sharing of passwords, files, bookmarks, and emails. All secrets are protected by a master password.
+**Psono** es un gestor de contraseñas gratuito y de código abierto de Alemania, con un enfoque en la gestión de contraseñas para equipos. Psono admite el uso compartido seguro de contraseñas, archivos, marcadores y correos electrónicos. Todos los secretos están protegidos por una contraseña maestra.
 
-[:octicons-home-16: Homepage](https://psono.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://psono.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://doc.psono.com){ .card-link title="Documentation" }
-[:octicons-code-16:](https://gitlab.com/psono){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://psono.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://psono.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://doc.psono.com){ .card-link title="Documentación" }
+[:octicons-code-16:](https://gitlab.com/psono){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.psono.psono)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1545581224)
@@ -292,49 +178,49 @@ Your 1Password vault is secured with both your master password and a randomized 
 
 </div>
 
-Psono provides extensive documentation for their product. The web-client for Psono can be self-hosted; alternatively, you can choose the full Community Edition or the Enterprise Edition with additional features.
+Psono proporciona documentación extensa para su producto. El cliente web de Psono se puede autoalojar; alternativamente, puedes elegir la Edición Community completa o la Edición Enterprise con características adicionales.
 
-In April 2024, Psono added [support for passkeys](https://psono.com/blog/psono-introduces-passkeys) for the browser extension only.
+En abril de 2024, Psono añadió [soporte para claves de paso (passkeys)](https://psono.com/blog/psono-introduces-passkeys) solo para la extensión de navegador.
 
-### Criteria
+### Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-#### Minimum Requirements
+#### Requisitos mínimos
 
-- Must utilize strong, standards-based/modern E2EE.
-- Must have thoroughly documented encryption and security practices.
-- Must have a published audit from a reputable, independent third party.
-- All non-essential telemetry must be optional.
-- Must not collect more PII than is necessary for billing purposes.
+- Debe utilizar E2EE robusta, basada en estándares/modernos.
+- Debe tener prácticas de cifrado y seguridad exhaustivamente documentadas.
+- Debe tener una auditoría publicada de una tercera parte reputada e independiente.
+- Toda la telemetría no esencial debe ser opcional.
+- No debe recopilar más información personal identificable (PII) de la necesaria para fines de facturación.
 
-#### Best-Case
+#### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto en esta categoría. Nuestras recomendaciones pueden no incluir toda o parte de esta funcionalidad, pero las que sí la incluyen pueden clasificarse más arriba que otras en esta página.
 
-- Telemetry should be opt-in (disabled by default) or not collected at all.
-- Should be open source and reasonably self-hostable.
+- La telemetría debería ser de aceptación (opt-in, desactivada por defecto) o no recopilarse en absoluto.
+- Debería ser de código abierto y razonablemente autoalojable.
 
-## Local Storage
+## Almacenamiento local
 
-These options allow you to manage an encrypted password database locally.
+Estas opciones te permiten gestionar una base de datos de contraseñas cifrada localmente.
 
 ### KeePassXC
 
 <div class="admonition recommendation" markdown>
 
-![KeePassXC logo](assets/images/password-management/keepassxc.svg){ align=right }
+![Logo de KeePassXC](assets/images/password-management/keepassxc.svg){ align=right }
 
-**KeePassXC** is a community fork of KeePassX, a native cross-platform port of KeePass Password Safe, with the goal of extending and improving it with new features and bug fixes to provide a feature-rich, cross-platform, and modern open-source password manager.
+**KeePassXC** es un fork comunitario de KeePassX, un port nativo multiplataforma de KeePass Password Safe, con el objetivo de extenderlo y mejorarlo con nuevas características y correcciones de errores para proporcionar un gestor de contraseñas de código abierto, multiplataforma, moderno y con abundantes funciones.
 
-[:octicons-home-16: Homepage](https://keepassxc.org){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://keepassxc.org/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://keepassxc.org/docs){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/keepassxreboot/keepassxc){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://keepassxc.org/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://keepassxc.org){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://keepassxc.org/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://keepassxc.org/docs){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/keepassxreboot/keepassxc){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://keepassxc.org/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://keepassxc.org/download/#windows)
 - [:simple-apple: macOS](https://keepassxc.org/download/#mac)
@@ -347,23 +233,23 @@ These options allow you to manage an encrypted password database locally.
 
 </div>
 
-KeePassXC stores its export data as [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) files. You may encounter data loss if you import this file into another password manager. We advise you check each record manually.
+KeePassXC almacena sus datos de exportación como archivos [CSV](https://es.wikipedia.org/wiki/Valores_separados_por_comas). Puedes encontrar pérdida de datos si importas este archivo en otro gestor de contraseñas. Te aconsejamos que compruebes cada registro manualmente.
 
 ### KeePassDX (Android)
 
 <div class="admonition recommendation" markdown>
 
-![KeePassDX logo](assets/images/password-management/keepassdx.svg){ align=right }
+![Logo de KeePassDX](assets/images/password-management/keepassdx.svg){ align=right }
 
-**KeePassDX** is a lightweight password manager for Android; it allows for editing encrypted data in a single file in KeePass format and can fill in forms securely.
+**KeePassDX** es un gestor de contraseñas ligero para Android; permite editar datos cifrados en un único archivo en formato KeePass y puede rellenar formularios de forma segura.
 
-[:octicons-home-16: Homepage](https://keepassdx.com){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/Kunzisoft/KeePassDX/wiki){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/Kunzisoft/KeePassDX){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://keepassdx.com/#donation){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://keepassdx.com){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/Kunzisoft/KeePassDX/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/Kunzisoft/KeePassDX){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://keepassdx.com/#donation){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free)
 - [:simple-github: GitHub](https://github.com/Kunzisoft/KeePassDX/releases)
@@ -372,26 +258,24 @@ KeePassXC stores its export data as [CSV](https://en.wikipedia.org/wiki/Comma-se
 
 </div>
 
-The [pro version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro) of the app allows you to unlock cosmetic content and non-standard protocol features, but more importantly, it helps and encourages development.
+La [versión pro](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro) de la aplicación te permite desbloquear contenido cosmético y características de protocolos no estándar, pero lo más importante es que ayuda y fomenta el desarrollo.
 
-### KeePassium (iOS & macOS)
+### KeePassium (iOS y macOS)
 
 <div class="admonition recommendation" markdown>
 
-![KeePassium logo](assets/images/password-management/keepassium.svg){ align=right }
+![Logo de KeePassium](assets/images/password-management/keepassium.svg){ align=right }
 
-KeePassium is a commercial, open-source password manager made by KeePassium Labs that's compatible with other KeePass applications. It provides autofill support, passkey management, automatic two-way synchronization through [most cloud storage providers](https://support.keepassium.com/kb/sync), and more.
+KeePassium es un gestor de contraseñas comercial y de código abierto creado por KeePassium Labs que es compatible con otras aplicaciones KeePass. Proporciona soporte de autorrelleno, gestión de claves de paso (passkeys), sincronización automática bidireccional a través de [la mayoría de los proveedores de almacenamiento en la nube](https://support.keepassium.com/kb/sync), y más.
 
-[:material-star-box: Read our latest KeePassium review.](https://www.privacyguides.org/articles/2025/05/13/keepassium-review)
-
-[:octicons-home-16: Homepage](https://keepassium.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://keepassium.com/privacy/app){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.keepassium.com){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/keepassium/KeePassium){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://keepassium.com/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://keepassium.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://keepassium.com/privacy/app){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.keepassium.com){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/keepassium/KeePassium){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://keepassium.com/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-appstore: App Store](https://apps.apple.com/us/app/id1435127111)
 
@@ -399,25 +283,25 @@ KeePassium is a commercial, open-source password manager made by KeePassium Labs
 
 </div>
 
-KeePassium offers a [Premium version](https://keepassium.com/pricing) with additional features such as support for multiple databases, YubiKey support, and a password audit tool.
+KeePassium ofrece una [versión Premium](https://keepassium.com/pricing) con características adicionales como soporte para múltiples bases de datos, soporte para YubiKey y una herramienta de auditoría de contraseñas.
 
-KeePassium's iOS app has been [audited](https://cure53.de/pentest-report_keepassium.pdf) by Cure53 in October 2024, and all [issues](https://keepassium.com/blog/2024/11/independent-security-audit-complete) found in the audit were subsequently fixed.
+La aplicación iOS de KeePassium fue [auditada](https://cure53.de/pentest-report_keepassium.pdf) por Cure53 en octubre de 2024, y todos los [problemas](https://keepassium.com/blog/2024/11/independent-security-audit-complete) encontrados en la auditoría fueron posteriormente corregidos.
 
 ### Gopass (CLI)
 
 <div class="admonition recommendation" markdown>
 
-![Gopass logo](assets/images/password-management/gopass.svg){ align=right }
+![Logo de Gopass](assets/images/password-management/gopass.svg){ align=right }
 
-**Gopass** is a minimal password manager for the command line written in Go. It can be used within scripting applications and works on all major desktop and server operating systems.
+**Gopass** es un gestor de contraseñas mínimo para la línea de comandos escrito en Go. Se puede usar dentro de aplicaciones de scripting y funciona en todos los principales sistemas operativos de escritorio y servidor.
 
-[:octicons-home-16: Homepage](https://gopass.pw){ .md-button .md-button--primary }
-[:octicons-info-16:](https://github.com/gopasspw/gopass/tree/master/docs){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/gopasspw/gopass){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://github.com/sponsors/dominikschulz){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://gopass.pw){ .md-button .md-button--primary }
+[:octicons-info-16:](https://github.com/gopasspw/gopass/tree/master/docs){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/gopasspw/gopass){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://github.com/sponsors/dominikschulz){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://gopass.pw/#install-windows)
 - [:simple-apple: macOS](https://gopass.pw/#install-macos)
@@ -428,8 +312,8 @@ KeePassium's iOS app has been [audited](https://cure53.de/pentest-report_keepass
 
 </div>
 
-### Criteria
+### Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Must be cross-platform.
+- Debe ser multiplataforma.

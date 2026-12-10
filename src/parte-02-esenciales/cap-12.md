@@ -1,17 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/device-integrity.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Device Integrity"
+titulo: "Integridad del dispositivo"
 icon: material/security
-description: These tools can be used to check your devices for compromise.
-cover: device-integrity.webp
-robots: nofollow, max-snippet:-1, max-image-preview:large
----
-
+descripcion: Estas herramientas se pueden usar para comprobar si tus dispositivos han sido comprometidos.
 ---
 
 <!--
@@ -21,79 +18,79 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-These tools can be used to validate the integrity of your mobile devices and check them for indicators of compromise by spyware and malware such as Pegasus, Predator, or KingsPawn. This page focuses on **mobile security**, because mobile devices typically have read-only systems with well-known configurations, so detecting malicious modifications is easier than on traditional desktop systems. We may expand the focus of this page in the future.
+Estas herramientas se pueden usar para validar la integridad de tus dispositivos móviles y comprobarlos en busca de indicadores de compromiso por parte de spyware y malware como Pegasus, Predator o KingsPawn. Esta página se centra en la **seguridad móvil**, porque los dispositivos móviles típicamente tienen sistemas de solo lectura con configuraciones bien conocidas, por lo que detectar modificaciones maliciosas es más fácil que en los sistemas de escritorio tradicionales. Podemos ampliar el enfoque de esta página en el futuro.
 
 <div class="admonition note" markdown>
-<p class="admonition-title">This is an advanced topic</p>
+<p class="admonition-title">Este es un tema avanzado</p>
 
-These tools may provide utility for certain individuals. They provide functionality which most people do not need to worry about, and often require more in-depth technical knowledge to use effectively.
+Estas herramientas pueden proporcionar utilidad para ciertos individuos. Proporcionan funcionalidad que la mayoría de la gente no necesita preocuparse, y a menudo requieren un conocimiento técnico más profundo para usarse eficazmente.
 
 </div>
 
-It is **critical** to understand that scanning your device for public indicators of compromise is **not sufficient** to determine that a device is "clean", and not targeted with a particular spyware tool. Reliance on these publicly-available scanning tools can miss recent security developments and give you a false sense of security.
+Es **crítico** entender que escanear tu dispositivo en busca de indicadores públicos de compromiso **no es suficiente** para determinar que un dispositivo está «limpio» y no ha sido objetivo de una herramienta de spyware particular. Depender de estas herramientas de escaneo disponibles públicamente puede pasar por alto desarrollos de seguridad recientes y darte una falsa sensación de seguridad.
 
-## General Advice
+## Consejo general
 
-The majority of system-level exploits on modern mobile devices—especially zero-click compromises—are non-persistent, meaning they will not remain or run automatically after a reboot. For this reason, we highly recommend rebooting your device regularly. We recommend everybody reboot their devices once a week at minimum, but if non-persistent malware is of particular concern for you, we and many security experts recommend a daily reboot schedule.
+La mayoría de los exploits a nivel de sistema en dispositivos móviles modernos —especialmente los compromisos de zero-click— son no persistentes, lo que significa que no permanecerán ni se ejecutarán automáticamente después de un reinicio. Por esta razón, recomendamos encarecidamente reiniciar tu dispositivo regularmente. Recomendamos a todo el mundo reiniciar sus dispositivos al menos una vez por semana, pero si el malware no persistente es una preocupación particular para ti, nosotros y muchos expertos en seguridad recomendamos un calendario de reinicio diario.
 
-This means an attacker would have to regularly re-infect your device to retain access, although we'll note this is not impossible. Rebooting your device also will not protect you against *persistent* malware, but this is less common on mobile devices due to modern security features like secure/verified boot.
+Esto significa que un atacante tendría que re-infectar regularmente tu dispositivo para retener el acceso, aunque señalaremos que esto no es imposible. Reiniciar tu dispositivo tampoco te protegerá contra el malware *persistente*, pero esto es menos común en dispositivos móviles debido a las funciones de seguridad modernas como el arranque seguro/verificado.
 
-## Post-Compromise Information & Disclaimer
+## Información post-compromiso y exención de responsabilidad
 
-If any of the following tools indicate a potential compromise by spyware such as Pegasus, Predator, or KingsPawn, we advise that you contact:
+Si alguna de las siguientes herramientas indica un posible compromiso por spyware como Pegasus, Predator o KingsPawn, te aconsejamos que contactes con:
 
-- If you are a human rights defender, journalist, or from a civil society organization: [Amnesty International's Security Lab](https://securitylab.amnesty.org/contact-us)
-- If a business or government device is compromised: the appropriate security liaison at your enterprise, department, or agency
-- Local law enforcement
+- Si eres un defensor de los derechos humanos, periodista o de una organización de la sociedad civil: el [Security Lab de Amnistía Internacional](https://securitylab.amnesty.org/contact-us)
+- Si un dispositivo empresarial o gubernamental ha sido comprometido: el enlace de seguridad adecuado en tu empresa, departamento o agencia
+- La policía local
 
-**We are unable to help you directly beyond this.** We are happy to discuss your specific situation or circumstances and review your results in our [community](https://discuss.privacyguides.net) spaces, but it is unlikely we can assist you beyond what is written on this page.
+**No podemos ayudarte directamente más allá de esto.** Estamos encantados de discutir tu situación o circunstancias específicas y revisar tus resultados en nuestros espacios [comunitarios](https://discuss.privacyguides.net), pero es poco probable que podamos ayudarte más allá de lo que está escrito en esta página.
 
-The tools on this page are only capable of detecting indicators of compromise, not removing them. If you are concerned about having been compromised, we advise that you:
+Las herramientas de esta página solo son capaces de detectar indicadores de compromiso, no de eliminarlos. Si te preocupa haber sido comprometido, te aconsejamos que:
 
-- Consider replacing the device completely
-- Consider changing your SIM/eSIM number
-- Not restore from a backup, because that backup may be compromised
+- Consideres reemplazar el dispositivo por completo
+- Consideres cambiar tu número SIM/eSIM
+- No restaures desde una copia de seguridad, porque esa copia de seguridad puede estar comprometida
 
-These tools provide analysis based on the information they have the ability to access from your device, and publicly-accessible indicators of compromise. It is important to keep in mind two things:
+Estas herramientas proporcionan análisis basado en la información a la que tienen capacidad de acceder desde tu dispositivo, y en indicadores de compromiso de acceso público. Es importante tener en cuenta dos cosas:
 
-1. Indicators of compromise are just that: *indicators*. They are not a definitive finding, and may occasionally be **false positives**. If an indicator of compromise is detected, it means you should do additional research into the *potential* threat.
-2. The indicators of compromise these tools look for are published by threat research organizations, but not all indicators are made available to the public! This means that these tools can present a **false negative**, if your device is infected with spyware which is not detected by any of the public indicators. Reliable and comprehensive digital forensic support and triage require access to non-public indicators, research, and threat intelligence.
+1. Los indicadores de compromiso son solo eso: *indicadores*. No son un hallazgo definitivo, y ocasionalmente pueden ser **falsos positivos**. Si se detecta un indicador de compromiso, significa que deberías investigar más a fondo la amenaza *potencial*.
+2. Los indicadores de compromiso que estas herramientas buscan son publicados por organizaciones de investigación de amenazas, ¡pero no todos los indicadores se ponen a disposición del público! Esto significa que estas herramientas pueden presentar un **falso negativo**, si tu dispositivo está infectado con spyware que no es detectado por ninguno de los indicadores públicos. Un soporte forense digital fiable y completo, y la triage, requieren acceso a indicadores no públicos, investigación e inteligencia de amenazas.
 
-## External Verification Tools
+## Herramientas de verificación externas
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
 
-External verification tools run on your computer and scan your mobile device for forensic traces, which are helpful to identify potential compromise.
+Las herramientas de verificación externas se ejecutan en tu ordenador y escanean tu dispositivo móvil en busca de rastros forenses, que son útiles para identificar un posible compromiso.
 
 <div class="admonition danger" markdown>
-<p class="admonition-title">Danger</p>
+<p class="admonition-title">Peligro</p>
 
-Public indicators of compromise are insufficient to determine that a device is "clean", and not targeted with a particular spyware tool. Reliance on public indicators alone can miss recent forensic traces and give a false sense of security.
+Los indicadores públicos de compromiso son insuficientes para determinar que un dispositivo está «limpio» y no ha sido objetivo de una herramienta de spyware particular. Depender únicamente de los indicadores públicos puede pasar por alto rastros forenses recientes y dar una falsa sensación de seguridad.
 
-Reliable and comprehensive digital forensic support and triage require access to non-public indicators, research, and threat intelligence.
+Un soporte forense digital fiable y completo, y la triage, requieren acceso a indicadores no públicos, investigación e inteligencia de amenazas.
 
-Such support is available to civil society through [Amnesty International's Security Lab](https://amnesty.org/en/tech) or [Access Now’s Digital Security Helpline](https://accessnow.org/help).
+Dicho soporte está disponible para la sociedad civil a través del [Security Lab de Amnistía Internacional](https://amnesty.org/en/tech) o la [Línea de Ayuda de Seguridad Digital de Access Now](https://accessnow.org/help).
 
 </div>
 
-These tools can trigger false-positives. If any of these tools finds indicators of compromise, you need to dig deeper to determine your actual risk. Some reports may be false positives based on websites you've visited in the past, and findings which are many years old are likely either false-positives or indicate previous (and no longer active) compromise.
+Estas herramientas pueden activar falsos positivos. Si alguna de estas herramientas encuentra indicadores de compromiso, necesitas investigar más a fondo para determinar tu riesgo real. Algunos informes pueden ser falsos positivos basados en sitios web que has visitado en el pasado, y los hallazgos que tienen muchos años probablemente sean falsos positivos o indiquen un compromiso anterior (y ya no activo).
 
 ### Mobile Verification Toolkit
 
 <div class="admonition recommendation" markdown>
 
-![MVT logo](assets/images/device-integrity/mvt.webp#only-light){ align=right }
-![MVT logo](assets/images/device-integrity/mvt-dark.png#only-dark){ align=right }
+![Logo de MVT](assets/images/device-integrity/mvt.webp#only-light){ align=right }
+![Logo de MVT](assets/images/device-integrity/mvt-dark.png#only-dark){ align=right }
 
-**Mobile Verification Toolkit** (**MVT**) is a collection of utilities which simplifies and automates the process of scanning mobile devices for potential traces of targeting or infection by known spyware campaigns. MVT was developed by Amnesty International and released in 2021 in the context of the [Pegasus Project](https://forbiddenstories.org/about-the-pegasus-project).
+**Mobile Verification Toolkit** (**MVT**) es una colección de utilidades que simplifica y automatiza el proceso de escanear dispositivos móviles en busca de posibles rastros de orientación o infección por campañas de spyware conocidas. MVT fue desarrollado por Amnistía Internacional y lanzado en 2021 en el contexto del [Proyecto Pegasus](https://forbiddenstories.org/about-the-pegasus-project).
 
-[:octicons-home-16: Homepage](https://mvt.re){ .md-button .md-button--primary }
-[:octicons-code-16:](https://github.com/mvt-project/mvt){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://mvt.re){ .md-button .md-button--primary }
+[:octicons-code-16:](https://github.com/mvt-project/mvt){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-apple: macOS](https://docs.mvt.re/en/latest/install)
 - [:simple-linux: Linux](https://docs.mvt.re/en/latest/install)
@@ -103,38 +100,38 @@ These tools can trigger false-positives. If any of these tools finds indicators 
 </div>
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-Using MVT is insufficient to determine that a device is "clean", and not targeted with a particular spyware tool.
+Usar MVT es insuficiente para determinar que un dispositivo está «limpio» y no ha sido objetivo de una herramienta de spyware particular.
 
 </div>
 
-MVT is *most* useful for scanning iOS devices. Android stores very little diagnostic information useful to triage potential compromises, and because of this, `mvt-android` capabilities are limited as well. On the other hand, encrypted iOS iTunes backups provide a large enough subset of files stored on the device to detect suspicious artifacts in many cases. This being said, MVT does still provide fairly useful tools for both iOS and Android analysis.
+MVT es *más* útil para escanear dispositivos iOS. Android almacena muy poca información de diagnóstico útil para la triage de posibles compromisos, y debido a esto, las capacidades de `mvt-android` también son limitadas. Por otro lado, las copias de seguridad cifradas de iTunes de iOS proporcionan un subconjunto de archivos suficientemente grande almacenados en el dispositivo para detectar artefactos sospechosos en muchos casos. Dicho esto, MVT sigue proporcionando herramientas bastante útiles tanto para el análisis de iOS como de Android.
 
-If you use iOS and are at high-risk, we have three additional suggestions for you:
+Si usas iOS y estás en alto riesgo, tenemos tres sugerencias adicionales para ti:
 
-1. Create and keep regular (monthly) iTunes backups. This allows you to find and diagnose past infections later with MVT, if new threats are discovered in the future.
-2. Trigger *sysdiagnose* logs often and back them up externally. These logs can provide invaluable data to future forensic investigators if need be.
+1. Crea y mantén copias de seguridad regulares (mensuales) de iTunes. Esto te permite encontrar y diagnosticar infecciones pasadas más tarde con MVT, si se descubren nuevas amenazas en el futuro.
+2. Activa los registros *sysdiagnose* a menudo y haz copias de seguridad externas. Estos registros pueden proporcionar datos invaluables a futuros investigadores forenses si es necesario.
 
-   The process to do so varies by model, but you can trigger it on newer phones by holding down *Power* + *Volume Up* + *Volume Down* until you feel a brief vibration. After a few minutes, the timestamped *sysdiagnose* log will appear in **Settings** > **Privacy & Security** > **Analytics & Improvements** > **Analytics Data**.
-3. Enable [Lockdown Mode](https://support.apple.com/guide/iphone/use-lockdown-mode-iph845f6f40c/ios).
+   El proceso para hacerlo varía según el modelo, pero puedes activarlo en teléfonos más nuevos manteniendo pulsados *Encendido* + *Subir volumen* + *Bajar volumen* hasta que sientas una breve vibración. Después de unos minutos, el registro *sysdiagnose* con marca de tiempo aparecerá en **Ajustes** > **Privacidad y seguridad** > **Análisis y mejoras** > **Datos de análisis**.
+3. Activa el [Modo de bloqueo](https://support.apple.com/guide/iphone/use-lockdown-mode-iph845f6f40c/ios).
 
-MVT allows you to perform deeper scans/analysis if your device is jailbroken. Unless you know what you are doing, **do not jailbreak or root your device.** Jailbreaking your device exposes it to considerable security risks.
+MVT te permite realizar escaneos/análisis más profundos si tu dispositivo tiene jailbreak. A menos que sepas lo que estás haciendo, **no hagas jailbreak ni root a tu dispositivo.** Hacer jailbreak a tu dispositivo lo expone a riesgos de seguridad considerables.
 
 ### iMazing (iOS)
 
 <div class="admonition recommendation" markdown>
 
-![iMazing logo](assets/images/device-integrity/imazing.png){ align=right }
+![Logo de iMazing](assets/images/device-integrity/imazing.png){ align=right }
 
-**iMazing** provides a free spyware analyzer tool for iOS devices which acts as a GUI-wrapper for [MVT](#mobile-verification-toolkit). This can be much easier to run compared to MVT itself, which is a command-line tool designed for technologists and forensic investigators.
+**iMazing** proporciona una herramienta gratuita de análisis de spyware para dispositivos iOS que actúa como envoltorio GUI para [MVT](#mobile-verification-toolkit). Esto puede ser mucho más fácil de ejecutar en comparación con MVT en sí, que es una herramienta de línea de comandos diseñada para tecnólogos e investigadores forenses.
 
-[:octicons-home-16: Homepage](https://imazing.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://imazing.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://imazing.com/spyware-analyzer){ .card-link title=Documentation}
+[:octicons-home-16: Página principal](https://imazing.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://imazing.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://imazing.com/spyware-analyzer){ .card-link title="Documentación" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:fontawesome-brands-windows: Windows](https://imazing.com/download)
 - [:simple-apple: macOS](https://imazing.com/download)
@@ -143,21 +140,21 @@ MVT allows you to perform deeper scans/analysis if your device is jailbroken. Un
 
 </div>
 
-iMazing automates and interactively guides you through the process of using [MVT](#mobile-verification-toolkit) to scan your device for publicly-accessible indicators of compromise published by various threat researchers. All the information and warnings which apply to MVT apply to this tool as well, so we suggest you also familiarize yourself with the notes on MVT in the sections above.
+iMazing automatiza e interactivamente te guía a través del proceso de usar [MVT](#mobile-verification-toolkit) para escanear tu dispositivo en busca de indicadores de compromiso de acceso público publicados por varios investigadores de amenazas. Toda la información y advertencias que se aplican a MVT se aplican a esta herramienta también, por lo que sugerimos que también te familiarices con las notas sobre MVT en las secciones anteriores.
 
-## On-Device Verification
+## Verificación en el propio dispositivo
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
 
-These are apps you can install which check your device and operating system for signs of tampering, and validate the identity of your device.
+Estas son aplicaciones que puedes instalar y que comprueban tu dispositivo y sistema operativo en busca de signos de manipulación, y validan la identidad de tu dispositivo.
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-Using these apps is insufficient to determine that a device is "clean", and not targeted with a particular spyware tool.
+Usar estas aplicaciones es insuficiente para determinar que un dispositivo está «limpio» y no ha sido objetivo de una herramienta de spyware particular.
 
 </div>
 
@@ -165,19 +162,19 @@ Using these apps is insufficient to determine that a device is "clean", and not 
 
 <div class="admonition recommendation" markdown>
 
-![Auditor logo](assets/images/device-integrity/auditor.svg#only-light){ align=right }
-![Auditor logo](assets/images/device-integrity/auditor-dark.svg#only-dark){ align=right }
+![Logo de Auditor](assets/images/device-integrity/auditor.svg#only-light){ align=right }
+![Logo de Auditor](assets/images/device-integrity/auditor-dark.svg#only-dark){ align=right }
 
-**Auditor** is an app which leverages hardware security features to provide device integrity monitoring by actively validating the identity of a device and the integrity of its operating system. Currently, it only works with GrapheneOS or the stock operating system for [supported devices](https://attestation.app/about#device-support).
+**Auditor** es una aplicación que aprovecha las características de seguridad hardware para proporcionar monitorización de la integridad del dispositivo validando activamente la identidad de un dispositivo y la integridad de su sistema operativo. Actualmente, solo funciona con GrapheneOS o el sistema operativo de fábrica para [dispositivos compatibles](https://attestation.app/about#device-support).
 
-[:octicons-home-16: Homepage](https://attestation.app){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://attestation.app/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://attestation.app/about){ .card-link title=Documentation}
-[:octicons-code-16:](https://attestation.app/source){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://attestation.app/donate){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://attestation.app){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://attestation.app/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://attestation.app/about){ .card-link title="Documentación" }
+[:octicons-code-16:](https://attestation.app/source){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://attestation.app/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=app.attestation.auditor.play)
 - [:simple-github: GitHub](https://github.com/GrapheneOS/Auditor/releases)
@@ -187,18 +184,18 @@ Using these apps is insufficient to determine that a device is "clean", and not 
 
 </div>
 
-Auditor is not a scanning/analysis tool like some other tools on this page. Rather, it uses your device's hardware-backed keystore to allow you to verify the identity of your device and gain assurance that the operating system itself hasn't been tampered with or downgraded via verified boot. This provides a very robust integrity check of your device itself, but doesn't necessarily check whether the user-level apps running on your device are malicious.
+Auditor no es una herramienta de escaneo/análisis como algunas otras herramientas de esta página. Más bien, usa el almacén de claves respaldado por hardware de tu dispositivo para permitirte verificar la identidad de tu dispositivo y obtener la garantía de que el propio sistema operativo no ha sido manipulado o degradado mediante arranque verificado. Esto proporciona una comprobación de integridad muy robusta del propio dispositivo, pero no comprueba necesariamente si las aplicaciones a nivel de usuario que se ejecutan en tu dispositivo son maliciosas.
 
-Auditor performs attestation and intrusion detection with **two** devices, an *auditee* (the device being verified) and an *auditor* (the device performing the verification). The auditor can be any Android 10+ device (or a remote web service operated by [GrapheneOS](android/distributions.md#grapheneos)), while the auditee must be a specifically [supported device](https://attestation.app/about#device-support). Auditor works by:
+Auditor realiza atestación y detección de intrusiones con **dos** dispositivos, un *auditado* (el dispositivo que se verifica) y un *auditor* (el dispositivo que realiza la verificación). El auditor puede ser cualquier dispositivo Android 10+ (o un servicio web remoto operado por [GrapheneOS](cap-23-anexo-a.md#grapheneos)), mientras que el auditado debe ser un dispositivo específicamente [compatible](https://attestation.app/about#device-support). Auditor funciona:
 
-- Using a [Trust On First Use (TOFU)](https://en.wikipedia.org/wiki/Trust_on_first_use) model between an *auditor* and *auditee*, the pair establish a private key in the [hardware-backed keystore](https://source.android.com/security/keystore) of the *Auditor*.
-- The *auditor* can either be another instance of the Auditor app or the [Remote Attestation Service](https://attestation.app).
-- The *auditor* records the current state and configuration of the *auditee*.
-- Should tampering with the operating system of the *auditee* happen after the pairing is complete, the auditor will be aware of the change in the device state and configurations.
-- You will be alerted to the change.
+- Usando un modelo de [Confianza en el primer uso (TOFU)](https://es.wikipedia.org/wiki/Confianza_en_el_primer_uso) entre un *auditor* y un *auditado*, el par establece una clave privada en el [almacén de claves respaldado por hardware](https://source.android.com/security/keystore) del *Auditor*.
+- El *auditor* puede ser otra instancia de la aplicación Auditor o el [Servicio de Atestación Remota](https://attestation.app).
+- El *auditor* registra el estado y la configuración actuales del *auditado*.
+- Si se produce una manipulación con el sistema operativo del *auditado* después de que el emparejamiento se haya completado, el auditor será consciente del cambio en el estado y las configuraciones del dispositivo.
+- Se te alertará del cambio.
 
-It is important to note that Auditor can only effectively detect changes **after** the initial pairing, not necessarily during or before due to its TOFU model. To make sure that your hardware and operating system is genuine, [perform local attestation](https://grapheneos.org/install/web#verifying-installation) immediately after the device has been installed and prior to any internet connection.
+Es importante señalar que Auditor solo puede detectar eficazmente cambios **después** del emparejamiento inicial, no necesariamente durante o antes debido a su modelo TOFU. Para asegurarte de que tu hardware y sistema operativo son genuinos, [realiza la atestación local](https://grapheneos.org/install/web#verifying-installation) inmediatamente después de que el dispositivo haya sido instalado y antes de cualquier conexión a internet.
 
-No personally identifiable information is submitted to the attestation service. We recommend that you sign up with an anonymous account and enable remote attestation for continuous monitoring.
+No se envía información personal identificable al servicio de atestación. Recomendamos que te registres con una cuenta anónima y actives la atestación remota para una monitorización continua.
 
-If your [threat model](basics/threat-modeling.md) requires hiding your IP address from the attestation service, you could consider using [Orbot](alternative-networks.md#orbot) or a [VPN](vpn.md).
+Si tu [modelo de amenazas](cap-02.md) requiere ocultar tu dirección IP del servicio de atestación, podrías considerar usar [Orbot](cap-35.md#orbot) o una [VPN](cap-17.md).

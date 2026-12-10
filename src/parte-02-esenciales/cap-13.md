@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/email-security.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Why Email Isn't the Best Choice for Privacy and Security - Privacy Guides"
-title: Email Security
+meta_titulo: "Por qué el correo electrónico no es la mejor opción para la privacidad y la seguridad"
+titulo: "Seguridad del correo electrónico"
 icon: material/email
-description: Email is insecure in many ways, and these are some of the reasons it isn't our top choice for secure communications.
+descripcion: El correo electrónico es inseguro de muchas formas, y estas son algunas de las razones por las que no es nuestra primera opción para comunicaciones seguras.
 ---
 
 <!--
@@ -18,48 +19,48 @@ SPDX-FileCopyrightText: 2020-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Email is an insecure form of communication by default. You can improve your email security with tools such as OpenPGP, which add end-to-end encryption to your messages, but OpenPGP still has a number of drawbacks compared to encryption in other messaging applications.
+El correo electrónico es una forma de comunicación insegura por defecto. Puedes mejorar la seguridad de tu correo electrónico con herramientas como OpenPGP, que añaden cifrado de extremo a extremo a tus mensajes, pero OpenPGP todavía tiene una serie de inconvenientes en comparación con el cifrado en otras aplicaciones de mensajería.
 
-As a result, email is best used for receiving transactional emails (like notifications, verification emails, password resets, etc.) from the services you sign up for online, not for communicating with others.
+Como resultado, el correo electrónico se usa mejor para recibir correos transaccionales (como notificaciones, correos de verificación, restablecimientos de contraseña, etc.) de los servicios en los que te registras en línea, no para comunicarte con otras personas.
 
-## Email Encryption Overview
+## Visión general del cifrado del correo electrónico
 
-The standard way to add E2EE to emails between different email providers is by using OpenPGP. There are different implementations of the OpenPGP standard, the most common being [GnuPG](../encryption.md#gnu-privacy-guard) and [OpenPGP.js](https://openpgpjs.org).
+La forma estándar de añadir cifrado de extremo a extremo a los correos entre diferentes proveedores de correo es mediante OpenPGP. Hay diferentes implementaciones del estándar OpenPGP, siendo las más comunes [GnuPG](../encryption.md#gnu-privacy-guard) y [OpenPGP.js](https://openpgpjs.org).
 
-Even if you use OpenPGP, it does not support [forward secrecy](https://en.wikipedia.org/wiki/Forward_secrecy), which means if the private key of either you or the message recipient is ever stolen, all previous messages encrypted with it will be exposed. This is why we recommend [instant messengers](../real-time-communication.md) which implement forward secrecy over email for person-to-person communications whenever possible.
+ Incluso si usas OpenPGP, no admite [secreto hacia adelante](https://es.wikipedia.org/wiki/Secreto_hacia_adelante), lo que significa que si la clave privada tuya o del destinatario del mensaje es robada en algún momento, todos los mensajes anteriores cifrados con ella quedarán expuestos. Por eso recomendamos [aplicaciones de mensajería instantánea](../real-time-communication.md) que implementen secreto hacia adelante frente al correo electrónico para comunicaciones persona a persona siempre que sea posible.
 
-There is another standard which is popular with business called [S/MIME](https://en.wikipedia.org/wiki/S/MIME), however it requires a certificate issued from a [Certificate Authority](https://en.wikipedia.org/wiki/Certificate_authority) (not all of them issue S/MIME certificates, and often a yearly payment is required). In some cases it is more usable than PGP because it has support in popular/mainstream email applications like Apple Mail, [Google Workplace](https://support.google.com/a/topic/9061730), and [Outlook](https://support.office.com/article/encrypt-messages-by-using-s-mime-in-outlook-on-the-web-878c79fc-7088-4b39-966f-14512658f480). However, S/MIME does not solve the issue of lack of forward secrecy, and isn't particularly more secure than PGP.
+Hay otro estándar popular en el ámbito empresarial llamado [S/MIME](https://es.wikipedia.org/wiki/S/MIME), sin embargo requiere un certificado emitido por una [Autoridad Certificadora](https://es.wikipedia.org/wiki/Autoridad_de_certificaci%C3%B3n) (no todas emiten certificados S/MIME, y a menudo se requiere un pago anual). En algunos casos es más usable que PGP porque tiene soporte en aplicaciones de correo populares y convencionales como Apple Mail, [Google Workplace](https://support.google.com/a/topic/9061730) y [Outlook](https://support.office.com/article/encrypt-messages-by-using-s-mime-in-outlook-on-the-web-878c79fc-7088-4b39-966f-14512658f480). Sin embargo, S/MIME no resuelve el problema de la falta de secreto hacia adelante, y no es particularmente más seguro que PGP.
 
-## What is the Web Key Directory standard?
+## ¿Qué es el estándar Web Key Directory?
 
-The [Web Key Directory (WKD)](https://wiki.gnupg.org/WKD) standard allows email clients to discover the OpenPGP key for other mailboxes, even those hosted on a different provider. Email clients which support WKD will ask the recipient's server for a key based on the email address' domain name. For example, if you emailed `jonah@privacyguides.org`, your email client would ask `privacyguides.org` for Jonah's OpenPGP key, and if `privacyguides.org` has a key for that account, your message would be automatically encrypted.
+El estándar [Web Key Directory (WKD)](https://wiki.gnupg.org/WKD) permite a los clientes de correo electrónico descubrir la clave OpenPGP de otros buzones, incluso los alojados en un proveedor diferente. Los clientes de correo que admiten WKD pedirán al servidor del destinatario una clave basándose en el nombre de dominio de la dirección de correo. Por ejemplo, si enviaras un correo a `jonah@privacyguides.org`, tu cliente de correo preguntaría a `privacyguides.org` por la clave OpenPGP de Jonah, y si `privacyguides.org` tiene una clave para esa cuenta, tu mensaje se cifraría automáticamente.
 
-In addition to the [email clients we recommend](../email-clients.md) which support WKD, some webmail providers also support WKD. Whether *your own* key is published to WKD for others to use depends on your domain configuration. If you use an [email provider](../email.md#openpgp-compatible-services) which supports WKD, such as Proton Mail or Mailbox Mail, they can publish your OpenPGP key on their domain for you.
+Además de los [clientes de correo que recomendamos](../email-clients.md) que admiten WKD, algunos proveedores de correo web también lo admiten. Que *tu propia* clave se publique en WKD para que otros la usen depende de la configuración de tu dominio. Si usas un [proveedor de correo](../email.md#servicios-compatibles-con-openpgp) que admita WKD, como Proton Mail o Mailbox Mail, pueden publicar tu clave OpenPGP en su dominio por ti.
 
-If you use your own custom domain, you will need to configure WKD separately. If you control your domain name, you can set up WKD regardless of your email provider. One easy way to do this is to use the "[WKD as a Service](https://keys.openpgp.org/about/usage#wkd-as-a-service)" feature from the `keys.openpgp.org` server: Set a CNAME record on the `openpgpkey` subdomain of your domain pointed to `wkd.keys.openpgp.org`, then upload your key to [keys.openpgp.org](https://keys.openpgp.org). Alternatively, you can [self-host WKD on your own web server](https://wiki.gnupg.org/WKDHosting).
+Si usas tu propio dominio personalizado, necesitarás configurar WKD por separado. Si controlas tu nombre de dominio, puedes configurar WKD independientemente de tu proveedor de correo. Una forma fácil de hacerlo es usar la función «[WKD as a Service](https://keys.openpgp.org/about/usage#wkd-as-a-service)» del servidor `keys.openpgp.org`: configura un registro CNAME en el subdominio `openpgpkey` de tu dominio apuntando a `wkd.keys.openpgp.org`, y luego sube tu clave a [keys.openpgp.org](https://keys.openpgp.org). Alternativamente, puedes [alojar tú mismo WKD en tu propio servidor web](https://wiki.gnupg.org/WKDHosting).
 
-If you use a shared domain from a provider which doesn't support WKD, like `@gmail.com`, you won't be able to share your OpenPGP key with others via this method.
+Si usas un dominio compartido de un proveedor que no admite WKD, como `@gmail.com`, no podrás compartir tu clave OpenPGP con otros mediante este método.
 
-### What Email Clients Support E2EE?
+### ¿Qué clientes de correo admiten cifrado de extremo a extremo?
 
-Email providers which allow you to use standard access protocols like IMAP and SMTP can be used with any of the [email clients we recommend](../email-clients.md). Depending on the authentication method, this may lead to decreased security if either the provider or the email client does not support [OAuth](account-creation.md#sign-in-with-oauth) or a bridge application as [multifactor authentication](multi-factor-authentication.md) is not possible with plain password authentication.
+Los proveedores de correo que te permiten usar protocolos de acceso estándar como IMAP y SMTP pueden usarse con cualquiera de los [clientes de correo que recomendamos](../email-clients.md). Dependiendo del método de autenticación, esto puede dar lugar a una seguridad disminuida si el proveedor o el cliente de correo no admiten [OAuth](cap-05.md#iniciar-sesion-con-oauth) o una aplicación puente, ya que la autenticación multifactor no es posible con autenticación de contraseña en texto plano.
 
-### How Do I Protect My Private Keys?
+### ¿Cómo protejo mis claves privadas?
 
-A smart card (such as a [YubiKey](https://support.yubico.com/hc/articles/360013790259-Using-Your-YubiKey-with-OpenPGP) or [Nitrokey](../security-keys.md#nitrokey)) works by receiving an encrypted email message from a device (phone, tablet, computer, etc.) running an email/webmail client. The message is then decrypted by the smart card and the decrypted content is sent back to the device.
+Una tarjeta inteligente (como una [YubiKey](https://support.yubico.com/hc/articles/360013790259-Using-Your-YubiKey-with-OpenPGP) o [Nitrokey](../security-keys.md#nitrokey)) funciona recibiendo un mensaje de correo cifrado desde un dispositivo (teléfono, tableta, ordenador, etc.) que ejecuta un cliente de correo/webmail. El mensaje es entonces descifrado por la tarjeta inteligente y el contenido descifrado es enviado de vuelta al dispositivo.
 
-It is advantageous for the decryption to occur on the smart card to avoid possibly exposing your private key to a compromised device.
+Es ventajoso que el descifrado ocurra en la tarjeta inteligente para evitar exponer posiblemente tu clave privada a un dispositivo comprometido.
 
-## Email Metadata Overview
+## Visión general de los metadatos del correo electrónico
 
-Email metadata is stored in the [message header](https://en.wikipedia.org/wiki/Email#Message_header) of the email message and includes some visible headers that you may have seen such as `To`, `From`, `Cc`, `Date`, and `Subject`. There are also a number of hidden headers included by many email clients and providers that can reveal information about your account.
+Los metadatos del correo electrónico se almacenan en la [cabecera del mensaje](https://es.wikipedia.org/wiki/Correo_electr%C3%B3nico#Cabecera_del_mensaje) del correo y incluyen algunas cabeceras visibles que quizás hayas visto, como `Para` (To), `De` (From), `Cc`, `Fecha` (Date) y `Asunto` (Subject). También hay una serie de cabeceras ocultas incluidas por muchos clientes y proveedores de correo que pueden revelar información sobre tu cuenta.
 
-Client software may use email metadata to show who a message is from and what time it was received. Servers may use it to determine where an email message must be sent, among [other purposes](https://en.wikipedia.org/wiki/Email#Message_header) which are not always transparent.
+El software cliente puede usar los metadatos del correo para mostrar quién envió un mensaje y a qué hora se recibió. Los servidores pueden usarlos para determinar dónde debe enviarse un mensaje de correo, entre [otros fines](https://es.wikipedia.org/wiki/Correo_electr%C3%B3nico#Cabecera_del_mensaje) que no siempre son transparentes.
 
-### Who Can View Email Metadata?
+### ¿Quién puede ver los metadatos del correo electrónico?
 
-Email metadata is protected from outside observers with [opportunistic TLS](https://en.wikipedia.org/wiki/Opportunistic_TLS), but it is still able to be seen by your email client software (or webmail) and any servers relaying the message from you to any recipients including your email provider. Sometimes email servers will also use third-party services to protect against spam, which generally also have access to your messages.
+Los metadatos del correo están protegidos de observadores externos con [TLS oportunista](https://es.wikipedia.org/wiki/TLS_oportunista), pero aun así pueden ser vistos por tu software de cliente de correo (o webmail) y por cualquier servidor que retransmita el mensaje desde ti hasta cualquier destinatario, incluido tu proveedor de correo. A veces los servidores de correo también usarán servicios de terceros para protegerse contra el spam, que generalmente también tienen acceso a tus mensajes.
 
-### Why Can't Metadata be E2EE?
+### ¿Por qué los metadatos no pueden tener cifrado de extremo a extremo?
 
-Email metadata is crucial to the most basic functionality of email (where it came from, and where it has to go). E2EE was not built into standard email protocols originally, instead requiring add-on software like OpenPGP. Because OpenPGP messages still have to work with traditional email providers, it cannot encrypt some of this email metadata required for identifying the parties communicating. That means that even when using OpenPGP, outside observers can see lots of information about your messages, such as whom you're emailing, when you're emailing, etc.
+Los metadatos del correo son cruciales para la funcionalidad más básica del correo electrónico (de dónde vino y a dónde tiene que ir). El cifrado de extremo a extremo no se incluyó en los protocolos estándar de correo originalmente, sino que requiere software adicional como OpenPGP. Debido a que los mensajes OpenPGP todavía tienen que funcionar con los proveedores de correo tradicionales, no puede cifrar algunos de estos metadatos del correo necesarios para identificar a las partes que se comunican. Eso significa que, incluso usando OpenPGP, los observadores externos pueden ver mucha información sobre tus mensajes, como a quién escribes, cuándo escribes, etc.

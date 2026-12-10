@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/multi-factor-authentication.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Multifactor Authentication
+titulo: "Autenticación multifactor"
 icon: material/two-factor-authentication
-description: These tools assist you with securing your internet accounts with multifactor authentication without sending your secrets to a third party.
-cover: multi-factor-authentication.webp
+descripcion: Estas herramientas te ayudan a asegurar tus cuentas de internet con autenticación multifactor sin enviar tus secretos a un tercero.
 ---
 
 <!--
@@ -18,35 +18,35 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
 
 <div class="admonition note" markdown>
-<p class="admonition-title">Hardware Keys</p>
+<p class="admonition-title">Claves de hardware</p>
 
-[Hardware security key recommendations](security-keys.md) have been moved to their own category.
+Las [recomendaciones de claves de seguridad hardware](cap-10.md) se han trasladado a su propia categoría.
 
 </div>
 
-**Multifactor authentication apps** implement a security standard adopted by the Internet Engineering Task Force (IETF) called **Time-based One-time Passwords**, or **TOTP**. This is a method where websites share a secret with you which is used by your authenticator app to generate a six (usually) digit code based on the current time, which you enter while logging in for the website to check. Typically, these codes are regenerated every 30 seconds, and once a new code is generated the old one becomes useless. Even if a hacker gets one six-digit code, there is no way for them to reverse that code to get the original secret or otherwise be able to predict what any future codes might be.
+Las **aplicaciones de autenticación multifactor** implementan un estándar de seguridad adoptado por el Internet Engineering Task Force (IETF) llamado **Contraseñas de un solo uso basadas en el tiempo**, o **TOTP**. Se trata de un método en el que los sitios web comparten un secreto contigo que utiliza tu aplicación autenticadora para generar un código de seis dígitos (normalmente) basado en la hora actual, que introduces al iniciar sesión en el sitio web para que lo compruebe. Normalmente, estos códigos se regeneran cada 30 segundos, y una vez que un nuevo código es generado, el antiguo se vuelve inútil. Incluso si un pirata informático consigue un código de seis dígitos, no hay forma de que puedan invertir ese código para obtener el secreto original o predecir de otro modo cuáles podrían ser los códigos futuros.
 
-We highly recommend that you use mobile TOTP apps instead of desktop alternatives as Android and iOS have better security and app isolation than most desktop operating systems.
+Recomendamos encarecidamente que uses aplicaciones TOTP móviles en lugar de alternativas de escritorio, ya que Android e iOS tienen mejor seguridad y aislamiento de aplicaciones que la mayoría de los sistemas operativos de escritorio.
 
 ## Ente Auth
 
 <div class="admonition recommendation" markdown>
 
-![Ente Auth logo](assets/images/multi-factor-authentication/ente-auth.svg){ align=right }
+![Logo de Ente Auth](assets/images/multi-factor-authentication/ente-auth.svg){ align=right }
 
-**Ente Auth** is a free and open-source app which stores and generates TOTP tokens. It can be used with an online account to back up and sync your tokens across your devices (and access them via a web interface) in a secure, end-to-end encrypted fashion. It can also be used offline on a single device with no account necessary.
+**Ente Auth** es una aplicación gratuita y de código abierto que almacena y genera tokens TOTP. Se puede usar con una cuenta en línea para hacer copias de seguridad y sincronizar tus tokens entre tus dispositivos (y acceder a ellos a través de una interfaz web) de forma segura y cifrada de extremo a extremo. También se puede usar sin conexión en un único dispositivo sin necesidad de cuenta.
 
-[:octicons-home-16: Homepage](https://ente.com/auth){ .md-button .md-button--primary } [:octicons-eye-16:](https://ente.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://ente.com/help/auth){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/ente/ente/tree/main/mobile/apps/auth#readme){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://ente.com/auth){ .md-button .md-button--primary } [:octicons-eye-16:](https://ente.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://ente.com/help/auth){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/ente/ente/tree/main/mobile/apps/auth#readme){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=io.ente.auth)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id6444121398)
@@ -57,24 +57,24 @@ We highly recommend that you use mobile TOTP apps instead of desktop alternative
 
 </div>
 
-The server-side source code and infrastructure which underpins Ente Auth (if used with an online account) underwent an audit by [Cure53](https://ente.com/blog/cern-audit) in October 2025.
+El código fuente del lado del servidor y la infraestructura subyacente de Ente Auth (si se usa con una cuenta en línea) fueron sometidos a una auditoría por [Cure53](https://ente.com/blog/cern-audit) en octubre de 2025.
 
 ## Aegis Authenticator (Android)
 
 <div class="admonition recommendation" markdown>
 
-![Aegis logo](assets/images/multi-factor-authentication/aegis.png){ align=right }
+![Logo de Aegis](assets/images/multi-factor-authentication/aegis.png){ align=right }
 
-**Aegis Authenticator** is a free and open-source app for Android to manage your 2-step verification tokens for your online services. Aegis Authenticator operates completely offline/locally, but includes the option to export your tokens for backup unlike many alternatives.
+**Aegis Authenticator** es una aplicación gratuita y de código abierto para Android para gestionar tus tokens de verificación en dos pasos para tus servicios en línea. Aegis Authenticator opera completamente sin conexión/localmente, pero incluye la opción de exportar tus tokens para hacer copias de seguridad, a diferencia de muchas alternativas.
 
-[:octicons-home-16: Homepage](https://getaegis.app){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://getaegis.app/aegis/privacy.html){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://github.com/beemdevelopment/Aegis/wiki){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/beemdevelopment/Aegis){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://buymeacoffee.com/beemdevelopment){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://getaegis.app){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://getaegis.app/aegis/privacy.html){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://github.com/beemdevelopment/Aegis/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/beemdevelopment/Aegis){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://buymeacoffee.com/beemdevelopment){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis)
 - [:simple-github: GitHub](https://github.com/beemdevelopment/Aegis/releases)
@@ -83,10 +83,10 @@ The server-side source code and infrastructure which underpins Ente Auth (if use
 
 </div>
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Source code must be publicly available.
-- Must not require internet connectivity.
-- Cloud syncing must be optional; sync functionality, if available, must be E2EE.
+- El código fuente debe estar disponible públicamente.
+- No debe requerir conectividad a internet.
+- La sincronización en la nube debe ser opcional; la funcionalidad de sincronización, si está disponible, debe ser cifrada de extremo a extremo.

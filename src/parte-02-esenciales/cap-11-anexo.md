@@ -1,35 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/mobile-phones.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Mobile Phones
+titulo: "Teléfonos móviles"
 icon: material/cellphone-check
-description: These mobile devices provide the best hardware security support for custom Android operating systems.
-cover: android.webp
-schema:
-  -
-    "@context": http://schema.org
-    "@type": WebPage
-    name: Mobile Phone Recommendations
-    url: "./"
-  -
-    "@context": http://schema.org
-    "@type": Product
-    name: Pixel
-    brand:
-      "@type": Brand
-      name: Google
-    image: /assets/images/android/google-pixel.png
-    sameAs: https://en.wikipedia.org/wiki/Google_Pixel
-    review:
-      "@type": Review
-      author:
-        "@type": Organization
-        name: Privacy Guides
-robots: nofollow, max-snippet:-1, max-image-preview:large
+descripcion: Estos dispositivos móviles proporcionan el mejor soporte de seguridad hardware para sistemas operativos Android personalizados.
 ---
 
 <!--
@@ -38,90 +17,90 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-target-account: Targeted Attacks](basics/common-threats.md#attacks-against-specific-individuals){ .pg-red }
-- [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange }
+- [:material-target-account: Ataques dirigidos](cap-03.md#ataques-contra-individuos-especificos){ .pg-red }
+- [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange }
 
-Most **mobile phones** receive short or limited windows of security updates from OEMs; after these devices reach the end of their support period, they **cannot** be considered secure as they no longer receive firmware or driver security updates.
+La mayoría de los **teléfonos móviles** reciben ventanas de actualizaciones de seguridad cortas o limitadas de los OEM; después de que estos dispositivos alcanzan el final de su período de soporte, **no** pueden considerarse seguros, ya que ya no reciben actualizaciones de firmware o de seguridad de controladores.
 
-The mobile devices listed here provide a long lifespan of guaranteed security updates and allow you to install a custom operating system without violating the Android security model.
+Los dispositivos móviles listados aquí proporcionan una vida útil prolongada de actualizaciones de seguridad garantizadas y te permiten instalar un sistema operativo personalizado sin violar el modelo de seguridad de Android.
 
-[Recommended Android Distributions :material-arrow-right-drop-circle:](android/distributions.md){ .md-button .md-button--primary } [Details about Android Security :material-arrow-right-drop-circle:](os/android-overview.md#security-protections){ .md-button }
+[Distribuciones Android recomendadas :material-arrow-right-drop-circle:](cap-23-anexo-a.md){ .md-button .md-button--primary } [Detalles sobre la seguridad de Android :material-arrow-right-drop-circle:](cap-22.md#protecciones-de-seguridad){ .md-button }
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-End-of-life devices (such as GrapheneOS's "extended support" devices) do not have full security patches (firmware updates) due to the OEM discontinuing support. These devices cannot be considered completely secure regardless of installed software.
+Los dispositivos en fin de vida (como los dispositivos de «soporte extendido» de GrapheneOS) no tienen parches de seguridad completos (actualizaciones de firmware) debido a que el OEM ha discontinuado el soporte. Estos dispositivos no pueden considerarse completamente seguros independientemente del software instalado.
 
 </div>
 
-## General Purchasing Advice
+## Consejo general de compra
 
-When purchasing a device, we recommend getting one as new as possible. The software and firmware of mobile devices are only supported for a limited time, so buying new extends that lifespan as much as possible.
+Al comprar un dispositivo, recomendamos obtener uno lo más nuevo posible. El software y el firmware de los dispositivos móviles solo tienen soporte durante un tiempo limitado, por lo que comprar nuevo extiende esa vida útil tanto como sea posible.
 
-Avoid buying phones from mobile network operators. These often have a **locked bootloader** and do not support [OEM unlocking](https://source.android.com/devices/bootloader/locking_unlocking). These phone variants will prevent you from installing any kind of alternative Android distribution.
+Evita comprar teléfonos a operadores de red móvil. Estos a menudo tienen un **bloqueo de bootloader** y no admiten el [desbloqueo OEM](https://source.android.com/devices/bootloader/locking_unlocking). Estas variantes de teléfono te impedirán instalar cualquier tipo de distribución Android alternativa.
 
-Be very **careful** about buying second hand phones from online marketplaces. Always check the reputation of the seller. If the device is stolen, there's a possibility of it being entered in the [IMEI database](https://gsma.com/get-involved/working-groups/terminal-steering-group/imei-database). There is also a risk involved with you being associated with the activity of the previous owner.
+Sé muy **cuidadoso** al comprar teléfonos de segunda mano en mercados en línea. Comprueba siempre la reputación del vendedor. Si el dispositivo es robado, existe la posibilidad de que haya sido introducido en la [base de datos IMEI](https://gsma.com/get-involved/working-groups/terminal-steering-group/imei-database). También existe un riesgo asociado a que se te asocie con la actividad del propietario anterior.
 
-A few more tips regarding Android devices and operating system compatibility:
+Algunos consejos más sobre dispositivos Android y compatibilidad del sistema operativo:
 
-- Do not buy devices that have reached or are near their end-of-life; additional firmware updates must be provided by the manufacturer.
-- Do not buy preloaded LineageOS or /e/ OS phones or any Android phones without proper [Verified Boot](https://source.android.com/security/verifiedboot) support and firmware updates. These devices also have no way for you to check whether they've been tampered with.
-- In short, if a device is not listed here, there is probably a good reason. Check out our [forum](https://discuss.privacyguides.net) to find details!
+- No compres dispositivos que hayan alcanzado o estén cerca de su fin de vida; el fabricante debe proporcionar actualizaciones de firmware adicionales.
+- No compres teléfonos precargados con LineageOS o /e/ OS ni ningún teléfono Android sin el soporte adecuado de [Arranque Verificado](https://source.android.com/security/verifiedboot) y actualizaciones de firmware. Estos dispositivos tampoco tienen forma de que compruebes si han sido manipulados.
+- En resumen, si un dispositivo no está listado aquí, probablemente haya una buena razón. ¡Consulta nuestro [foro](https://discuss.privacyguides.net) para encontrar detalles!
 
 ## Google Pixel
 
-Google Pixel phones are the **only** devices we recommend for purchase. Pixel phones have stronger hardware security than any other Android devices currently on the market, due to proper AVB support for third-party operating systems and Google's custom [Titan](https://security.googleblog.com/2021/10/pixel-6-setting-new-standard-for-mobile.html) security chips acting as the Secure Element.
+Los teléfonos Google Pixel son los **únicos** dispositivos que recomendamos para su compra. Los teléfonos Pixel tienen una seguridad hardware más robusta que cualquier otro dispositivo Android actualmente en el mercado, debido al soporte adecuado de AVB para sistemas operativos de terceros y a los chips de seguridad personalizados [Titan](https://security.googleblog.com/2021/10/pixel-6-setting-new-standard-for-mobile.html) de Google que actúan como Elemento Seguro.
 
 <div class="admonition recommendation" markdown>
 
 ![Google Pixel 6](assets/images/android/google-pixel.png){ align=right }
 
-**Google Pixel** devices are known to have good security and properly support [Verified Boot](https://source.android.com/security/verifiedboot), even when installing custom operating systems.
+Los dispositivos **Google Pixel** son conocidos por tener buena seguridad y admitir adecuadamente el [Arranque Verificado](https://source.android.com/security/verifiedboot), incluso al instalar sistemas operativos personalizados.
 
-Beginning with the **Pixel 8** and **8 Pro**, Pixel devices receive a minimum of 7 years of guaranteed security updates, ensuring a much longer lifespan compared to the 2-5 years competing OEMs typically offer.
+A partir del **Pixel 8** y **8 Pro**, los dispositivos Pixel reciben un mínimo de 7 años de actualizaciones de seguridad garantizadas, asegurando una vida útil mucho más larga en comparación con los 2-5 años que los OEM competidores suelen ofrecer típicamente.
 
-[:material-shopping: Store](https://store.google.com/category/phones){ .md-button .md-button--primary }
+[:material-shopping: Tienda](https://store.google.com/category/phones){ .md-button .md-button--primary }
 
 </div>
 
-### Hardware Security
+### Seguridad hardware
 
-Secure Elements like the Titan M2 are more limited than the processor's Trusted Execution Environment (TEE) used by most other phones as they are only used for secrets storage, hardware attestation, and rate limiting, not for running "trusted" programs. Phones without a Secure Element have to use the TEE for *all* of those functions, resulting in a larger attack surface.
+Los Elementos Seguros como el Titan M2 son más limitados que el Entorno de Ejecución de Confianza (TEE) del procesador usado por la mayoría de los otros teléfonos, ya que solo se usan para almacenamiento de secretos, atestación hardware y limitación de tasa, no para ejecutar programas «de confianza». Los teléfonos sin Elemento Seguro tienen que usar el TEE para *todas* esas funciones, resultando en una superficie de ataque mayor.
 
-Google Pixel phones use a TEE OS called Trusty which is [open source](https://source.android.com/security/trusty#whyTrusty), unlike many other phones.
+Los teléfonos Google Pixel usan un sistema operativo TEE llamado Trusty que es [de código abierto](https://source.android.com/security/trusty#whyTrusty), a diferencia de muchos otros teléfonos.
 
-The Pixel 8 series and later supports ARM's Memory Tagging Extension ([MTE](https://developer.arm.com/documentation/108035/0100/Introduction-to-the-Memory-Tagging-Extension)), a hardware security enhancement that drastically lowers the probability of exploits occurring through memory corruption bugs. The stock Pixel OS allows you to enable MTE for supported apps through Google's Advanced Protection Program or via a developer option, but its usability is quite limited. [GrapheneOS](android/distributions.md#grapheneos), an alternative Android OS we recommend, greatly improves the usability and coverage of MTE in its implementation of the feature.
+La serie Pixel 8 y posteriores admite la Extensión de Etiquetado de Memoria (MTE) de ARM ([MTE](https://developer.arm.com/documentation/108035/0100/Introduction-to-the-Memory-Tagging-Extension)), una mejora de seguridad hardware que reduce drásticamente la probabilidad de que ocurran exploits a través de errores de corrupción de memoria. El sistema operativo Pixel de fábrica te permite activar MTE para aplicaciones compatibles a través del Programa de Protección Avanzada de Google o mediante una opción de desarrollador, pero su usabilidad es bastante limitada. [GrapheneOS](cap-23-anexo-a.md#grapheneos), un sistema operativo Android alternativo que recomendamos, mejora enormemente la usabilidad y cobertura de MTE en su implementación de la función.
 
-### Buying a Google Pixel
+### Comprar un Google Pixel
 
-A few more tips for purchasing a Google Pixel:
+Algunos consejos más para comprar un Google Pixel:
 
-- If you're after a bargain on a Pixel device, we suggest buying an "**a**" model, just after the next flagship is released. Discounts are usually available because Google will be trying to clear their stock.
-- Consider price beating options and specials offered at physical stores.
-- Look at online community bargain sites in your country. These can alert you to good sales.
-- Google provides a list showing the [support cycle](https://support.google.com/nexus/answer/4457705) for each one of their devices. The price per day for a device can be calculated as:
+- Si buscas una ganga en un dispositivo Pixel, sugerimos comprar un modelo «**a**», justo después de que se lance el siguiente flagship. Normalmente hay descuentos disponibles porque Google estará tratando de liquidar su stock.
+- Considera las opciones de igualación de precios y ofertas especiales ofrecidas en tiendas físicas.
+- Mira los sitios comunitarios de ofertas en línea de tu país. Estos pueden avisarte de buenas ventas.
+- Google proporciona una lista que muestra el [ciclo de soporte](https://support.google.com/nexus/answer/4457705) para cada uno de sus dispositivos. El precio por día de un dispositivo se puede calcular como:
   <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" class="tml-display" style="display:inline math;">
   <mfrac>
-  <mtext>Cost</mtext>
+  <mtext>Coste</mtext>
   <mrow>
-  <mtext>End of Life Date</mtext>
+  <mtext>Fecha de fin de vida</mtext>
   <mo>−</mo>
-  <mtext>Current Date</mtext>
+  <mtext>Fecha actual</mtext>
   </mrow>
   </mfrac>
   </math>
-  , meaning that the longer use of the device the lower cost per day.
-- If the Pixel is unavailable in your region, the [NitroPhone](https://shop.nitrokey.com/shop) can be shipped globally.
+  , lo que significa que cuanto más uses el dispositivo, menor será el coste por día.
+- Si el Pixel no está disponible en tu región, el [NitroPhone](https://shop.nitrokey.com/shop) se puede enviar a nivel mundial.
 
-The installation of GrapheneOS on a Pixel phone is easy with their [web installer](https://grapheneos.org/install/web). If you don't feel comfortable doing it yourself and are willing to spend a bit of extra money, check out the [NitroPhone](https://shop.nitrokey.com/shop) as they come preloaded with GrapheneOS from the reputable [Nitrokey](https://nitrokey.com/about) company.
+La instalación de GrapheneOS en un teléfono Pixel es fácil con su [instalador web](https://grapheneos.org/install/web). Si no te sientes cómodo haciéndolo tú mismo y estás dispuesto a gastar un poco de dinero extra, echa un vistazo al [NitroPhone](https://shop.nitrokey.com/shop), ya que vienen precargados con GrapheneOS de la reputada empresa [Nitrokey](https://nitrokey.com/about).
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Must support at least one of our recommended custom operating systems.
-- Must be currently sold new in stores.
-- Must receive a minimum of 5 years of security updates.
-- Must have dedicated secure element hardware.
+- Debe admitir al menos uno de nuestros sistemas operativos personalizados recomendados.
+- Debe venderse actualmente nuevo en tiendas.
+- Debe recibir un mínimo de 5 años de actualizaciones de seguridad.
+- Debe tener hardware de elemento seguro dedicado.

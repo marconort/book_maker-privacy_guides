@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/basics/hardware.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Choosing Your Hardware"
+titulo: "Elegir tu hardware"
 icon: 'material/chip'
-description: Software isn't all that matters; learn about the hardware tools you use every day to protect your privacy.
+descripcion: El software no es lo único que importa; infórmate sobre las herramientas de hardware que usas a diario para proteger tu privacidad.
 ---
 
 <!--
@@ -17,149 +18,149 @@ SPDX-FileCopyrightText: 2023-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-When it comes to discussions about privacy, hardware is often not thought about as much as what software we use. Your hardware should be considered the foundation on which you build the rest of your privacy setup.
+Cuando se trata de debates sobre privacidad, el hardware a menudo no se tiene en cuenta tanto como el software que usamos. Tu hardware debería considerarse la base sobre la que construyes el resto de tu configuración de privacidad.
 
-## Picking a Computer
+## Elegir un ordenador
 
-The internals of your devices process and store all of your digital data. It is important that all devices are supported by the manufacturer and developers by continuing to receive security updates.
+Los componentes internos de tus dispositivos procesan y almacenan todos tus datos digitales. Es importante que todos los dispositivos tengan el respaldo del fabricante y los desarrolladores recibiendo continuamente actualizaciones de seguridad.
 
-### Hardware Security Programs
+### Programas de seguridad hardware
 
-Some devices will have a "hardware security program", which is a collaboration between vendors on best practices and recommendations when designing hardware, for example:
+Algunos dispositivos tendrán un «programa de seguridad hardware», que es una colaboración entre fabricantes sobre mejores prácticas y recomendaciones al diseñar el hardware, por ejemplo:
 
-- [Windows Secured-core PCs](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-highly-secure-11) meet a higher security criteria specified by Microsoft. These protections aren't only applicable to Windows users; Users of other operating systems can still take advantage of features like [DMA protection](https://learn.microsoft.com/en-us/windows/security/information-protection/kernel-dma-protection-for-thunderbolt) and the ability to completely distrust Microsoft certificates.
-- [Android Ready SE](https://developers.google.com/android/security/android-ready-se) is a collaboration between vendors to ensure their devices follow [best practices](https://source.android.com/docs/security/best-practices/hardware) and include tamper resistant hardware backed storage for things like encryption keys.
-- macOS running on an Apple SoC takes advantage of [hardware security](../os/macos-overview.md#hardware-security) which may not be available with third party operating systems.
-- [ChromeOS security](https://chromium.org/chromium-os/developer-library/reference/security/security-whitepaper) is at its best when running on a Chromebook as it is able to make use of available hardware features such as the [hardware root-of-trust](https://chromium.org/chromium-os/developer-library/reference/security/security-whitepaper/#hardware-root-of-trust-and-verified-boot).
+- Los [PC Windows Secured-core](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-highly-secure-11) cumplen un criterio de seguridad más alto especificado por Microsoft. Estas protecciones no solo son aplicables a los usuarios de Windows; los usuarios de otros sistemas operativos también pueden aprovechar características como la [protección DMA](https://learn.microsoft.com/en-us/windows/security/information-protection/kernel-dma-protection-for-thunderbolt) y la capacidad de desconfiar completamente de los certificados de Microsoft.
+- [Android Ready SE](https://developers.google.com/android/security/android-ready-se) es una colaboración entre fabricantes para garantizar que sus dispositivos sigan las [mejores prácticas](https://source.android.com/docs/security/best-practices/hardware) e incluyan almacenamiento seguro respaldado por hardware resistente a manipulaciones para cosas como claves de cifrado.
+- macOS ejecutándose en un SoC de Apple aprovecha la [seguridad hardware](cap-20.md#seguridad-hardware) que puede no estar disponible con sistemas operativos de terceros.
+- La [seguridad de ChromeOS](https://chromium.org/chromium-os/developer-library/reference/security/security-whitepaper) está en su mejor momento cuando se ejecuta en un Chromebook, ya que puede hacer uso de las características de hardware disponibles como la [raíz de confianza hardware](https://chromium.org/chromium-os/developer-library/reference/security/security-whitepaper/#hardware-root-of-trust-and-verified-boot) y el arranque verificado.
 
-Even if you don't use these operating systems, participation in these programs may indicate that the manufacturer is following best practices when it comes to hardware security and updates.
+Incluso si no usas estos sistemas operativos, la participación en estos programas puede indicar que el fabricante está siguiendo las mejores prácticas en lo que respecta a la seguridad hardware y las actualizaciones.
 
-### Preinstalled OS
+### Sistema operativo preinstalado
 
-New computers nearly always come with Windows preinstalled, unless you buy a Mac or a specialty Linux machine. It's usually a good idea to wipe the drive and install a fresh copy of your operating system of choice, even if that means just reinstalling Windows from scratch. Due to agreements between hardware vendors and shady software vendors, the default Windows install often comes preloaded with bloatware, [adware](https://bleepingcomputer.com/news/technology/lenovo-gets-a-slap-on-the-wrist-for-superfish-adware-scandal), or even [malware](https://zdnet.com/article/dell-poweredge-motherboards-ship-with-malware).
+Los ordenadores nuevos casi siempre vienen con Windows preinstalado, a menos que compres un Mac o una máquina Linux especializada. Suele ser una buena idea borrar la unidad e instalar una copia nueva de tu sistema operativo elegido, aunque eso signifique simplemente reinstalar Windows desde cero. Debido a acuerdos entre fabricantes de hardware y proveedores de software dudosos, la instalación predeterminada de Windows a menudo viene precargada con bloatware, [adware](https://bleepingcomputer.com/news/technology/lenovo-gets-a-slap-on-the-wrist-for-superfish-adware-scandal) o incluso [malware](https://zdnet.com/article/dell-poweredge-motherboards-ship-with-malware).
 
-### Firmware Updates
+### Actualizaciones de firmware
 
-Hardware often has security issues that are discovered and patched through firmware updates for your hardware.
+El hardware a menudo tiene problemas de seguridad que son descubiertos y parcheados a través de actualizaciones de firmware para tu hardware.
 
-Almost every component of your computer requires firmware to operate, from your motherboard to your storage devices. It is ideal for all the components of your device to be fully supported. Apple devices, Chromebooks, most Android phones, and Microsoft Surface devices will handle firmware updates for you as long as the device is supported.
+Casi cada componente de tu ordenador requiere firmware para operar, desde tu placa base hasta tus dispositivos de almacenamiento. Es ideal que todos los componentes de tu dispositivo tengan respaldo completo. Los dispositivos Apple, los Chromebooks, la mayoría de los teléfonos Android y los dispositivos Microsoft Surface manejarán las actualizaciones de firmware por ti mientras el dispositivo tenga respaldo.
 
-If you build your own PC, you may need to manually update your motherboard's firmware by downloading it from your OEM's website. If you use Linux, consider using the built-in [`fwupd`](https://fwupd.org) tool that will let you check for and apply any firmware updates available for your motherboard.
+Si montas tu propio PC, puede que necesites actualizar manualmente el firmware de tu placa base descargándolo del sitio web de tu OEM. Si usas Linux, considera usar la herramienta incorporada [`fwupd`](https://fwupd.org) que te permitirá comprobar y aplicar cualquier actualización de firmware disponible para tu placa base.
 
-### TPM/Secure Cryptoprocessor
+### TPM/Coprocesador criptográfico seguro
 
-Most computers and phones come equipped with a TPM (or a similar secure cryptoprocessor) which safely stores your encryption keys and handles other security-related functions. If you're currently using a machine that doesn't have one of these, you might benefit from purchasing a newer computer that has this feature. Some desktop and server motherboards have a "TPM header" which can accept a small accessory board containing the TPM.
+La mayoría de los ordenadores y teléfonos vienen equipados con un TPM (o un coprocesador criptográfico seguro similar) que almacena de forma segura tus claves de cifrado y gestiona otras funciones relacionadas con la seguridad. Si actualmente estás usando una máquina que no tiene uno de estos, podrías beneficiarte de comprar un ordenador más nuevo que tenga esta característica. Algunas placas base de escritorio y servidor tienen un «encabezado TPM» que puede aceptar una pequeña placa accesoria que contiene el TPM.
 
 <div class="admonition Note" markdown>
-<p class="admonition-title">Note</p>
+<p class="admonition-title">Nota</p>
 
-Virtual TPMs are susceptible to side-channel attacks and external TPMs, as a result of being separate from the CPU on the motherboard, are vulnerable to [sniffing](https://pulsesecurity.co.nz/articles/TPM-sniffing) when an attacker has access to the hardware. The solution to this problem is to include the secure processor inside the CPU itself, which is the case for Apple's chips and Microsoft's [Pluton](https://microsoft.com/en-us/security/blog/2020/11/17/meet-the-microsoft-pluton-processor-the-security-chip-designed-for-the-future-of-windows-pcs).
+Los TPM virtuales son susceptibles a ataques de canal lateral y los TPM externos, como resultado de estar separados de la CPU en la placa base, son vulnerables a la [interceptación](https://pulsesecurity.co.nz/articles/TPM-sniffing) cuando un atacante tiene acceso al hardware. La solución a este problema es incluir el procesador seguro dentro de la propia CPU, que es el caso de los chips de Apple y el [Pluton](https://microsoft.com/en-us/security/blog/2020/11/17/meet-the-microsoft-pluton-processor-the-security-chip-designed-for-the-future-of-windows-pcs) de Microsoft.
 
 </div>
 
-### Biometrics
+### Biometría
 
-Many devices come equipped with a fingerprint reader or face recognition capabilities. These can be very convenient, but they aren't perfect and sometimes fail. Most devices will fall back to a PIN or password when this happens, meaning that the security of your devices is still only as good as your password.
+Muchos dispositivos vienen equipados con un lector de huellas dactilares o capacidades de reconocimiento facial. Pueden ser muy convenientes, pero no son perfectos y a veces fallan. La mayoría de los dispositivos recurrirán a un PIN o contraseña cuando esto ocurra, lo que significa que la seguridad de tus dispositivos sigue siendo solo tan buena como tu contraseña.
 
-Biometrics can prevent someone from watching you type in your password, so if shoulder-surfing is part of your threat model then biometrics are a good option.
+La biometría puede evitar que alguien vea cómo escribes tu contraseña, por lo que si el «shoulder-surfing» (mirar por encima del hombro) forma parte de tu modelo de amenazas, la biometría es una buena opción.
 
-Most implementations of face authentication require you to be looking at your phone and also only work from a relatively close distance, so you don't need to worry too much about someone pointing your phone at your face to unlock it without your consent. You can still disable biometrics when your phone is locked if you want. On iOS, you can hold the side button and a volume button for 3 seconds to disable Face ID on models that support it. On Android, hold the power button and press Lockdown on the menu.
+La mayoría de las implementaciones de autenticación facial requieren que estés mirando tu teléfono y también solo funcionan desde una distancia relativamente cercana, por lo que no necesitas preocuparte demasiado de que alguien apunte tu teléfono a tu cara para desbloquearlo sin tu consentimiento. Aun así puedes desactivar la biometría cuando tu teléfono está bloqueado si lo deseas. En iOS, puedes mantener pulsado el botón lateral y un botón de volumen durante 3 segundos para desactivar Face ID en los modelos que lo admiten. En Android, mantén pulsado el botón de encendido y pulsa «Bloqueo» en el menú.
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-Some devices do not have the proper hardware for secure face authentication. There are two main types of face authentication: 2D and 3D. 3D face authentication makes use of a dot projector that lets the device create a 3D depth map of your face. Make sure that your device has this capability.
+Algunos dispositivos no tienen el hardware adecuado para una autenticación facial segura. Hay dos tipos principales de autenticación facial: 2D y 3D. La autenticación facial 3D utiliza un proyector de puntos que permite al dispositivo crear un mapa de profundidad 3D de tu cara. Asegúrate de que tu dispositivo tenga esta capacidad.
 
 </div>
 
-Android defines three [security classes](https://source.android.com/docs/security/features/biometric/measure#biometric-classes) for biometrics; you should check that your device is Class 3 before enabling biometrics.
+Android define tres [clases de seguridad](https://source.android.com/docs/security/features/biometric/measure#biometric-classes) para la biometría; deberías comprobar que tu dispositivo es Clase 3 antes de activar la biometría.
 
-### Device Encryption
+### Cifrado del dispositivo
 
-If your device is [encrypted](../encryption.md), your data is most secure when your device is completely powered off (as opposed to merely asleep), i.e. before you've entered your encryption key or lock screen password for the first time. On phones, this state of higher security is referred to as "Before First Unlock" (BFU), and "After First Unlock" (AFU) once you enter the correct password after a reboot/power-on. AFU is considerably less secure against digital forensics toolkits and other exploits, compared to BFU. Therefore, if you are concerned about an attacker with physical access to your device, you should turn it off fully whenever you aren't using it.
+Si tu dispositivo está [cifrado](cap-44.md), tus datos están más seguros cuando tu dispositivo está completamente apagado (en lugar de simplemente en reposo), es decir, antes de que hayas introducido tu clave de cifrado o contraseña de bloqueo de pantalla por primera vez. En los teléfonos, este estado de mayor seguridad se denomina «Antes del primer desbloqueo» (BFU, Before First Unlock), y «Después del primer desbloqueo» (AFU, After First Unlock) una vez que introduces la contraseña correcta después de un reinicio/encendido. El AFU es considerablemente menos seguro contra las herramientas forenses digitales y otros exploits, en comparación con el BFU. Por tanto, si te preocupa un atacante con acceso físico a tu dispositivo, deberías apagarlo completamente siempre que no lo estés usando.
 
-This may be impractical, so consider whether it's worth it, but in either case even AFU mode is effective against most threats, given you are using a strong encryption key.
+Esto puede ser poco práctico, así que considera si vale la pena, pero en cualquier caso incluso el modo AFU es efectivo contra la mayoría de las amenazas, dado que estás usando una clave de cifrado robusta.
 
-## External Hardware
+## Hardware externo
 
-Some threats can't be protected against by your internal components alone. Many of these options are highly situational; please evaluate if they are really necessary for your threat model.
+Algunas amenazas no pueden protegerse solo con tus componentes internos. Muchas de estas opciones son altamente situacionales; por favor, evalúa si son realmente necesarias para tu modelo de amenazas.
 
-### Hardware Security Keys
+### Claves de seguridad hardware
 
-Hardware keys are devices that use strong cryptography to authenticate you to a device or account. The idea is that because they can not be copied, you can use them to secure accounts in such a way that they can only be accessed with physical possession of the key, eliminating many remote attacks.
+Las claves de hardware son dispositivos que usan criptografía robusta para autenticarte ante un dispositivo o cuenta. La idea es que, como no se pueden copiar, puedes usarlas para asegurar cuentas de tal manera que solo se pueda acceder a ellas con la posesión física de la clave, eliminando muchos ataques remotos.
 
-[Recommended Hardware Keys :material-arrow-right-drop-circle:](../security-keys.md){ .md-button .md-button--primary } [Learn More about Hardware Keys :material-arrow-right-drop-circle:](multi-factor-authentication.md#hardware-security-keys){ .md-button }
+[Claves de hardware recomendadas :material-arrow-right-drop-circle:](cap-10.md){ .md-button .md-button--primary } [Más información sobre claves de hardware :material-arrow-right-drop-circle:](cap-09.md#claves-de-seguridad-hardware){ .md-button }
 
-### Camera/Microphone
+### Cámara/Micrófono
 
-If you don't want to trust your OS's permission controls to prevent the camera from activating in the first place, you can buy camera blockers that physically prevent light from reaching the camera. You could also buy a device that doesn't have a built-in camera and use an external camera that you can unplug whenever you're done using it. Some devices come with built-in camera blockers or hardware switches that physically disconnect the camera from power.
+Si no quieres confiar en los controles de permisos de tu sistema operativo para evitar que la cámara se active en primer lugar, puedes comprar bloqueadores de cámara que impidan físicamente que la luz llegue a la cámara. También podrías comprar un dispositivo que no tenga cámara integrada y usar una cámara externa que puedas desenchufar siempre que termines de usarla. Algunos dispositivos vienen con bloqueadores de cámara integrados o interruptores de hardware que desconectan físicamente la cámara de la alimentación.
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Warning</p>
+<p class="admonition-title">Advertencia</p>
 
-You should only buy covers that fit your laptop and won't cause damage when you close the lid. Covering the camera will interfere with automatic brightness and face authentication features.
+Solo deberías comprar cubiertas que se ajusten a tu portátil y no causen daños al cerrar la tapa. Cubrir la cámara interferirá con las funciones de brillo automático y autenticación facial.
 
 </div>
 
-For microphone access, in most cases you will need to trust your OS's built-in permission controls. Alternatively, buy a device that doesn't have a built-in microphone and use an external microphone that you can unplug when you're done using it. Some devices, like a [MacBook or an iPad](https://support.apple.com/guide/security/hardware-microphone-disconnect-secbbd20b00b/web), feature a hardware disconnect for the microphone when you close the lid.
+Para el acceso al micrófono, en la mayoría de los casos tendrás que confiar en los controles de permisos incorporados de tu sistema operativo. Alternativamente, compra un dispositivo que no tenga micrófono integrado y usa un micrófono externo que puedas desenchufar cuando termines de usarlo. Algunos dispositivos, como un [MacBook o un iPad](https://support.apple.com/guide/security/hardware-microphone-disconnect-secbbd20b00b/web), cuentan con una desconexión de hardware para el micrófono cuando cierras la tapa.
 
-Many computers have a BIOS option to disable the camera and microphone. When disabled there, the hardware won't even appear as a device on a booted system.
+Muchos ordenadores tienen una opción en la BIOS para desactivar la cámara y el micrófono. Cuando se desactivan allí, el hardware ni siquiera aparecerá como un dispositivo en un sistema arrancado.
 
-### Privacy Screens
+### Pantallas de privacidad
 
-Privacy screens are a film you can put over your normal screen so that the screen is only visible from a certain angle. These are good if your threat model includes others peeking at your screen, but it is not foolproof as anyone could just move to a different viewing angle and see what's on your screen.
+Las pantallas de privacidad son una película que puedes poner sobre tu pantalla normal para que la pantalla solo sea visible desde cierto ángulo. Son buenas si tu modelo de amenazas incluye a otras personas curioseando tu pantalla, pero no son infalibles, ya que cualquiera podría simplemente moverse a un ángulo de visión diferente y ver lo que hay en tu pantalla.
 
-### Dead Man's Switches
+### Interruptores de hombre muerto
 
-A dead man's switch stops a piece of machinery from operating without the presence of a human operator. These were originally designed as a safety measure, but the same concept can be applied to an electronic device to lock it when you're not present.
+Un interruptor de hombre muerto detiene el funcionamiento de una maquinaria sin la presencia de un operador humano. Originalmente fueron diseñados como medida de seguridad, pero el mismo concepto se puede aplicar a un dispositivo electrónico para bloquearlo cuando no estás presente.
 
-Some laptops are able to [detect](https://support.microsoft.com/en-us/windows/managing-presence-sensing-settings-in-windows-11-82285c93-440c-4e15-9081-c9e38c1290bb) when you're present and can lock automatically when you aren't sitting in front of the screen. You should check the settings in your OS to see if your computer supports this feature.
+Algunos portátiles pueden [detectar](https://support.microsoft.com/en-us/windows/managing-presence-sensing-settings-in-windows-11-82285c93-440c-4e15-9081-c9e38c1290bb) cuándo estás presente y pueden bloquearse automáticamente cuando no estás sentado frente a la pantalla. Deberías comprobar la configuración de tu sistema operativo para ver si tu ordenador admite esta función.
 
-You can also get cables, like [BusKill](https://buskill.in), that will lock or wipe your computer when the cable is disconnected.
+También puedes conseguir cables, como [BusKill](https://buskill.in), que bloquearán o borrarán tu ordenador cuando el cable se desconecte.
 
-### Anti-Interdiction/Evil Maid Attack
+### Anti-interdicción/Ataque de la criada malvada
 
-The best way to prevent a targeted attack against you before a device is in your possession is to purchase a device in a physical store, rather than ordering it to your address.
+La mejor manera de prevenir un ataque dirigido contra ti antes de que un dispositivo esté en tu posesión es comprarlo en una tienda física, en lugar de pedirlo a tu dirección.
 
-Make sure your device supports secure boot/verified boot, and you have it enabled. Try to avoid leaving your device unattended whenever possible.
+Asegúrate de que tu dispositivo admita arranque seguro/verificado, y que lo tengas activado. Intenta evitar dejar tu dispositivo desatendido siempre que sea posible.
 
-### Kensington Locks
+### Candados Kensington
 
-Many laptops come equipped with a [Kensington slot](https://www.kensington.com/solutions/product-category/security/?srsltid=AfmBOorQOlRnqRJOAqM-Mvl7wumed0wBdiOgktlvdidpMHNIvGfwj9VI) that can be used to secure your device with a **metal cable** that locks into the slot on your machine. These locks can be combination locks or keyed.
+Muchos portátiles vienen equipados con una [ranura Kensington](https://www.kensington.com/solutions/product-category/security/) que se puede usar para asegurar tu dispositivo con un **cable metálico** que se bloquea en la ranura de tu máquina. Estos candados pueden ser de combinación o con llave.
 
-As with all locks, Kensington locks are vulnerable to [physical attacks](https://youtu.be/vgvCxL7dMJk) so you should mainly use them to deter petty theft. You can secure your laptop at home or even when you're out in public using a table leg or something that won't move easily.
+Como con todos los candados, los candados Kensington son vulnerables a [ataques físicos](https://youtu.be/vgvCxL7dMJk), por lo que deberías usarlos principalmente para disuadir el robo menor. Puedes asegurar tu portátil en casa o incluso cuando estás fuera en público usando una pata de mesa o algo que no se mueva fácilmente.
 
-## Secure your Network
+## Asegura tu red
 
-### Compartmentalization
+### Compartimentación
 
-Many solutions exist that allow you to separate what you're doing on a computer, such as virtual machines and sandboxing. However, the best compartmentalization is physical separation. This is useful especially for situations where certain software requires you to bypass security features in your OS, such as with anti-cheat software bundled with many games.
+Existen muchas soluciones que te permiten separar lo que haces en un ordenador, como las máquinas virtuales y el aislamiento (sandboxing). Sin embargo, la mejor compartimentación es la separación física. Esto es útil especialmente para situaciones en las que cierto software requiere que eludas las funciones de seguridad de tu sistema operativo, como con el software anti-trampas incluido en muchos juegos.
 
-For gaming, it may be useful to designate one machine as your "gaming" machine and only use it for that one task. Keep it on a separate VLAN. This may require the use of a managed switch and a router that supports segregated networks.
+Para los videojuegos, puede ser útil designar una máquina como tu «máquina de juegos» y usarla solo para esa única tarea. Mantenla en una VLAN separada. Esto puede requerir el uso de un switch gestionado y un router que admita redes segregadas.
 
-Most consumer routers allow you to do this by enabling a separate "guest" network that can't talk to your main network. All untrusted devices can go here, including IoT devices like your smart fridge, thermostat, TV, etc.
+La mayoría de los routers de consumo te permiten hacer esto habilitando una «red de invitados» separada que no puede comunicarse con tu red principal. Todos los dispositivos no confiables pueden ir allí, incluidos los dispositivos IoT como tu nevera inteligente, termostato, TV, etc.
 
-### Minimalism
+### Minimalismo
 
-As the saying goes, "less is more". The fewer devices you have connected to your network, the less potential attack surface you'll have and the less work it will be to make sure they all stay up-to-date.
+Como dice el refrán, «menos es más». Cuantos menos dispositivos tengas conectados a tu red, menor será la superficie de ataque potencial y menos trabajo te llevará asegurarte de que todos se mantengan actualizados.
 
-You may find it useful to go around your home and make a list of every connected device you have to help you keep track.
+Puede que te resulte útil recorrer tu casa y hacer una lista de cada dispositivo conectado que tengas para ayudarte a hacer un seguimiento.
 
 ### Routers
 
-Your router handles all your network traffic and acts as your first line of defense between you and the open internet.
+Tu router gestiona todo tu tráfico de red y actúa como tu primera línea de defensa entre tú y la internet abierta.
 
 <div class="admonition Note" markdown>
-<p class="admonition-title">Note</p>
+<p class="admonition-title">Nota</p>
 
-A lot of routers come with storage to put your files on so you can access them from any computer on your network. We recommend you don't use networking devices for things other than networking. In the event your router was compromised, your files would also be compromised.
+Muchos routers vienen con almacenamiento para poner tus archivos y así poder acceder a ellos desde cualquier ordenador de tu red. Recomendamos que no uses los dispositivos de red para cosas que no sean redes. En caso de que tu router se viera comprometido, tus archivos también se verían comprometidos.
 
 </div>
 
-The most important thing to think about with routers is keeping them up-to-date. Many modern routers will automatically install updates, but many others won't. You should check on your router's settings page for this option. That page can usually be accessed by typing `192.168.1.1` or `192.168.0.1` into the URL bar of any browser assuming you're on the same network. You can also check in the network settings of your OS for "router" or "gateway".
+Lo más importante a tener en cuenta con los routers es mantenerlos actualizados. Muchos routers modernos instalarán automáticamente las actualizaciones, pero muchos otros no lo harán. Deberías comprobar en la página de configuración de tu router esta opción. Esa página generalmente se puede acceder escribiendo `192.168.1.1` o `192.168.0.1` en la barra de URL de cualquier navegador, suponiendo que estás en la misma red. También puedes comprobar en la configuración de red de tu sistema operativo «router» o «pasarela».
 
-If your router does not support automatic updates, you will need to go to the manufacturer's site to download the updates and apply them manually.
+Si tu router no admite actualizaciones automáticas, tendrás que ir al sitio del fabricante para descargar las actualizaciones y aplicarlas manualmente.
 
-Many consumer-grade routers aren't supported for very long. If your router isn't supported by the manufacturer anymore, you can check if it's supported by [FOSS firmware](../router.md). You can also buy routers that come with FOSS firmware installed by default; these tend to be supported longer than most routers.
+Muchos routers de gama de consumo no tienen respaldo durante mucho tiempo. Si tu router ya no tiene respaldo del fabricante, puedes comprobar si es compatible con [firmware FOSS](cap-60.md). También puedes comprar routers que vengan con firmware FOSS instalado por defecto; estos tienden a tener respaldo más largo que la mayoría de los routers.
 
-Some ISPs provide a combined router/modem. It can be beneficial for security to purchase a separate router and set your ISP router/modem into modem-only mode. This way, even when your ISP-provided router is no longer getting updates, you can still get security updates and patches. It also means any problems that affect your modem won't affect your router and vice versa.
+Algunos ISP proporcionan un router/módem combinado. Puede ser beneficioso para la seguridad comprar un router separado y poner tu router/módem del ISP en modo solo módem. De esta manera, incluso cuando tu router proporcionado por el ISP ya no reciba actualizaciones, todavía puedes obtener actualizaciones y parches de seguridad. También significa que cualquier problema que afecte a tu módem no afectará a tu router y viceversa.

@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/about.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "About Privacy Guides"
-description: Privacy Guides is a socially motivated website that provides information for protecting your data security and privacy.
+title: "Acerca de Privacy Guides"
+description: Privacy Guides es un sitio web con motivación social que proporciona información para proteger la seguridad y la privacidad de tus datos.
 schema:
   "@context": https://schema.org
   "@type": Organization
@@ -31,36 +32,36 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ![Privacy Guides logo](assets/brand/logos/png/square/pg-yellow.png){ align=right }
 
-**Privacy Guides** is a socially motivated website that provides information for protecting your data security and privacy. We are a non-profit project with a mission to inform the public about the value of digital privacy, and about global government initiatives which aim to monitor your online activity. Our website is free of advertisements and not affiliated with any of the listed providers.
+**Privacy Guides** es un sitio web con motivación social que proporciona información para proteger la seguridad y la privacidad de tus datos. Somos un proyecto sin ánimo de lucro con la misión de informar al público sobre el valor de la privacidad digital, y sobre las iniciativas gubernamentales globales que tienen como objetivo monitorizar tu actividad en línea. Nuestro sitio web está libre de publicidad y no está afiliado a ninguno de los proveedores listados.
 
-[:material-heart:{.pg-red} Become a Member](https://donate.magicgrants.org/privacyguides){ .md-button .md-button--primary data-portal="signup" }
-[:octicons-home-16:](https://www.privacyguides.org){ .card-link title=Homepage }
-[:octicons-code-16:](https://github.com/privacyguides/privacyguides.org){ .card-link title="Source Code" }
+[:material-heart:{.pg-red} Hazte miembro](https://donate.magicgrants.org/privacyguides){ .md-button .md-button--primary data-portal="signup" }
+[:octicons-home-16:](https://www.privacyguides.org){ .card-link title=Página principal }
+[:octicons-code-16:](https://github.com/privacyguides/privacyguides.org){ .card-link title="Código fuente" }
 
-Privacy Guides is built by volunteers and staff members around the world. All changes to our recommendations and resources are reviewed by at least two [trusted](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all) individuals, and we work diligently to ensure our content is updated as quickly as possible to adapt to the ever-changing cybersecurity threat landscape.
+Privacy Guides está construido por voluntarios y miembros del equipo de todo el mundo. Todos los cambios en nuestras recomendaciones y recursos son revisados por al menos dos personas [de confianza](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all), y trabajamos con diligencia para garantizar que nuestro contenido se actualice lo más rápido posible para adaptarse al panorama de amenazas de ciberseguridad en constante cambio.
 
-In addition to our core team, [many other people](about/contributors.md) have made contributions to the project. You can too! We're open source on GitHub, and accepting translation suggestions on [Crowdin](https://crowdin.com/project/privacyguides).
+Además de nuestro equipo central, [muchas otras personas](cap-67-anexo.md) han hecho contribuciones al proyecto. ¡Tú también puedes! Somos de código abierto en GitHub, y aceptamos sugerencias de traducción en [Crowdin](https://crowdin.com/project/privacyguides).
 
-[Job Openings :material-arrow-right-drop-circle:](about/jobs.md)
+[Ofertas de empleo :material-arrow-right-drop-circle:](cap-67-anexo-b.md)
 
-## :material-email-edit: Contact Us
+## :material-email-edit: Contáctanos
 
-[:simple-discourse: Join the Privacy Guides forum](https://discuss.privacyguides.net){ .md-button .md-button--primary }
+[:simple-discourse: Únete al foro de Privacy Guides](https://discuss.privacyguides.net){ .md-button .md-button--primary }
 
-The best way to get individual help is from our community on Discourse. If you notice an issue with our website, please open a discussion in the [Site Development](https://discuss.privacyguides.net/c/site-development/7) category on our forum. If you have a question about anything we cover, please ask it in the [Questions](https://discuss.privacyguides.net/c/privacy/questions/8) category on our forum.
+La mejor forma de obtener ayuda individual es de nuestra comunidad en Discourse. Si detectas un problema en nuestro sitio web, abre una discusión en la categoría [Site Development](https://discuss.privacyguides.net/c/site-development/7) de nuestro foro. Si tienes alguna pregunta sobre cualquier tema que cubrimos, hazla en la categoría [Questions](https://discuss.privacyguides.net/c/privacy/questions/8) de nuestro foro.
 
-You may also email the entire team at <team@privacyguides.org>. This is a shared inbox that could be read by any [team member](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all), so please consider what sensitive information you share via email accordingly.
+También puedes escribir al equipo completo a <team@privacyguides.org>. Es una bandeja de entrada compartida que puede ser leída por cualquier [miembro del equipo](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all), así que ten en cuenta qué información sensible compartes por correo electrónico.
 
-We will do our best to respond to all queries within 3 business days, but please understand we are unable to provide individualized advice to everyone who asks. If you have a question about privacy, you will receive a much more detailed and timely response from the Privacy Guides community by [asking on our forum](https://discuss.privacyguides.net/c/privacy/questions/8).
+Haremos todo lo posible por responder a todas las consultas en un plazo de 3 días hábiles, pero por favor entiende que no podemos proporcionar asesoramiento individualizado a todo el que lo pide. Si tienes una pregunta sobre privacidad, recibirás una respuesta mucho más detallada y oportuna de la comunidad de Privacy Guides [preguntando en nuestro foro](https://discuss.privacyguides.net/c/privacy/questions/8).
 
-You can also use OpenPGP to contact us via email, if you feel comfortable with your client's security settings. You can discover the PGP keys of our team members using WKD if your client supports it. If it doesn't, or you don't know what that means, you can also find the public key for any Privacy Guides email account by searching on [keys.openpgp.org](https://keys.openpgp.org). We do not have PGP for the shared team inbox, only individual mailboxes which can be found in our team directory below.
+También puedes usar OpenPGP para contactarnos por correo electrónico, si te sientes cómodo con la configuración de seguridad de tu cliente. Puedes descubrir las claves PGP de los miembros de nuestro equipo usando WKD si tu cliente lo admite. Si no lo admite, o no sabes lo que significa, también puedes encontrar la clave pública de cualquier cuenta de correo de Privacy Guides buscando en [keys.openpgp.org](https://keys.openpgp.org). No tenemos PGP para la bandeja de entrada compartida del equipo, solo para buzones individuales que se pueden encontrar en el directorio de nuestro equipo a continuación.
 
-If you need an alternative secure channel, please request one via any contact method including social media, and we will work with you to establish one. Please do not share any sensitive information with us before we have established an appropriately secure discussion channel.
+Si necesitas un canal seguro alternativo, solicítalo a través de cualquier método de contacto, incluidas las redes sociales, y trabajaremos contigo para establecer uno. Por favor, no compartas ninguna información sensible con nosotros antes de haber establecido un canal de discusión adecuadamente seguro.
 
-## :material-account-tie: Executive Committee
+## :material-account-tie: Comité ejecutivo
 <!-- markdownlint-disable MD030 -->
 
-The project executive committee consists of five volunteers charged with management of the [MAGIC Privacy Guides Fund](https://magicgrants.org/funds/privacy_guides), making most critical project-related decisions.
+El comité ejecutivo del proyecto está formado por cinco voluntarios encargados de la gestión del [MAGIC Privacy Guides Fund](https://magicgrants.org/funds/privacy_guides), tomando la mayoría de las decisiones críticas relacionadas con el proyecto.
 
 <div class="grid cards" markdown>
 
@@ -68,67 +69,67 @@ The project executive committee consists of five volunteers charged with managem
 
     ---
 
-    :material-text-account: Founder
+    :material-text-account: Fundador
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/dngray)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/dngray)
 
     [:material-github:](<https://github.com/dngray> "GitHub")
     [:material-mastodon:](https://mastodon.social/@dngray "@dngray@mastodon.social"){rel=me}
-    [:material-email:](mailto:dngray@privacyguides.org "Email")
+    [:material-email:](mailto:dngray@privacyguides.org "Correo electrónico")
 
 -   :detective:{ .lg .middle } **Freddy**
 
     ---
 
-    :material-text-account: Founder
+    :material-text-account: Fundador
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/freddy)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/freddy)
 
     [:material-github:](https://github.com/freddy-m "GitHub")
     [:material-mastodon:](https://social.lol/@freddy "@freddy@social.lol"){rel=me}
-    [:material-email:](mailto:freddy@privacyguides.org "Email")
+    [:material-email:](mailto:freddy@privacyguides.org "Correo electrónico")
 
 -   :robot:{ .lg .middle } **Jonah Aragon**
 
     ---
 
-    :material-text-account: Founder, Program Director
+    :material-text-account: Fundador, Director del Programa
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/jonah)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/jonah)
 
-    [:material-home:](https://www.jonaharagon.com "Homepage")
+    [:material-home:](https://www.jonaharagon.com "Página principal")
     [:material-github:](https://github.com/jonaharagon "GitHub")
     [:material-mastodon:](https://mastodon.neat.computer/@jonah "@jonah@neat.computer"){rel=me}
-    [:material-email:](mailto:jonah@privacyguides.org "Email")
+    [:material-email:](mailto:jonah@privacyguides.org "Correo electrónico")
 
 -   :cactus:{ .lg .middle } **Niek de Wilde**
 
     ---
 
-    :material-text-account: Founder
+    :material-text-account: Fundador
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/Niek-de-Wilde)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/Niek-de-Wilde)
 
     [:material-github:](https://github.com/blacklight447 "GitHub")
     [:material-mastodon:](https://mastodon.social/@blacklight447 "@blacklight447@mastodon.social"){rel=me}
-    [:material-email:](mailto:niekdewilde@privacyguides.org "Email")
+    [:material-email:](mailto:niekdewilde@privacyguides.org "Correo electrónico")
 
 -   :smirk_cat:{ .lg .middle } **Olivia**
 
     ---
 
-    :material-text-account: Founder
+    :material-text-account: Fundadora
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/olivia)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/olivia)
 
     [:material-github:](https://github.com/hook9 "GitHub")
     [:material-mastodon:](https://mastodon.neat.computer/@oliviablob "@oliviablob@neat.computer"){rel=me}
 
 </div>
 
-## :material-account-edit: Staff
+## :material-account-edit: Personal
 
-Our staff are paid to contribute to supplemental content at Privacy Guides, like [video production](https://www.youtube.com/@privacyguides), [news articles and tutorials](https://www.privacyguides.org/articles), and our discussion communities and social media. Most are available and paid on a full-time basis to assist the organization.
+Nuestro personal está remunerado por contribuir a contenido adicional en Privacy Guides, como la [producción de vídeo](https://www.youtube.com/@privacyguides), [artículos de noticias y tutoriales](https://www.privacyguides.org/articles), y nuestras comunidades de discusión y redes sociales. La mayoría están disponibles y remunerados a tiempo completo para ayudar a la organización.
 
 <div class="grid cards" markdown>
 
@@ -136,38 +137,38 @@ Our staff are paid to contribute to supplemental content at Privacy Guides, like
 
     ---
 
-    :material-text-account: Digital Content Producer
+    :material-text-account: Productor de Contenido Digital
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/Jordan)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/Jordan)
 
     [:material-github:](https://github.com/jordan-warne "GitHub")
     [:material-mastodon:](https://social.lol/@jw "@jw@social.lol"){rel=me}
-    [:material-email:](mailto:jordan@privacyguides.org "Email")
+    [:material-email:](mailto:jordan@privacyguides.org "Correo electrónico")
 
 -   :video_camera:{ .lg .middle } **Nate Bartram**
 
     ---
 
-    :material-text-account: Digital Content Producer
+    :material-text-account: Productor de Contenido Digital
 
-    [:material-account: Profile](https://discuss.privacyguides.net/u/nateb)
+    [:material-account: Perfil](https://discuss.privacyguides.net/u/nateb)
 
     [:material-github:](https://github.com/tnonate "GitHub")
     [:material-mastodon:](https://mastodon.thenewoil.org/@nateb "@nateb@mastodon.thenewoil.org"){rel=me}
-    [:material-email:](mailto:nate@privacyguides.org "Email")
+    [:material-email:](mailto:nate@privacyguides.org "Correo electrónico")
 
 </div>
 
-## :material-check-decagram: Social Media
+## :material-check-decagram: Redes sociales
 
-We have a general policy of avoiding links to centralized social media profiles and other websites outside our control. This means that in places like our website footer and other areas, we only link to platforms we fully control, such as our Mastodon and PeerTube accounts or Matrix channels.
+Tenemos una política general de evitar enlaces a perfiles centralizados de redes sociales y otros sitios web fuera de nuestro control. Esto significa que en lugares como el pie de página de nuestro sitio web y otras áreas, solo enlazamos a plataformas que controlamos totalmente, como nuestras cuentas de Mastodon y PeerTube o nuestros canales de Matrix.
 
-However, Privacy Guides *does* have social media accounts on a wide variety of platforms, in the hope of reaching new users who aren't yet familiar with our content. We try to make this a "one-way street" where those accounts link to privacyguides.org, and not the other way around. However, this creates some confusion about which accounts are actually run by the Privacy Guides team. For reference, we will list all of our accounts here:
+Sin embargo, Privacy Guides *sí* tiene cuentas en redes sociales en una amplia variedad de plataformas, con la esperanza de llegar a nuevos usuarios que aún no están familiarizados con nuestro contenido. Intentamos que esto sea una «calle de un solo sentido» donde esas cuentas enlazan a privacyguides.org, y no al revés. Sin embargo, esto crea cierta confusión sobre qué cuentas son realmente gestionadas por el equipo de Privacy Guides. Como referencia, listaremos todas nuestras cuentas aquí:
 
 <div class="grid cards" markdown>
 
-- [:simple-discourse: **Forum**](https://discuss.privacyguides.net)
-- [:simple-matrix: **Matrix Space**](https://matrix.to/#/#privacyguides:matrix.org)
+- [:simple-discourse: **Foro**](https://discuss.privacyguides.net)
+- [:simple-matrix: **Espacio de Matrix**](https://matrix.to/#/#privacyguides:matrix.org)
 - [:simple-mastodon: **Mastodon**](https://mastodon.neat.computer/@privacyguides)
 - [:simple-peertube: **PeerTube**](https://neat.tube/c/privacyguides)
 - [:simple-bluesky: Bluesky](https://bsky.app/profile/privacyguides.org)
@@ -185,44 +186,44 @@ However, Privacy Guides *does* have social media accounts on a wide variety of p
 
 </div>
 
-To reiterate, this is not an endorsement of any platform, and we generally discourage following us on most social media platforms.
+Para reiterarlo, esto no es un respaldo de ninguna plataforma, y generalmente desaconsejamos seguirnos en la mayoría de las plataformas de redes sociales.
 
-## :material-newspaper: In The Media
+## :material-newspaper: En los medios
 
-> To find [privacy-focused alternative] apps, check out sites like Good Reports and **Privacy Guides**, which list privacy-focused apps in a variety of categories, notably including email providers (usually on paid plans) that aren’t run by the big tech companies.
+> Para encontrar aplicaciones [alternativas centradas en la privacidad], consulta sitios como Good Reports y **Privacy Guides**, que listan aplicaciones centradas en la privacidad en una variedad de categorías, destacando notablemente los proveedores de correo electrónico (generalmente en planes de pago) que no son gestionados por las grandes empresas tecnológicas.
 
 — [New York Times](https://nytimes.com/wirecutter/guides/online-security-social-media-privacy)
 
-> If you're looking for a new VPN, you can go to the discount code of just about any podcast. If you are looking for a **good** VPN, you need professional help. The same goes for email clients, browsers, operating systems and password managers. How do you know which of these is the best, most privacy-friendly option? For that there is **Privacy Guides**, a platform on which a number of volunteers search day in, day out for the best privacy-friendly tools to use on the internet.
+> Si buscas una nueva VPN, puedes ir al código de descuento de casi cualquier pódcast. Si buscas una VPN **buena**, necesitas ayuda profesional. Lo mismo ocurre con los clientes de correo electrónico, los navegadores, los sistemas operativos y los gestores de contraseñas. ¿Cómo saber cuál de ellos es la mejor opción, más respetuosa con la privacidad? Para eso está **Privacy Guides**, una plataforma en la que una serie de voluntarios buscan día tras día las mejores herramientas respetuosas con la privacidad para usar en internet.
 
-— [Tweakers.net](https://tweakers.net/reviews/10568/op-zoek-naar-privacyvriendelijke-tools-niek-de-wilde-van-privacy-guides.html) [Translated from Dutch]
+— [Tweakers.net](https://tweakers.net/reviews/10568/op-zoek-naar-privacyvriendelijke-tools-niek-de-wilde-van-privacy-guides.html) [Traducido del neerlandés]
 
-Also featured on: [Ars Technica](https://arstechnica.com/gadgets/2022/02/is-firefox-ok), [Wirecutter](https://nytimes.com/wirecutter/guides/practical-guide-to-securing-windows-pc) [[2](https://nytimes.com/wirecutter/guides/practical-guide-to-securing-your-mac)], [NPO Radio 1](https://nporadio1.nl/nieuws/binnenland/8eaff3a2-8b29-4f63-9b74-36d2b28b1fe1/ooit-online-eens-wat-doms-geplaatst-ga-jezelf-eens-googlen-en-kijk-dan-wat-je-tegenkomt), [Wired](https://wired.com/story/firefox-mozilla-2022), [Fast Company](https://fastcompany.com/91167564/mozilla-wants-you-to-love-firefox-again) and [404 Media](https://404media.co/privacy-service-optery-faces-backlash-after-plan-to-send-openai-user-data).
+También destacados en: [Ars Technica](https://arstechnica.com/gadgets/2022/02/is-firefox-ok), [Wirecutter](https://nytimes.com/wirecutter/guides/practical-guide-to-securing-windows-pc) [[2](https://nytimes.com/wirecutter/guides/practical-guide-to-securing-your-mac)], [NPO Radio 1](https://nporadio1.nl/nieuws/binnenland/8eaff3a2-8b29-4f63-9b74-36d2b28b1fe1/ooit-online-eens-wat-doms-geplaatst-ga-jezelf-eens-googlen-en-kijk-dan-wat-je-tegenkomt), [Wired](https://wired.com/story/firefox-mozilla-2022), [Fast Company](https://fastcompany.com/91167564/mozilla-wants-you-to-love-firefox-again) y [404 Media](https://404media.co/privacy-service-optery-faces-backlash-after-plan-to-send-openai-user-data).
 
-## :material-history: History
+## :material-history: Historia
 
-Privacy Guides was launched in September 2021 as a continuation of the [defunct](about/privacytools.md) "PrivacyTools" open-source educational project. We recognized the importance of independent, criteria-focused product recommendations and general knowledge in the privacy space, which is why we needed to preserve the work that had been created by so many contributors since 2015 and make sure that information had a stable home on the web indefinitely.
+Privacy Guides se lanzó en septiembre de 2021 como continuación del proyecto educativo de código abierto [ya desaparecido](about/privacytools.md) «PrivacyTools». Reconocimos la importancia de las recomendaciones de productos independientes y centradas en criterios y del conocimiento general en el ámbito de la privacidad, por lo que necesitábamos preservar el trabajo que habían creado tantos contribuyentes desde 2015 y asegurarnos de que esa información tuviera un hogar estable en la web de forma indefinida.
 
-In 2022, we completed the transition of our main website framework from Jekyll to MkDocs, using the `mkdocs-material` documentation software. This change made open-source contributions to our site significantly easier for outsiders, because instead of needing to know complicated syntax to write posts effectively, contributing is now as easy as writing a standard Markdown document.
+En 2022, completamos la transición del framework principal de nuestro sitio web de Jekyll a MkDocs, utilizando el software de documentación `mkdocs-material`. Este cambio hizo que las contribuciones de código abierto a nuestro sitio fueran significativamente más fáciles para personas externas, porque en lugar de necesitar conocer una sintaxis complicada para escribir publicaciones eficazmente, contribuir ahora es tan fácil como escribir un documento Markdown estándar.
 
-We additionally launched our new discussion forum at [discuss.privacyguides.net](https://discuss.privacyguides.net) as a community platform to share ideas and ask questions about our mission. This augments our existing community on Matrix, and replaced our previous GitHub Discussions platform, decreasing our reliance on proprietary discussion platforms.
+Además, lanzamos nuestro nuevo foro de discusión en [discuss.privacyguides.net](https://discuss.privacyguides.net) como plataforma comunitaria para compartir ideas y hacer preguntas sobre nuestra misión. Esto complementa nuestra comunidad existente en Matrix, y reemplazó nuestra plataforma anterior de GitHub Discussions, disminuyendo nuestra dependencia de plataformas de discusión privativas.
 
-In 2023, we launched international translations of our website in [French](https://www.privacyguides.org/fr), [Hebrew](https://www.privacyguides.org/he), [Dutch](https://www.privacyguides.org/nl), and more languages, made possible by our excellent translation team on [Crowdin](https://crowdin.com/project/privacyguides).
+En 2023, lanzamos traducciones internacionales de nuestro sitio web en [francés](https://www.privacyguides.org/fr), [hebreo](https://www.privacyguides.org/he), [neerlandés](https://www.privacyguides.org/nl), y más idiomas, posibles gracias a nuestro excelente equipo de traducción en [Crowdin](https://crowdin.com/project/privacyguides).
 
-In 2024, we successfully fundraised to hire several full-time staff members, Em, Jordan, and Kevin; to help with content creation, community management, and video production. This has allowed us to expand our reach and provide more frequent updates to our audience.
+En 2024, recaudamos fondos con éxito para contratar a varios miembros del personal a tiempo completo, Em, Jordan y Kevin; para ayudar con la creación de contenido, la gestión de la comunidad y la producción de vídeo. Esto nos ha permitido ampliar nuestro alcance y proporcionar actualizaciones más frecuentes a nuestra audiencia.
 
-In 2025, we launched our [newsroom](https://www.privacyguides.org/news), providing timely articles on the latest developments in privacy and security. We also hired Nate as a Digital Content Producer to bring more consistency to our educational video content.
+En 2025, lanzamos nuestra [sala de redacción](https://www.privacyguides.org/news), que proporciona artículos oportunos sobre los últimos desarrollos en privacidad y seguridad. También contratamos a Nate como Productor de Contenido Digital para aportar más coherencia a nuestro contenido educativo en vídeo.
 
-We plan to continue carrying forward our mission of outreach and education, and finding ways to more clearly highlight the dangers of a lack of privacy awareness in the modern digital age, and the prevalence and harms of security breaches across the technology industry.
+Planeamos continuar llevando adelante nuestra misión de divulgación y educación, y encontrando formas de destacar más claramente los peligros de la falta de concienciación sobre la privacidad en la era digital moderna, y la prevalencia y los daños de las brechas de seguridad en toda la industria tecnológica.
 
-## :material-license: Site License
+## :material-license: Licencia del sitio
 
 <div class="admonition danger" markdown>
 
-The following is a human-readable summary of (and not a substitute for) the [license](https://github.com/privacyguides/privacyguides.org/blob/main/README.md#license).
+Lo siguiente es un resumen legible por humanos de (y no un sustituto de) la [licencia](https://github.com/privacyguides/privacyguides.org/blob/main/README.md#license).
 
 </div>
 
-:fontawesome-brands-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: Unless otherwise noted, the original content on this website is made available under the [Creative Commons Attribution-ShareAlike 4.0 International Public License](https://github.com/privacyguides/privacyguides.org/blob/main/LICENSE). This means that you are free to copy and redistribute the material in any medium or format for any purpose, even commercially; as long as you give appropriate credit to `Privacy Guides (www.privacyguides.org)` and share your work under the same license.
+:fontawesome-brands-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: Salvo que si indique lo contrario, el contenido original de este sitio web se pone a disposición bajo la [Licencia Pública Internacional Creative Commons Atribución-CompartirIgual 4.0](https://github.com/privacyguides/privacyguides.org/blob/main/LICENSE). Esto significa que eres libre de copiar y redistribuir el material en cualquier medio o formato para cualquier propósito, incluso comercialmente; siempre que des el crédito adecuado a `Privacy Guides (www.privacyguides.org)` y compartas tu trabajo bajo la misma licencia.
 
-You may comply with these terms in any reasonable manner, but not in any way that suggests Privacy Guides endorses you or your use.
+Puedes cumplir estos términos de cualquier forma razonable, pero no de ninguna forma que sugiera que Privacy Guides te respalda a ti o a tu uso.

@@ -1,11 +1,12 @@
 ---
 fuente: "upstream/privacyguides.org/docs/about/services.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-description: We run a number of web services to test out features and promote cool decentralized, federated, and/or open-source projects.
+description: Gestionamos una serie de servicios web para probar funciones y promover proyectos descentralizados, federados y/o de código abierto interesantes.
 ---
 
 <!--
@@ -15,32 +16,32 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-# Privacy Guides Services
+# Servicios de Privacy Guides
 
-We run a number of web services to test out features and promote cool decentralized, federated, and/or open-source projects. Many of these services are available to the public and are detailed below.
+Gestionamos una serie de servicios web para probar funciones y promover proyectos descentralizados, federados y/o de código abierto interesantes. Muchos de estos servicios están disponibles públicamente y se detallan a continuación.
 
-[:material-comment-alert: Report an issue](https://discuss.privacyguides.net/c/services/2){ class="md-button md-button--primary" }
+[:material-comment-alert: Informar de un problema](https://discuss.privacyguides.net/c/services/2){ class="md-button md-button--primary" }
 
 ## Discourse
 
-- Domain: [discuss.privacyguides.net](https://discuss.privacyguides.net)
-- Availability: Public
-- Source: [github.com/discourse/discourse](https://github.com/discourse/discourse)
+- Dominio: [discuss.privacyguides.net](https://discuss.privacyguides.net)
+- Disponibilidad: Público
+- Fuente: [github.com/discourse/discourse](https://github.com/discourse/discourse)
 
 ## Gitea
 
-- Domain: [code.privacyguides.dev](https://code.privacyguides.dev)
-- Availability: Invite-Only. Access may be granted upon request to any team working on *Privacy Guides*-related development or content.
-- Source: [snapcraft.io/gitea](https://snapcraft.io/gitea)
+- Dominio: [code.privacyguides.dev](https://code.privacyguides.dev)
+- Disponibilidad: Solo con invitación. El acceso puede concederse previa solicitud a cualquier equipo que trabaje en desarrollo o contenido relacionado con *Privacy Guides*.
+- Fuente: [snapcraft.io/gitea](https://snapcraft.io/gitea)
 
 ## Matrix
 
-- Domain: [matrix.privacyguides.org](https://matrix.privacyguides.org)
-- Availability: Invite-Only. Access may be granted upon request to Privacy Guides team members, Matrix moderators, third-party Matrix community administrators, Matrix bot operators, and other individuals in need of a reliable Matrix presence.
-- Source: [github.com/spantaleev/matrix-docker-ansible-deploy](https://github.com/spantaleev/matrix-docker-ansible-deploy)
+- Dominio: [matrix.privacyguides.org](https://matrix.privacyguides.org)
+- Disponibilidad: Solo con invitación. El acceso puede concederse previa solicitud a miembros del equipo de Privacy Guides, moderadores de Matrix, administradores de comunidades Matrix de terceros, operadores de bots de Matrix y otras personas que necesiten una presencia fiable en Matrix.
+- Fuente: [github.com/spantaleev/matrix-docker-ansible-deploy](https://github.com/spantaleev/matrix-docker-ansible-deploy)
 
 ## SearXNG
 
-- Domain: [search.privacyguides.net](https://search.privacyguides.net)
-- Availability: Public
-- Source: [github.com/searxng/searxng-docker](https://github.com/searxng/searxng-docker)
+- Dominio: [search.privacyguides.net](https://search.privacyguides.net)
+- Disponibilidad: Público
+- Fuente: [github.com/searxng/searxng-docker](https://github.com/searxng/searxng-docker)

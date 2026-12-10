@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/privacy.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Privacy Policy"
-description: We do not sell or share your data with any third-parties.
+title: "Política de privacidad"
+description: No vendemos ni compartimos tus datos con terceros.
 ---
 
 <!--
@@ -16,348 +17,348 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-## What is Privacy Guides?
+## ¿Qué es Privacy Guides?
 
-Privacy Guides is a community project operated by a number of active contributors. The public list of team members [can be found on our forum](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all). Privacy Guides is legally administered by [MAGIC Grants](https://magicgrants.org), a 501(c)(3) public charity acting as our fiscal host.
+Privacy Guides es un proyecto comunitario operado por una serie de contribuidores activos. La lista pública de miembros del equipo [se puede encontrar en nuestro foro](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all). Privacy Guides está administrado legalmente por [MAGIC Grants](https://magicgrants.org), una organización benéfica pública 501(c)(3) que actúa como nuestro patrocinador fiscal.
 
-As a project, we make available to the public:
+Como proyecto, ponemos a disposición del público:
 
-- [privacyguides.org](https://www.privacyguides.org), this website
-- [discuss.privacyguides.net](https://discuss.privacyguides.net), our community forum
-- [code.privacyguides.dev](https://code.privacyguides.dev), public source code repositories
+- [privacyguides.org](https://www.privacyguides.org), este sitio web
+- [discuss.privacyguides.net](https://discuss.privacyguides.net), nuestro foro comunitario
+- [code.privacyguides.dev](https://code.privacyguides.dev), repositorios públicos de código fuente
 
-This privacy notice covers all Privacy Guides projects authorized and operated by the MAGIC Privacy Guides Fund executive committee.
+Este aviso de privacidad cubre todos los proyectos de Privacy Guides autorizados y operados por el comité ejecutivo del MAGIC Privacy Guides Fund.
 
-Please note that when you make a donation to us on [donate.magicgrants.org](https://donate.magicgrants.org/privacyguides), MAGIC Grants has published a [separate privacy policy](https://donate.magicgrants.org/privacy) covering that platform.
+Ten en cuenta que cuando nos haces una donación en [donate.magicgrants.org](https://donate.magicgrants.org/privacyguides), MAGIC Grants ha publicado una [política de privacidad separada](https://donate.magicgrants.org/privacy) que cubre esa plataforma.
 
-Additionally, when you browse or make a purchase on [shop.privacyguides.org](https://shop.privacyguides.org/), this is a third-party service provided by Fourthwall. Fourthwall has published a [separate privacy policy](https://shop.privacyguides.org/pages/privacy-policy) covering that platform.
+Además, cuando navegas o haces una compra en [shop.privacyguides.org](https://shop.privacyguides.org/), se trata de un servicio de terceros proporcionado por Fourthwall. Fourthwall ha publicado una [política de privacidad separada](https://shop.privacyguides.org/pages/privacy-policy) que cubre esa plataforma.
 
-## How does Privacy Guides collect data about me?
+## ¿Cómo recopila Privacy Guides datos sobre mí?
 
-Privacy Guides collects data about you:
+Privacy Guides recopila datos sobre ti:
 
-- When you visit our websites
-- When you create and use an account on our websites
-- When you post, send private messages, and otherwise participate in a community that Privacy Guides hosts
-- When you sign up for a mailing list, email notifications, or announcements
-- When you become a donating member
-- When you make a donation to us on GitHub Sponsors
-- When you link your MAGIC Grants account to your Privacy Guides forum account
-- When you contribute to our website or other open-source projects
-- When you contact us
+- Cuando visitas nuestros sitios web
+- Cuando creas y usas una cuenta en nuestros sitios web
+- Cuando publicas, envías mensajes privados, y de otro modo participas en una comunidad que Privacy Guides aloja
+- Cuando te suscribes a una lista de correo, notificaciones por correo electrónico o avisos
+- Cuando te conviertes en miembro donante
+- Cuando nos haces una donación en GitHub Sponsors
+- Cuando vinculas tu cuenta de MAGIC Grants a tu cuenta del foro de Privacy Guides
+- Cuando contribuyes a nuestro sitio web u otros proyectos de código abierto
+- Cuando nos contactas
 
-Privacy Guides does not buy or receive data about you from data brokers.
+Privacy Guides no compra ni recibe datos sobre ti de corredores de datos.
 
-## Does Privacy Guides sell my personal information?
+## ¿Vende Privacy Guides mi información personal?
 
-No. Privacy Guides does not sell personal information. Additionally, Privacy Guides does not share personal information with third parties for the purpose of advertising.
+No. Privacy Guides no vende información personal. Además, Privacy Guides no comparte información personal con terceros con fines publicitarios.
 
-## What personal information does Privacy Guides collect, and why?
+## ¿Qué información personal recopila Privacy Guides, y por qué?
 
-### Privacy Guides collects information about visits to its websites
+### Privacy Guides recopila información sobre las visitas a sus sitios web
 
-When you visit one of our websites, whether you have an account or not, we use server logs and other methods to collect data about what pages you visit and when.
+Cuando visitas uno de nuestros sitios web, tanto si tienes una cuenta como si no, usamos registros del servidor y otros métodos para recopilar datos sobre qué páginas visitas y cuándo.
 
-We use this data to:
+Usamos estos datos para:
 
-- Optimize our websites, so they are quick and easy to use.
-- Diagnose and debug technical errors.
-- Defend our websites from abuse and technical attacks.
-- Compile statistics on page/topic popularity.
-- Compile statistics on the type of browser and devices our visitors use.
+- Optimizar nuestros sitios web, para que sean rápidos y fáciles de usar.
+- Diagnosticar y depurar errores técnicos.
+- Defender nuestros sitios web de abusos y ataques técnicos.
+- Compilar estadísticas sobre la popularidad de páginas/temas.
+- Compilar estadísticas sobre el tipo de navegador y dispositivos que usan nuestros visitantes.
 
-We generally store the above information for just a few weeks. In special circumstances, such as during an ongoing technical attack or a subsequent investigation, we may preserve some log data longer for analysis.
+Generalmente almacenamos la información anterior solo unas pocas semanas. En circunstancias especiales, como durante un ataque técnico en curso o una investigación posterior, podemos preservar algunos datos de registro durante más tiempo para su análisis.
 
-Privacy Guides stores aggregated statistics for as long as we host our websites, but those statistics do not contain data identifiable to you personally.
+Privacy Guides almacena estadísticas agregadas durante todo el tiempo que alojemos nuestros sitios web, pero dichas estadísticas no contienen datos identificables personalmente contigo.
 
-### Privacy Guides collects account data
+### Privacy Guides recopila datos de la cuenta
 
-Many features on our forum or other account-based services require an account. For example, you are required to have an account in order to post and reply to topics.
+Muchas funciones de nuestro foro u otros servicios basados en cuentas requieren una cuenta. Por ejemplo, se requiere tener una cuenta para poder publicar y responder a temas.
 
-To sign up for an account, Privacy Guides requires your email address, a username, and a password.
+Para registrarte en una cuenta, Privacy Guides requiere tu dirección de correo electrónico, un nombre de usuario y una contraseña.
 
-We use this account data in order to identify you on the website, and to create pages specific to you, such as your profile page. We publish your account data to your public profile in accordance to your profile's configuration.
+Usamos estos datos de la cuenta para identificarte en el sitio web, y para crear páginas específicas para ti, como tu página de perfil. Publicamos los datos de tu cuenta en tu perfil público de acuerdo con la configuración de tu perfil.
 
-Privacy Guides uses your email address to:
+Privacy Guides usa tu dirección de correo electrónico para:
 
-- Notify you about posts and other activity on our website.
-- Reset your password and help keep your account secure.
-- Contact you in special circumstances related to your account.
-- Contact you about legal requests, like DMCA takedown requests.
+- Notificarte sobre publicaciones y otra actividad en nuestro sitio web.
+- Restablecer tu contraseña y ayudar a mantener tu cuenta segura.
+- Contactar contigo en circunstancias especiales relacionadas con tu cuenta.
+- Contactar contigo sobre solicitudes legales, como solicitudes de retirada DMCA.
 
-You may optionally provide additional details about your account, like your name, a short biography, your location, or your birthday, on the profile settings page for your account. Privacy Guides makes that information available to others who have access to the forum. You don’t have to provide this additional information, and you can erase it at any time.
+Opcionalmente puedes proporcionar detalles adicionales sobre tu cuenta, como tu nombre, una breve biografía, tu ubicación o tu fecha de nacimiento, en la página de configuración del perfil de tu cuenta. Privacy Guides pone esa información a disposición de otras personas que tienen acceso al foro. No tienes que proporcionar esta información adicional, y puedes borrarla en cualquier momento.
 
-Privacy Guides stores this account data as long as your account remains open.
+Privacy Guides almacena estos datos de la cuenta mientras tu cuenta permanezca abierta.
 
-### Privacy Guides collects data about posts and other activity
+### Privacy Guides recopila datos sobre publicaciones y otra actividad
 
-Privacy Guides collects the content of your posts throughout our websites, plus data about bookmarks, likes, and links you follow in order to share that data with others. We also publish this activity to the public when you request it.
+Privacy Guides recopila el contenido de tus publicaciones en todos nuestros sitios web, además de datos sobre marcadores, «me gusta» y enlaces que sigues para compartir esos datos con otros. También publicamos esta actividad públicamente cuando tú lo solicitas.
 
-Privacy Guides also collects data about private messages that you send through the forum. Privacy Guides makes private messages available to senders and their recipients, and also to forum moderators and administrators.
+Privacy Guides también recopila datos sobre los mensajes privados que envías a través del foro. Privacy Guides pone los mensajes privados a disposición de los remitentes y sus destinatarios, y también de los moderadores y administradores del foro.
 
-Privacy Guides stores your posts and other activity as long as your account remains open.
+Privacy Guides almacena tus publicaciones y otra actividad mientras tu cuenta permanezca abierta.
 
-### Privacy Guides collects data you give to sign up for mailing lists and announcements
+### Privacy Guides recopila los datos que proporcionas al suscribirte a listas de correo y avisos
 
-When you fill out and submit a web form to sign up for mailing lists or announcements, Privacy Guides collects the information you put in the form, such as your e-mail address.
+Cuando rellenas y envías un formulario web para suscribirte a listas de correo o avisos, Privacy Guides recopila la información que introduces en el formulario, como tu dirección de correo electrónico.
 
-Privacy Guides stores this information until you unsubscribe from the mailing list.
+Privacy Guides almacena esta información hasta que te des de baja de la lista de correo.
 
-### Privacy Guides does not collect sensitive personal information
+### Privacy Guides no recopila información personal sensible
 
-Privacy Guides does not intentionally collect sensitive personal information, such as government identification numbers, information on racial or ethnic origin, political opinions, genetic data, biometric data, health data, or any of the special categories of personal data specified by the GDPR.
+Privacy Guides no recopila intencionadamente información personal sensible, como números de identificación gubernamentales, información sobre el origen racial o étnico, opiniones políticas, datos genéticos, datos biométricos, datos de salud, o cualquiera de las categorías especiales de datos personales especificadas por el RGPD.
 
-### Privacy Guides collects data about open source contributors
+### Privacy Guides recopila datos sobre los contribuidores de código abierto
 
-Contributors to Privacy Guides' website may be asked to provide identifying and contact information such as your name and email address.
+Se puede pedir a los contribuidores del sitio web de Privacy Guides que proporcionen información de identificación y contacto, como tu nombre y dirección de correo electrónico.
 
-Privacy Guides uses this information to maintain the integrity of our website, software, and license agreements, both our own licenses and the license between Privacy Guides and our contributors. Privacy Guides stores this information for as long as your contributions are incorporated into our open source software, including this website.
+Privacy Guides usa esta información para mantener la integridad de nuestro sitio web, software y acuerdos de licencia, tanto nuestras propias licencias como la licencia entre Privacy Guides y nuestros contribuidores. Privacy Guides almacena esta información mientras tus contribuciones estén incorporadas en nuestro software de código abierto, incluido este sitio web.
 
-### Privacy Guides collects data when you donate to us
+### Privacy Guides recopila datos cuando nos haces una donación
 
-#### When you subscribe to a membership on privacyguides.org
+#### Cuando te suscribes a una membresía en privacyguides.org
 
-When you donate to us through our [membership program](#/portal), we collect your email address. Your payment information is also collected by our payment processor Stripe in order to facilitate the transaction. You can also optionally provide your name, which is used to personalize your experience, and can be removed or changed in your [profile settings](#/portal/account/profile) at any time.
+Cuando nos haces una donación a través de nuestro [programa de membresía](#/portal), recopilamos tu dirección de correo electrónico. Tu información de pago también es recopilada por nuestro procesador de pagos Stripe para facilitar la transacción. También puedes proporcionar opcionalmente tu nombre, que se usa para personalizar tu experiencia, y puede eliminarse o cambiarse en tus [ajustes de perfil](#/portal/account/profile) en cualquier momento.
 
-If your membership and newsletter subscription matches an email address associated with an account on our forum, we will link your membership status to your forum account. This allows you to receive special perks on the forum, such as a members-only title or flair, and access to members-only categories.
+Si tu membresía y tu suscripción al boletín coinciden con una dirección de correo electrónico asociada a una cuenta en nuestro foro, vincularemos tu estado de membresía a tu cuenta del foro. Esto te permite recibir ventajas especiales en el foro, como un título o insignia de miembros, y acceso a categorías solo para miembros.
 
-If the Member title or Member flair is enabled on your forum profile, Privacy Guides will share your username and profile picture on our websites for the purposes of acknowledging your donation to the project. You may revoke this consent at any time by removing the title and flair from your public profile, and we will no longer share your donation status publicly. This will not affect your access to members-only benefits. It may take until the next website release for your data to be removed from public visibility.
+Si el título de Miembro o la insignia de Miembro están activados en tu perfil del foro, Privacy Guides compartirá tu nombre de usuario y tu foto de perfil en nuestros sitios web con el fin de reconocer tu donación al proyecto. Puedes revocar este consentimiento en cualquier momento eliminando el título y la insignia de tu perfil público, y ya no compartiremos públicamente tu estado de donación. Esto no afectará a tu acceso a las ventajas solo para miembros. Es posible que hasta la próxima versión del sitio web tus datos no se eliminen de la visibilidad pública.
 
-#### When you donate to us via GitHub Sponsors
+#### Cuando haces una donación a través de GitHub Sponsors
 
-When you donate to us on GitHub Sponsors, we collect your GitHub username and profile picture. Your payment information is also collected by our subprocessors GitHub and Stripe in order to facilitate the transaction.
+Cuando nos haces una donación en GitHub Sponsors, recopilamos tu nombre de usuario de GitHub y tu foto de perfil. Tu información de pago también es recopilada por nuestros subprocesadores GitHub y Stripe para facilitar la transacción.
 
-If you choose to make your donation public during or after the checkout process on GitHub, Privacy Guides will share your username and profile picture on our websites for the purposes of fulfilling your request. You may revoke this consent at any time, and we will no longer share your donation status publicly. It may take until the next website release for your data to be removed from public visibility.
+Si eliges hacer pública tu donación durante o después del proceso de pago en GitHub, Privacy Guides compartirá tu nombre de usuario y tu foto de perfil en nuestros sitios web con el fin de cumplir tu solicitud. Puedes revocar este consentimiento en cualquier momento, y ya no compartiremos públicamente tu estado de donación. Es posible que hasta la próxima versión del sitio web tus datos no se eliminen de la visibilidad pública.
 
-#### When you subscribe to a membership or donate to us on donate.magicgrants.org
+#### Cuando te suscribes a una membresía o nos haces una donación en donate.magicgrants.org
 
-When you donate to us on [donate.magicgrants.org](https://donate.magicgrants.org/privacyguides), a [separate privacy policy](https://donate.magicgrants.org/privacy) applies as noted at the beginning of this document.
+Cuando nos haces una donación en [donate.magicgrants.org](https://donate.magicgrants.org/privacyguides), aplica una [política de privacidad separada](https://donate.magicgrants.org/privacy) como se indicó al principio de este documento.
 
-However, if you optionally link your `donate.magicgrants.org` account to your Privacy Guides forum account, our forum collects some personal data which is covered by this notice: namely your forum username and whether you have an active membership.
+Sin embargo, si opcionalmente vinculas tu cuenta de `donate.magicgrants.org` a tu cuenta del foro de Privacy Guides, nuestro foro recopila algunos datos personales que están cubiertos por este aviso: concretamente tu nombre de usuario del foro y si tienes una membresía activa.
 
-We process that information in order to grant you special perks on the forum. Additionally, if you choose to make this status public by setting a members-only title or flair, we will share the status of your active membership on our websites. You may revoke this consent at any time by removing the title and flair from your public profile, and we will no longer share your donation status publicly. This will not affect your access to members-only benefits. It may take until the next website release for your data to be removed from public visibility.
+Procesamos esa información para concederte ventajas especiales en el foro. Además, si eliges hacer público este estado estableciendo un título o insignia solo para miembros, compartiremos el estado de tu membresía activa en nuestros sitios web. Puedes revocar este consentimiento en cualquier momento eliminando el título y la insignia de tu perfil público, y ya no compartiremos públicamente tu estado de donación. Esto no afectará a tu acceso a las ventajas solo para miembros. Es posible que hasta la próxima versión del sitio web tus datos no se eliminen de la visibilidad pública.
 
-This information is stored for as long as your membership is active, or until you unlink your forum and MAGIC Grants donation accounts in your profile settings.
+Esta información se almacena mientras tu membresía esté activa, o hasta que desvincules tu foro y tus cuentas de donación de MAGIC Grants en los ajustes de tu perfil.
 
-### Privacy Guides collects data when you contact us
+### Privacy Guides recopila datos cuando nos contactas
 
-When you contact Privacy Guides via email, Signal, or any of our other contact methods, we collect the information you submit to us, and any identifying information associated with the account you use to contact us. For example, when you contact us via Signal we will collect your Signal profile information. When you contact us via email we will collect your email address, name, and mail server IP address.
+Cuando contactas con Privacy Guides por correo electrónico, Signal o cualquiera de nuestros otros métodos de contacto, recopilamos la información que nos envías, y cualquier información de identificación asociada a la cuenta que uses para contactarnos. Por ejemplo, cuando nos contactas a través de Signal recopilaremos la información de tu perfil de Signal. Cuando nos contactas por correo electrónico recopilaremos tu dirección de correo electrónico, tu nombre y la dirección IP de tu servidor de correo.
 
-In this case we limit the processing of any personal data you provide us to what is strictly necessary to communicate with you and organize our messages.
+En este caso limitamos el procesamiento de cualquier dato personal que nos proporciones a lo estrictamente necesario para comunicarnos contigo y organizar nuestros mensajes.
 
-Privacy Guides stores this data for as long as we are in contact with you, or for up to 1 year after your last contact with us. You have the right to request all data related to your private communication with us be deleted at any time, and we will generally do so within 7 days.
+Privacy Guides almacena estos datos mientras estemos en contacto contigo, o hasta 1 año después de tu último contacto con nosotros. Tienes derecho a solicitar que todos los datos relacionados con tu comunicación privada con nosotros se eliminen en cualquier momento, y generalmente lo haremos en un plazo de 7 días.
 
-### The Privacy Guides website stores local data
+### El sitio web de Privacy Guides almacena datos locales
 
-Our website uses Local Storage in your browser to store your color scheme preference. This data is only used by client-side JavaScript to change the color scheme of this website according to your preference.
+Nuestro sitio web usa el Almacenamiento Local (Local Storage) de tu navegador para guardar tu preferencia de esquema de color. Estos datos solo los usa el JavaScript del lado del cliente para cambiar el esquema de color de este sitio web según tu preferencia.
 
-Our website also uses Session Storage to cache the current version number of this website and the number of stars/forks of our GitHub repository. This data is fetched once per session from GitHub, and is only used by client-side JavaScript to display that information at the top of each page.
+Nuestro sitio web también usa el Almacenamiento de Sesión (Session Storage) para almacenar en caché el número de versión actual de este sitio web y el número de estrellas/bifurcaciones de nuestro repositorio de GitHub. Estos datos se obtienen una vez por sesión desde GitHub, y solo los usa el JavaScript del lado del cliente para mostrar esa información en la parte superior de cada página.
 
-### The Privacy Guides website uses cookies
+### El sitio web de Privacy Guides usa cookies
 
-Our website uses features from the open-source Ghost content management system to manage your membership experience, which uses the following cookies:
+Nuestro sitio web usa funciones del sistema de gestión de contenidos de código abierto Ghost para gestionar tu experiencia de membresía, que utiliza las siguientes cookies:
 
-| Name                  | Essential | Expires        | Purpose                                                                       |
-| --------------------- | --------- | -------------- | ----------------------------------------------------------------------------- |
-| ghost-members-ssr     | Yes       | 6 months       | used to identify your membership on the website                               |
-| ghost-members-ssr.sig | Yes       | 6 months       | used to validate your membership on the website                               |
-| __stripe_sid          | Yes       | 1 year         | [Stripe](#subprocessors-used-by-privacy-guides) allows online transactions without storing any credit card information |
-| __stripe_mid          | Yes       | 1 year         | [Stripe](#subprocessors-used-by-privacy-guides) allows online transactions without storing any credit card information |
+| Nombre                | Esencial | Caduca         | Propósito                                                                      |
+| --------------------- | -------- | -------------- | ------------------------------------------------------------------------------ |
+| ghost-members-ssr     | Sí       | 6 meses        | se usa para identificar tu membresía en el sitio web                           |
+| ghost-members-ssr.sig | Sí       | 6 meses        | se usa para validar tu membresía en el sitio web                               |
+| __stripe_sid          | Sí       | 1 año          | [Stripe](#subprocesadores-utilizados-por-privacy-guides) permite transacciones en línea sin almacenar ninguna información de tarjeta de crédito |
+| __stripe_mid          | Sí       | 1 año          | [Stripe](#subprocesadores-utilizados-por-privacy-guides) permite transacciones en línea sin almacenar ninguna información de tarjeta de crédito |
 
-### The Privacy Guides forum uses cookies
+### El foro de Privacy Guides usa cookies
 
-Our forum is built on Discourse, which uses the following cookies:
+Nuestro foro está construido sobre Discourse, que utiliza las siguientes cookies:
 
-| Name                | Essential | Expires        | Purpose                                                                                                |
-| ------------------- | --------- | -------------- | ------------------------------------------------------------------------------------------------------ |
-| email               | Yes       | Session        | remembers your e-mail as you create an account                                                         |
-| destination_url     | Yes       | Session        | helps redirect you to your requested page after logging in                                             |
-| sso_destination_url | Yes       | Session        | helps redirect you to your request page after single sign on                                           |
-| sso_payload         | Yes       | Session        | used during SSO authentication when two-factor authentication is enabled                               |
-| authentication_data | Yes       | Next Page View | temporarily stores user information during login flows                                                 |
-| theme_ids           | Yes       | 1 year         | remembers your theme personalization if you don’t tick “Make this my default theme on all my devices”  |
-| color_scheme_id     | Yes       | 1 year         | remembers your color personalization if you don’t tick “Set default color scheme(s) on all my devices” |
-| dark_scheme_id      | Yes       | 1 year         | remembers your color personalization if you don’t tick “Set default color scheme(s) on all my devices” |
-| cn                  | Yes       | Session        | temporarily stores notification read state                                                             |
-| _bypass_cache       | Yes       | Session        | allows the server-side cache to be bypassed during login flows                                         |
-| _t                  | Yes       | 1440 Hours     | remembers who you are when you log in                                                                  |
-| _forum_session      | Yes       | Session        | associates an ID, and other security-related information, with your browsing session                   |
-| dosp                | Yes       | Next Page View | enables client denial-of-service protection, a security protection                                     |
-| text_size           | Yes       | 1 year         | remembers default text size when a user wants to change it on only one device                          |
-| cookietest          | Yes       | Session        | checks if cookies are enabled when authentication fails                                                |
-| __profilin          | No        | Session        | used by software developers to bypass rack-mini-profiler                                               |
+| Nombre              | Esencial | Caduca         | Propósito                                                                                                  |
+| ------------------- | -------- | -------------- | ----------------------------------------------------------------------------------------------------------- |
+| email               | Sí       | Sesión         | recuerda tu correo electrónico mientras creas una cuenta                                                    |
+| destination_url     | Sí       | Sesión         | ayuda a redirigirte a la página solicitada después de iniciar sesión                                         |
+| sso_destination_url | Sí       | Sesión         | ayuda a redirigirte a tu página solicitada después del inicio de sesión único                                |
+| sso_payload         | Sí       | Sesión         | se usa durante la autenticación SSO cuando está habilitada la autenticación de dos factores                |
+| authentication_data | Sí       | Siguiente vista de página | almacena temporalmente la información del usuario durante los flujos de inicio de sesión             |
+| theme_ids           | Sí       | 1 año          | recuerda tu personalización de tema si no marcas «Hacer que este sea mi tema predeterminado en todos mis dispositivos» |
+| color_scheme_id     | Sí       | 1 año          | recuerda tu personalización de color si no marcas «Establecer esquema de color predeterminado en todos mis dispositivos» |
+| dark_scheme_id      | Sí       | 1 año          | recuerda tu personalización de color si no marcas «Establecer esquema de color predeterminado en todos mis dispositivos» |
+| cn                  | Sí       | Sesión         | almacena temporalmente el estado de lectura de notificaciones                                               |
+| _bypass_cache       | Sí       | Sesión         | permite omitir la caché del lado del servidor durante los flujos de inicio de sesión                        |
+| _t                  | Sí       | 1440 horas    | recuerda quién eres cuando inicias sesión                                                                    |
+| _forum_session      | Sí       | Sesión         | asocia un ID, y otra información relacionada con la seguridad, a tu sesión de navegación                     |
+| dosp                | Sí       | Siguiente vista de página | habilita la protección contra denegación de servicio del lado del cliente, una protección de seguridad |
+| text_size           | Sí       | 1 año          | recuerda el tamaño de texto predeterminado cuando un usuario quiere cambiarlo en un solo dispositivo       |
+| cookietest          | Sí       | Sesión         | comprueba si las cookies están habilitadas cuando falla la autenticación                                    |
+| __profilin          | No       | Sesión         | lo usan los desarrolladores de software para omitir rack-mini-profiler                                     |
 
-Your web browser can show you the cookies you have for any website and help you manage them.
+Tu navegador web puede mostrarte las cookies que tienes para cualquier sitio web y ayudarte a gestionarlas.
 
-### Privacy Guides makes regular backups of all data
+### Privacy Guides hace copias de seguridad periódicas de todos los datos
 
-Privacy Guides keeps automated backups of **all** data it collects. These backups are stored for up to 30 days. Any time you delete personal data from our websites, a copy may be retained in backup archives until those archives are pruned.
+Privacy Guides mantiene copias de seguridad automatizadas de **todos** los datos que recopila. Estas copias se almacenan durante un máximo de 30 días. Cada vez que eliminas datos personales de nuestros sitios web, puede quedar una copia en los archivos de copia de seguridad hasta que dichos archivos se eliminen.
 
-## Does Privacy Guides use personal information for marketing purposes?
+## ¿Usa Privacy Guides información personal con fines de marketing?
 
-Privacy Guides may use personal data about our users in order to directly promote our own resources, such as for sharing new resources or when fundraising. We also use the information you give us when signing up for our mailing lists and announcements to send those messages.
+Privacy Guides puede usar datos personales sobre nuestros usuarios para promocionar directamente nuestros propios recursos, como para compartir nuevos recursos o al recaudar fondos. También usamos la información que nos das al suscribirte a nuestras listas de correo y avisos para enviar esos mensajes.
 
-You can always opt out of marketing communications from us, and you have the right to object to any processing of your information for marketing purposes.
+Siempre puedes darte de baja de las comunicaciones de marketing, y tienes derecho a oponerte a cualquier procesamiento de tu información con fines de marketing.
 
-Privacy Guides never provides or sells your data to third-parties for marketing purposes.
+Privacy Guides nunca proporciona ni vende tus datos a terceros con fines de marketing.
 
-## How can I make choices about data collection?
+## ¿Cómo puedo tomar decisiones sobre la recopilación de datos?
 
-Your account on our websites has a settings page which provides you with options about how your data is used.
+Tu cuenta en nuestros sitios web tiene una página de ajustes que te proporciona opciones sobre cómo se usan tus datos.
 
-Most web browsers let you make choices about whether to accept cookies, for specific websites or more generally.
+La mayoría de los navegadores web te permiten tomar decisiones sobre si aceptar cookies, para sitios web específicos o de forma más general.
 
-Privacy Guides does not respond to the (now deprecated) [Do Not Track HTTP header](https://en.wikipedia.org/wiki/Do_Not_Track).
+Privacy Guides no responde a la (ya obsoleta) [cabecera HTTP Do Not Track](https://en.wikipedia.org/wiki/Do_Not_Track).
 
-## Where does Privacy Guides store data about me?
+## ¿Dónde almacena Privacy Guides los datos sobre mí?
 
-Most data is hosted by [Triplebit](https://www.triplebit.org) web services in the United States.
+La mayoría de los datos están alojados por los servicios web de [Triplebit](https://www.triplebit.org) en Estados Unidos.
 
-Some publicly accessible data may be hosted by Content Delivery Networks with servers in other jurisdictions. For example, your profile picture may be stored on multiple servers around the world in order to improve the performance for visitors to our website.
+Algunos datos accesibles públicamente pueden estar alojados por Redes de Entrega de Contenidos con servidores en otras jurisdicciones. Por ejemplo, tu foto de perfil puede almacenarse en múltiples servidores de todo el mundo para mejorar el rendimiento para los visitantes de nuestro sitio web.
 
-## Does Privacy Guides comply with the EU General Data Protection Regulation?
+## ¿Cumple Privacy Guides el Reglamento General de Protección de Datos de la UE?
 
-Privacy Guides respects rights under the European Union’s General Data Protection Regulation (GDPR). Information that GDPR requires Privacy Guides to give can be found throughout this privacy notice, including information on the rights of data subjects.
+Privacy Guides respeta los derechos bajo el Reglamento General de Protección de Datos (RGPD) de la Unión Europea. La información que el RGPD exige a Privacy Guides proporcionar se puede encontrar a lo largo de este aviso de privacidad, incluida la información sobre los derechos de los titulares de los datos.
 
-### What are my rights under the GDPR?
+### ¿Cuáles son mis derechos bajo el RGPD?
 
-The GDPR provides you with the following rights with respect to personal information about you that we collect or process:
+El RGPD te proporciona los siguientes derechos respecto a la información personal sobre ti que recopilamos o procesamos:
 
-- the right to [access](#where-can-i-access-data-about-me) your personal data
-- the right to [rectification](#how-can-i-change-or-erase-data-about-me) of inaccurate or incomplete personal data
-- the right to [erasure](#how-can-i-change-or-erase-data-about-me) of your personal data
-- the right to [data portability](#where-can-i-access-data-about-me)
-- the right to restrict the processing of your personal data
-- the right to object to certain processing of your information, including [automated decision-making](#does-privacy-guides-make-automated-decisions-based-on-my-data) and [direct marketing](#does-privacy-guides-use-personal-information-for-marketing-purposes)
-- the right to lodge a complaint with a supervisory authority
+- el derecho de [acceso](#donde-puedo-acceder-a-los-datos-sobre-mi) a tus datos personales
+- el derecho de [rectificación](#como-puedo-cambiar-o-eliminar-los-datos-sobre-mi) de datos personales inexactos o incompletos
+- el derecho de [supresión](#como-puedo-cambiar-o-eliminar-los-datos-sobre-mi) de tus datos personales
+- el derecho a la [portabilidad de los datos](#donde-puedo-acceder-a-los-datos-sobre-mi)
+- el derecho a restringir el procesamiento de tus datos personales
+- el derecho a oponerte a cierto procesamiento de tu información, incluida la [toma de decisiones automatizada](#privacy-guides-toma-decisiones-automatizadas-basadas-en-mis-datos) y el [marketing directo](#privacy-guides-usa-informacion-personal-con-fines-de-marketing)
+- el derecho a presentar una reclamación ante una autoridad de control
 
-Information about how to exercise these rights is provided throughout this notice and linked above. We try to make exercising all of these rights easy to do on your own through your account settings, but for more complicated inquiries the best option will be to [contact](#how-can-i-contact-privacy-guides-about-privacy) us.
+La información sobre cómo ejercer estos derechos se proporciona a lo largo de este aviso y enlazada más arriba. Intentamos que ejercer todos estos derechos sea fácil de hacer por tu cuenta a través de los ajustes de tu cuenta, pero para consultas más complicadas la mejor opción será [contactarnos](#como-puedo-contactar-con-privacy-guides-sobre-privacidad).
 
-### What is the lawful basis for data collection and processing?
+### ¿Cuál es la base jurídica para la recopilación y el procesamiento de datos?
 
-Privacy Guides generally processes your data using 3 of the 6 lawful bases for processing set out in Article 6 of the GDPR:
+Privacy Guides generalmente procesa tus datos usando 3 de las 6 bases jurídicas para el procesamiento establecidas en el Artículo 6 del RGPD:
 
-- **Consent**: When you give us clear consent for us to process your personal data. This consent can be easily withdrawn at any time in your account settings, or you may always contact us for assistance with privacy-related matters.
-- **Contract**: When you give us your personal data in order to participate on services we operate according to our terms of service, or when we require personal data in order to take steps prior to entering a contract or to fulfill a contract.
-- **Legitimate interest**: When we process your personal data for fraud prevention, network and information security, or other reasons where the processing is required for our own legitimate interests or for those of a third party we work with.
+- **Consentimiento**: Cuando nos das tu consentimiento claro para procesar tus datos personales. Este consentimiento puede retirarse fácilmente en cualquier momento en los ajustes de tu cuenta, o siempre puedes contactarnos para obtener ayuda con asuntos relacionados con la privacidad.
+- **Contrato**: Cuando nos das tus datos personales para participar en servicios que operamos de acuerdo con nuestros términos de servicio, o cuando requerimos datos personales para tomar medidas previas a la celebración de un contrato o para cumplir un contrato.
+- **Interés legítimo**: Cuando procesamos tus datos personales para prevención de fraude, seguridad de redes e información, u otras razones por las que el procesamiento sea necesario para nuestros propios intereses legítimos o para los de un tercero con el que trabajamos.
 
-The lawful basis for our processing determines what rights are available to you under the GDPR. This table may be used as a reference:
+La base jurídica de nuestro procesamiento determina qué derechos tienes disponibles bajo el RGPD. Esta tabla puede usarse como referencia:
 
-| Activity | Data Collected | Lawful Basis | Explanation |
+| Actividad | Datos recopilados | Base jurídica | Explicación |
 | -------- | -------------- | ------------ | ----------- |
-| [Website visits](#privacy-guides-collects-information-about-visits-to-its-websites) | IP Address, User Agent, Pages Visited | **Legitimate interest** | Required for defending our website from abuse and technical attacks, diagnosing and debugging technical errors, optimizing our websites, and compiling aggregated non-personal statistics for long-term analysis |
-| [Account data](#privacy-guides-collects-account-data) | Email Address, IP Address | **Legitimate interest** | Required to defend our website against spam and abuse |
-| [Account data](#privacy-guides-collects-account-data) | Email Address, Username, Password | **Contract** | Required to make our services available to you according to our terms of service |
-| [Account data](#privacy-guides-collects-account-data) | Optional profile information (name, location, etc.) | **Consent** | Required to publish the information you provide to your public or internal profile, according to your preferences |
-| [Posts & activity](#privacy-guides-collects-data-about-posts-and-other-activity) | Content of your posts, activity data like bookmarks, likes, and links you follow | **Contract** | Required to make our services available to you according to our terms of service |
-| [Posts & activity](#privacy-guides-collects-data-about-posts-and-other-activity) | Content of your private messages | **Contract** | Required to make our services available to you according to our terms of service |
-| [Posts & activity](#privacy-guides-collects-data-about-posts-and-other-activity) | Email Address | **Contract** | Our forum is an email-based platform, and email notifications about forum activity are an integral component required to make our services available to you according to our terms of service |
-| [Mailing lists](#privacy-guides-collects-data-you-give-to-sign-up-for-mailing-lists-and-announcements) | Email Address | **Consent** | Required for sending you messages you subscribe to |
-| [Open source contributions](#privacy-guides-collects-data-about-open-source-contributors) | Email address, name, GitHub profile information, other information provided via Git | **Legitimate interest** | We have a legitimate interest in tracking the provenance of contributions to our open source projects to prevent abuse and ensure intellectual property rights are respected |
-| [Donations](#privacy-guides-collects-data-when-you-donate-to-us) | Payment information including billing address and email, GitHub profile information | **Legitimate interest** | We have a legitimate interest in processing this data to prevent payment abuse and fraud, and for facilitating your transaction |
-| [Donations](#privacy-guides-collects-data-when-you-donate-to-us) | GitHub profile information | **Consent** | We process this information to display your donation status publicly in accordance to your wishes |
-| [Donations](#privacy-guides-collects-data-when-you-donate-to-us) | Forum username and membership status | **Consent** | When your membership is linked to your forum account, you can optionally display your membership status to the public |
-| [Contacting us](#privacy-guides-collects-data-when-you-contact-us) | Email address, mail server IP, message content | **Legitimate interest** | We have a legitimate interest in processing incoming email information to prevent spam and network abuse |
-| [Contacting us](#privacy-guides-collects-data-when-you-contact-us) | Email address, message headers and content | **Contract** | We store your messages and process your data in order to provide a response to your communication |
-| [Backups](#privacy-guides-makes-regular-backups-of-all-data) | All personal information we collect | **Legitimate interest** | We store complete backups to ensure organizational continuity and security for up to 30 days |
+| [Visitas al sitio web](#privacy-guides-recopila-informacion-sobre-las-visitas-a-sus-sitios-web) | Dirección IP, User Agent, Páginas visitadas | **Interés legítimo** | Necesario para defender nuestro sitio web de abusos y ataques técnicos, diagnosticar y depurar errores técnicos, optimizar nuestros sitios web, y compilar estadísticas agregadas no personales para análisis a largo plazo |
+| [Datos de la cuenta](#privacy-guides-recopila-datos-de-la-cuenta) | Dirección de correo electrónico, Dirección IP | **Interés legítimo** | Necesario para defender nuestro sitio web contra spam y abusos |
+| [Datos de la cuenta](#privacy-guides-recopila-datos-de-la-cuenta) | Dirección de correo electrónico, Nombre de usuario, Contraseña | **Contrato** | Necesario para poner nuestros servicios a tu disposición de acuerdo con nuestros términos de servicio |
+| [Datos de la cuenta](#privacy-guides-recopila-datos-de-la-cuenta) | Información de perfil opcional (nombre, ubicación, etc.) | **Consentimiento** | Necesario para publicar la información que proporcionas en tu perfil público o interno, según tus preferencias |
+| [Publicaciones y actividad](#privacy-guides-recopila-datos-sobre-publicaciones-y-otra-actividad) | Contenido de tus publicaciones, datos de actividad como marcadores, «me gusta» y enlaces que sigues | **Contrato** | Necesario para poner nuestros servicios a tu disposición de acuerdo con nuestros términos de servicio |
+| [Publicaciones y actividad](#privacy-guides-recopila-datos-sobre-publicaciones-y-otra-actividad) | Contenido de tus mensajes privados | **Contrato** | Necesario para poner nuestros servicios a tu disposición de acuerdo con nuestros términos de servicio |
+| [Publicaciones y actividad](#privacy-guides-recopila-datos-sobre-publicaciones-y-otra-actividad) | Dirección de correo electrónico | **Contrato** | Nuestro foro es una plataforma basada en correo electrónico, y las notificaciones por correo electrónico sobre la actividad del foro son un componente integral necesario para poner nuestros servicios a tu disposición de acuerdo con nuestros términos de servicio |
+| [Listas de correo](#privacy-guides-recopila-los-datos-que-proporcionas-al-suscribirte-a-listas-de-correo-y-avisos) | Dirección de correo electrónico | **Consentimiento** | Necesario para enviarte los mensajes a los que te suscribes |
+| [Contribuciones de código abierto](#privacy-guides-recopila-datos-sobre-los-contribuidores-de-codigo-abierto) | Dirección de correo electrónico, nombre, información del perfil de GitHub, otra información proporcionada a través de Git | **Interés legítimo** | Tenemos un interés legítimo en rastrear la procedencia de las contribuciones a nuestros proyectos de código abierto para prevenir abusos y garantizar que se respeten los derechos de propiedad intelectual |
+| [Donaciones](#privacy-guides-recopila-datos-cuando-nos-haces-una-donacion) | Información de pago incluyendo dirección de facturación y correo electrónico, información del perfil de GitHub | **Interés legítimo** | Tenemos un interés legítimo en procesar estos datos para prevenir abusos de pago y fraude, y para facilitar tu transacción |
+| [Donaciones](#privacy-guides-recopila-datos-cuando-nos-haces-una-donacion) | Información del perfil de GitHub | **Consentimiento** | Procesamos esta información para mostrar públicamente tu estado de donación de acuerdo con tus deseos |
+| [Donaciones](#privacy-guides-recopila-datos-cuando-nos-haces-una-donacion) | Nombre de usuario del foro y estado de membresía | **Consentimiento** | Cuando tu membresía está vinculada a tu cuenta del foro, opcionalmente puedes mostrar tu estado de membresía al público |
+| [Contactarnos](#privacy-guides-recopila-datos-cuando-nos-contactas) | Dirección de correo electrónico, IP del servidor de correo, contenido del mensaje | **Interés legítimo** | Tenemos un interés legítimo en procesar la información de correo electrónico entrante para prevenir spam y abusos de red |
+| [Contactarnos](#privacy-guides-recopila-datos-cuando-nos-contactas) | Dirección de correo electrónico, cabeceras y contenido del mensaje | **Contrato** | Almacenamos tus mensajes y procesamos tus datos para proporcionar una respuesta a tu comunicación |
+| [Copias de seguridad](#privacy-guides-hace-copias-de-seguridad-periodicas-de-todos-los-datos) | Toda la información personal que recopilamos | **Interés legítimo** | Almacenamos copias de seguridad completas para garantizar la continuidad y la seguridad organizativa durante un máximo de 30 días |
 
-### Does Privacy Guides make international data transfers?
+### ¿Realiza Privacy Guides transferencias internacionales de datos?
 
-Currently:
+Actualmente:
 
-- Privacy Guides [processes personal data on servers outside the European Union](#where-does-privacy-guides-store-data-about-me).
-- Privacy Guides uses [subprocessors](#subprocessors-used-by-privacy-guides) with personnel and computers outside the European Union.
-- Privacy Guides has [personnel](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all) in the United States, Australia, and other non-EU countries without EU adequacy decisions under GDPR. These people need access to forum personal data in order to keep forums running, address security concerns, respond to privacy-related requests from users, field technical support requests, and otherwise assist users.
-- Privacy Guides is very likely subject to section 702 of the Foreign Intelligence Surveillance Act in the United States, a law that the European Court of Justice has found inadequately protects the rights and freedoms of data subjects.
-- Privacy Guides has never received any order or request for personal data under FISA 702 or any similar national security or surveillance law of any other country. Privacy Guides is not subject to any court order or legal obligation that would prevent it from disclosing the existence or non-existence of such an order or request.
-- Privacy Guides has a policy for how we will respond to those orders and requests, in case we ever receive one. Privacy Guides will suspend processing, notify any affected user, minimize disclosure, and resist disclosure of personal data, all as the law allows.
+- Privacy Guides [procesa datos personales en servidores fuera de la Unión Europea](#donde-almacena-privacy-guides-los-datos-sobre-mi).
+- Privacy Guides usa [subprocesadores](#subprocesadores-utilizados-por-privacy-guides) con personal y ordenadores fuera de la Unión Europea.
+- Privacy Guides tiene [personal](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all) en Estados Unidos, Australia y otros países no comunitarios sin decisiones de adecuación de la UE según el RGPD. Estas personas necesitan acceso a los datos personales del foro para mantener los foros en funcionamiento, abordar preocupaciones de seguridad, responder a solicitudes relacionadas con la privacidad de los usuarios, atender solicitudes de soporte técnico, y de otro modo ayudar a los usuarios.
+- Es muy probable que Privacy Guides esté sujeto a la sección 702 de la Ley de Vigilancia de Inteligencia Extranjera (FISA) de Estados Unidos, una ley que el Tribunal de Justicia de la Unión Europea ha considerado que protege de forma inadecuada los derechos y libertades de los titulares de los datos.
+- Privacy Guides nunca ha recibido ninguna orden o solicitud de datos personales bajo la FISA 702 o cualquier ley similar de seguridad nacional o vigilancia de ningún otro país. Privacy Guides no está sujeto a ninguna orden judicial u obligación legal que le impida revelar la existencia o no existencia de dicha orden o solicitud.
+- Privacy Guides tiene una política sobre cómo responderá a esas órdenes y solicitudes, en caso de que alguna vez reciba una. Privacy Guides suspenderá el procesamiento, notificará a cualquier usuario afectado, minimizará la divulgación, y se resistirá a la divulgación de datos personales, todo ello en la medida que permita la ley.
 
-Because national security and surveillance laws may be in conflict with European data protection rules, Privacy Guides continually reassesses the practical reach of these laws to ensure our data transfers are adequately safeguarded.
+Debido a que las leyes de seguridad nacional y vigilancia pueden entrar en conflicto con las normas europeas de protección de datos, Privacy Guides reevalúa continuamente el alcance práctico de estas leyes para garantizar que nuestras transferencias de datos estén adecuadamente salvaguardadas.
 
-## Does Privacy Guides comply with the California Consumer Privacy Act and other US state comprehensive privacy laws?
+## ¿Cumple Privacy Guides la Ley de Privacidad del Consumidor de California y otras leyes integrales de privacidad estatales de EE. UU.?
 
-Privacy Guides is not a "business" for the purposes of the California Consumer Privacy Act (CCPA) or a “controller” directly subject to other US state comprehensive privacy laws.
+Privacy Guides no es una «empresa» a efectos de la Ley de Privacidad del Consumidor de California (CCPA) ni un «responsable del tratamiento» sujeto directamente a otras leyes integrales de privacidad estatales de EE. UU.
 
-Privacy Guides **never** sells your personal information.
+Privacy Guides **nunca** vende tu información personal.
 
-## Where can I access data about me?
+## ¿Dónde puedo acceder a los datos sobre mí?
 
-You can see your account data by visiting your profile page on any websites where we offer accounts. Your account profile will also list your posts and other activity on the website.
+Puedes ver los datos de tu cuenta visitando tu página de perfil en cualquiera de los sitios web donde ofrecemos cuentas. El perfil de tu cuenta también listará tus publicaciones y otra actividad en el sitio web.
 
-On the forum, your [profile settings](https://discuss.privacyguides.net/my/preferences/account) include a link to download all of your activity in standard Comma Separated Values format.
+En el foro, tus [ajustes de perfil](https://discuss.privacyguides.net/my/preferences/account) incluyen un enlace para descargar toda tu actividad en formato estándar de Valores Separados por Comas.
 
-If you do not have an account with us but have a data access request, please [contact us](about.md).
+Si no tienes una cuenta con nosotros pero tienes una solicitud de acceso a datos, por favor [contáctanos](cap-67.md).
 
-## How can I change or erase data about me?
+## ¿Cómo puedo cambiar o eliminar los datos sobre mí?
 
-You can change your account data at any time by visiting the profile settings page for your account. You also have the option to delete your profile on the settings page of your account. Utilizing this option begins the process of erasing or anonymizing Privacy Guides' records of data you provided for your account. Forum administrators and moderators also have the option to erase and anonymize accounts.
+Puedes cambiar los datos de tu cuenta en cualquier momento visitando la página de ajustes del perfil de tu cuenta. También tienes la opción de eliminar tu perfil en la página de ajustes de tu cuenta. Utilizar esta opción inicia el proceso de eliminación o anonimización de los registros de Privacy Guides de los datos que proporcionaste para tu cuenta. Los administradores y moderadores del foro también tienen la opción de eliminar y anonimizar cuentas.
 
-You may also be able to edit, anonymize, or erase your posts. When you edit posts, Privacy Guides will keep all versions of your posts. These old versions of posts are not public, but may be accessed by forum moderators or administrators.
+También puede que puedas editar, anonimizar o eliminar tus publicaciones. Cuando editas publicaciones, Privacy Guides conservará todas las versiones de tus publicaciones. Estas versiones antiguas de las publicaciones no son públicas, pero pueden ser accesibles por los moderadores o administradores del foro.
 
-## Does Privacy Guides make automated decisions based on my data?
+## ¿Toma Privacy Guides decisiones automatizadas basadas en mis datos?
 
-### The Privacy Guides forum classifies posts as spam automatically
+### El foro de Privacy Guides clasifica las publicaciones como spam automáticamente
 
-We use data about your posts and other posts on many forums to make automated decisions about whether your posts to our websites are likely spam.
+Usamos datos sobre tus publicaciones y otras publicaciones en muchos foros para tomar decisiones automatizadas sobre si tus publicaciones en nuestros sitios web son probablemente spam.
 
-If you think a post has been wrongfully blocked or removed, please contact a forum moderator who can override this decision.
+Si crees que una publicación ha sido bloqueada o eliminada injustamente, ponte en contacto con un moderador del foro que puede anular esta decisión.
 
-### The Privacy Guides forum uses data about your posts and activity to set trust levels
+### El foro de Privacy Guides usa datos sobre tus publicaciones y actividad para establecer niveles de confianza
 
-We use data about your posts and activity on our forum to award you badges and calculate a trust level for your account. Your trust level may affect how you can participate in the forum, such as whether you can upload images, as well as give you access to moderation and management powers in the forum. Your trust level therefore reflects forum administrators’ confidence in you, and their willingness to delegate community management functions, like moderation.
+Usamos datos sobre tus publicaciones y actividad en nuestro foro para otorgarte insignias y calcular un nivel de confianza para tu cuenta. Tu nivel de confianza puede afectar a cómo puedes participar en el foro, como si puedes subir imágenes, así como darte acceso a poderes de moderación y gestión en el foro. Tu nivel de confianza, por tanto, refleja la confianza de los administradores del foro en ti, y su disposición a delegar funciones de gestión comunitaria, como la moderación.
 
-If you think your trust level has been set incorrectly, contact an administrator of your forum. They can manually adjust the trust level of your account.
+Si crees que tu nivel de confianza se ha establecido incorrectamente, contacta con un administrador de tu foro. Pueden ajustar manualmente el nivel de confianza de tu cuenta.
 
-### The Privacy Guides forum uses community flags to take automated actions
+### El foro de Privacy Guides usa las marcas de la comunidad para tomar acciones automatizadas
 
-Your posts may be automatically hidden, or your ability to post may be automatically suspended, as a result of your posts being flagged by other users.
+Tus publicaciones pueden ocultarse automáticamente, o tu capacidad para publicar puede suspenderse automáticamente, como resultado de que tus publicaciones sean marcadas por otros usuarios.
 
-These decisions are later reviewed by moderators, who can override these decisions at their discretion.
+Estas decisiones son revisadas posteriormente por moderadores, quienes pueden anular estas decisiones a su discreción.
 
-## Does Privacy Guides share data about me with others?
+## ¿Comparte Privacy Guides datos sobre mí con otros?
 
-Privacy Guides shares account data with others as described in [the section about account data](#privacy-guides-collects-account-data).
+Privacy Guides comparte datos de la cuenta con otros como se describe en [la sección sobre datos de la cuenta](#privacy-guides-recopila-datos-de-la-cuenta).
 
-Privacy Guides shares data about your posts and other activity as described in [the section about forum data](#privacy-guides-collects-data-about-posts-and-other-activity).
+Privacy Guides comparte datos sobre tus publicaciones y otra actividad como se describe en [la sección sobre datos del foro](#privacy-guides-recopila-datos-sobre-publicaciones-y-otra-actividad).
 
-### Subprocessors used by Privacy Guides
+### Subprocesadores utilizados por Privacy Guides
 
-Privacy Guides uses the following subprocessors, and may share personal data with the service providers we use in order to host our website, deliver content, secure our services, store data, host and manage our open source website, and provide user support.
+Privacy Guides utiliza los siguientes subprocesadores, y puede compartir datos personales con los proveedores de servicios que usamos para alojar nuestro sitio web, entregar contenido, securizar nuestros servicios, almacenar datos, alojar y gestionar nuestro sitio web de código abierto, y proporcionar soporte a los usuarios.
 
-| Subprocessor | Service | Function | Processing | Links |
+| Subprocesador | Servicio | Función | Procesamiento | Enlaces |
 | ------------ | ------- | -------- | ---------- | ----- |
-| [Bunny.net](https://bunny.net) (Slovenia) | [Bunny CDN](https://bunny.net/cdn) | Content Delivery Network services for distributing images and other static assets. | Slovenia, Global | [Privacy Notice](https://bunny.net/privacy), [GDPR Center](https://bunny.net/gdpr) |
-| [Cloudflare](https://cloudflare.com) (USA) | [Authoritative DNS](https://cloudflare.com/application-services/products/dns) | Authoritative DNS services for our domain names. | USA, Global | [Privacy Notice](https://cloudflare.com/privacypolicy), [GDPR Center](https://cloudflare.com/trust-hub/gdpr) |
-| [Fediverse Communications LLC](https://fediverse.us) (USA) | PeerTube | For hosting public videos produced by Privacy Guides which are shared or embedded on this website. | USA | [More information](https://neat.tube/about/instance) |
-| [GitHub](https://github.com) (USA) | Git Repositories | *For visitors to this website*: sharing information with our visitors about the current release, repo star count, etc. | USA | [Privacy Notice](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
-| [GitHub](https://github.com) (USA) | Git Repositories, Issues, Pull Requests | *For contributors to this website*: hosting our source code and communications platforms such as our issues tracker. | USA | [Privacy Notice](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
-| [GitHub](https://github.com) (USA) | [Sponsors](https://github.com/sponsors/privacyguides) | For collecting payments for gifts to Privacy Guides | USA | [Privacy Notice](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
-| [Mailgun](https://www.mailgun.com) (USA) | Email Delivery | For sending newsletters and other email messages to users | USA | [Privacy Notice](https://www.mailgun.com/privacy-policy), [GDPR Center](https://www.mailgun.com/gdpr) |
-| [Stripe](https://stripe.com) (USA) | Connect | Payment processing for donations | USA | [Privacy Notice](https://stripe.com/privacy), [GDPR Center](https://stripe.com/legal/privacy-center) |
-| [Triplebit](https://www.triplebit.org) (USA) | Object Storage | For hosting static websites and static media content, and distributing static content | USA, Poland | [Privacy Notice](https://www.triplebit.org/privacy) |
-| [Triplebit](https://www.triplebit.org) (USA) | [Umami Statistics](https://stats.triplebit.net/share/S80jBc50hxr5TquS/www.privacyguides.org) | For compiling aggregated statistics of our website visitor data based on server-side visitor info submissions | USA | [Privacy Notice](https://www.triplebit.org/privacy) |
-| [Triplebit](https://www.triplebit.org) (USA) | Virtual Private Servers | For hosting our dynamic websites, storing and processing personal data. | USA | [Privacy Notice](https://www.triplebit.org/privacy) |
+| [Bunny.net](https://bunny.net) (Eslovenia) | [Bunny CDN](https://bunny.net/cdn) | Servicios de Red de Entrega de Contenidos para distribuir imágenes y otros recursos estáticos. | Eslovenia, Global | [Aviso de privacidad](https://bunny.net/privacy), [Centro RGPD](https://bunny.net/gdpr) |
+| [Cloudflare](https://cloudflare.com) (EE. UU.) | [DNS autoritativo](https://cloudflare.com/application-services/products/dns) | Servicios DNS autoritativos para nuestros nombres de dominio. | EE. UU., Global | [Aviso de privacidad](https://cloudflare.com/privacypolicy), [Centro RGPD](https://cloudflare.com/trust-hub/gdpr) |
+| [Fediverse Communications LLC](https://fediverse.us) (EE. UU.) | PeerTube | Para alojar vídeos públicos producidos por Privacy Guides que se comparten o incrustan en este sitio web. | EE. UU. | [Más información](https://neat.tube/about/instance) |
+| [GitHub](https://github.com) (EE. UU.) | Repositorios Git | *Para los visitantes de este sitio web*: compartir información con nuestros visitantes sobre la versión actual, el recuento de estrellas del repositorio, etc. | EE. UU. | [Aviso de privacidad](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
+| [GitHub](https://github.com) (EE. UU.) | Repositorios Git, Incidencias, Pull Requests | *Para los contribuidores de este sitio web*: alojar nuestro código fuente y plataformas de comunicación como nuestro rastreador de incidencias. | EE. UU. | [Aviso de privacidad](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
+| [GitHub](https://github.com) (EE. UU.) | [Sponsors](https://github.com/sponsors/privacyguides) | Para recaudar pagos por regalos a Privacy Guides | EE. UU. | [Aviso de privacidad](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
+| [Mailgun](https://www.mailgun.com) (EE. UU.) | Entrega de correo electrónico | Para enviar boletines y otros mensajes de correo electrónico a los usuarios | EE. UU. | [Aviso de privacidad](https://www.mailgun.com/privacy-policy), [Centro RGPD](https://www.mailgun.com/gdpr) |
+| [Stripe](https://stripe.com) (EE. UU.) | Connect | Procesamiento de pagos para donaciones | EE. UU. | [Aviso de privacidad](https://stripe.com/privacy), [Centro RGPD](https://stripe.com/legal/privacy-center) |
+| [Triplebit](https://www.triplebit.org) (EE. UU.) | Almacenamiento de objetos | Para alojar sitios web estáticos y contenido multimedia estático, y distribuir contenido estático | EE. UU., Polonia | [Aviso de privacidad](https://www.triplebit.org/privacy) |
+| [Triplebit](https://www.triplebit.org) (EE. UU.) | [Estadísticas de Umami](https://stats.triplebit.net/share/S80jBc50hxr5TquS/www.privacyguides.org) | Para compilar estadísticas agregadas de los datos de visitantes de nuestro sitio web basadas en envíos de información del visitante del lado del servidor | EE. UU. | [Aviso de privacidad](https://www.triplebit.org/privacy) |
+| [Triplebit](https://www.triplebit.org) (EE. UU.) | Servidores Privados Virtuales | Para alojar nuestros sitios web dinámicos, almacenar y procesar datos personales. | EE. UU. | [Aviso de privacidad](https://www.triplebit.org/privacy) |
 
-## Does Privacy Guides delete inactive accounts?
+## ¿Elimina Privacy Guides las cuentas inactivas?
 
-Privacy Guides deletes accounts that have no public activity when they have gone unused for 3 years. If the account has public activity, we will not delete it regardless of inactivity because your profile data is required to continue to publish your activity per your original request.
+Privacy Guides elimina las cuentas que no tienen actividad pública cuando han permanecido sin usar durante 3 años. Si la cuenta tiene actividad pública, no la eliminaremos independientemente de la inactividad porque los datos de tu perfil son necesarios para continuar publicando tu actividad según tu solicitud original.
 
-You can always request the deletion of your data at any time regardless of this policy.
+Siempre puedes solicitar la eliminación de tus datos en cualquier momento, independientemente de esta política.
 
-## How can I contact Privacy Guides about privacy?
+## ¿Cómo puedo contactar con Privacy Guides sobre privacidad?
 
-You can send questions, requests, and complaints via email to us at <team@privacyguides.org>. You may also use Signal or another [contact method](about.md#contact-us) to contact us more securely.
+Puedes enviarnos preguntas, solicitudes y reclamaciones por correo electrónico a <team@privacyguides.org>. También puedes usar Signal u otro [método de contacto](cap-67.md#contactanos) para contactarnos de forma más segura.
 
-For complaints under GDPR more generally, you always have the option to lodge complaints with your local data protection supervisory authorities.
+Para reclamaciones bajo el RGPD en general, siempre tienes la opción de presentar reclamaciones ante tus autoridades de control de protección de datos locales.
 
-## Where do I find out about changes?
+## ¿Dónde puedo informarme sobre los cambios?
 
-This version of Privacy Guides' privacy notice took effect on September 24, 2025.
+Esta versión del aviso de privacidad de Privacy Guides entró en vigor el 24 de septiembre de 2025.
 
-Privacy Guides will post the next version here: <https://www.privacyguides.org/en/privacy/>.
+Privacy Guides publicará la siguiente versión aquí: <https://www.privacyguides.org/en/privacy/>.
 
-In future versions, Privacy Guides may change how it announces changes. In the meantime, Privacy Guides may update its contact information without announcing a change. Please refer to <https://www.privacyguides.org/en/privacy/> for the latest contact information at any time.
+En futuras versiones, Privacy Guides puede cambiar cómo anuncia los cambios. Mientras tanto, Privacy Guides puede actualizar su información de contacto sin anunciar un cambio. Consulta <https://www.privacyguides.org/en/privacy/> para obtener la información de contacto más actualizada en cualquier momento.
 
-A full revision [history](https://github.com/privacyguides/privacyguides.org/commits/main/docs/privacy.md) of this page can be found on GitHub.
+Un [historial](https://github.com/privacyguides/privacyguides.org/commits/main/docs/privacy.md) completo de revisiones de esta página se puede encontrar en GitHub.
 
-In the event that a translated copy of this document conflicts with the English copy, the English copy of this document takes precedence.
+En caso de que una copia traducida de este documento entre en conflicto con la copia en inglés, la copia en inglés de este documento prevalece.

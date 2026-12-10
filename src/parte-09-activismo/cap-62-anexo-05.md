@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-dont-stop-at-individual-solutions.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Don't Stop at Individual Solutions, Consider The Collective Impact
-description: When we think about privacy, we often focus on technical individual solutions. But it's also crucial to consider the collective impact of privacy issues.
+title: No te detengas en las soluciones individuales, considera el impacto colectivo
+description: Cuando pensamos en la privacidad, a menudo nos centramos en las soluciones técnicas individuales. Pero también es crucial considerar el impacto colectivo de los problemas de privacidad.
 icon: fontawesome/solid/users-rays
 cover: activism/banner-toolbox-tip-expand.webp
 ---
@@ -18,44 +19,44 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-When we think about our privacy, we often focus on the technical tools we can use to protect it. While this is an important *component*, it's crucial not to lose sight of how regulations and invasive practices impact us collectively.
+Cuando pensamos en nuestra privacidad, a menudo nos centramos en las herramientas técnicas que podemos usar para protegerla. Si bien este es un *componente* importante, es crucial no perder de vista cómo las regulaciones y las prácticas invasivas nos afectan colectivamente.
 
-Here's what to keep in mind to **expand your perspective on data privacy** beyond individual solutions:
+Esto es lo que debes tener en cuenta para **ampliar tu perspectiva sobre la privacidad de los datos** más allá de las soluciones individuales:
 
-## The danger of focusing only on individual solutions
+## El peligro de centrarse solo en soluciones individuales
 
-While it might feel easier to focus on our own needs, nobody lives in a vacuum. Even if you were able to somehow protect all the data you have custody of, there is a lot of data about you that isn't under your control, and a lot of data about *others* that impact you.
+Aunque pueda parecer más fácil centrarnos en nuestras propias necesidades, nadie vive en el vacío. Incluso si pudieras proteger de alguna forma todos los datos que tienes bajo tu custodia, hay muchos datos sobre ti que no están bajo tu control, y muchos datos sobre *otras* personas que te afectan.
 
-Moreover, it's important to consider others in different situations. For example, even if everyone who has access to a [VPN](../../vpn.md) service can stay protected from a particular issue, what about all the others? It's neither practical nor realistic to expect that *everyone* would be able to circumvent a problem by using a VPN.
+Además, es importante tener en cuenta a las personas en situaciones diferentes. Por ejemplo, aunque todos los que tienen acceso a un servicio de [VPN](cap-17-anexo.md) puedan protegerse de un problema concreto, ¿qué pasa con todos los demás? No es práctico ni realista esperar que *todo el mundo* pudiera sortear un problema usando una VPN.
 
-While in some cases we might want to discuss immediate individual solutions in order to mitigate some harm, we must also attack the root cause of the problem.
+Aunque en algunos casos podamos querer discutir soluciones individuales inmediatas para mitigar algún daño, también debemos atacar la causa raíz del problema.
 
-If we only think of *individual* solutions when a corporation exploits our data, or a government adopts a privacy-invasive regulation, we risk letting our guard down by giving up the fight early. This makes the problem harder to fight later on, and results in more harm to our communities, and eventually to ourselves as well.
+Si solo pensamos en soluciones *individuales* cuando una corporación explota nuestros datos, o un gobierno adopta una regulación invasiva para la privacidad, corremos el riesgo de bajar la guardia al abandonar la lucha demasiado pronto. Esto hace que el problema sea más difícil de combatir más adelante, y provoca más daños a nuestras comunidades, y finalmente también a nosotros mismos.
 
-## Things to keep in mind when a privacy issue arises
+## Cosas que tener en cuenta cuando surge un problema de privacidad
 
-Here are a few questions you can ask yourself whenever a new privacy issue arises in the news, to help expand your perspective beyond individual solutions:
+Aquí tienes algunas preguntas que puedes hacerte cada vez que surge un nuevo problema de privacidad en las noticias, para ayudarte a ampliar tu perspectiva más allá de las soluciones individuales:
 
-- [ ] What are potential mitigation solutions, and who will realistically be able to use them?
+- [ ] ¿Cuáles son las posibles soluciones de mitigación y quién podrá usarlas realistamente?
 
-- [ ] What will happen to the people who don't have the resources (in time, in money, in knowledge) to protect themselves individually?
+- [ ] ¿Qué les pasará a las personas que no tienen los recursos (en tiempo, en dinero, en conocimientos) para protegerse individualmente?
 
-- [ ] Will this issue impact some communities more than others? Who will this affect the most negatively?
+- [ ] ¿Este problema afectará a algunas comunidades más que a otras? ¿A quién afectará más negativamente?
 
-- [ ] What will be the impact for the people who *cannot* protect themselves individually?
+- [ ] ¿Cuál será el impacto para las personas que *no pueden* protegerse individualmente?
 
-- [ ] What will be the impact for the people who *can* protect themselves individually?
+- [ ] ¿Cuál será el impacto para las personas que *sí pueden* protegerse individualmente?
 
-- [ ] Are there other solutions that could be adopted to fight this issue for *everyone* at once, without relying on *individual* harm mitigations.
+- [ ] ¿Hay otras soluciones que pudieran adoptarse para luchar contra este problema para *todos* a la vez, sin depender de mitigaciones de daños *individuales*?
 
-- [ ] How can we fight against this issue in a way that will benefit *everyone* impacted, including the people who aren't even aware of the issue?
+- [ ] ¿Cómo podemos luchar contra este problema de forma que beneficie a *todos* los afectados, incluidas las personas que ni siquiera son conscientes del problema?
 
-## More resources
+## Más recursos
 
-- [Why you should also care about other people's privacy (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/)
+- [Por qué también deberías preocuparte por la privacidad de otras personas (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/10/the-privacy-of-others/)
 
-- [Why privacy might be a safety matter for many (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/25/privacy-means-safety/)
+- [Por qué la privacidad puede ser una cuestión de seguridad para muchos (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/03/25/privacy-means-safety/)
 
-- [Encryption must not be outlawed for our privacy tools to work (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/04/11/encryption-is-not-a-crime/)
+- [El cifrado no debe quedar proscrito para que nuestras herramientas de privacidad funcionen (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/04/11/encryption-is-not-a-crime/)
 
-- [Dangerous regulation proposals like Chat Control could impact everyone without many individual solutions (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/09/08/chat-control-must-be-stopped/)
+- [Propuestas de regulación peligrosas como Chat Control podrían afectar a todo el mundo sin muchas soluciones individuales (*Privacy Guides*)](https://www.privacyguides.org/articles/2025/09/08/chat-control-must-be-stopped/)

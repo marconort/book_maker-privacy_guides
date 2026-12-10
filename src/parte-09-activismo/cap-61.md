@@ -1,13 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/index.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Privacy Activism"
-meta_title: "Guides and Tools for Privacy Activists"
-description: Privacy Guides' Activism section contains tools to support the community in its privacy advocacy and activism effort, both for individuals and organizations.
+title: "Activismo por la privacidad"
+meta_title: "Guías y herramientas para activistas de la privacidad"
+description: La sección de Activismo de Privacy Guides contiene herramientas para apoyar a la comunidad en su labor de defensa y activismo por la privacidad, tanto para personas como para organizaciones.
 hide:
   - toc
   - footer
@@ -21,24 +22,24 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-The **Guides and Tools for Privacy Activists** project from [*Privacy Guides*](../about.md) offers a new way to empower the digital rights community.
+El proyecto **Guías y herramientas para activistas de la privacidad** de [*Privacy Guides*](cap-67.md) ofrece una nueva forma de empoderar a la comunidad de derechos digitales.
 
-This section contains information to help you become a better defender of privacy rights, both for individuals and organizations.
+Esta sección contiene información para ayudarte a convertirte en un mejor defensor de los derechos de privacidad, tanto para personas como para organizaciones.
 
-## We must fight for privacy rights collectively
+## Debemos luchar colectivamente por los derechos de privacidad
 
-Fighting to improve our privacy cannot *only* be a matter of individual protections.
+Luchar por mejorar nuestra privacidad no puede ser *únicamente* una cuestión de protecciones individuales.
 
-When [regulations keep attacking](https://www.privacyguides.org/articles/2025/09/08/chat-control-must-be-stopped/) the tools and services we rely on to protect our personal information, when corporations [exploit our data](../basics/common-threats.md/#surveillance-as-a-business-model) more aggressively every day, and when platforms exponentially [erode online pseudonymity](https://www.privacyguides.org/articles/2025/10/15/real-name-policies/), we must broaden our reach to fight for our rights.
+Cuando las [regulaciones siguen atacando](https://www.privacyguides.org/articles/2025/09/08/chat-control-must-be-stopped/) las herramientas y servicios en los que confiamos para proteger nuestra información personal, cuando las corporaciones [explotan nuestros datos](cap-03.md#la-vigilancia-como-modelo-de-negocio) de forma más agresiva cada día, y cuando las plataformas erosionan exponencialmente el [pseudonimato en línea](https://www.privacyguides.org/articles/2025/10/15/real-name-policies/), debemos ampliar nuestro alcance para luchar por nuestros derechos.
 
-==For privacy to become a valued and respected human right, we must work together== to defend privacy rights as a community.
+==Para que la privacidad se convierta en un derecho humano valorado y respetado, debemos trabajar juntos== para defender los derechos de privacidad como comunidad.
 
-This section will progressively grow with more tools to support the community in its privacy advocacy and activism effort. The Privacy Activist Toolbox and the DPA Directory are the first parts of this new development.
+Esta sección irá creciendo progresivamente con más herramientas para apoyar a la comunidad en su labor de defensa y activismo por la privacidad. La Caja de Herramientas del Activista de la Privacidad y el Directorio de DPA son las primeras partes de este nuevo desarrollo.
 
 <div class="toolbox-button-grid" markdown>
 
-[:fontawesome-solid-toolbox:{ .toolbox-button-icon } Privacy Activist Toolbox](toolbox/index.md){ .toolbox-button .toolbox-bg }
+[:fontawesome-solid-toolbox:{ .toolbox-button-icon } Caja de Herramientas del Activista de la Privacidad](cap-62.md){ .toolbox-button .toolbox-bg }
 
-[:fontawesome-solid-address-card:{ .toolbox-button-icon } DPA Directory](legal/dpa-directory.md){ .toolbox-button .dpadirectory-bg }
+[:fontawesome-solid-address-card:{ .toolbox-button-icon } Directorio de DPA](cap-63.md){ .toolbox-button .dpadirectory-bg }
 
 </div>

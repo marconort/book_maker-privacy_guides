@@ -1,15 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/cryptocurrency.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Private Cryptocurrency Blockchains - Privacy Guides"
-description: Unlike most cryptocurrencies, these ones provide transaction privacy by default. Monero is our top choice for obfuscating transaction information.
-title: Cryptocurrency
+meta_titulo: "Blockchains de criptomonedas privadas"
+descripcion: A diferencia de la mayoría de las criptomonedas, estas proporcionan privacidad de transacciones por defecto. Monero es nuestra mejor opción para ofuscar la información de transacciones.
+titulo: "Criptomonedas"
 icon: material/bank-circle
-cover: cryptocurrency.webp
 ---
 
 <!--
@@ -19,19 +19,19 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-eye-outline: Mass Surveillance](basics/common-threats.md#mass-surveillance-programs){ .pg-blue }
-- [:material-close-outline: Censorship](basics/common-threats.md#avoiding-censorship){ .pg-blue-gray }
+- [:material-eye-outline: Vigilancia masiva](cap-03.md#programas-de-vigilancia-masiva){ .pg-blue }
+- [:material-close-outline: Censura](cap-03.md#evitar-la-censura){ .pg-blue-gray }
 
-Making payments online is one of the biggest challenges to privacy. These cryptocurrencies provide transaction privacy by default (something which is **not** guaranteed by the majority of cryptocurrencies), provided you have a strong understanding of how to make private payments effectively. We strongly encourage you first read our payments overview article before making any purchases:
+Hacer pagos en línea es uno de los mayores desafíos para la privacidad. Estas criptomonedas proporcionan privacidad de transacciones por defecto (algo que **no** está garantizado por la mayoría de las criptomonedas), siempre que tengas una buena comprensión de cómo hacer pagos privados de manera efectiva. Te animamos encarecidamente a leer primero nuestro artículo de visión general sobre pagos antes de realizar cualquier compra:
 
-[Making Private Payments :material-arrow-right-drop-circle:](advanced/payments.md){ .md-button }
+[Realizar pagos privados :material-arrow-right-drop-circle:](cap-43.md){ .md-button }
 
 <div class="admonition danger" markdown>
-<p class="admonition-title">Danger</p>
+<p class="admonition-title">Peligro</p>
 
-Many if not most cryptocurrency projects are scams. Make transactions carefully with only projects you trust.
+Muchos, si no la mayoría, de los proyectos de criptomonedas son estafas. Haz transacciones cuidadosamente solo con proyectos en los que confíes.
 
 </div>
 
@@ -39,68 +39,68 @@ Many if not most cryptocurrency projects are scams. Make transactions carefully 
 
 <div class="admonition recommendation" markdown>
 
-![Monero logo](assets/images/cryptocurrency/monero.svg){ align=right }
+![Logo de Monero](assets/images/cryptocurrency/monero.svg){ align=right }
 
-**Monero** uses a blockchain with privacy-enhancing technologies that obfuscate transactions to achieve [:material-incognito: Anonymity](basics/common-threats.md#anonymity-vs-privacy){ .pg-purple }. Every Monero transaction hides the transaction amount, sending and receiving addresses, and source of funds without any hoops to jump through, making it an ideal choice for cryptocurrency novices.
+**Monero** usa una blockchain con tecnologías de mejora de la privacidad que ofuscan las transacciones para lograr [:material-incognito: anonimato](cap-03.md#anonimato-frente-a-privacidad){ .pg-purple }. Cada transacción de Monero oculta la cantidad de la transacción, las direcciones de envío y recepción, y el origen de los fondos sin ningún obstáculo que superar, lo que la convierte en una opción ideal para los novatos en criptomonedas.
 
-[:octicons-home-16: Homepage](https://getmonero.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://getmonero.org/resources/user-guides){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/monero-project/monero){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://getmonero.org/get-started/contributing){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://getmonero.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://getmonero.org/resources/user-guides){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/monero-project/monero){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://getmonero.org/get-started/contributing){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-With Monero, outside observers cannot decipher addresses trading Monero, transaction amounts, address balances, or transaction histories.
+Con Monero, los observadores externos no pueden descifrar las direcciones que comercian Monero, las cantidades de transacciones, los saldos de direcciones, ni los historiales de transacciones.
 
 <details class="info" markdown>
-<summary>Monero's resilience to mass surveillance</summary>
+<summary>Resiliencia de Monero frente a la vigilancia masiva</summary>
 
-In August 2021, CipherTrace [announced](https://web.archive.org/web/20240223224846/https://ciphertrace.com/enhanced-monero-tracing) enhanced Monero tracing capabilities for government agencies. Public postings show that the US Department of the Treasury's Financial Crimes Enforcement Network [licensed](https://sam.gov/opp/d12cbe9afbb94ca68006d0f006d355ac/view) CipherTrace's "Monero Module" in late 2022.
+En agosto de 2021, CipherTrace [anunció](https://web.archive.org/web/20240223224846/https://ciphertrace.com/enhanced-monero-tracing) capacidades mejoradas de rastreo de Monero para agencias gubernamentales. Las publicaciones públicas muestran que la Financial Crimes Enforcement Network del Departamento del Tesoro de EE. UU. [licenció](https://sam.gov/opp/d12cbe9afbb94ca68006d0f006d355ac/view) el «Módulo Monero» de CipherTrace a finales de 2022.
 
-Monero transaction graph privacy is limited by its relatively small ring signatures, especially against targeted attacks. Monero's privacy features have also been [called into question](https://web.archive.org/web/20180331203053/https://wired.com/story/monero-privacy) by some security researchers, and a number of severe vulnerabilities have been found and patched in the past, so the claims made by organizations like CipherTrace are not out of the question. While it's unlikely that Monero mass surveillance tools exist like they do for Bitcoin and others, it's certain that tracing tools assist with targeted investigations.
+La privacidad del gráfico de transacciones de Monero está limitada por sus firmas de anillo relativamente pequeñas, especialmente contra ataques dirigidos. Las características de privacidad de Monero también han sido [cuestionadas](https://web.archive.org/web/20180331203053/https://wired.com/story/monero-privacy) por algunos investigadores de seguridad, y se han encontrado y parcheado una serie de vulnerabilidades graves en el pasado, por lo que las afirmaciones hechas por organizaciones como CipherTrace no están fuera de lugar. Si bien es poco probable que existan herramientas de vigilancia masiva de Monero como las que existen para Bitcoin y otras, es seguro que las herramientas de rastreo ayudan con investigaciones dirigidas.
 
-Ultimately, Monero is the strongest contender for a privacy-friendly cryptocurrency, but its privacy claims have **not** been definitively proven one way or the other. More time and research is needed to assess whether Monero is resilient enough to attacks to always provide adequate privacy.
+En última instancia, Monero es el candidato más fuerte para una criptomoneda amigable con la privacidad, pero sus afirmaciones de privacidad **no** han sido probadas definitivamente de una forma u otra. Se necesita más tiempo e investigación para evaluar si Monero es lo suficientemente resiliente a los ataques para proporcionar siempre una privacidad adecuada.
 
 </details>
 
-### Monero wallets
+### Carteras (wallets) de Monero
 
-For optimal privacy, make sure to use a self-custody wallet where the [view key](https://getmonero.org/resources/moneropedia/viewkey.html) stays on the device. This means that only you will have the ability to spend your funds and see incoming and outgoing transactions. If you use a custodial wallet, the provider can see **everything** you do; if you use a “lightweight” wallet where the provider retains your view key, the provider can see almost everything you do (but not spend your funds). Some self-custody wallets where the view key does not leave your device include:
+Para una privacidad óptima, asegúrate de usar una cartera de autocustodia donde la [clave de visualización](https://getmonero.org/resources/moneropedia/viewkey.html) permanezca en el dispositivo. Esto significa que solo tú tendrás la capacidad de gastar tus fondos y ver las transacciones entrantes y salientes. Si usas una cartera custodial, el proveedor puede ver **todo** lo que haces; si usas una cartera «ligera» donde el proveedor retiene tu clave de visualización, el proveedor puede ver casi todo lo que haces (pero no gastar tus fondos). Algunas carteras de autocustodia donde la clave de visualización no sale de tu dispositivo incluyen:
 
-- [Official Monero client](https://getmonero.org/downloads) (Desktop)
-- [Cake Wallet](https://cakewallet.com) (iOS, Android, Desktop)
-    - Cake Wallet supports multiple cryptocurrencies. A Monero-only version of Cake Wallet for iOS and Android is available at [Monero.com](https://monero.com).
-- [Feather Wallet](https://featherwallet.org) (Desktop)
+- [Cliente oficial de Monero](https://getmonero.org/downloads) (Escritorio)
+- [Cake Wallet](https://cakewallet.com) (iOS, Android, Escritorio)
+    - Cake Wallet admite múltiples criptomonedas. Una versión solo de Monero de Cake Wallet para iOS y Android está disponible en [Monero.com](https://monero.com).
+- [Feather Wallet](https://featherwallet.org) (Escritorio)
 - [Monerujo](https://monerujo.io) (Android)
 
-### Monero nodes
+### Nodos de Monero
 
-For maximum privacy (even with a self-custody wallet), you should run your own Monero node called the [Monero daemon](https://docs.getmonero.org/interacting/monerod-reference), which is included in the [CLI wallet](https://getmonero.org/downloads/#cli). Using another person’s node will expose some information to them, such as the IP address that you connect to it from, the timestamps that you sync your wallet, and the transactions that you send from your wallet (though no other details about those transactions). Alternatively, you can connect to someone else’s Monero node over [Tor](alternative-networks.md#tor), [I2P](alternative-networks.md#i2p-the-invisible-internet-project), or a [VPN](vpn.md).
+Para una privacidad máxima (incluso con una cartera de autocustodia), deberías ejecutar tu propio nodo de Monero llamado el [demonio de Monero](https://docs.getmonero.org/interacting/monerod-reference), que está incluido en la [cartera CLI](https://getmonero.org/downloads/#cli). Usar el nodo de otra persona expondrá cierta información a ellos, como la dirección IP desde la que te conectas a él, las marcas de tiempo en que sincronizas tu cartera, y las transacciones que envías desde tu cartera (aunque ningún otro detalle sobre esas transacciones). Alternativamente, puedes conectarte al nodo de Monero de otra persona a través de [Tor](cap-35.md#tor), [I2P](cap-35.md#i2p-the-invisible-internet-project), o una [VPN](cap-17-anexo.md).
 
-### Buying Monero
+### Comprar Monero
 
-[General tips for acquiring Monero](advanced/payments.md#acquisition){ .md-button }
+[Consejos generales para adquirir Monero](cap-43.md#adquisicion){ .md-button }
 
-There are numerous centralized exchanges (CEX) as well as P2P marketplaces where you can buy and sell Monero. Some of them require identifying yourself (KYC) to comply with anti-money laundering regulations. However, due to Monero's privacy features, the only thing known to the seller is *that* you bought Monero, but not how much you own or where you spend it (after it leaves the exchange). Some reputable places to buy Monero include:
+Hay numerosos exchanges centralizados (CEX) así como mercados P2P donde puedes comprar y vender Monero. Algunos de ellos requieren que te identifiques (KYC) para cumplir con las regulaciones contra el blanqueo de capitales. Sin embargo, debido a las características de privacidad de Monero, lo único que se sabe al vendedor es *que* compraste Monero, pero no cuánto posees ni dónde lo gastas (después de que sale del exchange). Algunos lugares reputados para comprar Monero incluyen:
 
-- [Kraken](https://kraken.com): A well-known CEX. Registration and KYC are mandatory. Card payments and bank transfers accepted. Make sure not to leave your newly purchased Monero on Kraken's platform after the purchase; withdraw them to a self-custody wallet. Monero is not available in all jurisdictions that Kraken operates in.[^1]
-- [Cake Wallet](https://cakewallet.com): A self-custody cross-platform wallet for Monero and other cryptocurrencies. You can buy Monero directly in the app using card payments or bank transfers (through third-party providers such as [Guardarian](https://guardarian.com) or [DFX](https://dfx.swiss)).[^2] KYC is usually not required, but it depends on your country and the amount you are purchasing. In countries where directly purchasing Monero is not possible, you can also use a provider within Cake Wallet to first buy another cryptocurrency such as Bitcoin, Bitcoin Cash, or Litecoin and then exchange it to Monero in-app.
-    - [Monero.com](https://monero.com) is an associated website where you can buy Monero and other cryptocurrencies without having to download an app. The funds will simply be sent to the wallet address of your choice.
+- [Kraken](https://kraken.com): Un CEX bien conocido. El registro y KYC son obligatorios. Se aceptan pagos con tarjeta y transferencias bancarias. Asegúrate de no dejar tu Monero recién comprado en la plataforma de Kraken después de la compra; retíralos a una cartera de autocustodia. Monero no está disponible en todas las jurisdicciones en las que opera Kraken.[^1]
+- [Cake Wallet](https://cakewallet.com): Una cartera multiplataforma de autocustodia para Monero y otras criptomonedas. Puedes comprar Monero directamente en la aplicación usando pagos con tarjeta o transferencias bancarias (a través de proveedores de terceros como [Guardarian](https://guardarian.com) o [DFX](https://dfx.swiss)).[^2] El KYC generalmente no es requerido, pero depende de tu país y de la cantidad que estés comprando. En países donde no es posible comprar Monero directamente, también puedes usar un proveedor dentro de Cake Wallet para primero comprar otra criptomoneda como Bitcoin, Bitcoin Cash o Litecoin y luego intercambiarla por Monero dentro de la aplicación.
+    - [Monero.com](https://monero.com) es un sitio web asociado donde puedes comprar Monero y otras criptomonedas sin tener que descargar una aplicación. Los fondos simplemente se enviarán a la dirección de cartera de tu elección.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Cryptocurrency must provide private/untraceable transactions by default.
+- La criptomoneda debe proporcionar transacciones privadas/irastreadas por defecto.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Important notices</p>
+<p class="admonition-title">Avisos importantes</p>
 
-The content here is not legal or financial advice. We do not endorse or encourage illicit activities, and we do not endorse or encourage anything which violates a company's terms of service. Check with a professional to confirm that these recommendations are legal and available in your jurisdiction. [See all notices](about/notices.md).
+El contenido aquí no es asesoramiento legal ni financiero. No respaldamos ni alentamos actividades ilícitas, y no respaldamos ni alentamos nada que viole los términos de servicio de una empresa. Consulta con un profesional para confirmar que estas recomendaciones son legales y están disponibles en tu jurisdicción. [Ver todos los avisos](cap-65-anexo-c.md).
 
 </div>
 
-[^1]: You may refer to the following pages for up-to-date information on countries in which Kraken does **not** allow the purchase of Monero: [Where is Kraken licensed or regulated?](https://support.kraken.com/hc/en-us/articles/where-is-kraken-licensed-or-regulated) and [Support for Monero (XMR) in Europe](https://support.kraken.com/hc/en-us/articles/support-for-monero-xmr-in-europe).
-[^2]: You may refer to the following pages for up-to-date information on countries in which Cake Wallet and Monero.com **only** allow the direct purchase of Monero (through third-party providers): [Which countries are served by DFX?](https://docs.dfx.swiss/en/faq.html#which-countries-are-served-by-dfx) and [What are the supported countries/regions? (Guardarian)](https://guardarian.freshdesk.com/support/solutions/articles/80001151826-what-are-the-supported-countries-regions).
+[^1]: Puedes referirte a las siguientes páginas para información actualizada sobre los países en los que Kraken **no** permite la compra de Monero: [¿Dónde tiene licencia o está regulado Kraken?](https://support.kraken.com/hc/en-us/articles/where-is-kraken-licensed-or-regulated) y [Soporte para Monero (XMR) en Europa](https://support.kraken.com/hc/en-us/articles/support-for-monero-xmr-in-europe).
+[^2]: Puedes referirte a las siguientes páginas para información actualizada sobre los países en los que Cake Wallet y Monero.com **solo** permiten la compra directa de Monero (a través de proveedores de terceros): [¿Qué países atiende DFX?](https://docs.dfx.swiss/en/faq.html#which-countries-are-served-by-dfx) y [¿Cuáles son los países/regiones compatibles? (Guardarian)](https://guardarian.freshdesk.com/support/solutions/articles/80001151826-what-are-the-supported-countries-regions).

@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/financial-services.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Financial Services
+titulo: "Servicios financieros"
 icon: material/bank
-cover: financial-services.webp
-description: These services can assist you in protecting your privacy from merchants and other trackers, which is one of the biggest challenges to privacy today.
+descripcion: Estos servicios pueden ayudarte a proteger tu privacidad de los comerciantes y otros rastreadores, que es uno de los mayores desafíos para la privacidad hoy en día.
 ---
 
 <!--
@@ -18,108 +18,108 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-Making payments online is one of the biggest challenges to privacy. These services can assist you in protecting your privacy from merchants and other trackers, provided you have a strong understanding of how to make private payments effectively. We strongly encourage you first read our payments overview article before making any purchases:
+Hacer pagos en línea es uno de los mayores desafíos para la privacidad. Estos servicios pueden ayudarte a proteger tu privacidad de los comerciantes y otros rastreadores, siempre que tengas una buena comprensión de cómo hacer pagos privados de manera efectiva. Te animamos encarecidamente a leer primero nuestro artículo de visión general sobre pagos antes de realizar cualquier compra:
 
-[Making Private Payments :material-arrow-right-drop-circle:](advanced/payments.md){ .md-button }
+[Realizar pagos privados :material-arrow-right-drop-circle:](cap-43.md){ .md-button }
 
-## Payment Masking Services
+## Servicios de enmascaramiento de pagos
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-search: Public Exposure](basics/common-threats.md#limiting-public-information){ .pg-green }
+- [:material-account-search: Exposición pública](cap-03.md#limitar-la-informacion-publica){ .pg-green }
 
-There are a number of services which provide "virtual debit cards" which you can use with online merchants without revealing your actual banking or billing information in most cases. It's important to note that these financial services are **not** anonymous and are subject to "Know Your Customer" (KYC) laws and may require your ID or other identifying information. These services are primarily useful for protecting you from merchant data breaches, less sophisticated tracking or purchase correlation by marketing agencies, and online data theft; and **not** for making a purchase completely anonymously.
+Hay una serie de servicios que proporcionan «tarjetas de débito virtuales» que puedes usar con comerciantes en línea sin revelar tu información bancaria o de facturación real en la mayoría de los casos. Es importante señalar que estos servicios financieros **no** son anónimos y están sujetos a las leyes de «Conoce a tu cliente» (KYC) y pueden requerir tu DNI u otra información identificativa. Estos servicios son principalmente útiles para protegerte de filtraciones de datos de comerciantes, rastreo menos sofisticado o correlación de compras por agencias de marketing, y robo de datos en línea; y **no** para hacer una compra completamente anónima.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Check your current bank</p>
+<p class="admonition-title">Comprueba tu banco actual</p>
 
-Many banks and credit card providers offer native virtual card functionality. If you use one which provides this option already, you should use it over the following recommendations in most cases. That way, you are not trusting multiple parties with your personal information.
+Muchos bancos y proveedores de tarjetas de crédito ofrecen funcionalidad nativa de tarjeta virtual. Si usas uno que ya proporciona esta opción, deberías usarlo sobre las siguientes recomendaciones en la mayoría de los casos. De esa manera, no estás confiando a múltiples partes tu información personal.
 
 </div>
 
-### Privacy.com (US)
+### Privacy.com (EE. UU.)
 
 <div class="admonition recommendation" markdown>
 
-![Privacy.com logo](assets/images/financial-services/privacy_com.svg#only-light){ align=right }
-![Privacy.com logo](assets/images/financial-services/privacy_com-dark.svg#only-dark){ align=right }
+![Logo de Privacy.com](assets/images/financial-services/privacy_com.svg#only-light){ align=right }
+![Logo de Privacy.com](assets/images/financial-services/privacy_com-dark.svg#only-dark){ align=right }
 
-**Privacy.com**'s free plan allows you to create up to 12 virtual cards per month, set spend limits on those cards, and shut off cards instantly. Their paid plans provide higher limits on the number of cards that can be created each month.
+El plan gratuito de **Privacy.com** te permite crear hasta 12 tarjetas virtuales al mes, establecer límites de gasto en esas tarjetas, y apagar tarjetas instantáneamente. Sus planes de pago proporcionan límites más altos en el número de tarjetas que se pueden crear cada mes.
 
-[:octicons-home-16: Homepage](https://privacy.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://privacy.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.privacy.com){ .card-link title=Documentation}
+[:octicons-home-16: Página principal](https://privacy.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://privacy.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.privacy.com){ .card-link title="Documentación" }
 
 </details>
 
 </div>
 
-Privacy.com gives information about the merchants you purchase from to your bank by [default](https://support.privacy.com/hc/en-us/articles/360012407533-What-will-I-see-on-my-bank-statement-when-I-make-a-purchase-with-Privacy). Their "[private spend mode](https://support.privacy.com/hc/en-us/articles/26732314558487-What-is-Private-Spend-Mode)" feature hides merchant information from your bank, so your bank only sees that a purchase was made with Privacy.com, but not where that money was spent. However, that is not foolproof, and of course, Privacy.com still has knowledge about the merchants you are spending money with.
+Privacy.com da información sobre los comerciantes con los que compras a tu banco por [defecto](https://support.privacy.com/hc/en-us/articles/360012407533-What-will-I-see-on-my-bank-statement-when-I-make-a-purchase-with-Privacy). Su función de «[modo de gasto privado](https://support.privacy.com/hc/en-us/articles/26732314558487-What-is-Private-Spend-Mode)» oculta la información del comerciante de tu banco, por lo que tu banco solo ve que se realizó una compra con Privacy.com, pero no dónde se gastó ese dinero. Sin embargo, eso no es infalible, y por supuesto, Privacy.com todavía tiene conocimiento sobre los comerciantes con los que estás gastando dinero.
 
-### MySudo (US, Paid)
+### MySudo (EE. UU., de pago)
 
 <div class="admonition recommendation" markdown>
 
-![MySudo logo](assets/images/financial-services/mysudo.svg#only-light){ align=right }
-![MySudo logo](assets/images/financial-services/mysudo-dark.svg#only-dark){ align=right }
+![Logo de MySudo](assets/images/financial-services/mysudo.svg#only-light){ align=right }
+![Logo de MySudo](assets/images/financial-services/mysudo-dark.svg#only-dark){ align=right }
 
-**MySudo** provides up to 9 virtual cards depending on the plan you purchase. Their paid plans additionally include functionality which may be useful for making purchases privately, such as virtual phone numbers and email addresses, although we typically recommend other [email aliasing providers](email-aliasing.md) for extensive email aliasing use.
+**MySudo** proporciona hasta 9 tarjetas virtuales dependiendo del plan que compres. Sus planes de pago incluyen adicionalmente funcionalidad que puede ser útil para hacer compras de forma privada, como números de teléfono virtuales y direcciones de correo electrónico, aunque típicamente recomendamos otros [proveedores de alias de correo](cap-15.md) para un uso extensivo de alias de correo.
 
-[:octicons-home-16: Homepage](https://mysudo.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://anonyome.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.mysudo.com){ .card-link title=Documentation}
+[:octicons-home-16: Página principal](https://mysudo.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://anonyome.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.mysudo.com){ .card-link title="Documentación" }
 
 </details>
 
 </div>
 
-MySudo's virtual cards are currently only available via their iOS app.
+Las tarjetas virtuales de MySudo actualmente solo están disponibles a través de su aplicación iOS.
 
-### Criteria
+### Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Allows the creation of multiple cards which function as a shield between the merchant and your personal finances.
-- Cards must not require you to provide accurate billing address information to the merchant.
+- Permite la creación de múltiples tarjetas que funcionan como un escudo entre el comerciante y tus finanzas personales.
+- Las tarjetas no deben requerirte proporcionar información de dirección de facturación precisa al comerciante.
 
-## Gift Card Marketplaces
+## Mercados de tarjetas regalo
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-eye-outline: Mass Surveillance](basics/common-threats.md#mass-surveillance-programs){ .pg-blue }
+- [:material-eye-outline: Vigilancia masiva](cap-03.md#programas-de-vigilancia-masiva){ .pg-blue }
 
-These services allow you to purchase gift cards for a variety of merchants online with [cryptocurrency](cryptocurrency.md). Some of these services offer ID verification options for higher limits, but they also allow accounts with just an email address. Basic limits typically start at $5,000-10,000 a day for basic accounts, with significantly higher limits for ID verified accounts (if offered).
+Estos servicios te permiten comprar tarjetas regalo para una variedad de comerciantes en línea con [criptomoneda](cap-39.md). Algunos de estos servicios ofrecen opciones de verificación de identidad para límites más altos, pero también permiten cuentas con solo una dirección de correo electrónico. Los límites básicos típicamente comienzan en 5.000-10.000 $ al día para cuentas básicas, con límites significativamente más altos para cuentas verificadas con ID (si se ofrecen).
 
 ### Coincards
 
 <div class="admonition recommendation" markdown>
 
-![Coincards logo](assets/images/financial-services/coincards.svg){ align=right }
+![Logo de Coincards](assets/images/financial-services/coincards.svg){ align=right }
 
-**Coincards** allows you to purchase gift cards for a large variety of merchants. Their homepage has a complete listing of the various countries where their service is available.
+**Coincards** te permite comprar tarjetas regalo para una gran variedad de comerciantes. Su página de inicio tiene un listado completo de los diversos países donde su servicio está disponible.
 
-[:octicons-home-16: Homepage](https://coincards.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://coincards.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://coincards.com/frequently-asked-questions){ .card-link title=Documentation}
+[:octicons-home-16: Página principal](https://coincards.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://coincards.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://coincards.com/frequently-asked-questions){ .card-link title="Documentación" }
 
 </details>
 
 </div>
 
-### Criteria
+### Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Accepts payment in [a recommended cryptocurrency](cryptocurrency.md).
-- No ID requirement.
+- Acepta pago en [una criptomoneda recomendada](cap-39.md).
+- Sin requisito de ID.
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Important notices</p>
+<p class="admonition-title">Avisos importantes</p>
 
-The content here is not legal or financial advice. We do not endorse or encourage illicit activities, and we do not endorse or encourage anything which violates a company's terms of service. Check with a professional to confirm that these recommendations are legal and available in your jurisdiction. [See all notices](about/notices.md).
+El contenido aquí no es asesoramiento legal ni financiero. No respaldamos ni alentamos actividades ilícitas, y no respaldamos ni alentamos nada que viole los términos de servicio de una empresa. Consulta con un profesional para confirmar que estas recomendaciones son legales y están disponibles en tu jurisdicción. [Ver todos los avisos](cap-65-anexo-c.md).
 
 </div>

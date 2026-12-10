@@ -1,15 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/maps.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Recommended Maps and Navigation Apps - Privacy Guides"
-title: Maps and Navigation
+meta_titulo: "Aplicaciones de mapas y navegación recomendadas"
+titulo: "Mapas y navegación"
 icon: material/map
-description: Privacy-respecting map providers and navigation apps which don't build an advertising profile based on your searches and locations.
-cover: maps.webp
+descripcion: Proveedores de mapas y aplicaciones de navegación respetuosos con la privacidad que no construyen un perfil publicitario basado en tus búsquedas y ubicaciones.
 ---
 
 <!--
@@ -18,30 +18,30 @@ SPDX-FileCopyrightText: 2025-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-Use a **map and navigation app** that doesn't build an advertising profile based on your searches and location history. Instead of using Google Maps, Apple Maps, or Waze, we recommend these privacy-respecting alternatives.
+Usa una **aplicación de mapas y navegación** que no construya un perfil publicitario basado en tus búsquedas y tu historial de ubicaciones. En lugar de usar Google Maps, Apple Maps o Waze, recomendamos estas alternativas respetuosas con la privacidad.
 
-The recommendations here do not collect personally identifying information (PII) based on each application's privacy policy. There is **no guarantee** that these privacy policies are honored.
+Las recomendaciones aquí no recopilan información personal identificable (PII) según la política de privacidad de cada aplicación. **No hay garantía** de que estas políticas de privacidad se cumplan.
 
 ## Organic Maps
 
 <div class="admonition recommendation" markdown>
 
-![Organic Maps logo](assets/images/maps/organic-maps.svg){ align=right }
+![Logo de Organic Maps](assets/images/maps/organic-maps.svg){ align=right }
 
-**Organic Maps** is an open-source, community-developed map display and satnav-style navigation app for walkers, drivers, and cyclists. The app offers worldwide, offline maps based on OpenStreetMap data, and navigation with privacy — no location tracking, no data collection, and no ads. The app can be used completely offline.
+**Organic Maps** es una aplicación de código abierto desarrollada por la comunidad para mostrar mapas y navegación estilo GPS para peatones, conductores y ciclistas. La aplicación ofrece mapas mundiales sin conexión basados en datos de OpenStreetMap, y navegación con privacidad —sin rastreo de ubicación, sin recopilación de datos, y sin anuncios. La aplicación se puede usar completamente sin conexión.
 
-Features include cycling routes, hiking trails and walking paths, turn-by-turn navigation with voice guidance, and public transport route planning (only available in supported regions and cities).
+Las funciones incluyen rutas en bicicleta, senderos de montaña y caminos peatonales, navegación paso a paso con guía de voz, y planificación de rutas de transporte público (solo disponible en regiones y ciudades compatibles).
 
-[:octicons-home-16: Homepage](https://organicmaps.app){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://organicmaps.app/privacy){ .card-link title="Privacy Policy" }
-[:octicons-code-16:](https://github.com/organicmaps/organicmaps){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://organicmaps.app){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://organicmaps.app/privacy){ .card-link title="Política de privacidad" }
+[:octicons-code-16:](https://github.com/organicmaps/organicmaps){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=app.organicmaps)
 - [:simple-appstore: App Store](https://apps.apple.com/app/organic-maps/id1567437057)
@@ -52,23 +52,23 @@ Features include cycling routes, hiking trails and walking paths, turn-by-turn n
 
 </div>
 
-Please note that Organic Maps is a simple, basic app that lacks certain features many users might expect, such as satellite images, street view images, and real-time traffic information.
+Ten en cuenta que Organic Maps es una aplicación simple y básica que carece de ciertas funciones que muchos usuarios podrían esperar, como imágenes de satélite, imágenes de Street View e información de tráfico en tiempo real.
 
 ## OsmAnd
 
 <div class="admonition recommendation" markdown>
 
-![OsmAnd logo](assets/images/maps/osmand.svg){ align=right }
+![Logo de OsmAnd](assets/images/maps/osmand.svg){ align=right }
 
-**OsmAnd** is an open-source, offline map and navigation application based on OpenStreetMap that offers turn-by-turn navigation for walking, cycling, driving, as well as public transport. You can find a detailed overview of OsmAnd's supported [features](https://wiki.openstreetmap.org/wiki/OsmAnd#Features) on the OpenStreet Map Wiki.
+**OsmAnd** es una aplicación de mapas y navegación sin conexión de código abierto basada en OpenStreetMap que ofrece navegación paso a paso para caminar, ir en bicicleta, conducir, así como transporte público. Puedes encontrar una visión detallada de las [funciones](https://wiki.openstreetmap.org/wiki/OsmAnd#Features) compatibles de OsmAnd en la wiki de OpenStreetMap.
 
-[:octicons-home-16: Homepage](https://osmand.net){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://osmand.net/docs/legal/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://osmand.net/docs/intro){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/osmandapp){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://osmand.net){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://osmand.net/docs/legal/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://osmand.net/docs/intro){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/osmandapp){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=net.osmand)
 - [:simple-appstore: App Store](https://apps.apple.com/us/app/id934850257)
@@ -79,38 +79,38 @@ Please note that Organic Maps is a simple, basic app that lacks certain features
 </div>
 
 <div class="admonition warning" markdown>
-<p class="admonition-title">Unique User Identifier</p>
+<p class="admonition-title">Identificador único de usuario</p>
 
-OsmAnd generates a [unique user identifier (UUID)](https://osmand.net/docs/legal/terms-of-use/#6-unique-user-indentifier) for each app install that rotates every three months and is used for internal reports and statistics. The UUID is also sent to OsmAnd's servers when downloading maps. On Android, there is a setting that controls whether the UUID is sent with each download request. From the home screen, go to :material-menu: → :gear: **Settings** → :gear: **OsmAnd settings** → :material-web: **Identifiers**.
+OsmAnd genera un [identificador único de usuario (UUID)](https://osmand.net/docs/legal/terms-of-use/#6-unique-user-indentifier) para cada instalación de la aplicación que rota cada tres meses y se usa para informes internos y estadísticas. El UUID también se envía a los servidores de OsmAnd al descargar mapas. En Android, hay un ajuste que controla si el UUID se envía con cada solicitud de descarga. Desde la pantalla de inicio, ve a :material-menu: → :gear: **Ajustes** → :gear: **Ajustes de OsmAnd** → :material-web: **Identificadores**.
 
-- [ ] Uncheck **Send Unique User Identifier (UUID)**
+- [ ] Desmarca **Enviar identificador único de usuario (UUID)**
 
-This setting is not available on the iOS app.
+Este ajuste no está disponible en la aplicación de iOS.
 
 </div>
 
-The app also includes a setting for sharing anonymous data about your downloaded maps and the features you use. This setting is disabled by default on Android, but enabled by default on iOS. To disable it in the iOS app, tap the :material-menu: on the home screen to find the :gear: **Settings** menu. Select that, then select :gear: **OsmAnd settings**.
+La aplicación también incluye un ajuste para compartir datos anónimos sobre tus mapas descargados y las funciones que usas. Este ajuste está desactivado por defecto en Android, pero habilitado por defecto en iOS. Para desactivarlo en la aplicación de iOS, toca el :material-menu: en la pantalla de inicio para encontrar el menú :gear: **Ajustes**. Selecciona eso, luego selecciona :gear: **Ajustes de OsmAnd**.
 
-- [ ] Uncheck **Send anonymous data**
+- [ ] Desmarca **Enviar datos anónimos**
 
-OsmAnd allows you to overlay or underlay external map data, such as satellite images from Microsoft or [traffic data](https://themm.net/public/osmand_traffic) from Google, although the latter is ignored by the automatic route planning. OsmAnd also has an optional integration of street view images provided by [Mapillary](https://mapillary.com).
+OsmAnd te permite superponer o subyacer datos de mapas externos, como imágenes de satélite de Microsoft o [datos de tráfico](https://themm.net/public/osmand_traffic) de Google, aunque este último es ignorado por la planificación automática de rutas. OsmAnd también tiene una integración opcional de imágenes de street view proporcionadas por [Mapillary](https://mapillary.com).
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-### Minimum Requirements
+### Requisitos mínimos
 
-- Must not collect PII per their privacy policy.
-- Must not require users to create an account with them.
-- Must not require users to share location data. If the user opts in to sharing their location, this data must be anonymized.
-- Must retain core functionality when offline and allow users to download maps for offline use.
+- No debe recopilar PII según su política de privacidad.
+- No debe requerir que los usuarios creen una cuenta con ellos.
+- No debe requerir que los usuarios compartan datos de ubicación. Si el usuario opta por compartir su ubicación, estos datos deben ser anonimizados.
+- Debe retener la funcionalidad básica cuando está sin conexión y permitir a los usuarios descargar mapas para uso sin conexión.
 
-### Best-Case
+### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto en esta categoría. Nuestras recomendaciones pueden no incluir toda o parte de esta funcionalidad, pero las que sí la incluyen pueden clasificarse más arriba que otras en esta página.
 
-- Apps should be open source.
-- Should have route planning for public transport.
-- Should have real-time traffic information for route planning.
-- Should support advanced features such as detailed shop/point of interest (POI) information and reviews, topographic maps, and satellite and street view images.
+- Las aplicaciones deberían ser de código abierto.
+- Debería tener planificación de rutas para transporte público.
+- Debería tener información de tráfico en tiempo real para la planificación de rutas.
+- Debería admitir funciones avanzadas como información detallada de tiendas/puntos de interés (POI) y reseñas, mapas topográficos, e imágenes de satélite y street view.

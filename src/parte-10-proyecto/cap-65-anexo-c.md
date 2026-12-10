@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/about/notices.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Notices and Disclaimers"
-description: Information about our website license, acceptable use policy, and other important details.
+title: "Avisos legales y exenciones de responsabilidad"
+description: Información sobre la licencia de nuestro sitio web, la política de uso aceptable y otros detalles importantes.
 ---
 
 <!--
@@ -16,46 +17,46 @@ SPDX-FileCopyrightText: 2019-2026 Jonah Aragon and the Privacy Guides contributo
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-## Legal Disclaimer
+## Exención de responsabilidad legal
 
-Privacy Guides is not a law firm. As such, the Privacy Guides website and contributors are not providing legal advice. The material and recommendations in our website and guides do not constitute legal advice nor does contributing to the website or communicating with Privacy Guides or other contributors about our website create an attorney-client relationship.
+Privacy Guides no es un bufete de abogados. Como tal, el sitio web de Privacy Guides y sus contribuidores no proporcionan asesoramiento legal. El material y las recomendaciones de nuestro sitio web y nuestras guías no constituyen asesoramiento legal, ni el hecho de contribuir al sitio web o comunicarse con Privacy Guides u otros contribuidores sobre nuestro sitio web crea una relación abogado-cliente.
 
-Running this website, like any human endeavor, involves uncertainty and trade-offs. We hope this website helps, but it may include mistakes and can’t address every situation. If you have any questions about your situation, we encourage you to do your own research, seek out other experts, and engage in discussions with the Privacy Guides community. If you have any legal questions, you should consult with your own legal counsel before moving forward.
+Gestionar este sitio web, como cualquier empresa humana, implica incertidumbre y concesiones. Esperamos que este sitio web ayude, pero puede incluir errores y no puede abordar todas las situaciones. Si tienes alguna pregunta sobre tu situación, te animamos a que investigues por tu cuenta, busques otros expertos, y participes en debates con la comunidad de Privacy Guides. Si tienes cualquier duda legal, deberías consultar con tu propio asesor legal antes de seguir adelante.
 
-Privacy Guides is an open-source project contributed to under licenses that include terms that, for the protection of the website and its contributors, make clear that the Privacy Guides project and website is offered "as-is", without warranty, and disclaiming liability for damages resulting from using the website or any recommendations contained within. Privacy Guides does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the materials on the website or otherwise relating to such materials on the website or on any third-party sites linked on this site.
+Privacy Guides es un proyecto de código abierto contribuido bajo licencias que incluyen términos que, para la protección del sitio web y sus contribuidores, dejan claro que el proyecto y el sitio web de Privacy Guides se ofrecen «tal cual», sin garantía, y eximiendo de responsabilidad por los daños derivados del uso del sitio web o de cualquier recomendación contenida en él. Privacy Guides no garantiza ni realiza ninguna declaración sobre la exactitud, los resultados probables o la fiabilidad del uso de los materiales del sitio web o de otro modo relacionados con dichos materiales en el sitio web o en sitios de terceros enlazados desde este sitio.
 
-Privacy Guides additionally does not warrant that this website will be constantly available, or available at all.
+Privacy Guides tampoco garantiza que este sitio web vaya a estar disponible constantemente, o que vaya a estar disponible en absoluto.
 
-## Licensing Overview
+## Resumen de licencias
 
 <div class="admonition danger" markdown>
 
-The following is a human-readable summary of (and not a substitute for) the [license](https://github.com/privacyguides/privacyguides.org/blob/main/README.md#license).
+Lo siguiente es un resumen legible por humanos de (y no un sustituto de) la [licencia](https://github.com/privacyguides/privacyguides.org/blob/main/README.md#license).
 
 </div>
 
-The Privacy Guides project is [REUSE](https://reuse.software/) compliant. This means that all content and source code on this website is clearly marked in our source repository with the license it is released under, and that you can easily find the license text for each file in the project. For the avoidance of doubt, the license metadata alongside each file in the source repository is the authoritative source for the license of that file, and if there is a discrepancy between the license metadata and this notice, the license metadata takes precedence. If you plan to reuse content or source code from this website, we recommend that you check the license metadata in the source repository of the content you are using for the most up-to-date information.
+El proyecto Privacy Guides cumple con [REUSE](https://reuse.software/). Esto significa que todo el contenido y el código fuente de este sitio web están claramente marcados en nuestro repositorio fuente con la licencia bajo la que se publican, y que puedes encontrar fácilmente el texto de la licencia de cada archivo del proyecto. Para evitar dudas, los metadatos de licencia junto a cada archivo en el repositorio fuente son la fuente autoritativa de la licencia de ese archivo, y si hay una discrepancia entre los metadatos de licencia y este aviso, prevalecen los metadatos de licencia. Si planeas reutilizar contenido o código fuente de este sitio web, te recomendamos que compruebes los metadatos de licencia en el repositorio fuente del contenido que estás utilizando para obtener la información más actualizada.
 
-Generally, **content** on this website is released under the [Creative Commons Attribution-ShareAlike 4.0 International Public License](https://github.com/privacyguides/privacyguides.org/tree/main/LICENSE) (CC-BY-SA-4.0). Source code is generally released under the [MIT License](https://github.com/privacyguides/privacyguides.org/tree/main/LICENSE-CODE), which includes source code snippets on this website as well as the underlying source code used to create this website itself.
+Generalmente, el **contenido** de este sitio web se publica bajo la [Licencia Pública Internacional Creative Commons Atribución-CompartirIgual 4.0](https://github.com/privacyguides/privacyguides.org/tree/main/LICENSE) (CC-BY-SA-4.0). El código fuente generalmente se publica bajo la [Licencia MIT](https://github.com/privacyguides/privacyguides.org/tree/main/LICENSE-CODE), que incluye los fragmentos de código fuente de este sitio web, así como el código fuente subyacente utilizado para crear este propio sitio web.
 
-This means that you can use the human-readable content on this website for your own project, as long as you give appropriate credit to [Privacy Guides](https://www.privacyguides.org) including a link where technically possible, and you release your project under the same license. You may not do so in any way that suggests Privacy Guides endorses you or your use. You **may not** use the Privacy Guides brand trademarks in your own project without express approval from this project. Privacy Guides's brand trademarks include the "Privacy Guides" wordmark and shield logo.
+Esto significa que puedes usar el contenido legible por humanos de este sitio web para tu propio proyecto, siempre que des el crédito adecuado a [Privacy Guides](https://www.privacyguides.org) incluyendo un enlace cuando sea técnicamente posible, y que publiques tu proyecto bajo la misma licencia. No puedes hacerlo de ninguna forma que sugiera que Privacy Guides te respalda a ti o a tu uso. **No puedes** usar las marcas comerciales de Privacy Guides en tu propio proyecto sin aprobación expresa de este proyecto. Las marcas registradas de Privacy Guides incluyen la marca denominativa «Privacy Guides» y el logotipo del escudo.
 
-We believe that the logos and other images on this website obtained from third-party providers are either in the public domain or **fair use**. In a nutshell, legal [fair use doctrine](https://copyright.gov/fair-use/more-info.html) allows the use of copyrighted images in order to identify the subject for purposes of public comment. However, these logos and other images may still be subject to trademark laws in one or more jurisdictions. Before using this content, please ensure that it is used to identify the entity or organization that owns the trademark and that you have the right to use it under the laws which apply in the circumstances of your intended use. *When copying content from this website, you are solely responsible for ensuring that you do not infringe someone else's trademark or copyright.*
+Creemos que los logotipos y otras imágenes de este sitio web obtenidas de proveedores terceros están o bien en el dominio público o bien constituyen **uso justo**. En resumen, la doctrina legal del [uso justo (fair use)](https://copyright.gov/fair-use/more-info.html) permite el uso de imágenes con derechos de autor para identificar al sujeto con fines de comentario público. Sin embargo, estos logotipos y otras imágenes pueden seguir estando sujetos a leyes de marcas registradas en una o más jurisdicciones. Antes de usar este contenido, asegúrate de que se use para identificar la entidad u organización propietaria de la marca registrada y de que tengas derecho a usarla según las leyes aplicables a las circunstancias de tu uso previsto. *Al copiar contenido de este sitio web, eres el único responsable de asegurarte de no infringir los derechos de marca registrada o de autor de nadie.*
 
-When you contribute to our website you remain the copyright holder of your contributions, but you agree to contribute any creative content under the CC-BY-SA-4.0 license, any machine-readable code under the MIT license, and you agree to grant Privacy Guides a perpetual, worldwide, non-exclusive, transferable, royalty-free, irrevocable license with the right to sublicense such rights through multiple tiers of sublicensees, to reproduce, modify, display, perform and distribute your contribution as part of our project.
+Cuando contribuyes a nuestro sitio web, sigues siendo el titular de los derechos de autor de tus contribuciones, pero aceptas contribuir cualquier contenido creativo bajo la licencia CC-BY-SA-4.0, cualquier código legible por máquinas bajo la licencia MIT, y aceptas conceder a Privacy Guides una licencia perpetua, mundial, no exclusiva, transferible, libre de regalías e irrevocable con derecho a sublicenciar dichos derechos a través de múltiples niveles de sublicenciatarios, para reproducir, modificar, mostrar, ejecutar y distribuir tu contribución como parte de nuestro proyecto.
 
-## Acceptable Use
+## Uso aceptable
 
-You may not use this website in any way that causes or may cause damage to the website or impairment of the availability or accessibility of Privacy Guides, or in any way which is unlawful, illegal, fraudulent, harmful, or in connection with any unlawful, illegal, fraudulent, or harmful purpose or activity.
+No puedes usar este sitio web de ninguna forma que cause o pueda causar daño al sitio web o deterioro de la disponibilidad o accesibilidad de Privacy Guides, o de cualquier forma que sea ilegal, ilícita, fraudulenta, dañina, o en conexión con cualquier propósito o actividad ilegal, ilícita, fraudulenta o dañina.
 
-You must not conduct any systematic or automated data collection activities on or in relation to this website without express written consent, including:
+No debes realizar ninguna actividad sistemática o automatizada de recopilación de datos en este sitio web o en relación con él sin consentimiento expreso por escrito, incluidas:
 
-* Excessive Automated Scans
-* Denial of Service Attacks
+* Exploraciones automatizadas excesivas
+* Ataques de denegación de servicio
 * Scraping
-* Data Mining
-* 'Framing' (IFrames)
+* Minería de datos
+* «Framing» (iframes)
 
 ---
 
-*Portions of this notice itself were adopted from [opensource.guide](https://github.com/github/opensource.guide/blob/master/notices.md) on GitHub. That resource and this page itself are released under [CC-BY-4.0](https://creativecommons.org/licenses/by-sa/4.0).*
+*Parte de este aviso mismo fue adoptada de [opensource.guide](https://github.com/github/opensource.guide/blob/master/notices.md) en GitHub. Ese recurso y esta propia página se publican bajo [CC-BY-4.0](https://creativecommons.org/licenses/by-sa/4.0).*

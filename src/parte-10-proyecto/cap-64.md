@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/about/criteria.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: General Criteria
-description: A list of general priorities we consider for all submissions to Privacy Guides.
+title: Criterios generales
+description: Una lista de prioridades generales que consideramos para todas las propuestas a Privacy Guides.
 ---
 
 <!--
@@ -16,19 +17,19 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-Below are some general priorities we consider for all submissions to Privacy Guides. Each category will have additional requirements for inclusion.
+A continuación se indican algunas prioridades generales que consideramos para todas las propuestas a Privacy Guides. Cada categoría tendrá requisitos adicionales para su inclusión.
 
-- **Security**: Tools should follow security best practices wherever applicable.
-- **Source Availability**: Open-source projects are generally preferred over equivalent proprietary alternatives.
-- **Cross-Platform Availability**: We typically prefer recommendations to be cross-platform to avoid vendor lock-in.
-- **Active Development**: The tools that we recommend should be actively developed. Unmaintained projects will be removed in most cases.
-- **Usability**: Tools should be accessible to most computer users. An overly technical background should not be required.
-- **Documentation**: Tools should have clear and extensive documentation for use.
+- **Seguridad**: Las herramientas deberían seguir las mejores prácticas de seguridad siempre que sea aplicable.
+- **Disponibilidad del código fuente**: Generalmente se prefieren los proyectos de código abierto frente a las alternativas privativas equivalentes.
+- **Disponibilidad multiplataforma**: Normalmente preferimos que las recomendaciones sean multiplataforma para evitar la dependencia de un único proveedor.
+- **Desarrollo activo**: Las herramientas que recomendamos deberían estar en desarrollo activo. Los proyectos sin mantenimiento se eliminarán en la mayoría de los casos.
+- **Usabilidad**: Las herramientas deberían ser accesibles para la mayoría de los usuarios de ordenadores. No debería ser necesario tener conocimientos excesivamente técnicos.
+- **Documentación**: Las herramientas deberían tener una documentación clara y extensa para su uso.
 
-## Financial Disclosure
+## Declaración financiera
 
-We do not make money from recommending certain products, we do not use affiliate links, and we do not provide special consideration to project donors.
+No ganamos dinero recomendando ciertos productos, no usamos enlaces de afiliados, y no damos un trato especial a los donantes de proyectos.
 
-## Submissions to Privacy Guides
+## Propuestas a Privacy Guides
 
-Privacy Guides only considers projects brought forward by our community members via the forum. Please take note of the current Forum Guidelines. [guidelines](https://discuss.privacyguides.net/guidelines).
+Privacy Guides solo considera los proyectos propuestos por los miembros de nuestra comunidad a través del foro. Ten en cuenta las directrices vigentes del foro. [directrices](https://discuss.privacyguides.net/guidelines).

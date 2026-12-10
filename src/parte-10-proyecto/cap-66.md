@@ -1,7 +1,8 @@
 ---
 fuente: "upstream/privacyguides.org/docs/CODE_OF_CONDUCT.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 <!--
@@ -11,56 +12,56 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-# Community Code of Conduct
+# Código de conducta de la comunidad
 
-**We pledge** to make our community a harassment-free experience for everyone.
+**Nos comprometemos** a que nuestra comunidad sea una experiencia libre de acoso para todo el mundo.
 
-**We strive** to create a positive environment, using welcoming and inclusive language, and being respectful of the viewpoints of others.
+**Nos esforzamos** por crear un entorno positivo, usando un lenguaje acogedor e inclusivo, y respetando los puntos de vista de los demás.
 
-**We do not allow** inappropriate or otherwise unacceptable behavior, such as sexualized language, trolling and insulting comments, or otherwise promoting intolerance or harassment.
+**No permitimos** comportamientos inapropiados o de otro modo inaceptables, como el lenguaje sexualizado, el troleo y los comentarios insultantes, o cualquier otra forma de promover la intolerancia o el acoso.
 
-## Community Standards
+## Normas de la comunidad
 
-What we expect from members of our communities:
+Lo que esperamos de los miembros de nuestras comunidades:
 
-1. **Do not spread misinformation**
+1. **No difundas desinformación**
 
-   We are creating an evidence-based educational community around information privacy and security, not an information home for conspiracy theories. For example, when making a claim that a certain piece of software is malicious or that certain telemetry data is privacy invasive, explain in detail what is collected and how it collected. Claims of this nature must be backed by technical evidence.
+   Estamos creando una comunidad educativa basada en evidencia en torno a la privacidad y la seguridad de la información, no un hogar para teorías conspirativas. Por ejemplo, al afirmar que un determinado software es malicioso o que ciertos datos de telemetría son invasivos para la privacidad, explica en detalle qué se recopila y cómo se recopila. Las afirmaciones de esta naturaleza deben respaldarse con evidencia técnica.
 
-2. **Do not abuse our willingness to help**
+2. **No abuses de nuestra disposición a ayudar**
 
-   Our community members are not free tech support. We are happy to help with specific steps for your privacy journey, if you are willing to put in effort. We are not obligated to answer endless, repetitive questions about general computer problems solvable with a simple internet search. **Do not** become a [help vampire](https://slash7.com/2006/12/22/vampires).
+   Los miembros de nuestra comunidad no son soporte técnico gratuito. Estamos encantados de ayudarte con pasos específicos para tu camino hacia la privacidad, si estás dispuesto a esforzarte. No estamos obligados a responder preguntas interminables y repetitivas sobre problemas informáticos generales que se pueden resolver con una simple búsqueda en internet. **No** te conviertas en un [vampiro de la ayuda](https://slash7.com/2006/12/22/vampires).
 
-3. **Behave in a positive and constructive manner**
+3. **Compórtate de forma positiva y constructiva**
 
-   Examples of behavior that contributes to a positive environment for our community include:
+   Ejemplos de comportamientos que contribuyen a un entorno positivo para nuestra comunidad incluyen:
 
-      - Being respectful of differing opinions, viewpoints, and experiences.
-      - Demonstrating empathy and kindness toward others.
-      - Focusing on what is best not just for us as overseers, but for the overall community.
-      - Giving and gracefully accepting constructive feedback within our community while growing and improving.
-      - Operating with a communal mindset at all times.
+      - Ser respetuoso con las opiniones, puntos de vista y experiencias diferentes.
+      - Demostrar empatía y amabilidad hacia los demás.
+      - Centrarse en lo que es mejor no solo para nosotros como administradores, sino para la comunidad en general.
+      - Dar y aceptar con elegancia los comentarios constructivos dentro de nuestra comunidad mientras crecemos y mejoramos.
+      - Operar con una mentalidad comunitaria en todo momento.
 
-## Unacceptable Behavior
+## Comportamientos inaceptables
 
-The following behaviors are considered harassment and are unacceptable within our community:
+Los siguientes comportamientos se consideran acoso y son inaceptables dentro de nuestra comunidad:
 
-- Any other conduct which would reasonably be considered inappropriate in a professional setting.
-- Public and/or private harassment of any kind.
-- Publishing others' private information, such as a physical address and/or an email address, without their explicit permission.
-- The use of sexualized language or imagery, and sexual attention or advances of any kind.
-- Trolling, insulting and/or derogatory comments, including personal or political attacks.
+- Cualquier otra conducta que razonablemente se consideraría inapropiada en un entorno profesional.
+- Acoso público y/o privado de cualquier tipo.
+- Publicar la información privada de otras personas, como una dirección física y/o una dirección de correo electrónico, sin su permiso explícito.
+- El uso de lenguaje o imágenes sexualizadas, y la atención o los avances sexuales de cualquier tipo.
+- El troleo, los comentarios insultantes y/o despectivos, incluidos los ataques personales o políticos.
 
-## Scope
+## Alcance
 
-Our Code of Conduct applies within all project spaces, as well as when an individual is representing the Privacy Guides project in other communities.
+Nuestro Código de Conducta se aplica en todos los espacios del proyecto, así como cuando una persona representa al proyecto Privacy Guides en otras comunidades.
 
-We are responsible for clarifying the standards of our community and have the right to remove or alter the comments of those participating within our community, as necessary and at our discretion.
+Somos responsables de aclarar las normas de nuestra comunidad y tenemos derecho a eliminar o alterar los comentarios de quienes participan en nuestra comunidad, según sea necesario y a nuestro criterio.
 
-## Contact
+## Contacto
 
-If you observe a problem on a platform like Matrix or Reddit, please contact our moderators on that platform via chat, direct message, or any designated "Modmail" system.
+Si observas un problema en una plataforma como Matrix o Reddit, ponte en contacto con nuestros moderadores en esa plataforma mediante chat, mensaje directo o cualquier sistema «Modmail» designado.
 
-If you have a problem elsewhere, or a problem that our community moderators are unable to resolve, reach out to `jonah@privacyguides.org` and/or `dngray@privacyguides.org`.
+Si tienes un problema en otro lugar, o un problema que nuestros moderadores de la comunidad no pueden resolver, ponte en contacto con `jonah@privacyguides.org` y/o `dngray@privacyguides.org`.
 
-All community leaders are obligated to respect the privacy and security of reporters for all incidents.
+Todos los líderes de la comunidad están obligados a respetar la privacidad y la seguridad de los denunciantes en todos los incidentes.

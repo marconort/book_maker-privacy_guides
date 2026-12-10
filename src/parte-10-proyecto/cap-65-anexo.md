@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/about/executive-policy.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Executive Policy
-description: These are policies formally adopted by our executive committee, and take precedence over all other statements expressed on this website.
+title: Política ejecutiva
+description: Estas son políticas adoptadas formalmente por nuestro comité ejecutivo, y prevalecen sobre todas las demás declaraciones expresadas en este sitio web.
 ---
 
 <!--
@@ -16,24 +17,24 @@ SPDX-FileCopyrightText: 2024-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-These are policies formally adopted by Privacy Guides' executive committee, and take precedence over all other statements expressed on this website.
+Estas son políticas adoptadas formalmente por el comité ejecutivo de Privacy Guides, y prevalecen sobre todas las demás declaraciones expresadas en este sitio web.
 
-The keywords **must**, **must not**, **required**, **shall**, **shall not**, **should**, **should not**, **recommended**, **may**, and **optional** are to be interpreted as described in [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119).
+Las palabras clave **must** (debe), **must not** (no debe), **required** (obligatorio), **shall** (deberá), **shall not** (no deberá), **should** (debería), **should not** (no debería), **recommended** (recomendado), **may** (puede) y **optional** (opcional) deben interpretarse como se describe en [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119).
 
-## EP1: Freely-Provided Product Samples
+## EP1: Muestras de producto proporcionadas gratuitamente
 
-*Our policy on accepting product samples for review was adopted September 7, 2024.*
+*Nuestra política sobre la aceptación de muestras de producto para su revisión fue adoptada el 7 de septiembre de 2024.*
 
-=== "Current Version (1)"
+=== "Versión vigente (1)"
 
-    - Privacy Guides **shall not** proactively reach out to vendors asking for product samples or review accounts.
-    - Privacy Guides **shall not** accept test/review accounts for subscription cloud services.
-    - Privacy Guides **may** accept freely-provided product samples for one-time purchase software applications which run locally, given they don't require a subscription for continued operation.
-    - Privacy Guides **may** accept freely-provided samples of hardware products.
-        - Privacy Guides **may** accept a freely-provided subscription service associated with a hardware product, if such a subscription/license is necessary to use the product.
-    - Privacy Guides **must not** enter into an agreement pertaining to our editorial opinion with the vendor in order to receive a sample or publish a review. All freely-provided items must be strictly "no strings attached."
-        - We **may** agree to return the product to the vendor following the review if requested.
-        - We **may** agree to a reasonable NDA, provided it has a clear embargo date that is lifted no more than 6 months in the future where the NDA completely no longer applies.
-        - We **should not** enter into any other agreement with the vendor not described here. Potential agreements not described here **must** be approved by the executive committee beforehand.
+    - Privacy Guides **no deberá** contactar proactivamente a proveedores pidiendo muestras de producto o cuentas de revisión.
+    - Privacy Guides **no deberá** aceptar cuentas de prueba/revisión para servicios en la nube de suscripción.
+    - Privacy Guides **puede** aceptar muestras de producto proporcionadas gratuitamente para aplicaciones de software de compra única que se ejecuten localmente, siempre que no requieran una suscripción para su funcionamiento continuado.
+    - Privacy Guides **puede** aceptar muestras gratuitas de productos de hardware.
+        - Privacy Guides **puede** aceptar un servicio de suscripción gratuito asociado a un producto de hardware, si dicha suscripción/licencia es necesaria para usar el producto.
+    - Privacy Guides **no debe** celebrar ningún acuerdo relativo a nuestra opinión editorial con el proveedor para recibir una muestra o publicar una reseña. Todos los artículos proporcionados gratuitamente deben ser estrictamente «sin condiciones».
+        - **Podemos** acordar devolver el producto al proveedor tras la reseña si este lo solicita.
+        - **Podemos** acordar un NDA razonable, siempre que tenga una fecha de embargo clara que se levante en no más de 6 meses en el futuro y a partir de la cual el NDA deje de aplicarse por completo.
+        - **No deberíamos** celebrar ningún otro acuerdo con el proveedor que no esté descrito aquí. Los posibles acuerdos no descritos aquí **deben** ser aprobados previamente por el comité ejecutivo.
 
-    In all cases, whether we paid for the product independently or received a free sample from a vendor, how we obtained the product **must** be clearly documented in the background section of every article associated with the product.
+    En todos los casos, tanto si pagamos el producto de forma independiente como si recibimos una muestra gratuita de un proveedor, cómo obtuvimos el producto **debe** documentarse claramente en la sección de antecedentes de cada artículo asociado al producto.

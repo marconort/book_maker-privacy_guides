@@ -1,14 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/self-hosting/dns-filtering.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: DNS Filtering
-meta_title: "Self-Hosting DNS Solutions - Privacy Guides"
+title: Filtrado DNS
+meta_title: "Soluciones DNS autoalojadas - Privacy Guides"
 icon: material/dns
-description: For our more technical readers, self-hosting a DNS solution can provide filtering for devices not covered by cloud-based DNS solutions.
+description: Para nuestros lectores más técnicos, autoalojar una solución DNS puede proporcionar filtrado para dispositivos no cubiertos por las soluciones DNS basadas en la nube.
 cover: dns.webp
 ---
 
@@ -19,16 +20,16 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege frente a la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](../basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
-- [:material-account-cash: Surveillance Capitalism](../basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-**Self-hosting DNS** is useful for providing [DNS filtering](https://cloudflare.com/learning/access-management/what-is-dns-filtering) on controlled platforms, such as smart TVs and other IoT devices, as no client-side software is needed. Keep in mind that the DNS solutions below are typically restricted to your home or local network unless you set up a more advanced configuration.
+El **autoalojamiento de DNS** es útil para proporcionar [filtrado DNS](https://cloudflare.com/learning/access-management/what-is-dns-filtering) en plataformas controladas, como televisores inteligentes y otros dispositivos IoT, ya que no se necesita software en el lado del cliente. Ten en cuenta que las soluciones DNS que se indican a continuación normalmente están restringidas a tu hogar o red local, a menos que configures una configuración más avanzada.
 
-## DNS Sinkholes
+## Sumideros DNS (DNS sinkholes)
 
-[**DNS sinkholes**](https://en.wikipedia.org/wiki/DNS_sinkhole) use DNS filtering to block unwanted web content such as advertisements.
+Los [**sumideros DNS**](https://en.wikipedia.org/wiki/DNS_sinkhole) utilizan el filtrado DNS para bloquear contenido web no deseado, como anuncios.
 
 ### Pi-Hole
 
@@ -36,13 +37,13 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ![Pi-hole logo](../assets/images/self-hosting/pi-hole.svg){ align=right }
 
-**Pi-hole** is an open-source DNS sinkhole which features a friendly web interface to view insights and manage blocked content. Pi-hole is designed to be hosted on a Raspberry Pi, but it is not limited to such hardware.
+**Pi-hole** es un sumidero DNS de código abierto que cuenta con una interfaz web intuitiva para ver estadísticas y gestionar el contenido bloqueado. Pi-hole está diseñado para alojarse en una Raspberry Pi, pero no está limitado a ese hardware.
 
-[:octicons-home-16: Homepage](https://pi-hole.net){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://pi-hole.net/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://docs.pi-hole.net){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/pi-hole/pi-hole){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://pi-hole.net/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://pi-hole.net){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://pi-hole.net/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://docs.pi-hole.net){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/pi-hole/pi-hole){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://pi-hole.net/donate){ .card-link title="Contribuir" }
 
 </div>
 
@@ -52,11 +53,11 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 ![AdGuard Home logo](../assets/images/self-hosting/adguard-home.svg){ align=right }
 
-**AdGuard Home** is an open-source DNS sinkhole which features a polished web interface to view insights and manage blocked content.
+**AdGuard Home** es un sumidero DNS de código abierto que cuenta con una interfaz web pulida para ver estadísticas y gestionar el contenido bloqueado.
 
-[:octicons-home-16: Homepage](https://adguard.com/adguard-home/overview.html){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://adguard.com/privacy/home.html){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://github.com/AdguardTeam/AdGuardHome/wiki){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/AdguardTeam/AdGuardHome){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://adguard.com/adguard-home/overview.html){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://adguard.com/privacy/home.html){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://github.com/AdguardTeam/AdGuardHome/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/AdguardTeam/AdGuardHome){ .card-link title="Código fuente" }
 
 </div>

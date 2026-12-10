@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/social-networks.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Social Networks
+titulo: "Redes sociales"
 icon: material/account-supervisor-circle-outline
-description: Find a new social network that doesn’t pry into your data or monetize your profile.
-cover: social-networks.webp
+descripcion: Encuentra una nueva red social que no husmee en tus datos ni monetice tu perfil.
 ---
 
 <!--
@@ -18,128 +18,128 @@ SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-close-outline: Censorship](basics/common-threats.md#avoiding-censorship){ .pg-blue-gray }
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-close-outline: Censura](cap-03.md#evitar-la-censura){ .pg-blue-gray }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-These privacy-respecting **social networks** allow you to participate in online communities without giving up your personal information like your full name, phone number, and other data commonly requested by tech companies.
+Estas **redes sociales** respetuosas con la privacidad te permiten participar en comunidades en línea sin dar tu información personal como tu nombre completo, número de teléfono y otros datos comúnmente solicitados por las empresas tecnológicas.
 
-A growing problem among social media platforms is censorship in two different forms. First, they often acquiesce to illegitimate censorship requests, either from malicious governments or their own internal policies. Second, they often require accounts to access walled-off content that would otherwise be published freely on the open internet; this effectively censors the browsing activities of privacy-conscious users who are unable to pay the privacy cost of opening an account on these networks.
+Un problema creciente entre las plataformas de redes sociales es la censura en dos formas diferentes. Primero, a menudo ceden a solicitudes de censura ilegítimas, ya sea de gobiernos maliciosos o de sus propias políticas internas. Segundo, a menudo requieren cuentas para acceder a contenido vallado que de otro modo se publicaría libremente en la internet abierta; esto censura efectivamente las actividades de navegación de los usuarios conscientes de la privacidad que no pueden pagar el coste de privacidad de abrir una cuenta en estas redes.
 
-The social networks we recommend solve the issue of censorship by operating atop an open and decentralized social networking protocol. They also don't require an account merely to view publicly available content.
+Las redes sociales que recomendamos resuelven el problema de la censura operando sobre un protocolo de red social abierto y descentralizado. Tampoco requieren una cuenta meramente para ver contenido disponible públicamente.
 
-You should note that **no** social networks are appropriate for private or sensitive communications. For chatting directly with others, you should use a recommended [instant messenger](real-time-communication.md) with strong end-to-end encryption, and only use direct messages on social media in order to establish a more private and secure chat platform with your contacts.
+Debes tener en cuenta que **ninguna** red social es apropiada para comunicaciones privadas o sensibles. Para chatear directamente con otros, deberías usar un [mensajero instantáneo recomendado](cap-32.md) con cifrado de extremo a extremo fuerte, y usar los mensajes directos en redes sociales solo para establecer una plataforma de chat más privada y segura con tus contactos.
 
-## Decentralization
+## Descentralización
 
-Decentralized social networks are built on an architecture that is fundamentally different than mainstream social media platforms, yet quite similar to the underlying structure of email. Instead of opening an account under a single, unified service like you would for Facebook or Discord, you instead choose an independent, public server to join. The server you join can communicate with and discover other servers; this aspect of decentralization is also known as *federation*.
+Las redes sociales descentralizadas están construidas sobre una arquitectura que es fundamentalmente diferente a las plataformas de redes sociales convencionales, aunque bastante similar a la estructura subyacente del correo electrónico. En lugar de abrir una cuenta bajo un único servicio unificado como harías para Facebook o Discord, en su lugar eliges un servidor independiente y público al que unirte. El servidor al que te unes puede comunicarse con y descubrir otros servidores; este aspecto de la descentralización también se conoce como *federación*.
 
-A significant benefit of this decentralized model is that there is no central authority which can censor your account across the entire network, though it is possible for your account to be banned or silenced by an individual server.
+Un beneficio significativo de este modelo descentralizado es que no hay una autoridad central que pueda censurar tu cuenta a través de toda la red, aunque es posible que tu cuenta sea baneada o silenciada por un servidor individual.
 
-A caveat of this decentralized model is that each server is its own legal entity, with its own privacy policy, terms of use, administration team, and moderators. While many of these servers are far *less* restrictive and more privacy-respecting than traditional social media platforms, some can be far *more* restrictive or potentially *worse* for your privacy. Typically, the software on which the social network runs does not discriminate between these administrators or place any limitations on their powers.
+Una advertencia de este modelo descentralizado es que cada servidor es su propia entidad legal, con su propia política de privacidad, términos de uso, equipo de administración y moderadores. Mientras que muchos de estos servidores son mucho *menos* restrictivos y más respetuosos con la privacidad que las plataformas de redes sociales tradicionales, algunos pueden ser mucho *más* restrictivos o potencialmente *peores* para tu privacidad. Típicamente, el software en el que se ejecuta la red social no discrimina entre estos administradores ni impone ninguna limitación a sus poderes.
 
-## Censorship Resistance
+## Resistencia a la censura
 
-While censorship in decentralized social networks does not exist on a network level, it is very possible to experience censorship on a server level depending on a server's administrator. Administrators have the power to *defederate* from other servers, which leads to limiting the content you can view and the people you can interact with.
+Aunque la censura en las redes sociales descentralizadas no existe a nivel de red, es muy posible experimentar censura a nivel de servidor dependiendo del administrador de un servidor. Los administradores tienen el poder de *defederar* de otros servidores, lo que lleva a limitar el contenido que puedes ver y las personas con las que puedes interactuar.
 
-If you are greatly concerned about an existing server censoring your content, the content available to you, or other servers, you generally have two options:
+Si te preocupa mucho que un servidor existente censure tu contenido, el contenido disponible para ti, u otros servidores, generalmente tienes dos opciones:
 
-1. **Host the social network software yourself.** This approach gives you the exact same censorship resistance as any other website you can host yourself, which is fairly high.
+1. **Alojar tú mismo el software de la red social.** Este enfoque te da exactamente la misma resistencia a la censura que cualquier otro sitio web que puedas alojar tú mismo, que es bastante alta.
 
-2. **Use a managed hosting service.** We don't have any specific recommendations, but there are a variety of hosting services which will create a brand-new server on your own domain (or occasionally a subdomain of their domain, but we recommend against this unless registering your own domain presents too much of a burden to your privacy).
+2. **Usar un servicio de alojamiento gestionado.** No tenemos ninguna recomendación específica, pero hay una variedad de servicios de alojamiento que crearán un servidor nuevo en tu propio dominio (u ocasionalmente un subdominio de su dominio, pero recomendamos no hacer esto a menos que registrar tu propio dominio suponga demasiada carga para tu privacidad).
 
-   Typically, hosting providers will handle the *technical* side of your server, but completely leave the *moderation* side up to you. This often represents a better approach than self-hosting for most people because you can benefit from greater control over your own server without worrying about technical problems or unpatched security vulnerabilities.
+   Típicamente, los proveedores de alojamiento manejarán el lado *técnico* de tu servidor, pero dejarán completamente el lado de *moderación* en tus manos. Esto a menudo representa un mejor enfoque que el autoalojamiento para la mayoría de la gente porque puedes beneficiarte de un mayor control sobre tu propio servidor sin preocuparte por problemas técnicos o vulnerabilidades de seguridad sin parchear.
 
-   You should look closely at your hosting provider's terms of service and acceptable use policies before registering. These are often far more broad than typical hosted server rules, and they are far less likely to be enforced without recourse, but they can still be restrictive in undesirable ways.
+   Deberías mirar de cerca los términos de servicio y las políticas de uso aceptable de tu proveedor de alojamiento antes de registrarte. A menudo son mucho más amplios que las reglas típicas de servidores alojados, y son mucho menos propensos a aplicarse sin recurso, pero aún pueden ser restrictivos de formas indeseables.
 
 ## Mastodon
 
 <div class="admonition recommendation" markdown>
 
-![Mastodon logo](assets/images/social-networks/mastodon.svg){ align=right }
+![Logo de Mastodon](assets/images/social-networks/mastodon.svg){ align=right }
 
-**Mastodon** is a social network based on open web protocols and free, open-source software. It uses the **:simple-activitypub: ActivityPub** protocol, which is decentralized like email: Users can exist on different servers or even different platforms but still communicate with each other.
+**Mastodon** es una red social basada en protocolos web abiertos y software libre y de código abierto. Usa el protocolo **:simple-activitypub: ActivityPub**, que es descentralizado como el correo electrónico: los usuarios pueden existir en diferentes servidores o incluso en diferentes plataformas pero aún así comunicarse entre sí.
 
-[:octicons-home-16: Homepage](https://joinmastodon.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://docs.joinmastodon.org){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://joinmastodon.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://docs.joinmastodon.org){ .card-link title="Documentación" }
 
 </div>
 
-There are many software platforms which use ActivityPub as their backend social networking protocol, meaning they can talk to servers even when they are running different software. For example, PeerTube is a video publishing software that uses ActivityPub, meaning you can follow channels on PeerTube either with another PeerTube account, *or* with a Mastodon account because Mastodon also uses ActivityPub.
+Hay muchas plataformas de software que usan ActivityPub como su protocolo de red social de backend, lo que significa que pueden hablar con servidores incluso cuando ejecutan software diferente. Por ejemplo, PeerTube es un software de publicación de vídeo que usa ActivityPub, lo que significa que puedes seguir canales en PeerTube ya sea con otra cuenta de PeerTube, *o* con una cuenta de Mastodon porque Mastodon también usa ActivityPub.
 
-We chose to recommend Mastodon over other ActivityPub software as your primary social media platform for these reasons:
+Elegimos recomendar Mastodon sobre otro software ActivityPub como tu plataforma principal de redes sociales por estas razones:
 
-1. Mastodon has a solid history of security updates. In the handful of circumstances where major security vulnerabilities have been found, they coordinate patch releases quickly and cleanly. Historically they have also backported these security patches to older feature branches. This makes it easier for less experienced server hosts who may not feel comfortable upgrading to the latest releases right away to keep their instances secure. Mastodon also has an update notification system built in to the web interface, making it much more likely for server administrators to be aware of critical security patches available for their instance.
+1. Mastodon tiene un sólido historial de actualizaciones de seguridad. En el puñado de circunstancias en que se han encontrado vulnerabilidades de seguridad importantes, coordinan lanzamientos de parches rápida y limpiamente. Históricamente también han hecho backport de estos parches de seguridad a ramas de características más antiguas. Esto facilita que los anfitriones de servidores menos experimentados que pueden no sentirse cómodos actualizando a los últimos lanzamientos de inmediato mantengan sus instancias seguras. Mastodon también tiene un sistema de notificación de actualizaciones incorporado en la interfaz web, haciendo mucho más probable que los administradores de servidores sean conscientes de los parches de seguridad críticos disponibles para su instancia.
 
-2. Mastodon is largely usable with most content types. While it is primarily a microblogging platform, Mastodon easily handles longer posts, image posts, video posts, and most other posts you might encounter when following ActivityPub users who aren't on Mastodon. This makes your Mastodon account an ideal "central hub" for following anyone regardless of the platform they chose to use. In contrast, if you were only using a PeerTube account, you would *only* be able to follow other video channels, for example.
+2. Mastodon es en gran medida utilizable con la mayoría de los tipos de contenido. Aunque es principalmente una plataforma de microblogging, Mastodon maneja fácilmente publicaciones más largas, publicaciones de imágenes, publicaciones de vídeo, y la mayoría de las otras publicaciones que podrías encontrar al seguir usuarios de ActivityPub que no están en Mastodon. Esto hace que tu cuenta de Mastodon sea un «hub central» ideal para seguir a cualquiera independientemente de la plataforma que elijan usar. En contraste, si solo usaras una cuenta de PeerTube, *solo* podrías seguir otros canales de vídeo, por ejemplo.
 
-3. Mastodon has fairly comprehensive privacy controls. It has many built-in features which allow you to limit how and when your data is shared, some of which we'll cover below. They also develop new features with privacy in mind. For example, while other ActivityPub software quickly implemented "quote posts" by merely handling links to other posts with a slightly different embed modal, Mastodon is [developing](https://blog.joinmastodon.org/2025/02/bringing-quote-posts-to-mastodon) a quote post feature which will give you more fine-grained control when your post is quoted.
+3. Mastodon tiene controles de privacidad bastante completos. Tiene muchas funciones incorporadas que te permiten limitar cómo y cuándo se comparten tus datos, algunas de las cuales cubriremos a continuación. También desarrollan nuevas funciones teniendo en cuenta la privacidad. Por ejemplo, mientras que otro software ActivityPub implementó rápidamente las «publicaciones citada» meramente manejando enlaces a otras publicaciones con un modal de incrustación ligeramente diferente, Mastodon está [desarrollando](https://blog.joinmastodon.org/2025/02/bringing-quote-posts-to-mastodon) una función de publicación citada que te dará más control de grano fino cuando tu publicación sea citada.
 
-### Choosing an Instance
+### Elegir una instancia
 
-To benefit the most from Mastodon, it is critical to choose a server, or "instance," which is well aligned with the type of content you want to post or read about. We do not currently recommend any specific instances, but you may find advice within our communities. We recommend avoiding *mastodon.social* and *mastodon.online* because they are operated by the same company which develops Mastodon itself. From the perspective of decentralization, it is better in the long term to separate software developers and server hosts so that no one party can exert too much control over the network as a whole.
+Para beneficiarte al máximo de Mastodon, es crítico elegir un servidor, o «instancia», que esté bien alineado con el tipo de contenido que quieres publicar o leer. Actualmente no recomendamos ninguna instancia específica, pero puedes encontrar consejos dentro de nuestras comunidades. Recomendamos evitar *mastodon.social* y *mastodon.online* porque son operadas por la misma empresa que desarrolla Mastodon en sí. Desde la perspectiva de la descentralización, es mejor a largo plazo separar a los desarrolladores de software y a los anfitriones de servidores para que ninguna parte pueda ejercer demasiado control sobre la red en su conjunto.
 
-### Recommended Privacy Settings
+### Ajustes de privacidad recomendados
 
-From Mastodon's web interface, click the **Administration** link in the right sidebar. Within the administration control panel, you'll find these sections in the left sidebar:
+Desde la interfaz web de Mastodon, haz clic en el enlace **Administración** en la barra lateral derecha. Dentro del panel de control de administración, encontrarás estas secciones en la barra lateral izquierda:
 
-#### Public Profile
+#### Perfil público
 
-There are a number of privacy controls under the **privacy and reach** tab here. Most notably, pay attention to these:
+Hay una serie de controles de privacidad bajo la pestaña **privacidad y alcance** aquí. Más notablemente, presta atención a estos:
 
-- [ ] **Automatically accept new followers**: You should consider unchecking this box to have a private profile. This will allow you to review who can follow your account before accepting them.
+- [ ] **Aceptar automáticamente nuevos seguidores**: Deberías considerar desmarcar esta casilla para tener un perfil privado. Esto te permitirá revisar quién puede seguir tu cuenta antes de aceptarlo.
 
-  In contrast to most social media platforms, if you have a private profile you still have the *option* to publish posts which are publicly visible to non-followers and can still be boosted by non-followers. Therefore, unchecking this box is the only way to have the *choice* to publish to either the entire world or a select group of people.
+  En contraste con la mayoría de las plataformas de redes sociales, si tienes un perfil privado sigues teniendo la *opción* de publicar publicaciones que son públicamente visibles para quienes no te siguen y pueden seguir siendo impulsadas por quienes no te siguen. Por tanto, desmarcar esta casilla es la única forma de tener la *elección* de publicar ya sea a todo el mundo o a un grupo selecto de personas.
 
-- [ ] **Show follows and followers on profile**: You should uncheck this box to hide your social graph from the public. It is fairly uncommon for the list of people you follow to have some genuine benefit to others, but that information can present a risk to you.
+- [ ] **Mostrar seguidores y seguidos en el perfil**: Deberías desmarcar esta casilla para ocultar tu grafo social al público. Es bastante inusual que la lista de personas que sigues tenga algún beneficio genuino para otros, pero esa información puede presentar un riesgo para ti.
 
-- [ ] **Display from which app you sent a post**: You should uncheck this box to prevent revealing information about your personal computing setup to others unnecessarily.
+- [ ] **Mostrar desde qué aplicación enviaste una publicación**: Deberías desmarcar esta casilla para evitar revelar información sobre tu configuración informática personal a otros innecesariamente.
 
-The other privacy controls on this page should be read through, but we would stress that they are **not** technical controls—they are merely requests that you make to others. For example, if you choose to hide your profile from search engines on this page, **nothing** is actually stopping a search engine from reading your profile. You are merely requesting search engine indexes not publish your content to their users.
+Los otros controles de privacidad en esta página deberían leerse, pero queremos souligner que **no** son controles técnicos —son meramente solicitudes que haces a otros. Por ejemplo, si eliges ocultar tu perfil de los motores de búsqueda en esta página, **nada** está realmente impidiendo que un motor de búsqueda lea tu perfil. Meramente estás solicitando que los índices de los motores de búsqueda no publiquen tu contenido a sus usuarios.
 
-You will likely still wish to make these requests because they can practically reduce your digital footprint. However, they should not be *relied* upon. The only effective way to hide your posts from search engines and others is to post with non-public (followers only) visibility settings *and* limit who can follow your account.
+Probablemente aún desees hacer estas solicitudes porque pueden reducir prácticamente tu huella digital. Sin embargo, no deberían ser *confiables*. La única forma efectiva de ocultar tus publicaciones de los motores de búsqueda y otros es publicar con ajustes de visibilidad no públicos (solo seguidores) *y* limitar quién puede seguir tu cuenta.
 
-#### Preferences
+#### Preferencias
 
-You should change your **posting privacy** setting from public to: **Followers-only - Only show to followers**.
+Deberías cambiar tu ajuste de **privacidad de publicación** de público a: **Solo seguidores - Mostrar solo a seguidores**.
 
-Note that this only changes your default settings to prevent accidental over-sharing. You can always adjust your visibility level when composing a new post.
+Ten en cuenta que esto solo cambia tus ajustes predeterminados para evitar sobre-compartir accidentalmente. Siempre puedes ajustar tu nivel de visibilidad al componer una nueva publicación.
 
-#### Automated post deletion
+#### Eliminación automática de publicaciones
 
-- [x] Check the **Automatically delete old posts** box.
+- [x] Marca la casilla **Eliminar automáticamente publicaciones antiguas**.
 
-The default settings here are fine, and will delete any posts you make after 2 weeks, unless you favorite (star) them. This gives you an easy way to control which posts stick around forever, and which ones are only ephemeral. Many settings about how long and when posts are kept can be adjusted here to suit your own needs, however.
+Los ajustes predeterminados aquí están bien, y eliminarán cualquier publicación que hagas después de 2 semanas, a menos que las marques como favoritas (estrellas). Esto te da una forma fácil de controlar qué publicaciones permanecen para siempre, y cuáles son solo efímeras. Sin embargo, muchos ajustes sobre cuánto tiempo y cuándo se guardan las publicaciones se pueden ajustar aquí para adaptarse a tus propias necesidades.
 
-It is very rare for social media posts older than a few weeks to be read or relevant to others. These older posts are often ignored because they are challenging to deal with in bulk, but they can build a fairly comprehensive profile about you over time. You should always strive to publish content ephemerally by default, and only keep posts around for longer than that very intentionally.
+Es muy raro que las publicaciones en redes sociales de más de unas pocas semanas sean leídas o relevantes para otros. Estas publicaciones antiguas a menudo se ignoran porque son difíciles de manejar en masa, pero pueden construir un perfil bastante completo sobre ti a lo largo del tiempo. Siempre deberías esforzarte por publicar contenido de forma efímera por defecto, y solo mantener las publicaciones más tiempo de forma muy intencional.
 
-### Posting Content
+### Publicar contenido
 
-When publishing a new post, you will have the option to choose from one of these visibility settings:
+Al publicar una nueva publicación, tendrás la opción de elegir entre estos ajustes de visibilidad:
 
-- **Public**, which publishes your content to anyone on the internet.
-- **Quiet public**, which you should consider equivalent to publicly posting! This is not a technical guarantee, but merely a request you are making to other servers to hide your post from some feeds.
-- **Followers**, which publishes your content only to your followers. If you did not follow our recommendation of restricting your followers, you should consider this equivalent to publicly posting!
-- **Specific people**, which only shares the post with people who are specifically mentioned within the post. This is Mastodon's version of direct messages, but should never be relied on for private communications as we covered earlier since Mastodon has no E2EE.
+- **Público**, que publica tu contenido a cualquiera en internet.
+- **Público silencioso**, que deberías considerar equivalente a publicar públicamente. Esto no es una garantía técnica, sino meramente una solicitud que haces a otros servidores para ocultar tu publicación de algunos feeds.
+- **Seguidores**, que publica tu contenido solo a tus seguidores. Si no seguiste nuestra recomendación de restringir a tus seguidores, deberías considerar esto equivalente a publicar públicamente.
+- **Personas específicas**, que solo comparte la publicación con personas que están específicamente mencionadas dentro de la publicación. Esta es la versión de Mastodon de los mensajes directos, pero nunca debería confiarse para comunicaciones privadas como cubrimos antes ya que Mastodon no tiene E2EE.
 
-If you used our recommended configuration settings above, you should be posting to **Followers** by default, and only posting to **Public** on an intentional and case-by-case basis.
+Si usaste nuestros ajustes de configuración recomendados anteriores, deberías estar publicando a **Seguidores** por defecto, y solo publicando a **Público** de forma intencional y caso por caso.
 
 ## Element
 
 <div class="admonition recommendation" markdown>
 
-![Element logo](assets/images/social-networks/element.svg){ align=right }
+![Logo de Element](assets/images/social-networks/element.svg){ align=right }
 
-**Element** is the flagship client for the **:simple-matrix: [Matrix](https://matrix.org/docs/chat_basics/matrix-for-im)** protocol, an [open standard](https://spec.matrix.org/latest) that enables decentralized communication by way of federated chat rooms. Users can exist on different homeservers but still communicate with each other.
+**Element** es el cliente insignia del protocolo **:simple-matrix: [Matrix](https://matrix.org/docs/chat_basics/matrix-for-im)**, un [estándar abierto](https://spec.matrix.org/latest) que permite la comunicación descentralizada mediante salas de chat federadas. Los usuarios pueden existir en diferentes homeservers pero aún así comunicarse entre sí.
 
-[:octicons-home-16: Homepage](https://element.io){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://element.io/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://element.io/help){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/element-hq){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://element.io){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://element.io/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://element.io/help){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/element-hq){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=io.element.android.x)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1631335820)
@@ -153,63 +153,63 @@ If you used our recommended configuration settings above, you should be posting 
 
 </div>
 
-### Choosing a Homeserver
+### Elegir un homeserver
 
-To benefit the most from Matrix, it is critical to choose a homeserver which is well aligned with the subject(s) you want to chat about. We do not currently recommend any specific homeservers, but you may find advice within our communities or third-party resources like [*joinmatrix.org*](https://servers.joinmatrix.org). We recommend avoiding *matrix.org* because they are operated by the same company which develops Matrix itself. From the perspective of decentralization, it is better in the long term to separate software developers and server hosts so that no one party can exert too much control over the network as a whole.
+Para beneficiarte al máximo de Matrix, es crítico elegir un homeserver que esté bien alineado con el/los tema(s) sobre los que quieres chatear. Actualmente no recomendamos ningún homeserver específico, pero puedes encontrar consejos dentro de nuestras comunidades o recursos de terceros como [*joinmatrix.org*](https://servers.joinmatrix.org). Recomendamos evitar *matrix.org* porque son operados por la misma empresa que desarrolla Matrix en sí. Desde la perspectiva de la descentralización, es mejor a largo plazo separar a los desarrolladores de software y a los anfitriones de servidores para que ninguna parte pueda ejercer demasiado control sobre la red en su conjunto.
 
-### Recommended Privacy Settings
+### Ajustes de privacidad recomendados
 
-From Element's web or desktop app, go to :gear: → **All settings** to find these sections:
+Desde la aplicación web o de escritorio de Element, ve a :gear: → **Todos los ajustes** para encontrar estas secciones:
 
-#### Sessions
+#### Sesiones
 
-By default, when you log in to Element on a new device, the session name will be automatically populated with the Matrix client and platform you used for login. This information may be visible to other users depending on the Matrix client they use.
+Por defecto, cuando inicias sesión en Element en un nuevo dispositivo, el nombre de la sesión se poblará automáticamente con el cliente de Matrix y la plataforma que usaste para iniciar sesión. Esta información puede ser visible para otros usuarios dependiendo del cliente de Matrix que usen.
 
-To prevent revealing information about your personal device to others unnecessarily, consider emptying the session name; this will change the session name to the randomly generated alphanumeric Session ID instead.
+Para evitar revelar información sobre tu dispositivo personal a otros innecesariamente, considera vaciar el nombre de la sesión; esto cambiará el nombre de la sesión al ID de sesión alfanumérico generado aleatoriamente en su lugar.
 
-#### Preferences
+#### Preferencias
 
-- [ ] Uncheck **Send read receipts**
-- [ ] Uncheck **Send typing notifications**
+- [ ] Desmarca **Enviar acuses de recibo**
+- [ ] Desmarca **Enviar notificaciones de escritura**
 
-You should uncheck these options to reduce the exposure of metadata to other users when chatting in a public room.
+Deberías desmarcar estas opciones para reducir la exposición de metadatos a otros usuarios al chatear en una sala pública.
 
-#### Voice & Video
+#### Voz y vídeo
 
-- [ ] Uncheck **Allow Peer-to-Peer for 1:1 calls**
-- [ ] Uncheck **Allow fallback call assist server (turn.matrix.org)**
+- [ ] Desmarca **Permitir Peer-to-Peer para llamadas 1:1**
+- [ ] Desmarca **Permitir servidor de asistencia de llamada de respaldo (turn.matrix.org)**
 
-If you do decide to use Element for one-to-one communication, we recommend unchecking these settings to prevent the exposure of your IP address to the other party.
+Si decides usar Element para comunicación uno a uno, recomendamos desmarcar estos ajustes para evitar la exposición de tu dirección IP a la otra parte.
 
-#### Security & Privacy
+#### Seguridad y privacidad
 
-##### Manage integrations (scalar.vector.im)
+##### Gestionar integraciones (scalar.vector.im)
 
-A Matrix integration manager connects Matrix to third-party services such as bots, bridges, and other enhancements. Element collects information to provide these services to those using an integration manager; you can review its detailed [Privacy Notice](https://element.io/integration-manager-privacy-notice) for the exact information Element collects and the ways it uses such information.
+Un gestor de integraciones de Matrix conecta Matrix a servicios de terceros como bots, puentes y otras mejoras. Element recopila información para proporcionar estos servicios a quienes usan un gestor de integraciones; puedes revisar su [Aviso de Privacidad](https://element.io/integration-manager-privacy-notice) detallado para la información exacta que Element recopila y las formas en que usa dicha información.
 
-As an end user on a public homeserver, you can consider unchecking the **Enable the integration manager** option, which does not affect the visibility of bots or other third-party services. As a homeserver administrator, consider whether the additional parties with which you share your data are worth the extra functionality.
+Como usuario final en un homeserver público, puedes considerar desmarcar la opción **Habilitar el gestor de integraciones**, lo que no afecta la visibilidad de bots u otros servicios de terceros. Como administrador de homeserver, considera si las partes adicionales con las que compartes tus datos valen la funcionalidad extra.
 
-##### Sessions
+##### Sesiones
 
-- [ ] (Optional) Uncheck **Record the client name, version, and url to recognize sessions for easily in session manager**
+- [ ] (Opcional) Desmarca **Registrar el nombre del cliente, versión y URL para reconocer sesiones fácilmente en el gestor de sesiones**
 
-Unchecking this option may make it more difficult to discern your active sessions if you logged in to your Matrix account on multiple devices.
+Desmarcar esta opción puede dificultar discernir tus sesiones activas si iniciaste sesión en tu cuenta de Matrix en múltiples dispositivos.
 
-#### Encryption
+#### Cifrado
 
-- [x] (Optional) Check **In encrypted rooms, only send messages to verified users**
+- [x] (Opcional) Marca **En salas cifradas, enviar mensajes solo a usuarios verificados**
 
-With this setting enabled, unverified users (i.e., those who have not used the **Verify User** function) and unverified devices of verified users will not receive your messages in a room with encryption enabled. This may limit the messages you can view and the people you can interact with.
+Con este ajuste habilitado, los usuarios no verificados (es decir, aquellos que no han usado la función **Verificar usuario**) y los dispositivos no verificados de usuarios verificados no recibirán tus mensajes en una sala con cifrado habilitado. Esto puede limitar los mensajes que puedes ver y las personas con las que puedes interactuar.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-- Must be free and open-source software.
-- Must use a federated protocol to communicate with other instances of the social networking software.
-- Must not have non-technical restrictions on who can be federated with.
-- Must be usable within a standard [web browser](desktop-browsers.md).
-- Must make public content accessible to visitors without an account.
-- Must allow you to limit who can follow your profile.
-- Must allow you to post content visible only to your followers.
-- Must support modern web application security standards/features (including [multifactor authentication](multi-factor-authentication.md)).
+- Debe ser software libre y de código abierto.
+- Debe usar un protocolo federado para comunicarse con otras instancias del software de red social.
+- No debe tener restricciones no técnicas sobre con quién se puede federar.
+- Debe ser utilizable dentro de un [navegador web](cap-27.md) estándar.
+- Debe hacer que el contenido público sea accesible a los visitantes sin una cuenta.
+- Debe permitirte limitar quién puede seguir tu perfil.
+- Debe permitirte publicar contenido visible solo para tus seguidores.
+- Debe admitir estándares y funciones de seguridad de aplicaciones web modernas (incluyendo [autenticación multifactor](cap-09.md)).

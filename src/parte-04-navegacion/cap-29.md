@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/browser-extensions.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Browser Extensions
+titulo: "Extensiones de navegador"
 icon: material/puzzle-outline
-description: These browser extensions can enhance your browsing experience and protect your privacy.
-cover: browser-extensions.webp
+descripcion: Estas extensiones de navegador pueden mejorar tu experiencia de navegación y proteger tu privacidad.
 ---
 
 <!--
@@ -18,33 +18,33 @@ SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-In general, we recommend keeping your browser extensions to a minimum to decrease your attack surface. They have privileged access within your browser, require you to trust the developer, can make you [stand out](https://en.wikipedia.org/wiki/Device_fingerprint#Browser_fingerprint), and [weaken](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/0ei-UCHNm34/m/lDaXwQhzBAAJ) site isolation.
+En general, recomendamos mantener tus extensiones de navegador al mínimo para disminuir tu superficie de ataque. Tienen acceso privilegiado dentro de tu navegador, requieren que confíes en el desarrollador, pueden hacer que [destaques](https://es.wikipedia.org/wiki/Huella_digital#Huella_digital_del_navegador) y [debilitan](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/0ei-UCHNm34/m/lDaXwQhzBAAJ) el aislamiento de sitios.
 
-However, some provide functionality which can outweigh these downsides in certain situations, particularly when it comes to [content blocking](basics/common-threats.md#mass-surveillance-programs).
+Sin embargo, algunas proporcionan funcionalidad que puede superar estas desventajas en ciertas situaciones, particularmente cuando se trata de [bloqueo de contenido](cap-03.md#programas-de-vigilancia-masiva).
 
-Don't install extensions which you don't immediately have a need for, or ones that duplicate the functionality of your browser. For example, [Brave](desktop-browsers.md#brave) users don't need to install uBlock Origin, because Brave Shields already provides the same functionality.
+No instales extensiones que no tengas una necesidad inmediata, o las que dupliquen la funcionalidad de tu navegador. Por ejemplo, los usuarios de [Brave](cap-27.md#brave) no necesitan instalar uBlock Origin, porque Brave Shields ya proporciona la misma funcionalidad.
 
-## Content Blockers
+## Bloqueadores de contenido
 
 ### uBlock Origin
 
 <div class="admonition recommendation" markdown>
 
-![uBlock Origin logo](assets/images/browsers/ublock_origin.svg){ align=right }
+![Logo de uBlock Origin](assets/images/browsers/ublock_origin.svg){ align=right }
 
-**uBlock Origin** is a popular content blocker that could help you block ads, trackers, and fingerprinting scripts.
+**uBlock Origin** es un popular bloqueador de contenido que podría ayudarte a bloquear anuncios, rastreadores y scripts de huella digital.
 
-[:octicons-repo-16: Repository](https://github.com/gorhill/uBlock#readme){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://github.com/gorhill/uBlock/wiki/Privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://github.com/gorhill/uBlock/wiki){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/gorhill/uBlock){ .card-link title="Source Code" }
+[:octicons-repo-16: Repositorio](https://github.com/gorhill/uBlock#readme){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://github.com/gorhill/uBlock/wiki/Privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://github.com/gorhill/uBlock/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/gorhill/uBlock){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-firefoxbrowser: Firefox](https://addons.mozilla.org/firefox/addon/ublock-origin)
 - [:fontawesome-brands-edge: Edge](https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak)
@@ -54,34 +54,34 @@ Don't install extensions which you don't immediately have a need for, or ones th
 
 </div>
 
-We suggest following the [developer's documentation](https://github.com/gorhill/uBlock/wiki/Blocking-mode) and picking one of the "modes". Additional filter lists can impact performance and [may increase attack surface](https://portswigger.net/research/ublock-i-exfiltrate-exploiting-ad-blockers-with-css).
+Sugerimos seguir la [documentación del desarrollador](https://github.com/gorhill/uBlock/wiki/Blocking-mode) y elegir uno de los «modos». Las listas de filtros adicionales pueden afectar el rendimiento y [pueden aumentar la superficie de ataque](https://portswigger.net/research/ublock-i-exfiltrate-exploiting-ad-blockers-with-css).
 
-These are some other [filter lists](https://github.com/gorhill/uBlock/wiki/Dashboard:-Filter-lists) that you may want to consider adding:
+Estas son algunas otras [listas de filtros](https://github.com/gorhill/uBlock/wiki/Dashboard:-Filter-lists) que puede que quieras considerar añadir:
 
-- [x] Check **Privacy** > **AdGuard URL Tracking Protection**
-- Add [Actually Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt)
+- [x] Marca **Privacidad** > **Protección contra rastreo de URL de AdGuard**
+- Añade [Actually Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt)
 
 ### uBlock Origin Lite
 
-uBlock Origin also has a "Lite" version of their extension, which offers a limited feature-set compared to the original extension. However, it has a few distinct advantages over its full-fledged sibling, so you may want to consider it if...
+uBlock Origin también tiene una versión «Lite» de su extensión, que ofrece un conjunto de funciones limitado en comparación con la extensión original. Sin embargo, tiene algunas ventajas distintas sobre su hermano mayor, por lo que puede que quieras considerarla si...
 
-- ...you don't want to grant full "read/modify website data" permissions to any extensions (even a trusted one like uBlock Origin)
-- ...you want a more resource (memory/CPU) efficient content blocker[^1]
-- ...your browser only supports Manifest V3 extensions. This is the case for Chrome[^2].
+- ...no quieres conceder permisos completos de «leer/modificar datos del sitio web» a ninguna extensión (incluso una de confianza como uBlock Origin)
+- ...quieres un bloqueador de contenido más eficiente en recursos (memoria/CPU)[^1]
+- ...tu navegador solo admite extensiones Manifest V3. Este es el caso de Chrome[^2].
 
 <div class="admonition recommendation" markdown>
 
-![uBlock Origin Lite logo](assets/images/browsers/ublock_origin_lite.svg){ align=right }
+![Logo de uBlock Origin Lite](assets/images/browsers/ublock_origin_lite.svg){ align=right }
 
-**uBlock Origin Lite** is a Manifest V3 compatible content blocker. Compared to the original *uBlock Origin*, this extension does not require broad "read/modify data" permissions to function, which lowers the risk of [:material-bug-outline: Passive Attacks](basics/common-threats.md#security-and-privacy){ .pg-orange } on your browser if a malicious rule is added to a filter list.
+**uBlock Origin Lite** es un bloqueador de contenido compatible con Manifest V3. En comparación con el *uBlock Origin* original, esta extensión no requiere permisos amplios de «leer/modificar datos» para funcionar, lo que reduce el riesgo de [:material-bug-outline: Ataques pasivos](cap-03.md#seguridad-y-privacidad){ .pg-orange } en tu navegador si se añade una regla maliciosa a una lista de filtros.
 
-[:octicons-repo-16: Repository](https://github.com/uBlockOrigin/uBOL-home#readme){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://github.com/uBlockOrigin/uBOL-home/wiki/Privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://github.com/uBlockOrigin/uBOL-home/wiki){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/gorhill/uBlock/tree/master/platform/mv3){ .card-link title="Source Code" }
+[:octicons-repo-16: Repositorio](https://github.com/uBlockOrigin/uBOL-home#readme){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://github.com/uBlockOrigin/uBOL-home/wiki/Privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://github.com/uBlockOrigin/uBOL-home/wiki){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/gorhill/uBlock/tree/master/platform/mv3){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googlechrome: Chrome](https://chrome.google.com/webstore/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh)
 - [:fontawesome-brands-edge: Edge](https://microsoftedge.microsoft.com/addons/detail/cimighlppcgcoapaliogpjjdehbnofhn)
@@ -91,31 +91,31 @@ uBlock Origin also has a "Lite" version of their extension, which offers a limit
 
 </div>
 
-We only recommend this version of uBlock Origin if you never want to add any filter lists not included by default, or need advanced options such as [dynamic filtering](https://github.com/gorhill/ublock/wiki/dynamic-filtering:-quick-guide) and the network logger. These restrictions are due to limitations in Manifest V3's design, notably the hard limit on the number of filtering rules, and the fact that extensions generally cannot fetch remote resources.[^3]
+Solo recomendamos esta versión de uBlock Origin si nunca quieres añadir ninguna lista de filtros que no esté incluida por defecto, o necesitas opciones avanzadas como [filtrado dinámico](https://github.com/gorhill/ublock/wiki/dynamic-filtering:-quick-guide) y el registrador de red. Estas restricciones se deben a limitaciones en el diseño de Manifest V3, notablemente el límite estricto en el número de reglas de filtrado, y el hecho de que las extensiones generalmente no pueden obtener recursos remotos.[^3]
 
-This version offers three levels of blocking: "Basic" works without requiring any special privileges to view and modify site content, while the "Optimal" and "Complete" levels do require that broad permission, but offer a better filtering experience with additional cosmetic rules and scriptlet injections.
+Esta versión ofrece tres niveles de bloqueo: «Básico» funciona sin requerir ningún privilegio especial para ver y modificar el contenido del sitio, mientras que los niveles «Óptimo» y «Completo» sí requieren ese permiso amplio, pero ofrecen una mejor experiencia de filtrado con reglas cosméticas adicionales e inyecciones de scriptlets.
 
-If you set the default filtering mode to "Optimal" or "Complete" the extension will request read/modify access to **all** websites you visit. However, you also have the option to change the setting to "Optimal" or "Complete" on a **per-site** basis by adjusting the slider in the extension's pop-up panel on any given site. When you do so, the extension will request read/modify access to that site only. Therefore, if you want to take advantage of uBlock Origin Lite's "permission-less" configuration, you should probably leave the default setting as "Basic" and only adjust it higher on sites where that level is not adequate.
+Si estableces el modo de filtrado predeterminado en «Óptimo» o «Completo», la extensión solicitará acceso de lectura/modificación a **todos** los sitios web que visites. Sin embargo, también tienes la opción de cambiar el ajuste a «Óptimo» o «Completo» por **sitio** ajustando el deslizador en el panel emergente de la extensión en cualquier sitio dado. Al hacerlo, la extensión solicitará acceso de lectura/modificación solo a ese sitio. Por tanto, si quieres aprovechar la configuración «sin permisos» de uBlock Origin Lite, probablemente deberías dejar el ajuste predeterminado como «Básico» y solo ajustarlo más alto en los sitios donde ese nivel no sea adecuado.
 
-uBlock Origin Lite only receives block list updates whenever the extension is updated from your browser's extension marketplace, as opposed to on demand. Google has an [expedited review process](https://developer.chrome.com/docs/webstore/skip-review) for filter updates, which means you still typically receive filter list updates as frequently as uBlock Origin Lite chooses to publish a release (historically every 2-7 days). However, only so-called "[safe rules](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest#safe_rules)" can be updated, which may limit the update frequency of lists using advanced techniques.
+uBlock Origin Lite solo recibe actualizaciones de listas de bloqueo siempre que la extensión se actualiza desde el mercado de extensiones de tu navegador, en lugar de bajo demanda. Google tiene un [proceso de revisión acelerado](https://developer.chrome.com/docs/webstore/skip-review) para actualizaciones de filtros, lo que significa que típicamente sigues recibiendo actualizaciones de listas de filtros tan frecuentemente como uBlock Origin Lite elija publicar una versión (históricamente cada 2-7 días). Sin embargo, solo las llamadas «[reglas seguras](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest#safe_rules)» se pueden actualizar, lo que puede limitar la frecuencia de actualización de las listas que usan técnicas avanzadas.
 
 ### AdGuard
 
-We recommend [Safari](mobile-browsers.md#safari-ios) for iOS users, which unfortunately is only supported by uBlock Origin **Lite**. Luckily, AdGuard provides an adequate alternative:
+Recomendamos [Safari](cap-28.md#safari-ios) para los usuarios de iOS, que desafortunadamente solo es compatible con uBlock Origin **Lite**. Afortunadamente, AdGuard proporciona una alternativa adecuada:
 
 <div class="admonition recommendation" markdown>
 
-![AdGuard logo](assets/images/browsers/adguard.svg){ align=right }
+![Logo de AdGuard](assets/images/browsers/adguard.svg){ align=right }
 
-**AdGuard for iOS** is a free and open-source content-blocking extension for Safari that uses the native [Content Blocker API](https://developer.apple.com/documentation/safariservices/creating_a_content_blocker).
+**AdGuard para iOS** es una extensión gratuita y de código abierto de bloqueo de contenido para Safari que usa la API nativa [Content Blocker](https://developer.apple.com/documentation/safariservices/creating_a_content_blocker).
 
-[:octicons-home-16: Homepage](https://adguard.com/en/adguard-ios/overview.html){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://adguard.com/privacy/ios.html){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://kb.adguard.com/ios){ .card-link title=Documentation}
-[:octicons-code-16:](https://github.com/AdguardTeam/AdguardForiOS){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://adguard.com/en/adguard-ios/overview.html){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://adguard.com/privacy/ios.html){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://kb.adguard.com/ios){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/AdguardTeam/AdguardForiOS){ .card-link title="Código fuente" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1047223162)
 
@@ -123,15 +123,15 @@ We recommend [Safari](mobile-browsers.md#safari-ios) for iOS users, which unfort
 
 </div>
 
-Additional filter lists do slow things down and may increase your attack surface, so only apply what you need. AdGuard for iOS has some premium features; however, standard Safari content blocking is free of charge.
+Las listas de filtros adicionales ralentizan las cosas y pueden aumentar tu superficie de ataque, así que aplica solo lo que necesitas. AdGuard para iOS tiene algunas funciones premium; sin embargo, el bloqueo de contenido estándar de Safari es gratuito.
 
-## Criteria
+## Criterios
 
-- Must not replicate built-in browser or OS functionality.
-- Must directly impact user privacy, i.e. must not simply provide information.
+- No debe replicar la funcionalidad incorporada del navegador o del sistema operativo.
+- Debe impactar directamente en la privacidad del usuario, es decir, no debe simplemente proporcionar información.
 
-[^1]: uBlock Origin Lite *itself* will consume no resources, because it uses newer APIs which make the browser process the filter lists natively, instead of running JavaScript code within the extension to handle the filtering. However, this resource advantage is only [theoretical](https://github.com/uBlockOrigin/uBOL-home/wiki/Frequently-asked-questions-(FAQ)#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo), because it's possible that standard uBlock Origin's filtering code is more efficient than your browser's native filtering code. This has not yet been benchmarked.
+[^1]: uBlock Origin Lite *en sí* no consumirá recursos, porque usa APIs más nuevas que hacen que el navegador procese las listas de filtros de forma nativa, en lugar de ejecutar código JavaScript dentro de la extensión para manejar el filtrado. Sin embargo, esta ventaja de recursos es solo [teórica](https://github.com/uBlockOrigin/uBOL-home/wiki/Frequently-asked-questions-(FAQ)#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo), porque es posible que el código de filtrado estándar de uBlock Origin sea más eficiente que el código de filtrado nativo de tu navegador. Esto aún no se ha probado comparativamente.
 
-[^2]: [Brave](https://brave.com/blog/brave-shields-manifest-v3/) and [Opera](https://xcancel.com/Opera_Security/status/2066543496001888753) have committed to maintain MV2 support for as long as they're able to.
+[^2]: [Brave](https://brave.com/blog/brave-shields-manifest-v3/) y [Opera](https://xcancel.com/Opera_Security/status/2066543496001888753) se han comprometido a mantener el soporte MV2 durante todo el tiempo que puedan.
 
-[^3]: This is starting to change, as MV3 extensions can now request to use scripts. This has enabled [AdGuard](https://adguard.com/en/blog/adguard-browser-extension-v5-2.html) to propose to import custom filters list by the url, as opposed to having to manually paste the rules, as is the case with uBOL.
+[^3]: Esto está empezando a cambiar, ya que las extensiones MV3 ahora pueden solicitar usar scripts. Esto ha permitido a [AdGuard](https://adguard.com/en/blog/adguard-browser-extension-v5-2.html) proponer importar listas de filtros personalizadas por URL, en lugar de tener que pegar manualmente las reglas, como es el caso con uBOL.

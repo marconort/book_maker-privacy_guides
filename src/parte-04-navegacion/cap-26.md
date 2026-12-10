@@ -1,32 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/tor.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Tor Browser and Network: Anonymous Web Browsing - Privacy Guides"
-title: "Tor Browser"
+meta_titulo: "Navegador y red Tor: navegación web anónima"
+titulo: "Navegador Tor"
 icon: simple/torbrowser
-description: Protect your internet browsing from prying eyes by using the Tor network, a secure network which circumvents censorship.
-cover: tor.webp
-schema:
-  -
-    "@context": http://schema.org
-    "@type": SoftwareApplication
-    name: Tor Browser
-    image: /assets/images/browsers/tor.svg
-    url: https://torproject.org
-    sameAs: https://en.wikipedia.org/wiki/Tor_(network)
-    applicationCategory: Web Browser
-    operatingSystem:
-      - Windows
-      - macOS
-      - Linux
-      - Android
-    subjectOf:
-      "@type": WebPage
-      url: "./"
+descripcion: Protege tu navegación por internet de miradas indiscretas usando la red Tor, una red segura que elude la censura.
 ---
 
 <!--
@@ -36,46 +19,46 @@ SPDX-FileCopyrightText: 2016-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
-- [:material-eye-outline: Mass Surveillance](basics/common-threats.md#mass-surveillance-programs){ .pg-blue }
-- [:material-close-outline: Censorship](basics/common-threats.md#avoiding-censorship){ .pg-blue-gray }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
+- [:material-eye-outline: Vigilancia masiva](cap-03.md#programas-de-vigilancia-masiva){ .pg-blue }
+- [:material-close-outline: Censura](cap-03.md#evitar-la-censura){ .pg-blue-gray }
 
-**Tor** is a group of volunteer-operated servers that allows you to connect for free and improve your privacy and security on the Internet. Individuals and organizations can also share information over the Tor network with ".onion hidden services" without compromising their privacy. Because Tor traffic is difficult to block and trace, Tor is an effective censorship circumvention tool.
+**Tor** es un grupo de servidores operados por voluntarios que te permite conectarte de forma gratuita y mejorar tu privacidad y seguridad en internet. Individuos y organizaciones también pueden compartir información a través de la red Tor con «servicios ocultos .onion» sin comprometer su privacidad. Debido a que el tráfico de Tor es difícil de bloquear y rastrear, Tor es una herramienta efectiva para eludir la censura.
 
-[Detailed Tor Overview :material-arrow-right-drop-circle:](advanced/tor-overview.md){ .md-button .md-button--primary }
-[:material-movie-open-play-outline: Video: Why You Need Tor](https://www.privacyguides.org/videos/2025/03/02/why-you-need-tor){ .md-button }
+[Visión detallada de Tor :material-arrow-right-drop-circle:](cap-26-anexo.md){ .md-button .md-button--primary }
+[:material-movie-open-play-outline: Vídeo: Por qué necesitas Tor](https://www.privacyguides.org/videos/2025/03/02/why-you-need-tor){ .md-button }
 
 <div class="admonition tip" markdown>
-<p class="admonition-title">Tip</p>
+<p class="admonition-title">Consejo</p>
 
-Before connecting to Tor, please ensure you've read our [overview](advanced/tor-overview.md) on what Tor is and how to connect to it safely. We often recommend connecting to Tor through a trusted [VPN provider](vpn.md), but you have to do so **properly** to avoid decreasing your anonymity.
+Antes de conectarte a Tor, asegúrate de haber leído nuestra [visión general](cap-26-anexo.md) sobre qué es Tor y cómo conectarte a él de forma segura. A menudo recomendamos conectarse a Tor a través de un [proveedor de VPN de confianza](cap-17-anexo.md), pero debes hacerlo **adecuadamente** para evitar disminuir tu anonimato.
 
 </div>
 
-There are a variety of ways to connect to the Tor network from your device, the most commonly used being the **Tor Browser**, a fork of Firefox designed for [:material-incognito: anonymous](basics/common-threats.md#anonymity-vs-privacy){ .pg-purple } browsing for desktop computers and Android.
+Hay una variedad de formas de conectarse a la red Tor desde tu dispositivo, siendo la más comúnmente usada el **Navegador Tor**, un fork de Firefox diseñado para la navegación [:material-incognito: anónima](cap-03.md#anonimato-frente-a-privacidad){ .pg-purple } en ordenadores de escritorio y Android.
 
-Some of these apps are better than others; making a determination comes down to your threat model. If you are a casual Tor user who is not worried about your ISP collecting evidence against you, using mobile browser apps like [Onion Browser](#onion-browser-ios) to access the Tor network is probably fine. Increasing the number of people who use Tor on an everyday basis helps reduce the bad stigma of Tor, and lowers the quality of "lists of Tor users" that ISPs and governments may compile.
+Algunas de estas aplicaciones son mejores que otras; tomar una determinación se reduce a tu modelo de amenazas. Si eres un usuario casual de Tor que no le preocupa que tu ISP recopile evidencia en tu contra, usar aplicaciones de navegador móvil como [Onion Browser](#onion-browser-ios) para acceder a la red Tor probablemente esté bien. Aumentar el número de personas que usan Tor a diario ayuda a reducir el mal estigma de Tor, y disminuye la calidad de las «listas de usuarios de Tor» que los ISP y gobiernos pueden compilar.
 
-If more complete anonymity is paramount to your situation, you should **only** be using the desktop Tor Browser client, ideally in a [Whonix](desktop.md#whonix) + [Qubes](desktop.md#qubes-os) configuration. Mobile browsers are less common on Tor (and more fingerprintable as a result), and other configurations are not as rigorously tested against deanonymization.
+Si el anonimato completo es primordial para tu situación, **solo** deberías usar el cliente de Navegador Tor de escritorio, idealmente en una configuración [Whonix](cap-21-anexo.md#whonix) + [Qubes](cap-25.md) . Los navegadores móviles son menos comunes en Tor (y más identificables por huella digital como resultado), y otras configuraciones no están probadas tan rigurosamente contra la desanonimización.
 
-## Tor Browser
+## Navegador Tor
 
 <div class="admonition recommendation" markdown>
 
-![Tor Browser logo](assets/images/browsers/tor.svg){ align=right }
+![Logo del Navegador Tor](assets/images/browsers/tor.svg){ align=right }
 
-**Tor Browser** is the top choice if you need anonymity, as it provides you with access to the Tor network and bridges, and it includes default settings and extensions that are automatically configured by the default security levels: *Standard*, *Safer* and *Safest*.
+El **Navegador Tor** es la mejor opción si necesitas anonimato, ya que te proporciona acceso a la red Tor y a los puentes (bridges), e incluye ajustes predeterminados y extensiones que se configuran automáticamente mediante los niveles de seguridad predeterminados: *Estándar*, *Más seguro* y *El más seguro*.
 
-[:octicons-home-16: Homepage](https://torproject.org){ .md-button .md-button--primary }
-[:simple-torbrowser:](http://2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion){ .card-link title="Onion Service" }
-[:octicons-info-16:](https://tb-manual.torproject.org){ .card-link title="Documentation" }
-[:octicons-code-16:](https://gitlab.torproject.org/tpo/applications/tor-browser){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://donate.torproject.org){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://torproject.org){ .md-button .md-button--primary }
+[:simple-torbrowser:](http://2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion){ .card-link title="Servicio Onion" }
+[:octicons-info-16:](https://tb-manual.torproject.org){ .card-link title="Documentación" }
+[:octicons-code-16:](https://gitlab.torproject.org/tpo/applications/tor-browser){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://donate.torproject.org){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=org.torproject.torbrowser)
 - [:simple-android: Android](https://torproject.org/download/#android)
@@ -88,34 +71,32 @@ If more complete anonymity is paramount to your situation, you should **only** b
 </div>
 
 <div class="admonition danger" markdown>
-<p class="admonition-title">Danger</p>
+<p class="admonition-title">Peligro</p>
 
-You should **never** install any additional extensions on Tor Browser or edit `about:config` settings, including the ones we suggest for Firefox. Browser extensions and non-standard settings make you stand out from others on the Tor network, thus making your browser easier to [fingerprint](https://support.torproject.org/glossary/browser-fingerprinting).
+**Nunca** deberías instalar extensiones adicionales en el Navegador Tor ni editar la configuración `about:config`, incluidas las que sugerimos para Firefox. Las extensiones de navegador y los ajustes no estándar te hacen destacar entre los demás en la red Tor, haciendo así tu navegador más fácil de [identificar por huella digital](https://support.torproject.org/glossary/browser-fingerprinting).
 
 </div>
 
-The Tor Browser is designed to prevent fingerprinting, or identifying you based on your browser configuration. Therefore, it is imperative that you do **not** modify the browser beyond the default [security levels](https://tb-manual.torproject.org/security-settings). When modifying the security level setting, you **must** always restart the browser before continuing to use it. Otherwise, [the security settings may not be fully applied](https://www.privacyguides.org/articles/2025/05/02/tor-security-slider-flaw), putting you at a higher risk of fingerprinting and exploits than you may expect based on the setting chosen.
+El Navegador Tor está diseñado para evitar la identificación por huella digital, o identificarte basándose en la configuración de tu navegador. Por tanto, es imperativo que **no** modifiques el navegador más allá de los [niveles de seguridad](https://tb-manual.torproject.org/security-settings) predeterminados. Al modificar el ajuste del nivel de seguridad, **debes** reiniciar siempre el navegador antes de continuar usándolo. De lo contrario, [los ajustes de seguridad pueden no aplicarse completamente](https://www.privacyguides.org/articles/2025/05/02/tor-security-slider-flaw), poniéndote en mayor riesgo de huella digital y exploits de lo que podrías esperar según el ajuste elegido.
 
-In addition to installing Tor Browser on your computer directly, there are also operating systems designed specifically to connect to the Tor network such as [Whonix](desktop.md#whonix) on [Qubes OS](desktop.md#qubes-os), which provide even greater security and protections than the standard Tor Browser alone.
+Además de instalar el Navegador Tor directamente en tu ordenador, también hay sistemas operativos diseñados específicamente para conectarse a la red Tor como [Whonix](cap-21-anexo.md#whonix) en [Qubes OS](cap-25.md), que proporcionan una seguridad y protecciones aún mayores que el Navegador Tor estándar por sí solo.
 
 ## Onion Browser (iOS)
 
 <div class="admonition recommendation" markdown>
 
-![Onion Browser logo](assets/images/self-contained-networks/onion_browser.svg){ align=right }
+![Logo de Onion Browser](assets/images/self-contained-networks/onion_browser.svg){ align=right }
 
-**Onion Browser** is an open-source browser that lets you browse the web anonymously over the Tor network on iOS devices and is endorsed by the [Tor Project](https://support.torproject.org/glossary/onion-browser).
+**Onion Browser** es un navegador de código abierto que te permite navegar por la web de forma anónima a través de la red Tor en dispositivos iOS y está respaldado por el [Proyecto Tor](https://support.torproject.org/glossary/onion-browser).
 
-[:material-star-box: Read our latest Onion Browser review.](https://www.privacyguides.org/articles/2024/09/18/onion-browser-review)
-
-[:octicons-home-16: Homepage](https://onionbrowser.com){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://onionbrowser.com/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://onionbrowser.com/faqs){ .card-link title="Documentation" }
-[:octicons-code-16:](https://github.com/OnionBrowser/OnionBrowser){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://onionbrowser.com/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://onionbrowser.com){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://onionbrowser.com/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://onionbrowser.com/faqs){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/OnionBrowser/OnionBrowser){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://onionbrowser.com/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-appstore: App Store](https://apps.apple.com/app/id519296448)
 
@@ -123,6 +104,6 @@ In addition to installing Tor Browser on your computer directly, there are also 
 
 </div>
 
-Onion Browser does not provide the same levels of privacy protections as Tor Browser does on desktop platforms. For casual use it is a perfectly fine way to access hidden services, but if you're concerned about being traced or monitored by advanced adversaries you should not rely on this as an anonymity tool.
+Onion Browser no proporciona los mismos niveles de protección de privacidad que el Navegador Tor en las plataformas de escritorio. Para uso casual es una forma perfectamente buena de acceder a servicios ocultos, pero si te preocupa que te rastreen o monitoricen adversarios avanzados, no deberías confiar en esto como una herramienta de anonimato.
 
-[Notably](https://github.com/privacyguides/privacyguides.org/issues/2929), Onion Browser does not *guarantee* all requests go through Tor. When using the built-in version of Tor, [your real IP **will** be leaked via WebRTC and audio/video streams](https://onionbrowser.com/faqs) due to limitations of WebKit. It is *safer* to use Onion Browser alongside [Orbot](alternative-networks.md#orbot), but this still comes with some limitations on iOS.
+[Cabe destacar](https://github.com/privacyguides/privacyguides.org/issues/2929) que Onion Browser no *garantiza* que todas las solicitudes vayan a través de Tor. Al usar la versión incorporada de Tor, [tu IP real **se filtrará** vía WebRTC y flujos de audio/vídeo](https://onionbrowser.com/faqs) debido a limitaciones de WebKit. Es *más seguro* usar Onion Browser junto con [Orbot](cap-35.md#orbot), pero esto sigue teniendo algunas limitaciones en iOS.

@@ -1,17 +1,15 @@
 ---
 fuente: "upstream/privacyguides.org/docs/search-engines.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-meta_title: "Recommended Search Engines: Anonymous Alternatives to Google - Privacy Guides"
-title: Search Engines
+meta_titulo: "Motores de búsqueda recomendados: alternativas anónimas a Google"
+titulo: "Motores de búsqueda"
 icon: material/search-web
-description: Use privacy-respecting search engines which don't build an advertising profile based on your searches.
-cover: search-engines.webp
-global:
- - [randomize-element, "table tbody"]
+descripcion: Usa motores de búsqueda respetuosos con la privacidad que no construyen un perfil publicitario basado en tus búsquedas.
 ---
 
 <!--
@@ -21,131 +19,131 @@ SPDX-FileCopyrightText: 2021-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-Use a **search engine** that doesn't build an advertising profile based on your searches.
+Usa un **motor de búsqueda** que no construya un perfil publicitario basado en tus búsquedas.
 
-## Recommended Providers
+## Proveedores recomendados
 
-The recommendations here do not collect personally identifying information (PII) based on each service's privacy policy. There is **no guarantee** that these privacy policies are honored.
+Las recomendaciones aquí no recopilan información personal identificable (PII) según la política de privacidad de cada servicio. **No hay garantía** de que estas políticas de privacidad se cumplan.
 
-Consider using a [VPN](vpn.md) or [Tor](tor.md) if your threat model requires hiding your IP address from the search provider.
+Considera usar una [VPN](cap-17-anexo.md) o [Tor](cap-26.md) si tu modelo de amenazas requiere ocultar tu dirección IP al proveedor de búsqueda.
 
-| Provider | Search Index | Tor Hidden Service | Logging / Privacy Policy | Country of Operation |
+| Proveedor | Índice de búsqueda | Servicio oculto Tor | Registro / Política de privacidad | País de operación |
 |---|---|---|---|---|
-| [Brave Search](#brave-search) | [Independent](https://brave.com/search-independence) | :material-check:{ .pg-green } | Anonymized[^1] | United States |
-| [DuckDuckGo](#duckduckgo) | [Bing](https://help.duckduckgo.com/results/sources) | :material-check:{ .pg-green } | Anonymized[^2] | United States |
-| [Startpage](#startpage) | [Google and Bing](https://support.startpage.com/hc/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing) | :material-check:{ .pg-green } | Anonymized[^3] | Netherlands |
+| [Brave Search](#brave-search) | [Independiente](https://brave.com/search-independence) | :material-check:{ .pg-green } | Anonimizado[^1] | Estados Unidos |
+| [DuckDuckGo](#duckduckgo) | [Bing](https://help.duckduckgo.com/results/sources) | :material-check:{ .pg-green } | Anonimizado[^2] | Estados Unidos |
+| [Startpage](#startpage) | [Google y Bing](https://support.startpage.com/hc/articles/4522435533844-What-is-the-relationship-between-Startpage-and-your-search-partners-like-Google-and-Microsoft-Bing) | :material-check:{ .pg-green } | Anonimizado[^3] | Países Bajos |
 
 [^1]:
-    Brave Search collects aggregated usage metrics, which includes the OS and the user agent. However, they do not collect PII. To serve [anonymous local results](https://search.brave.com/help/anonymous-local-results), IP addresses are temporarily processed, but are not retained.
+    Brave Search recopila métricas de uso agregadas, que incluyen el sistema operativo y el agente de usuario. Sin embargo, no recopilan PII. Para servir [resultados locales anónimos](https://search.brave.com/help/anonymous-local-results), las direcciones IP se procesan temporalmente, pero no se retienen.
 
-    Brave Search: [*Brave Search privacy notice*](https://search.brave.com/help/privacy-policy)
+    Brave Search: [*Aviso de privacidad de Brave Search*](https://search.brave.com/help/privacy-policy)
 [^2]:
-    DuckDuckGo **does** log your searches for product improvement purposes, but not your IP address or any other PII.
+    DuckDuckGo **sí** registra tus búsquedas con fines de mejora del producto, pero no tu dirección IP ni ninguna otra PII.
 
-    DuckDuckGo Privacy Policy: [*We don't track you.*](https://duckduckgo.com/privacy)
+    Política de privacidad de DuckDuckGo: [*No te rastreamos.*](https://duckduckgo.com/privacy)
 [^3]:
-    Startpage logs details such as operating system, user agent, and language. They do not log your IP address, search queries, or other PII.
+    Startpage registra detalles como el sistema operativo, el agente de usuario y el idioma. No registran tu dirección IP, tus consultas de búsqueda ni otra PII.
 
-    Our Privacy Policy: [*How we have implemented truly anonymous analytics*](https://startpage.com/en/privacy-policy#section-4)
+    Nuestra Política de Privacidad: [*Cómo hemos implementado analíticas verdaderamente anónimas*](https://startpage.com/en/privacy-policy#section-4)
 
 ### Brave Search
 
 <div class="admonition recommendation" markdown>
 
-![Brave Search logo](assets/images/search-engines/brave-search.svg){ align=right }
+![Logo de Brave Search](assets/images/search-engines/brave-search.svg){ align=right }
 
-**Brave Search** is a search engine developed by Brave. It includes unique features such as [Discussions](https://search.brave.com/help/discussions), which highlights conversation-focused results such as forum posts.
+**Brave Search** es un motor de búsqueda desarrollado por Brave. Incluye funciones únicas como [Discusiones](https://search.brave.com/help/discussions), que destaca resultados centrados en conversaciones como publicaciones de foros.
 
-Brave Search is the default search engine for the [Brave Browser](desktop-browsers.md#brave).
+Brave Search es el motor de búsqueda predeterminado del [Navegador Brave](cap-27.md#brave).
 
-[:octicons-home-16: Homepage](https://search.brave.com){ .md-button .md-button--primary }
-[:simple-torbrowser:](https://search.brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://search.brave.com/help/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://search.brave.com/help){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://search.brave.com){ .md-button .md-button--primary }
+[:simple-torbrowser:](https://search.brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion){ .card-link title="Servicio Onion" }
+[:octicons-eye-16:](https://search.brave.com/help/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://search.brave.com/help){ .card-link title="Documentación" }
 
 </div>
 
-We recommend you disable [Anonymous usage metrics](https://search.brave.com/help/usage-metrics) as it is enabled by default and can be disabled within settings.
+Recomendamos desactivar las [Métricas de uso anónimas](https://search.brave.com/help/usage-metrics) ya que está habilitada por defecto y se puede desactivar dentro de los ajustes.
 
 ### DuckDuckGo
 
 <div class="admonition recommendation" markdown>
 
-![DuckDuckGo logo](assets/images/search-engines/duckduckgo.svg){ align=right }
+![Logo de DuckDuckGo](assets/images/search-engines/duckduckgo.svg){ align=right }
 
-**DuckDuckGo** is one of the more mainstream private search engine options. Notable DuckDuckGo search features include [bangs](https://duckduckgo.com/bang) and a variety of [instant answers](https://help.duckduckgo.com/duckduckgo-help-pages/features/instant-answers-and-other-features). The search engine uses numerous [sources](https://help.duckduckgo.com/results/sources) other than Bing for instant answers and other non-primary results.
+**DuckDuckGo** es una de las opciones de motor de búsqueda privada más convencionales. Las características notables de búsqueda de DuckDuckGo incluyen los [bangs](https://duckduckgo.com/bang) y una variedad de [respuestas instantáneas](https://help.duckduckgo.com/duckduckgo-help-pages/features/instant-answers-and-other-features). El motor de búsqueda usa numerosas [fuentes](https://help.duckduckgo.com/results/sources) además de Bing para respuestas instantáneas y otros resultados no principales.
 
-DuckDuckGo is the default search engine for the [Tor Browser](tor.md#tor-browser) and is one of the few available options on Apple’s [Safari](mobile-browsers.md#safari-ios) browser.
+DuckDuckGo es el motor de búsqueda predeterminado del [Navegador Tor](cap-26.md#navegador-tor) y es una de las pocas opciones disponibles en el navegador [Safari](cap-28.md#safari-ios) de Apple.
 
-[:octicons-home-16: Homepage](https://duckduckgo.com){ .md-button .md-button--primary }
-[:simple-torbrowser:](https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://duckduckgo.com/privacy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://help.duckduckgo.com){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://duckduckgo.com){ .md-button .md-button--primary }
+[:simple-torbrowser:](https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion){ .card-link title="Servicio Onion" }
+[:octicons-eye-16:](https://duckduckgo.com/privacy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://help.duckduckgo.com){ .card-link title="Documentación" }
 
 </div>
 
-DuckDuckGo offers two [other versions](https://help.duckduckgo.com/features/non-javascript) of their search engine, both of which do not require JavaScript. These versions do lack features, however. These versions can also be used in conjunction with their Tor hidden address by appending [/lite](https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/lite) or [/html](https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/html) for the respective version.
+DuckDuckGo ofrece otras [dos versiones](https://help.duckduckgo.com/features/non-javascript) de su motor de búsqueda, ambas las cuales no requieren JavaScript. Estas versiones carecen de funciones, sin embargo. Estas versiones también se pueden usar junto con su dirección oculta de Tor añadiendo [/lite](https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/lite) o [/html](https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/html) para la versión respectiva.
 
 ### Startpage
 
 <div class="admonition recommendation" markdown>
 
-![Startpage logo](assets/images/search-engines/startpage.svg#only-light){ align=right }
-![Startpage logo](assets/images/search-engines/startpage-dark.svg#only-dark){ align=right }
+![Logo de Startpage](assets/images/search-engines/startpage.svg#only-light){ align=right }
+![Logo de Startpage](assets/images/search-engines/startpage-dark.svg#only-dark){ align=right }
 
-**Startpage** is a private search engine. One of Startpage's unique features is the [Anonymous View](https://startpage.com/en/anonymous-view), which puts forth efforts to standardize user activity to make it more difficult to be uniquely identified. The feature can be useful for hiding [some](https://support.startpage.com/hc/articles/4455540212116-The-Anonymous-View-Proxy-technical-details) network and browser properties. Unlike the name suggests, the feature should not be relied upon for anonymity. If you are looking for anonymity, use the [Tor Browser](tor.md#tor-browser) instead.
+**Startpage** es un motor de búsqueda privado. Una de las funciones únicas de Startpage es la [Vista Anónima](https://startpage.com/en/anonymous-view), que hace esfuerzos por estandarizar la actividad del usuario para hacer más difícil ser identificado de forma única. La función puede ser útil para ocultar [algunas](https://support.startpage.com/hc/articles/4455540212116-The-Anonymous-View-Proxy-technical-details) propiedades de red y de navegador. A pesar del nombre, la función no debe usarse para el anonimato. Si buscas anonimato, usa el [Navegador Tor](cap-26.md#navegador-tor) en su lugar.
 
-[:octicons-home-16: Homepage](https://startpage.com){ .md-button .md-button--primary }
-[:simple-torbrowser:](http://startpagel6srwcjlue4zgq3zevrujfaow726kjytqbbjyrswwmjzcqd.onion){ .card-link title="Onion Service" }
-[:octicons-eye-16:](https://startpage.com/en/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://support.startpage.com/hc/categories/4481917470356-Startpage-Search-Engine){ .card-link title="Documentation" }
+[:octicons-home-16: Página principal](https://startpage.com){ .md-button .md-button--primary }
+[:simple-torbrowser:](http://startpagel6srwcjlue4zgq3zevrujfaow726kjytqbbjyrswwmjzcqd.onion){ .card-link title="Servicio Onion" }
+[:octicons-eye-16:](https://startpage.com/en/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://support.startpage.com/hc/categories/4481917470356-Startpage-Search-Engine){ .card-link title="Documentación" }
 
 </div>
 
-Startpage's majority shareholder is System1 who is an adtech company. We don't believe that to be an issue as they have a distinctly separate [privacy policy](https://system1.com/terms/privacy-policy). The Privacy Guides team reached out to Startpage [back in 2020](https://www.privacyguides.org/articles/2020/05/03/relisting-startpage/) to clear up any concerns with System1's sizeable investment into the service, and we were satisfied with the answers we received.
+El accionista mayoritario de Startpage es System1, que es una empresa de tecnología publicitaria. No creemos que eso sea un problema ya que tienen una [política de privacidad](https://system1.com/terms/privacy-policy) distintamente separada. El equipo de Privacy Guides contactó con Startpage [en 2020](https://www.privacyguides.org/articles/2020/05/03/relisting-startpage/) para aclarar cualquier preocupación con la considerable inversión de System1 en el servicio, y quedamos satisfechos con las respuestas que recibimos.
 
-Startpage previously placed limitations on VPN and [Tor](tor.md) users, but they recently created an [official](https://support.startpage.com/hc/en-us/articles/24786602537364-Startpage-s-Tor-onion-service) Tor hidden service, and as of April 2024 we have no longer noticed extra roadblocks for Tor or [VPN](vpn.md) users.
+Startpage anteriormente imponía limitaciones a los usuarios de VPN y [Tor](cap-26.md), pero recientemente crearon un [servicio oculto Tor oficial](https://support.startpage.com/hc/en-us/articles/24786602537364-Startpage-s-Tor-onion-service), y desde abril de 2024 ya no hemos notado obstáculos adicionales para los usuarios de Tor o [VPN](cap-17-anexo.md).
 
-## Metasearch Engines
+## Metabuscadores
 
-A [metasearch engine](https://en.wikipedia.org/wiki/Metasearch_engine) aggregates the results of other search engines, such as the ones recommended above, while not storing any information itself.
+Un [metabuscador](https://es.wikipedia.org/wiki/Metabuscador) agrega los resultados de otros motores de búsqueda, como los recomendados anteriormente, sin almacenar ninguna información por sí mismo.
 
 ### SearXNG
 
 <div class="admonition recommendation" markdown>
 
-![SearXNG logo](assets/images/search-engines/searxng.svg){ align=right }
+![Logo de SearXNG](assets/images/search-engines/searxng.svg){ align=right }
 
-**SearXNG** is an open-source, self-hostable, metasearch engine. It is an actively maintained fork of [SearX](https://github.com/searx/searx).
+**SearXNG** es un motor de metabúsqueda de código abierto y autoalojable. Es un fork activamente mantenido de [SearX](https://github.com/searx/searx).
 
-[:octicons-home-16: Homepage](https://searxng.org){ .md-button .md-button--primary }
-[:octicons-server-16:](https://searx.space){ .card-link title="Public Instances" }
-[:octicons-code-16:](https://github.com/searxng/searxng){ .card-link title="Source Code" }
+[:octicons-home-16: Página principal](https://searxng.org){ .md-button .md-button--primary }
+[:octicons-server-16:](https://searx.space){ .card-link title="Instancias públicas" }
+[:octicons-code-16:](https://github.com/searxng/searxng){ .card-link title="Código fuente" }
 
 </div>
 
-SearXNG is a proxy between you and the search engines it aggregates from. Your search queries will still be sent to the search engines that SearXNG gets its results from.
+SearXNG es un proxy entre tú y los motores de búsqueda de los que agrega resultados. Tus consultas de búsqueda seguirán enviándose a los motores de búsqueda de los que SearXNG obtiene sus resultados.
 
-When self-hosting, it is important that you have other people using your instance so that the queries would blend in. You should be careful with where and how you are hosting SearXNG, as people looking up illegal content on your instance could draw unwanted attention from authorities.
+Al autoalojar, es importante que haya otras personas usando tu instancia para que las consultas se mezclen. Deberías tener cuidado con dónde y cómo estás alojando SearXNG, ya que las personas que buscan contenido ilegal en tu instancia podrían atraer atención no deseada de las autoridades.
 
-When you are using a SearXNG instance, be sure to go read their privacy policy. Since SearXNG instances may be modified by their owners, they do not necessarily reflect their privacy policy. Some instances run as a Tor hidden service, which may grant some privacy as long as your search queries does not contain PII.
+Cuando uses una instancia de SearXNG, asegúrate de leer su política de privacidad. Dado que las instancias de SearXNG pueden ser modificadas por sus propietarios, no necesariamente reflejan su política de privacidad. Algunas instancias se ejecutan como un servicio oculto de Tor, lo que puede otorgar cierta privacidad siempre que tus consultas de búsqueda no contengan PII.
 
-## Criteria
+## Criterios
 
-**Please note we are not affiliated with any of the projects we recommend.** In addition to [our standard criteria](about/criteria.md), we have developed a clear set of requirements to allow us to provide objective recommendations. We suggest you familiarize yourself with this list before choosing to use a project, and conduct your own research to ensure it's the right choice for you.
+**Ten en cuenta que no estamos afiliados a ninguno de los proyectos que recomendamos.** Además de [nuestros criterios estándar](cap-64.md), hemos desarrollado un conjunto claro de requisitos para permitirnos proporcionar recomendaciones objetivas. Te sugerimos que te familiarices con esta lista antes de elegir usar un proyecto, y que realices tu propia investigación para asegurarte de que es la elección correcta para ti.
 
-### Minimum Requirements
+### Requisitos mínimos
 
-- Must not collect PII per their privacy policy.
-- Must not require users to create an account with them.
+- No debe recopilar PII según su política de privacidad.
+- No debe requerir que los usuarios creen una cuenta con ellos.
 
-### Best-Case
+### Caso óptimo
 
-Our best-case criteria represents what we would like to see from the perfect project in this category. Our recommendations may not include any or all of this functionality, but those which do may rank higher than others on this page.
+Nuestros criterios de caso óptimo representan lo que nos gustaría ver en el proyecto perfecto en esta categoría. Nuestras recomendaciones pueden no incluir toda o parte de esta funcionalidad, pero las que sí la incluyen pueden clasificarse más arriba que otras en esta página.
 
-- Should be based on open-source software.
-- Should not block Tor exit node IP addresses.
+- Debería estar basado en software de código abierto.
+- No debería bloquear las direcciones IP de los nodos de salida de Tor.

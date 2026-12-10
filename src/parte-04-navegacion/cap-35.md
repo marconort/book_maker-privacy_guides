@@ -1,14 +1,14 @@
 ---
 fuente: "upstream/privacyguides.org/docs/alternative-networks.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: "Alternative Networks"
+titulo: "Redes alternativas"
 icon: material/vector-polygon
-description: These tools allow you to access networks other than the World Wide Web.
-cover: alternative-networks.webp
+descripcion: Estas herramientas te permiten acceder a redes distintas de la World Wide Web.
 ---
 
 <!--
@@ -18,42 +18,42 @@ SPDX-FileCopyrightText: 2016-2026 The Privacy Guides contributors
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-<small>Protects against the following threat(s):</small>
+<small>Protege contra la(s) siguiente(s) amenaza(s):</small>
 
-- [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
-- [:material-eye-outline: Mass Surveillance](basics/common-threats.md#mass-surveillance-programs){ .pg-blue }
-- [:material-account-cash: Surveillance Capitalism](basics/common-threats.md#surveillance-as-a-business-model){ .pg-brown }
+- [:material-server-network: Proveedores de servicios](cap-03.md#privacidad-frente-a-los-proveedores-de-servicios){ .pg-teal }
+- [:material-eye-outline: Vigilancia masiva](cap-03.md#programas-de-vigilancia-masiva){ .pg-blue }
+- [:material-account-cash: Capitalismo de vigilancia](cap-03.md#la-vigilancia-como-modelo-de-negocio){ .pg-brown }
 
-## Anonymizing Networks
+## Redes de anonimización
 
-When it comes to anonymizing networks, we want to specially note that [Tor](advanced/tor-overview.md) is our top choice. It is by far the most utilized, robustly studied, and actively developed anonymous network. Using other networks could be more likely to endanger your [:material-incognito: Anonymity](basics/common-threats.md#anonymity-vs-privacy){ .pg-purple }, unless you know what you're doing.
+Cuando se trata de redes de anonimización, queremos señalar especialmente que [Tor](cap-26-anexo.md) es nuestra mejor opción. Es con diferencia la red anónima más utilizada, robustamente estudiada y activamente desarrollada. Usar otras redes podría ser más probable que ponga en peligro tu [:material-incognito: anonimato](cap-03.md#anonimato-frente-a-privacidad){ .pg-purple }, a menos que sepas lo que estás haciendo.
 
 ### Tor
 
 <div class="admonition recommendation" markdown>
 
-![Tor logo](assets/images/self-contained-networks/tor.svg){ align=right }
+![Logo de Tor](assets/images/self-contained-networks/tor.svg){ align=right }
 
-The **Tor** network is a group of volunteer-operated servers that allows you to connect for free and improve your privacy and security on the Internet. Individuals and organizations can also share information over the Tor network with ".onion hidden services" without compromising their privacy. Because Tor traffic is difficult to block and trace, Tor is an effective [:material-close-outline: Censorship](basics/common-threats.md#avoiding-censorship){ .pg-blue-gray } circumvention tool.
+La **red Tor** es un grupo de servidores operados por voluntarios que te permite conectarte de forma gratuita y mejorar tu privacidad y seguridad en internet. Individuos y organizaciones también pueden compartir información a través de la red Tor con «servicios ocultos .onion» sin comprometer su privacidad. Debido a que el tráfico de Tor es difícil de bloquear y rastrear, Tor es una herramienta efectiva para eludir la [:material-close-outline: Censura](cap-03.md#evitar-la-censura){ .pg-blue-gray }.
 
-[:octicons-home-16:](https://torproject.org){ .card-link title=Homepage }
-[:simple-torbrowser:](http://2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion){ .card-link title="Onion Service" }
-[:octicons-info-16:](https://tb-manual.torproject.org){ .card-link title=Documentation}
-[:octicons-code-16:](https://gitlab.torproject.org/tpo/core/tor){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://donate.torproject.org){ .card-link title=Contribute }
+[:octicons-home-16:](https://torproject.org){ .card-link title="Página principal" }
+[:simple-torbrowser:](http://2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion){ .card-link title="Servicio Onion" }
+[:octicons-info-16:](https://tb-manual.torproject.org){ .card-link title="Documentación" }
+[:octicons-code-16:](https://gitlab.torproject.org/tpo/core/tor){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://donate.torproject.org){ .card-link title="Contribuir" }
 
 </div>
 
-The recommended way to access the Tor network is via the official Tor Browser, which we have covered in more detail on a dedicated page:
+La forma recomendada de acceder a la red Tor es a través del Navegador Tor oficial, que hemos cubierto con más detalle en una página dedicada:
 
-[Tor Browser Info :material-arrow-right-drop-circle:](tor.md){ .md-button .md-button--primary } [Detailed Tor Overview :material-arrow-right-drop-circle:](advanced/tor-overview.md){ .md-button }
+[Información del Navegador Tor :material-arrow-right-drop-circle:](cap-26.md){ .md-button .md-button--primary } [Visión detallada de Tor :material-arrow-right-drop-circle:](cap-26-anexo.md){ .md-button }
 
-You can access the Tor network using other tools; making this determination comes down to your threat model. If you are a casual Tor user who is not worried about your ISP collecting evidence against you, using apps like [Orbot](#orbot) or mobile browser apps to access the Tor network is probably fine. Increasing the number of people who use Tor on an everyday basis helps reduce the bad stigma of Tor, and lowers the quality of "lists of Tor users" that ISPs and governments may compile.
+Puedes acceder a la red Tor usando otras herramientas; tomar esta determinación se reduce a tu modelo de amenazas. Si eres un usuario casual de Tor al que no le preocupa que tu ISP recopile evidencia en tu contra, usar aplicaciones como [Orbot](#orbot) o aplicaciones de navegador móvil para acceder a la red Tor probablemente esté bien. Aumentar el número de personas que usan Tor a diario ayuda a reducir el mal estigma de Tor, y disminuye la calidad de las «listas de usuarios de Tor» que los ISP y gobiernos pueden compilar.
 
 <div class="admonition example" markdown>
-<p class="admonition-title">Try it out!</p>
+<p class="admonition-title">¡Pruébalo!</p>
 
-You can try connecting to *Privacy Guides* via Tor at [xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion).
+Puedes probar a conectarte a *Privacy Guides* vía Tor en [xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion).
 
 </div>
 
@@ -61,18 +61,18 @@ You can try connecting to *Privacy Guides* via Tor at [xoe4vn5uwdztif6goazfbmogh
 
 <div class="admonition recommendation" markdown>
 
-![Orbot logo](assets/images/self-contained-networks/orbot.svg){ align=right }
+![Logo de Orbot](assets/images/self-contained-networks/orbot.svg){ align=right }
 
-**Orbot** is a mobile application which routes traffic from any app on your device through the Tor network.
+**Orbot** es una aplicación móvil que enruta el tráfico de cualquier aplicación en tu dispositivo a través de la red Tor.
 
-[:octicons-home-16: Homepage](https://orbot.app){ .md-button .md-button--primary }
-[:octicons-eye-16:](https://orbot.app/privacy-policy){ .card-link title="Privacy Policy" }
-[:octicons-info-16:](https://orbot.app/faqs){ .card-link title="Documentation" }
-[:octicons-code-16:](https://orbot.app/code){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://orbot.app/donate){ .card-link title="Contribute" }
+[:octicons-home-16: Página principal](https://orbot.app){ .md-button .md-button--primary }
+[:octicons-eye-16:](https://orbot.app/privacy-policy){ .card-link title="Política de privacidad" }
+[:octicons-info-16:](https://orbot.app/faqs){ .card-link title="Documentación" }
+[:octicons-code-16:](https://orbot.app/code){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://orbot.app/donate){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=org.torproject.android)
 - [:simple-appstore: App Store](https://apps.apple.com/app/id1609461599)
@@ -83,62 +83,62 @@ You can try connecting to *Privacy Guides* via Tor at [xoe4vn5uwdztif6goazfbmogh
 
 </div>
 
-We previously recommended enabling the *Isolate Destination Address* preference in Orbot settings. While this setting can theoretically improve privacy by enforcing the use of a different circuit for each IP address you connect to, it doesn't provide a practical advantage for most applications (especially web browsing), can come with a significant performance penalty, and increases the load on the Tor network. We no longer recommend adjusting this setting from its default value unless you know you need to.[^1]
+Anteriormente recomendábamos habilitar la preferencia *Isolate Destination Address* en los ajustes de Orbot. Aunque este ajuste puede mejorar teóricamente la privacidad al forzar el uso de un circuito diferente para cada dirección IP a la que te conectas, no proporciona una ventaja práctica para la mayoría de las aplicaciones (especialmente la navegación web), puede venir con una penalización de rendimiento significativa, y aumenta la carga en la red Tor. Ya no recomendamos ajustar este ajuste desde su valor predeterminado a menos que sepas que lo necesitas.[^1]
 
 === "Android"
 
-    Orbot can proxy individual apps if they support SOCKS or HTTP proxying. It can also proxy all your network connections using [VpnService](https://developer.android.com/reference/android/net/VpnService) and can be used with the VPN kill switch in :gear: **Settings** → **Network & internet** → **VPN** → :gear: → **Block connections without VPN**.
+    Orbot puede hacer de proxy para aplicaciones individuales si admiten proxy SOCKS o HTTP. También puede hacer de proxy para todas tus conexiones de red usando [VpnService](https://developer.android.com/reference/android/net/VpnService) y se puede usar con el kill switch de VPN en :gear: **Ajustes** → **Red e internet** → **VPN** → :gear: → **Bloquear conexiones sin VPN**.
 
-    Orbot is often outdated on Google Play and the Guardian Project's F-Droid repository, so consider downloading directly from the GitHub repository instead. All versions are signed using the same signature, so they should be compatible with each other.
+    Orbot a menudo está desactualizado en Google Play y en el repositorio F-Droid del Guardian Project, así que considera descargarlo directamente desde el repositorio de GitHub en su lugar. Todas las versiones están firmadas usando la misma firma, por lo que deberían ser compatibles entre sí.
 
 === "iOS"
 
-    On iOS, Orbot has some limitations that could potentially cause crashes or leaks: iOS does not have an effective OS-level feature to block connections without a VPN like Android does, and iOS has an artificial memory limit for network extensions that makes it challenging to run Tor in Orbot without crashes. Currently, it is always safer to use Tor on a desktop computer compared to a mobile device.
+    En iOS, Orbot tiene algunas limitaciones que podrían potencialmente causar fallos o fugas: iOS no tiene una función efectiva a nivel de sistema operativo para bloquear conexiones sin una VPN como Android, e iOS tiene un límite de memoria artificial para las extensiones de red que dificulta ejecutar Tor en Orbot sin fallos. Actualmente, siempre es más seguro usar Tor en un ordenador de escritorio comparado con un dispositivo móvil.
 
 #### Snowflake
 
 <div class="admonition recommendation" markdown>
 
-![Snowflake logo](assets/images/self-contained-networks/snowflake.svg#only-light){ align=right }
-![Snowflake logo](assets/images/self-contained-networks/snowflake-dark.svg#only-dark){ align=right }
+![Logo de Snowflake](assets/images/self-contained-networks/snowflake.svg#only-light){ align=right }
+![Logo de Snowflake](assets/images/self-contained-networks/snowflake-dark.svg#only-dark){ align=right }
 
-**Snowflake** allows you to donate bandwidth to the Tor Project by operating a "Snowflake proxy" within your browser.
+**Snowflake** te permite donar ancho de banda al Proyecto Tor operando un «proxy Snowflake» dentro de tu navegador.
 
-People who are censored can use Snowflake proxies to connect to the Tor network. Snowflake is a great way to contribute to the network even if you don't have the technical know-how to run a Tor relay or bridge.
+Las personas que están censuradas pueden usar proxies Snowflake para conectarse a la red Tor. Snowflake es una gran forma de contribuir a la red incluso si no tienes los conocimientos técnicos para ejecutar un relay o bridge de Tor.
 
-[:octicons-home-16: Homepage](https://snowflake.torproject.org){ .md-button .md-button--primary }
-[:octicons-info-16:](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/wikis/Technical%20Overview){ .card-link title=Documentation}
-[:octicons-code-16:](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://donate.torproject.org){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://snowflake.torproject.org){ .md-button .md-button--primary }
+[:octicons-info-16:](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/wikis/Technical%20Overview){ .card-link title="Documentación" }
+[:octicons-code-16:](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://donate.torproject.org){ .card-link title="Contribuir" }
 
 </details>
 
 </div>
 
-You can enable Snowflake in your browser by opening it in another tab and turning the switch on. You can leave it running in the background while you browse to contribute your connection. We don't recommend installing Snowflake as a browser extension, because adding third-party extensions can increase your attack surface.
+Puedes habilitar Snowflake en tu navegador abriéndolo en otra pestaña y activando el interruptor. Puedes dejarlo funcionando en segundo plano mientras navegas para contribuir con tu conexión. No recomendamos instalar Snowflake como una extensión de navegador, porque añadir extensiones de terceros puede aumentar tu superficie de ataque.
 
-[Run Snowflake in your Browser :material-arrow-right-drop-circle:](https://snowflake.torproject.org/embed.html){ .md-button }
+[Ejecuta Snowflake en tu navegador :material-arrow-right-drop-circle:](https://snowflake.torproject.org/embed.html){ .md-button }
 
-Snowflake does not increase your privacy in any way, nor is it used to connect to the Tor network within your personal browser. However, if your internet connection is uncensored, you should consider running it to help people in censored networks achieve better privacy themselves. There is no need to worry about which websites people are accessing through your proxy—their visible browsing IP address will match their Tor exit node, not yours.
+Snowflake no aumenta tu privacidad de ninguna manera, ni se usa para conectarse a la red Tor dentro de tu navegador personal. Sin embargo, si tu conexión a internet no está censurada, deberías considerar ejecutarlo para ayudar a las personas en redes censuradas a lograr una mejor privacidad por sí mismas. No hay necesidad de preocuparse sobre qué sitios web está accediendo la gente a través de tu proxy —su dirección IP de navegación visible coincidirá con su nodo de salida de Tor, no con la tuya.
 
-Running a Snowflake proxy is low-risk, even more so than running a Tor relay or bridge which are already not particularly risky endeavors. However, it does still proxy traffic through your network which can be impactful in some ways, especially if your network is bandwidth-limited. Make sure you understand [how Snowflake works](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/wikis/home) before deciding whether to run a proxy.
+Ejecutar un proxy Snowflake es de bajo riesgo, incluso más que ejecutar un relay o bridge de Tor que ya no son empresas particularmente arriesgadas. Sin embargo, sigue haciendo de proxy al tráfico a través de tu red, lo que puede ser impactante de algunas formas, especialmente si tu red tiene el ancho de banda limitado. Asegúrate de entender [cómo funciona Snowflake](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/wikis/home) antes de decidir si ejecutar un proxy.
 
 ### I2P (The Invisible Internet Project)
 
 <div class="admonition recommendation" markdown>
 
-![I2P logo](assets/images/self-contained-networks/i2p.svg#only-light){ align=right }
-![I2P logo](assets/images/self-contained-networks/i2p-dark.svg#only-dark){ align=right }
+![Logo de I2P](assets/images/self-contained-networks/i2p.svg#only-light){ align=right }
+![Logo de I2P](assets/images/self-contained-networks/i2p-dark.svg#only-dark){ align=right }
 
-**I2P** is a network layer which encrypts your connections and routes them via a network of computers distributed around the world. It is mainly focused on creating an alternative, privacy-protecting network rather than making regular internet connections anonymous.
+**I2P** es una capa de red que cifra tus conexiones y las enruta a través de una red de ordenadores distribuidos por todo el mundo. Está principalmente enfocada en crear una red alternativa de protección de la privacidad en lugar de hacer anónimas las conexiones normales a internet.
 
-[:octicons-home-16: Homepage](https://geti2p.net/en){ .md-button .md-button--primary }
-[:octicons-info-16:](https://geti2p.net/en/about/software){ .card-link title=Documentation }
-[:octicons-code-16:](https://github.com/i2p/i2p.i2p){ .card-link title="Source Code" }
-[:octicons-heart-16:](https://geti2p.net/en/get-involved){ .card-link title=Contribute }
+[:octicons-home-16: Página principal](https://geti2p.net/en){ .md-button .md-button--primary }
+[:octicons-info-16:](https://geti2p.net/en/about/software){ .card-link title="Documentación" }
+[:octicons-code-16:](https://github.com/i2p/i2p.i2p){ .card-link title="Código fuente" }
+[:octicons-heart-16:](https://geti2p.net/en/get-involved){ .card-link title="Contribuir" }
 
 <details class="downloads" markdown>
-<summary>Downloads</summary>
+<summary>Descargas</summary>
 
 - [:simple-googleplay: Google Play](https://play.google.com/store/apps/details?id=net.i2p.android)
 - [:simple-android: Android](https://geti2p.net/en/download#android)
@@ -150,19 +150,19 @@ Running a Snowflake proxy is low-risk, even more so than running a Tor relay or 
 
 </div>
 
-Unlike Tor, all I2P traffic is internal to the I2P network, which means regular internet websites are **not** directly accessible from I2P. Instead, you can connect to websites which are hosted anonymously and directly on the I2P network, which are called "eepsites" and have domains which end in `.i2p`.
+A diferencia de Tor, todo el tráfico de I2P es interno a la red I2P, lo que significa que los sitios web normales de internet **no** son directamente accesibles desde I2P. En su lugar, puedes conectarte a sitios web que están alojados anónimamente y directamente en la red I2P, que se llaman «eepsites» y tienen dominios que terminan en `.i2p`.
 
 <div class="admonition example" markdown>
-<p class="admonition-title">Try it out!</p>
+<p class="admonition-title">¡Pruébalo!</p>
 
-You can try connecting to *Privacy Guides* via I2P at [privacyguides.i2p](http://privacyguides.i2p/?i2paddresshelper=fvbkmooriuqgssrjvbxu7nrwms5zyhf34r3uuppoakwwsm7ysv6q.b32.i2p).
+Puedes probar a conectarte a *Privacy Guides* vía I2P en [privacyguides.i2p](http://privacyguides.i2p/?i2paddresshelper=fvbkmooriuqgssrjvbxu7nrwms5zyhf34r3uuppoakwwsm7ysv6q.b32.i2p).
 
 </div>
 
-Also, unlike Tor, every I2P node will relay traffic for other users by default, instead of relying on dedicated relay volunteers to run nodes. There are approximately [10,000](https://metrics.torproject.org/networksize.html) relays and bridges on the Tor network compared to ~50,000 on I2P, meaning there is potentially more ways for your traffic to be routed to maximize anonymity. I2P also tends to be more performant than Tor, although this is likely a side effect of Tor being more focused on regular "clearnet" internet traffic and thus using more bottle necked exit nodes. Hidden service performance is generally considered to be much better on I2P compared to Tor. While running P2P applications like BitTorrent is challenging on Tor (and can massively impact Tor network performance), it is very easy and performant on I2P.
+También, a diferencia de Tor, cada nodo I2P retransmitirá tráfico para otros usuarios por defecto, en lugar de depender de voluntarios dedicados a ejecutar nodos. Hay aproximadamente [10.000](https://metrics.torproject.org/networksize.html) relays y bridges en la red Tor comparado con ~50.000 en I2P, lo que significa que hay potencialmente más formas de que tu tráfico sea enrutado para maximizar el anonimato. I2P también tiende a ser más performante que Tor, aunque esto probablemente es un efecto secundario de que Tor esté más enfocado en el tráfico normal de «clearnet» y por tanto use nodos de salida más cuello de botella. El rendimiento de los servicios ocultos generalmente se considera mucho mejor en I2P comparado con Tor. Mientras que ejecutar aplicaciones P2P como BitTorrent es desafiante en Tor (y puede impactar masivamente el rendimiento de la red Tor), es muy fácil y performante en I2P.
 
-There are downsides to I2P's approach, however. Tor relying on dedicated exit nodes means more people in less safe environments can use it, and the relays that do exist on Tor are likely to be more performant and stable, as they generally aren't run on residential connections. Tor is also far more focused on **browser privacy** (i.e. anti-fingerprinting), with a dedicated [Tor Browser](tor.md) to make browsing activity as anonymous as possible. I2P is used via your [regular web browser](desktop-browsers.md), and while you can configure your browser to be more privacy-protecting, you probably still won't have the same browser fingerprint as other I2P users (there's no "crowd" to blend in with in that regard).
+Hay desventajas en el enfoque de I2P, sin embargo. Que Tor dependa de nodos de salida dedicados significa que más personas en entornos menos seguros pueden usarlo, y los relays que existen en Tor probablemente sean más performantes y estables, ya que generalmente no se ejecutan en conexiones residenciales. Tor también está mucho más enfocado en la **privacidad del navegador** (es decir, anti-huella digital), con un [Navegador Tor](cap-26.md) dedicado para hacer la actividad de navegación lo más anónima posible. I2P se usa a través de tu [navegador web normal](cap-27.md), y aunque puedes configurar tu navegador para ser más protector de la privacidad, probablemente seguirás sin tener la misma huella digital de navegador que otros usuarios de I2P (no hay una «multitud» con la que mezclarse en ese sentido).
 
-Tor is likely to be more resistant to censorship, due to their robust network of bridges and varying [pluggable transports](https://tb-manual.torproject.org/circumvention). On the other hand, I2P uses directory servers for the initial connection which are varying/untrusted and run by volunteers, compared to the hard-coded/trusted ones Tor uses which are likely easier to block.
+Tor probablemente sea más resistente a la censura, debido a su robusta red de puentes (bridges) y variados [transportes conectables](https://tb-manual.torproject.org/circumvention). Por otro lado, I2P usa servidores de directorio para la conexión inicial que son variados/no confiables y ejecutados por voluntarios, comparado con los codificados en duro/fiables que usa Tor que probablemente sean más fáciles de bloquear.
 
-[^1]: The `IsolateDestAddr` setting is discussed on the [Tor mailing list](https://lists.torproject.org/pipermail/tor-talk/2012-May/024403) and [Whonix's Stream Isolation documentation](https://whonix.org/wiki/Stream_Isolation), where both projects suggest that it is usually not a good approach for most people.
+[^1]: El ajuste `IsolateDestAddr` se discute en la [lista de correo de Tor](https://lists.torproject.org/pipermail/tor-talk/2012-May/024403) y en la [documentación de Aislamiento de Flujo de Whonix](https://whonix.org/wiki/Stream_Isolation), donde ambos proyectos sugieren que usualmente no es un buen enfoque para la mayoría de la gente.

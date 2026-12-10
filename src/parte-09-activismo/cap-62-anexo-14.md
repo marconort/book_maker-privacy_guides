@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-make-it-cute.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Make It Cute
-description: If you are developing a privacy-focused application or website, it's important that you do not neglect the design aspect of it. Make it cute!
+title: Hazlo mono
+description: Si estás desarrollando una aplicación o un sitio web centrado en la privacidad, es importante que no descuides el aspecto del diseño. ¡Hazlo mono!
 icon: fontawesome/solid/cat
 cover: activism/banner-toolbox-tip-cute.webp
 ---
@@ -18,21 +19,21 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-If you are developing a privacy-focused application or website, it's important that you **do not neglect the design** aspect of it. This is a common mistake that can have a significant negative impact on adoption by a general audience. Make it cute!
+Si estás desarrollando una aplicación o un sitio web centrado en la privacidad, es importante que **no descuides el diseño**. Este es un error común que puede tener un impacto negativo significativo en la adopción por parte del público general. ¡Hazlo mono!
 
-Here's why you should make your design appealing and accessible to everyone:
+Aquí tienes por qué deberías hacer que tu diseño sea atractivo y accesible para todos:
 
-## What happens when your app is ugly
+## Qué pasa cuando tu aplicación es fea
 
-Quality design for User Interface (UI) and User Experience (UX) is fundamental to product adoption. Unfortunately, this is regularly neglected by developers working on privacy-focused projects. Often, this is due to lack of resources, but sometimes it's simply an oversight.
+Un diseño de calidad para la Interfaz de Usuario (UI) y la Experiencia de Usuario (UX) es fundamental para la adopción del producto. Por desgracia, los desarrolladores que trabajan en proyectos centrados en la privacidad a menudo lo descuidan. A menudo se debe a la falta de recursos, pero a veces es simplemente un descuido.
 
-The problem is that if your application or website isn't appealing visually, is awkward to use, difficult to understand, or use jargon inaccessible to newcomers, ==people who aren't already in your community are much less likely to adopt your product==, regardless of the privacy benefits it offers. Trying to tell people a billion times they should switch to using your app will be no help at all if it's unpleasant to use on a daily basis.
+El problema es que si tu aplicación o sitio web no es visualmente atractivo, incómodo de usar, difícil de entender o usa jerga inaccesible para los recién llegados, ==las personas que ya no están en tu comunidad serán mucho menos propensas a adoptar tu producto==, independientemente de los beneficios de privacidad que ofrezca. De nada servirá decirle a la gente mil veces que debería cambiar a tu aplicación si resulta desagradable de usar a diario.
 
-When your app is ugly, fewer people want to use it, and fewer people benefit from its protections. Minimizing the importance of visual appeal and ease-of-use will only impact your goals negatively.
+Cuando tu aplicación es fea, menos gente quiere usarla, y menos gente se beneficia de sus protecciones. Minimizar la importancia del atractivo visual y la facilidad de uso solo perjudicará tus objetivos.
 
-## Beyond privacy features: Develop a product that is also accessible, functional, and cute!
+## Más allá de las funciones de privacidad: desarrolla un producto que también sea accesible, funcional y mono
 
-If you've already done your homework to build the best app for people to protect their privacy, or the best website to provide privacy advice, here are other aspects you should consider to increase your product's popularity:
+Si ya has hecho los deberes para construir la mejor aplicación para que la gente proteja su privacidad, o el mejor sitio web para dar consejos de privacidad, aquí tienes otros aspectos que deberías considerar para aumentar la popularidad de tu producto:
 
 <style>
 .emoji-list-a ul {
@@ -42,28 +43,29 @@ If you've already done your homework to build the best app for people to protect
   system: fixed;
   symbols: "☑️" "🎁" "🥰" "⭐️" "🚀";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- Make sure that your app or website is [accessible](tip-be-mindful-of-accessibility.md) as much as possible. Accessibility will not only make more people able to use your application, but it's likely to also improve user experience for everyone.
+- Asegúrate de que tu aplicación o sitio web sea [accesible](cap-62-anexo-02.md) en la medida de lo posible. La accesibilidad no solo hará que más gente pueda usar tu aplicación, sino que probablemente también mejorará la experiencia de usuario para todos.
 
-- Wrap your product in a pretty package. If you can afford it, hire a professional designer to polish your app or website interface, as well as your organization's logo and promotional material. Design can truly be a make-or-break moment. Do not neglect it!
+- Envuelve tu producto en un paquete bonito. Si puedes permitírtelo, contrata a un diseñador profesional para pulir la interfaz de tu aplicación o sitio web, así como el logotipo de tu organización y el material promocional. El diseño puede marcar verdaderamente la diferencia. ¡No lo descuides!
 
-- People like cute things! Make your app and content cute! Additionally, this helps to make technically-intimidating projects feel more accessible to newcomers and beginners.
+- ¡A la gente le gustan las cosas monas! ¡Haz que tu aplicación y tu contenido sean monos! Además, esto ayuda a que los proyectos técnicamente intimidantes resulten más accesibles para los recién llegados y principiantes.
 
-- Use good design to reinforce your privacy features or topics. Visual elements can be great assets to bring more attention to your product or content, and to highlight important privacy features in your application. Use design to guide users instinctively towards good privacy. And use design to make the information you share on your website or other content easier to digest.
+- Usa un buen diseño para reforzar tus funciones o temas de privacidad. Los elementos visuales pueden ser grandes aliados para llamar más la atención sobre tu producto o contenido, y para destacar las funciones de privacidad importantes en tu aplicación. Usa el diseño para guiar instintivamente a los usuarios hacia una buena privacidad. Y usa el diseño para que la información que compartes en tu sitio web u otro contenido sea más fácil de digerir.
 
-- Make sure your application or website isn't just cute and privacy-positive, but also *functional*. Without good user experience, you will not be able to retain the users or readers you have managed to attract with cuteness or privacy, and people will move back to their old bad habits.
+- Asegúrate de que tu aplicación o sitio web no sea solo mono y positivo para la privacidad, sino también *funcional*. Sin una buena experiencia de usuario, no podrás retener a los usuarios o lectores que hayas conseguido atraer con lo mono o la privacidad, y la gente volverá a sus viejos malos hábitos.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [Why are cute objects so seductive (*Laura Sabau Tatar*)](https://uxdesign.cc/why-are-cute-objects-so-seductive-8de1c58bd47c)
+- [¿Por qué son tan seductores los objetos monos? (*Laura Sabau Tatar*)](https://uxdesign.cc/why-are-cute-objects-so-seductive-8de1c58bd47c)
 
-- [The importance of User Interface (UI) and User Experience (UX) design (*Geeks for Geeks*)](https://www.geeksforgeeks.org/websites-apps/importance-of-ui-ux-design/)
+- [La importancia del diseño de Interfaz de Usuario (UI) y Experiencia de Usuario (UX) (*Geeks for Geeks*)](https://www.geeksforgeeks.org/websites-apps/importance-of-ui-ux-design/)
 
-- [Why do open source applications often have less polished UIs than commercial software (*Darren Horrocks*)](https://www.darrenhorrocks.co.uk/why-open-source-ui-design-sucks/)
+- [¿Por qué las aplicaciones de código abierto a menudo tienen interfaces menos pulidas que el software comercial? (*Darren Horrocks*)](https://www.darrenhorrocks.co.uk/why-open-source-ui-design-sucks/)
 
-- [How to start with design in your open source project (*All Things Open*)](https://allthingsopen.org/articles/start-design-open-source-project)
+- [Cómo empezar con el diseño en tu proyecto de código abierto (*All Things Open*)](https://allthingsopen.org/articles/start-design-open-source-project)

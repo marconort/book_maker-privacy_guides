@@ -1,12 +1,13 @@
 ---
 fuente: "upstream/privacyguides.org/docs/activism/toolbox/tip-give-credit-where-credit-is-due.md"
-estado: pendiente-traducir
+estado: traducido
 ultima-sync: "b8fe881"
+traduccion: "2026-12-10"
 ---
 
 ---
-title: Give Credit Where Credit Is Due
-description: To succeed with our movement to defend privacy rights, we must support each other. One good way to do this is to give credit where credit is due.
+title: Da crédito donde se debe
+description: Para tener éxito con nuestro movimiento de defensa de los derechos de privacidad, debemos apoyarnos mutuamente. Una buena forma de hacerlo es dar crédito donde se debe.
 icon: fontawesome/solid/thumbs-up
 cover: activism/banner-toolbox-tip-credit.webp
 ---
@@ -18,19 +19,19 @@ SPDX-FileContributor: Em
 SPDX-License-Identifier: CC-BY-SA-4.0
 -->
 
-To succeed in our battle, we must **support each other**. One good way to accomplish this is to never forget to give credit where credit is due. When another advocate or organization says something you agree with, boost them up, spread their reach, and thank them publicly.
+Para tener éxito en nuestra batalla, debemos **apoyarnos mutuamente**. Una buena forma de lograrlo es no olvidar nunca dar crédito donde se debe. Cuando otro defensor u organización diga algo con lo que estás de acuerdo, poténcialo, amplía su alcance y agradécele públicamente.
 
-Here are a few ways you can help your allies feel seen and valued:
+Aquí tienes algunas formas de ayudar a tus aliados a sentirse vistos y valorados:
 
-## Why crediting people and organization is important
+## Por qué es importante dar crédito a las personas y organizaciones
 
-Giving credit to the right person or organization isn't only the ethical thing to do, it's also a way to **build alliances**, to bring more people to the cause, and to retain the allies you already have.
+Dar crédito a la persona u organización adecuada no es solo lo éticamente correcto, sino también una forma de **construir alianzas**, de atraer a más gente a la causa y de retener a los aliados que ya tienes.
 
-When people feel valued, they are usually inclined to work harder. People are also more likely to stick around places where they feel seen and appreciated. This is incredibly important for our movement.
+Cuando las personas se sienten valoradas, normalmente tienen más ganas de trabajar. También es más probable que se queden en los lugares donde se sienten vistas y apreciadas. Esto es increíblemente importante para nuestro movimiento.
 
-When giving credit to organizations, you are also making a whole team feel valued. Organizations are made of people, after all. Caring about the people who work hard at your allied organizations is fundamental to build our movement.
+Al dar crédito a las organizaciones, también haces que todo un equipo se sienta valorado. Las organizaciones están formadas por personas, después de todo. Cuidar a las personas que trabajan duro en tus organizaciones aliadas es fundamental para construir nuestro movimiento.
 
-## Ways to credit your allies in your advocacy work
+## Formas de dar crédito a tus aliados en tu trabajo de defensa
 
 <style>
 .emoji-list-a ul {
@@ -40,28 +41,29 @@ When giving credit to organizations, you are also making a whole team feel value
   system: fixed;
   symbols: "💬" "🔗" "👍" "🙌" "💛" "😊" "🏆";
   suffix: "  ";
+}
 </style>
 
 <div class="emoji-list-a" markdown>
 
-- **Quote** your allies' work in your own content and material. Make sure to always credit their name and link to their external resources when you do.
+- **Cita** el trabajo de tus aliados en tu propio contenido y material. Asegúrate siempre de mencionar su nombre y enlazar a sus recursos externos cuando lo hagas.
 
-- **Link** to your allies' resources on your own platforms. Give them credit for their work, and encourage your own audience to consult your allies' material.
+- **Enlaza** los recursos de tus aliados en tus propias plataformas. Dales crédito por su trabajo y anima a tu propia audiencia a consultar el material de tus aliados.
 
-- **Support** your allies publicly on social media. Repost their content to increase their reach. Post about them while tagging them, to encourage your circle to follow them as well. Reply to their posts thanking them for their hard work for the cause.
+- **Apoya** públicamente a tus aliados en las redes sociales. Republica su contenido para aumentar su alcance. Publica sobre ellos etiquetándolos, para animar a tu círculo a seguirlos también. Responde a sus publicaciones agradeciéndoles su duro trabajo por la causa.
 
-- **Reach out** to offer your help on their projects, whenever you have the resources to do so.
+- **Ofrece tu ayuda** en sus proyectos siempre que tengas los recursos para hacerlo.
 
-- **Thank** your allies publicly when working with a group, whether it's for paid or volunteer work. Make the members of your group feel recognized and valued individually.
+- **Agradece** públicamente a tus aliados cuando trabajes con un grupo, ya sea por trabajo remunerado o voluntario. Haz que los miembros de tu grupo se sientan reconocidos y valorados individualmente.
 
-- **Attribute** the work of each contributor to the name they have agreed to share publicly, depending on the platform you use. Ask first how they prefer to be credited, but do not forget to credit them.
+- **Atribuye** el trabajo de cada contribuidor al nombre que hayan acordado compartir públicamente, dependiendo de la plataforma que uses. Pregunta primero cómo prefieren ser citados, pero no olvides citarlos.
 
-- **Nominate** your allies for rewards/awards if the opportunity arises, and make sure to add your vote to support them.
+- **Nomina** a tus aliados para premios o reconocimientos si surge la oportunidad, y asegúrate de añadir tu voto para apoyarlos.
 
 </div>
 
-## More resources
+## Más recursos
 
-- [3 ways to use recognition to boost performance and engagement (*HumanResourceMag*)](https://www.humanresourcemag.com/news/277/3-ways-to-use-recognition-to-boost-performance-and-engagement)
+- [3 formas de usar el reconocimiento para impulsar el rendimiento y la participación (*HumanResourceMag*)](https://www.humanresourcemag.com/news/277/3-ways-to-use-recognition-to-boost-performance-and-engagement)
 
-- [The fine line between teamwork and taking credit: Why recognition matters (*Gwendolyn F. McGraw*)](https://blog.gwendolynmcgraw.net/2025/07/12/the-fine-line-between-teamwork-and-taking-credit-why-recognition-matters/)
+- [La fina línea entre el trabajo en equipo y atribuirse el mérito: por qué el reconocimiento importa (*Gwendolyn F. McGraw*)](https://blog.gwendolynmcgraw.net/2025/07/12/the-fine-line-between-teamwork-and-taking-credit-why-recognition-matters/)

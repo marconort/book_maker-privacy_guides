@@ -9,7 +9,7 @@
 
 @page {
   size: A4;
-  margin: 2.2cm 2cm 2.4cm 2cm;
+  margin: 1.9cm 1.8cm 2.1cm 1.8cm;
   @bottom-center {
     content: counter(page);
     font-family: "DejaVu Sans", sans-serif;
@@ -41,26 +41,28 @@
 
 html {
   font-family: "DejaVu Sans", "Noto Sans", sans-serif;
-  font-size: 10.5pt;
-  line-height: 1.55;
+  font-size: 9.5pt;
+  line-height: 1.4;
   color: var(--ink);
 }
 
 body {
-  max-width: 46rem;
+  max-width: 50rem;
   margin: 0 auto;
   padding: 0 1rem;
 }
+
+p { margin: 0 0 0.55em 0; }
 
 /* ---------- Portada ---------- */
 header#title-block-header {
   page: portada;
   page-break-after: always;
   text-align: center;
-  padding-top: 34%;
+  padding-top: 26%;
 }
 header#title-block-header h1.title {
-  font-size: 30pt;
+  font-size: 28pt;
   color: var(--accent);
   margin-bottom: 0.4em;
 }
@@ -78,7 +80,7 @@ header#title-block-header p.date {
 
 /* ---------- Jerarquía de títulos ---------- */
 h1 {
-  font-size: 20pt;
+  font-size: 18pt;
   color: var(--accent);
   border-bottom: 2px solid var(--accent);
   padding-bottom: 0.2em;
@@ -89,10 +91,10 @@ h1[id^="parte-"] {
   page-break-before: always;
   counter-reset: page 1;
   string-set: chaptertitle "";
-  font-size: 26pt;
+  font-size: 24pt;
   text-align: center;
   border-bottom: none;
-  padding-top: 30%;
+  padding-top: 18%;
 }
 h1[id^="cap-"], h1[id^="back-"] {
   page-break-before: always;
@@ -103,27 +105,26 @@ h1[id^="front-"] {
   page-break-before: always;
 }
 h2 {
-  font-size: 14pt;
+  font-size: 13pt;
   color: var(--ink);
-  margin-top: 1.4em;
+  margin-top: 0.9em;
 }
 h3 {
-  font-size: 12pt;
+  font-size: 11.5pt;
   color: var(--accent);
-  margin-top: 1.2em;
+  margin-top: 0.8em;
 }
 h4 {
-  font-size: 11pt;
-  margin-top: 1em;
+  font-size: 10.5pt;
+  margin-top: 0.7em;
 }
 
 /* ---------- Admonitions semánticas ---------- */
 .admonition {
   border-left: 5px solid var(--muted);
   background: #f8f9fa;
-  padding: 0.6em 1em;
-  margin: 1em 0;
-  page-break-inside: avoid;
+  padding: 0.45em 0.9em;
+  margin: 0.7em 0;
   border-radius: 0 6px 6px 0;
 }
 .admonition p:first-child { margin-top: 0; }
@@ -138,8 +139,8 @@ h4 {
 .admonition.quote          { border-color: #adb5bd; background: #f8f9fa; font-style: italic; }
 
 .admonition img {
-  max-height: 2.2cm;
-  max-width: 30%;
+  max-height: 1.1cm;
+  max-width: 18%;
   float: right;
   margin-left: 1em;
 }
@@ -148,16 +149,15 @@ h4 {
 .details {
   border: 1px solid #dee2e6;
   border-radius: 6px;
-  padding: 0.5em 1em;
-  margin: 0.8em 0;
-  page-break-inside: avoid;
+  padding: 0.4em 0.9em;
+  margin: 0.6em 0;
 }
 .details > p:first-child { font-weight: bold; }
 
 /* ---------- Grid de tarjetas ---------- */
 .grid {
   display: block;
-  margin: 1em 0;
+  margin: 0.7em 0;
 }
 .grid > * {
   page-break-inside: avoid;
@@ -166,7 +166,7 @@ h4 {
 /* ---------- Código ---------- */
 pre, code {
   font-family: "DejaVu Sans Mono", monospace;
-  font-size: 8.5pt;
+  font-size: 7.5pt;
 }
 code {
   background: var(--code-bg);
@@ -177,9 +177,8 @@ pre {
   background: var(--code-bg);
   border: 1px solid #dee2e6;
   border-radius: 6px;
-  padding: 0.8em 1em;
+  padding: 0.5em 0.8em;
   overflow-x: auto;
-  page-break-inside: avoid;
 }
 pre code {
   background: none;
@@ -190,13 +189,13 @@ pre code {
 table {
   border-collapse: collapse;
   width: 100%;
-  font-size: 8.5pt;
-  margin: 1em 0;
+  font-size: 8pt;
+  margin: 0.7em 0;
   page-break-inside: auto;
 }
 th, td {
   border: 1px solid #ced4da;
-  padding: 0.35em 0.5em;
+  padding: 0.28em 0.45em;
   text-align: left;
   vertical-align: top;
 }
@@ -209,9 +208,15 @@ tr { page-break-inside: avoid; }
 /* ---------- Imágenes ---------- */
 img {
   max-width: 100%;
-  max-height: 6cm;
+  max-height: 3.5cm;
 }
-p img { display: block; margin: 0.8em auto; }
+p img { display: block; margin: 0.5em auto; }
+
+/* Logos e iconos: muy pequeños también en la edición digital */
+img.logo, img.icono {
+  max-height: 1.6cm;
+  max-width: 30%;
+}
 
 /* ---------- Enlaces ---------- */
 a {
@@ -230,7 +235,7 @@ blockquote {
 hr {
   border: none;
   border-top: 1px solid #dee2e6;
-  margin: 2em 0;
+  margin: 1.4em 0;
 }
 .small { font-size: 8.5pt; color: var(--muted); }
 

@@ -55,6 +55,27 @@ def strip_literal_fences(html: str) -> str:
     return re.sub(r"(?s)<p>:::.*?</p>\n?", "", html)
 
 
+def tag_small_images(html: str) -> str:
+    """Etiqueta como class="logo"/"icono" las imágenes de logos e iconos."""
+    def _tag_img(m: re.Match) -> str:
+        attrs = m.group(1).rstrip()
+        selfclose = attrs.endswith("/")
+        if selfclose:
+            attrs = attrs[:-1].rstrip()
+        if 'class="' in attrs:
+            return m.group(0)
+        low = attrs.lower()
+        if "logo" in low:
+            cls = "logo"
+        elif "icon" in low or "/icons/" in low:
+            cls = "icono"
+        else:
+            return m.group(0)
+        attrs += f' class="{cls}"'
+        return f"<img{attrs} />" if selfclose else f"<img{attrs}>"
+    return re.sub(r"<img([^>]*)>", _tag_img, html)
+
+
 def pandoc_to_html(css: str | None, meta: list[tuple[str, str]]) -> str:
     cmd = [
         "pandoc", str(BUILD / "book.md"),
@@ -68,7 +89,8 @@ def pandoc_to_html(css: str | None, meta: list[tuple[str, str]]) -> str:
     for k, v in meta:
         cmd += ["--metadata", f"{k}={v}"]
     html = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True).stdout
-    return strip_literal_fences(html)
+    html = strip_literal_fences(html)
+    return tag_small_images(html)
 
 
 def build_pdf() -> None:
@@ -105,25 +127,6 @@ def build_pdf_print() -> None:
     # Las casillas de las listas de tareas se sustituyen por el punto de viñeta
     # que ya dibuja el CSS (ul li::before).
     html = re.sub(r'<input type="checkbox"[^>]*/>', "", html)
-    # Las imágenes cuyo alt contiene «logo»/«icon» o cuya ruta contiene /icons/
-    # reciben class="logo"/"icono" para reducirlas en la edición impresa.
-    def _tag_img(m: re.Match) -> str:
-        attrs = m.group(1).rstrip()
-        selfclose = attrs.endswith("/")
-        if selfclose:
-            attrs = attrs[:-1].rstrip()
-        if 'class="' in attrs:
-            return m.group(0)
-        low = attrs.lower()
-        if "logo" in low:
-            cls = "logo"
-        elif "icon" in low or "/icons/" in low:
-            cls = "icono"
-        else:
-            return m.group(0)
-        attrs += f' class="{cls}"'
-        return f"<img{attrs} />" if selfclose else f"<img{attrs}>"
-    html = re.sub(r"<img([^>]*)>", _tag_img, html)
     html_path = BUILD / "book-print.html"
     html_path.write_text(html, encoding="utf-8")
     tmp_pdf = BUILD / "book-print-pass1.pdf"

@@ -291,12 +291,27 @@ img {
 }
 p img { display: block; margin: 0.7em auto; }
 
-/* Logos de productos e iconos (alt contiene «logo»/«icon»): muy pequeños, centrados */
+/* Logos de productos e iconos: en línea, nunca ocupan una línea propia */
 img.logo, img.icono {
+  display: inline-block;
+  vertical-align: middle;
   max-height: 1.6cm;
-  max-width: 30%;
+  max-width: 4cm;
+  margin: 0 0.4em 0 0;
 }
-p img.logo, p img.icono { margin: 0.4em auto; }
+p img.logo, p img.icono { display: inline-block; margin: 0 0.4em 0 0; }
+p.logo-inline { float: left; margin: 0.2em 0.8em 0.2em 0; max-width: 30%; text-indent: 0; }
+p.logo-inline figcaption { display: inline; font-size: 8pt; color: var(--muted); margin-left: 0.3em; }
+
+/* Listas con logo (recomendaciones): varias entradas por fila, sin viñeta */
+.grid ul { list-style: none; padding-left: 0; margin: 0.4em 0; }
+.grid li {
+  display: inline-block;
+  margin: 0.25em 1.2em 0.25em 0;
+  padding-left: 0;
+  position: static;
+}
+.grid li::before { content: none; }
 
 /* ---------- Citas ---------- */
 blockquote {

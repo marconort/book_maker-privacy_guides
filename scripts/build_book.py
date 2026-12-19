@@ -56,7 +56,8 @@ def strip_literal_fences(html: str) -> str:
 
 
 def tag_small_images(html: str) -> str:
-    """Etiqueta como class="logo"/"icono" las imágenes de logos e iconos."""
+    """Etiqueta como class="logo"/"icono" los logos e iconos y convierte las
+    figuras de logo en párrafos en línea (no ocupan una línea propia)."""
     def _tag_img(m: re.Match) -> str:
         attrs = m.group(1).rstrip()
         selfclose = attrs.endswith("/")
@@ -73,22 +74,16 @@ def tag_small_images(html: str) -> str:
             return m.group(0)
         attrs += f' class="{cls}"'
         return f"<img{attrs} />" if selfclose else f"<img{attrs}>"
-    return re.sub(r"<img([^>]*)>", _tag_img, html)
-
-
-def drop_logo_images(html: str) -> str:
-    """Suprime las figuras/imágenes de logos e iconos (class="logo"/"icono")."""
+    html = re.sub(r"<img([^>]*)>", _tag_img, html)
     cls = r'(?:logo|icono)[^"]*'
     html = re.sub(
-        rf'(?s)<figure>\s*<img[^>]*class="{cls}"[^>]*/>\s*(?:<figcaption[^>]*>.*?</figcaption>)?\s*</figure>\s*',
-        "", html)
-    html = re.sub(
-        rf'(?s)<p>\s*(?:<img[^>]*class="{cls}"[^>]*/>\s*)+</p>\s*',
-        "", html)
+        rf'(?s)<figure>\s*(<img[^>]*class="{cls}"[^>]*/>)\s*(<figcaption[^>]*>.*?</figcaption>)?\s*</figure>',
+        lambda m: f'<p class="logo-inline">{m.group(1)}{m.group(2) or ""}</p>',
+        html)
     return html
 
 
-def pandoc_to_html(css: str | None, meta: list[tuple[str, str]], drop_logos: bool = False) -> str:
+def pandoc_to_html(css: str | None, meta: list[tuple[str, str]]) -> str:
     cmd = [
         "pandoc", str(BUILD / "book.md"),
         "--standalone", "--toc", "--toc-depth=2",
@@ -102,10 +97,7 @@ def pandoc_to_html(css: str | None, meta: list[tuple[str, str]], drop_logos: boo
         cmd += ["--metadata", f"{k}={v}"]
     html = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True).stdout
     html = strip_literal_fences(html)
-    html = tag_small_images(html)
-    if drop_logos:
-        html = drop_logo_images(html)
-    return html
+    return tag_small_images(html)
 
 
 def build_pdf() -> None:
@@ -113,7 +105,7 @@ def build_pdf() -> None:
     html = pandoc_to_html("templates/book.css", [
         ("title", TITLE), ("subtitle", SUBTITLE), ("author", AUTHOR),
         ("date", DATE), ("rights", "CC BY-SA 4.0"),
-    ], drop_logos=True)
+    ])
     html_path = BUILD / "book.html"
     html_path.write_text(html, encoding="utf-8")
     run([
@@ -131,7 +123,7 @@ def build_pdf_print() -> None:
     html = pandoc_to_html("templates/book-print.css", [
         ("title", title), ("subtitle", subtitle), ("author", AUTHOR),
         ("date", DATE), ("rights", "CC BY-SA 4.0"),
-    ], drop_logos=True)
+    ])
     # WeasyPrint no admite float:footnote en pseudo-elementos: se inyecta un span
     # tras cada enlace externo para que la URL aparezca como nota a pie de página.
     html = re.sub(
@@ -240,6 +232,8 @@ def write_mkdocs_yml() -> Path:
         "    - scheme: default",
         "      primary: indigo",
         "      accent: indigo",
+        "extra_css:",
+        "  - stylesheets/extra.css",
         "markdown_extensions:",
         "  - admonition",
         "  - pymdownx.details",
@@ -268,6 +262,9 @@ def write_mkdocs_yml() -> Path:
 
 def build_html() -> None:
     yml = write_mkdocs_yml()
+    css_dir = BUILD / "docs" / "stylesheets"
+    css_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copy(ROOT / "templates" / "web-extra.css", css_dir / "extra.css")
     run(["mkdocs", "build", "-f", yml, "-d", OUTPUT / "html", "--clean"], cwd=BUILD)
     print("✅ HTML: output/html/")
 

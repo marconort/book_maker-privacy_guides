@@ -1,0 +1,28 @@
+/* Privacy Handbook — ajustes web (MkDocs Material): logos en línea */
+
+img[alt*="logo" i], img[alt*="icon" i], img[src*="/icons/"] {
+  display: inline-block;
+  vertical-align: middle;
+  max-height: 1.6cm;
+  max-width: 4cm;
+  margin: 0 0.4em 0 0;
+}
+p:has(> img[alt*="logo" i]), p:has(> img[alt*="icon" i]) {
+  float: left;
+  margin: 0.2em 0.8em 0.2em 0;
+  max-width: 30%;
+}
+figure:has(> img[alt*="logo" i]), figure:has(> img[alt*="icon" i]) {
+  float: left;
+  margin: 0.2em 0.8em 0.2em 0;
+  max-width: 30%;
+}
+figure:has(> img[alt*="logo" i]) figcaption {
+  display: inline;
+  font-size: 8pt;
+  margin-left: 0.3em;
+}
+
+/* Listas con logo (recomendaciones): varias entradas por fila */
+.grid ul { list-style: none; padding-left: 0; }
+.grid li { display: inline-block; margin: 0.25em 1.2em 0.25em 0; }

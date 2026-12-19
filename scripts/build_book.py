@@ -76,7 +76,19 @@ def tag_small_images(html: str) -> str:
     return re.sub(r"<img([^>]*)>", _tag_img, html)
 
 
-def pandoc_to_html(css: str | None, meta: list[tuple[str, str]]) -> str:
+def drop_logo_images(html: str) -> str:
+    """Suprime las figuras/imágenes de logos e iconos (class="logo"/"icono")."""
+    cls = r'(?:logo|icono)[^"]*'
+    html = re.sub(
+        rf'(?s)<figure>\s*<img[^>]*class="{cls}"[^>]*/>\s*(?:<figcaption[^>]*>.*?</figcaption>)?\s*</figure>\s*',
+        "", html)
+    html = re.sub(
+        rf'(?s)<p>\s*(?:<img[^>]*class="{cls}"[^>]*/>\s*)+</p>\s*',
+        "", html)
+    return html
+
+
+def pandoc_to_html(css: str | None, meta: list[tuple[str, str]], drop_logos: bool = False) -> str:
     cmd = [
         "pandoc", str(BUILD / "book.md"),
         "--standalone", "--toc", "--toc-depth=2",
@@ -90,7 +102,10 @@ def pandoc_to_html(css: str | None, meta: list[tuple[str, str]]) -> str:
         cmd += ["--metadata", f"{k}={v}"]
     html = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True).stdout
     html = strip_literal_fences(html)
-    return tag_small_images(html)
+    html = tag_small_images(html)
+    if drop_logos:
+        html = drop_logo_images(html)
+    return html
 
 
 def build_pdf() -> None:
@@ -98,7 +113,7 @@ def build_pdf() -> None:
     html = pandoc_to_html("templates/book.css", [
         ("title", TITLE), ("subtitle", SUBTITLE), ("author", AUTHOR),
         ("date", DATE), ("rights", "CC BY-SA 4.0"),
-    ])
+    ], drop_logos=True)
     html_path = BUILD / "book.html"
     html_path.write_text(html, encoding="utf-8")
     run([
@@ -116,7 +131,7 @@ def build_pdf_print() -> None:
     html = pandoc_to_html("templates/book-print.css", [
         ("title", title), ("subtitle", subtitle), ("author", AUTHOR),
         ("date", DATE), ("rights", "CC BY-SA 4.0"),
-    ])
+    ], drop_logos=True)
     # WeasyPrint no admite float:footnote en pseudo-elementos: se inyecta un span
     # tras cada enlace externo para que la URL aparezca como nota a pie de página.
     html = re.sub(

@@ -159,9 +159,6 @@ h4 {
   display: block;
   margin: 0.7em 0;
 }
-.grid > * {
-  page-break-inside: avoid;
-}
 
 /* ---------- Código ---------- */
 pre, code {
